@@ -5724,8 +5724,25 @@
       "red_flags": [],
       "summary": "Koton Mağazacılık Tekstil Sanayi ve Ticaret A.Ş., Sermaye Piyasası Kurulu Kurumsal Yönetim Tebliği'nin 4.2.8 numaralı maddesi gereğince Yönetici Sorumluluk Sigortası'nı yenilemiştir. Sigortanın toplam sorumluluk limiti şirket sermayesinin %25'ini aşmaktadır. Bu bildirim rutin bir kurumsal yönetim uyum işlemidir ve şirketin finansal veya operasyonel yapısında doğrudan bir değişikliğe yol açmamaktadır.",
       "ts": "2026-11-28T10:00:56.718040+03:00"
+    },
+    "1703480": {
+      "analysis_points": [
+        "Proje bedeli ve şirketin payı açıklanmadı → etki hesaplanamıyor, KAP ekine veya detay açıklamaya bakılmalı",
+        "İş ortaklığının sermaye ve finansman yükümlülükleri net değil → nakit çıkışı yaratıp yaratmayacağı takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "898d3a067e37ade7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Proje büyüklüğü ve sözleşme bedeli açıklanmadı",
+        "Şirketin iş ortaklığındaki payı ve finansal sorumluluğu belirtilmedi"
+      ],
+      "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş.'nin bağlı ortaklığı Pasifik Vagon Sanayi ve Ticaret A.Ş., elektrikli banliyö trenlerinde kullanılmak üzere pantograf sistemlerinin tasarımı ve üretimine yönelik bir projeye iş ortaklığı bünyesinde katılmıştır. Bildirimde projenin toplam tutarına, süresine veya şirketin payına ilişkin herhangi bir finansal büyüklük açıklanmamıştır. Bu durum, söz konusu iş anlaşmasının şirketin cirosuna ve nakit akışına olası finansal etkisinin doğrudan hesaplanmasını engellemektedir.",
+      "ts": "2026-11-28T20:01:01.971622+03:00"
     }
   },
-  "updated_at": "2026-11-28T10:00:56.718040+03:00",
+  "updated_at": "2026-11-28T20:01:01.971622+03:00",
   "version": 1
 }
