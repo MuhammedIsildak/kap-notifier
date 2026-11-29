@@ -1,19 +1,5 @@
 {
   "items": {
-    "1698226": {
-      "analysis_points": [
-        "Sermaye 42.000.000 TL, toplantıda temsil edilen pay 1.660.638,00 TL → düşük katılım oranıyla genel kurul nisabı sağlanarak kararlar oy birliğiyle alındı",
-        "2025 ve 2026 dönemi bağımsız denetçisi Meridyen Kurumsal Çözüm ve Bağımsız Denetim A.Ş. olarak seçildi → finansal raporlama denetimi bu kurum üzerinden yürütülecek"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "49b83bb84f3f3951",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Umpaş Holding A.Ş., 05/11/2026 tarihinde gerçekleştirilen 2024 yılı olağan genel kurul toplantı sonucunu açıklamıştır. 42.000.000 TL sermayeyi temsil eden payların 1.660.638,00 TL'lik kısmının katıldığı toplantıda, 2024 yılı finansal tabloları yenilenerek onaylanmış ve yönetim kurulu üyeleri ibra edilmiştir. Ayrıca 2025 ve 2026 yıllarında görev yapmak üzere Meridyen Kurumsal Çözüm ve Bağımsız Denetim A.Ş. bağımsız denetçi olarak seçilmiştir.",
-      "ts": "2026-11-15T08:00:54.891834+03:00"
-    },
     "1698231": {
       "analysis_points": [
         "Unvan benzerliği nedeniyle piyasada oluşabilecek yanılgılar giderildi → operasyonel veya finansal bir etkisi bulunmuyor",
@@ -5741,8 +5727,22 @@
       ],
       "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş.'nin bağlı ortaklığı Pasifik Vagon Sanayi ve Ticaret A.Ş., elektrikli banliyö trenlerinde kullanılmak üzere pantograf sistemlerinin tasarımı ve üretimine yönelik bir projeye iş ortaklığı bünyesinde katılmıştır. Bildirimde projenin toplam tutarına, süresine veya şirketin payına ilişkin herhangi bir finansal büyüklük açıklanmamıştır. Bu durum, söz konusu iş anlaşmasının şirketin cirosuna ve nakit akışına olası finansal etkisinin doğrudan hesaplanmasını engellemektedir.",
       "ts": "2026-11-28T20:01:01.971622+03:00"
+    },
+    "1703481": {
+      "analysis_points": [
+        "Mağaza alanı 2.950 m², personel sayısı 30 → Kira ve personel giderlerindeki artışın brüt kârlılık marjına etkisi 2026/12 bilançosunda takip edilmeli",
+        "Toplam mağaza sayısı 40'tan 43'e yükseldi (%7.5 fiziki büyüme) → Şirket genel cirosuna yansıma hızı sonraki çeyrek finansal raporlarında izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "361558076bd3edd9",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Çitlekçi Mağazacılık Gıda A.Ş., İstanbul Güngören'de 2.950 m² alana sahip ve 30 personelin istihdam edildiği yeni şubesinin 29.11.2026 tarihi itibarıyla faaliyete geçtiğini bildirdi. Bu açılışla birlikte şirketin Türkiye genelindeki toplam mağaza sayısı 43'e ulaştı. Gerçekleştirilen bu fiziki kapasite artışı, şirketin ciro ve satış hacmini desteklemesi beklenen stratejik bir yatırım hamlesidir.",
+      "ts": "2026-11-29T12:00:57.499981+03:00"
     }
   },
-  "updated_at": "2026-11-28T20:01:01.971622+03:00",
+  "updated_at": "2026-11-29T12:00:57.499981+03:00",
   "version": 1
 }
