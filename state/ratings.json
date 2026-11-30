@@ -1,99 +1,5 @@
 {
   "items": {
-    "1698608": {
-      "hash": "32c0a542e39e1b96",
-      "info": {
-        "action": "Not indirimi",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328da17e515f01a1e41673ad4877"
-        ],
-        "current": "BBB (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: BB / (Durağan)",
-          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
-        ],
-        "entity": "KUZEY BORU ANONİM ŞİRKETİ",
-        "outlook": "Negatif",
-        "previous": "A- (tr)",
-        "red_flags": [
-          "Büyük ölçüde tedarik dinamiklerindeki değişimlerden kaynaklanan artan işletme sermayesi ihtiyacı ve yüksek tutarlı yatırım harcamalarının etkisiyle işletme faaliyetlerden kaynaklanan nakit akışı ve faaliyetlerden serbest nakit akışının ince",
-          "Ağırlıklı olarak yatırım harcamalarından kaynaklanan kısa vadeli finansal borçluluktaki önemli artışın 2025 yılı itibarıyla kaldıraç ve likidite göstergeleri üzerinde baskı oluşturması."
-        ],
-        "source": "KUZEY BORU ANONİM ŞİRKETİ.pdf"
-      },
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698611": {
-      "hash": "41ed0fd27ed84ff6",
-      "info": {
-        "action": "Güncelleme",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328da17e515f01a1e411815c47b4"
-        ],
-        "current": "CC (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: prD / (Negatif)",
-          "Kısa vadeli ulusal: prD (tr) / (Negatif)"
-        ],
-        "entity": "BULLS YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ",
-        "outlook": "Negatif",
-        "previous": "",
-        "red_flags": [
-          "13.11.2026 itfa tarihli, 982 milyon TL nominal tutarlı finansman bonosunun anapara ve kupon ödemesinin vadesinde ödenememesi ve temerrüde düşmesi Esas itibarıyla yukarıdaki hususlar kapsamında \"BULLS YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ\" "
-        ],
-        "source": "BULLS YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ.pdf"
-      },
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698612": {
-      "hash": "d7c930fdcad60ff8",
-      "info": {
-        "action": "Teyit",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328da17e515f01a1e4591da04c48"
-        ],
-        "current": "BBB- (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: BB- / (Negatif)",
-          "Kısa vadeli ulusal: J3 (tr) / (Durağan)"
-        ],
-        "entity": "ERCİYAS ÇELİK BORU SANAYİ A.Ş.",
-        "outlook": "Negatif",
-        "previous": "",
-        "red_flags": [
-          "2026 yılı ilk 9 aylık dönem sonu verilerine göre, yüksek seviyelerde seyreden ilişkili taraflardan alacakların artış eğilimini sürdürmesinin yanı sıra ilgili alacakların tahsilat sürecine ilişkin devam eden belirsizlik Esas itibarıyla yukar"
-        ],
-        "source": "ERCİYAS ÇELİK BORU SANAYİ A.Ş..pdf"
-      },
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698630": {
-      "hash": "afd93f62cb481448",
-      "info": {
-        "action": "Not indirimi",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328ca17e4f5e01a1e4f657f93986"
-        ],
-        "current": "BBB (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: BB / (Durağan)",
-          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
-        ],
-        "entity": "KUZEY BORU ANONİM ŞİRKETİ",
-        "outlook": "Negatif",
-        "previous": "A- (tr)",
-        "red_flags": [
-          "Büyük ölçüde tedarik dinamiklerindeki değişimlerden kaynaklanan artan işletme sermayesi ihtiyacı ve yüksek tutarlı yatırım harcamalarının etkisiyle işletme faaliyetlerden kaynaklanan nakit akışı ve faaliyetlerden serbest nakit akışının ince",
-          "Ağırlıklı olarak yatırım harcamalarından kaynaklanan kısa vadeli finansal borçluluktaki önemli artışın 2025 yılı itibarıyla kaldıraç ve likidite göstergeleri üzerinde baskı oluşturması."
-        ],
-        "source": "jcrer_KuzeyBoru_spkbildirim_2026.pdf"
-      },
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
     "1699217": {
       "hash": "4e11f895e13ad05d",
       "info": {
@@ -1006,8 +912,212 @@
         "source": "jcrer_konyakağıt_SPK-KAP Bildirim Formu_2026.pdf"
       },
       "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703888": {
+      "hash": "0ec967c40ebb26d7",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a22cb9009667ad"
+        ],
+        "current": "AA- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "SARTEN AMBALAJ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "",
+        "red_flags": [
+          "Devam eden yatırım kaynaklı nakit çıkışları ardından 2026 mali yılının ilk yarıyılında negatif serbest faaliyet nakit akışına rağmen 2024 ve 2025 mali yıllarında istikrarlı nakit akışı yaratma kapasitesi."
+        ],
+        "source": "SARTEN AMBALAJ SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703913": {
+      "hash": "5e2664244628e5f8",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a22b23d43e3d75",
+          "4028328ca1fcb99401a22b23d4313d74"
+        ],
+        "current": "A+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "ULUSOY UN SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "Akreditiflere dayalı emtia ticareti iş modeli kapsamında işletme sermayesi ihtiyaçlarının finansmanında mevcut finansal piyasa koşullarına bağımlılık ve işletme sermayesindeki dalgalanmalardan kaynaklanan nakit akışı göstergelerindeki oynak",
+          "Sermaye yoğun üretim tesisleri, güçlü tedarik zinciri ve depolama altyapısının sağladığı yapısal giriş engelleriyle desteklenen rekabetçi konum."
+        ],
+        "source": "ENG-ULUSOY UN SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703914": {
+      "hash": "deeab07af8b4d728",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a22b320c1e3eef"
+        ],
+        "current": "A (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1 (tr) / (Durağan)"
+        ],
+        "entity": "DYO BOYA FABRİKALARI SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Pozitif",
+        "previous": "",
+        "red_flags": [],
+        "source": "DYO BOYA FABRİKALARI SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703916": {
+      "hash": "f68e55b54ae616d0",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a22b71ea8b429f"
+        ],
+        "current": "AAA (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "TÜRKİYE HALK BANKASI ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "Son zamanlarda aktiften silme veya takip portföy satışının olmaması ile birlikte, takipteki kredilerde yukarı yönlü trendin varlık kalitesinde bozulmaya işaret etmesi.",
+          "Likidite karşılama oranının güçlü seviyesi ile birlikte likidite profilinin yeterli seviyede bulunması."
+        ],
+        "source": "TÜRKİYE HALK BANKASI ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703919": {
+      "hash": "0965698e46b46b17",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a22c5668084ec1"
+        ],
+        "current": "B (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: CCC / (Negatif)",
+          "Kısa vadeli ulusal: J4 (tr) / (Negatif)"
+        ],
+        "entity": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BB+ (tr)",
+        "red_flags": [
+          "Şirketin ana ortağı olan Vestel Elektronik firmasının devam eden Eurobond yapılandırma müzakereleri kapsamında, finansal taahhüt hükümlerinin askıya alınmasına ilişkin onayın ardından Kasım/2026 itibariyle kupon ödemesinin gerçekleştirilmem",
+          "Çeyreğinde FAVÖK üretimindeki azalışın ve artan finansal borçluluğun etkisiyle kaldıraç ve karşılama profillerinde kayda değer bozulma."
+        ],
+        "source": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703920": {
+      "hash": "29f929f76657e521",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a22c4cdaad4e2f"
+        ],
+        "current": "BBB- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB- / (Durağan)",
+          "Kısa vadeli ulusal: J3 (tr) / (Durağan)"
+        ],
+        "entity": "DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "BBB (tr)",
+        "red_flags": [
+          "Analiz edilen dönemler boyunca likidite yönetimi üzerinde baskı yaratan kısa vade ağırlıklı fonlama yapısı ve yetersiz düzeydeki faaliyetlerden sağlanan fonların borç servisini karşılama oranı."
+        ],
+        "source": "DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703922": {
+      "hash": "bca9a1fb84d785b0",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a22c54a6104e91"
+        ],
+        "current": "B (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: CCC / (Negatif)",
+          "Kısa vadeli ulusal: J4 (tr) / (Negatif)"
+        ],
+        "entity": "VESTEL ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BB+ (tr)",
+        "red_flags": [
+          "Devam eden Eurobond yapılandırma müzakereleri kapsamında, finansal taahhüt hükümlerinin askıya alınmasına ilişkin onayın ardından Kasım/2026 itibariyle kupon ödemesinin gerçekleştirilmemesi."
+        ],
+        "source": "VESTEL ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703924": {
+      "hash": "0a68afc22baf5316",
+      "info": {
+        "action": "—",
+        "agency": "JCR Avrasya",
+        "attachments": [],
+        "current": "BBB- (tr)",
+        "details": [],
+        "entity": "DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş.",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [],
+        "source": ""
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703983": {
+      "hash": "25ab981f19beee9a",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a22d2e1087665f",
+          "4028328ca1fcb99401a22d2e108f6660"
+        ],
+        "current": "A+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "ULUSOY UN SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "Akreditiflere dayalı emtia ticareti iş modeli kapsamında işletme sermayesi ihtiyaçlarının finansmanında mevcut finansal piyasa koşullarına bağımlılık ve işletme sermayesindeki dalgalanmalardan kaynaklanan nakit akışı göstergelerindeki oynak",
+          "Sermaye yoğun üretim tesisleri, güçlü tedarik zinciri ve depolama altyapısının sağladığı yapısal giriş engelleriyle desteklenen rekabetçi konum."
+        ],
+        "source": "ULUSOY UN JCR RATING TR.pdf"
+      },
+      "ts": "2026-11-30T19:01:14.924013+03:00"
     }
   },
-  "updated_at": "2026-11-30T18:01:02.584535+03:00",
+  "updated_at": "2026-11-30T19:01:14.924013+03:00",
   "version": 1
 }

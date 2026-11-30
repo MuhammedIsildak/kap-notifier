@@ -1,339 +1,5 @@
 {
   "items": {
-    "1698565": {
-      "analysis_points": [
-        "Grup içi atama → yönetim bağımsızlığı ve denetim yapısı üzerinde etkisi sınırlı",
-        "Genel kurul onayı 15.05.2027'ye kadar → onaylanmazsa koltuk tekrar boşalır"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "3c2aea83f13e4740",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Zorlu Enerji Elektrik Üretim A.Ş. Yönetim Kurulu'nda Zorlu Yenilenebilir Enerji A.Ş. istifa etmiş, yerine Zorlu Doğal Elektrik Üretim A.Ş. atanmıştır (gerçek kişi temsilcisi Elif Yener). Atama 15.05.2027'ye kadar geçerli, ilk genel kurulda onaylanacaktır. Grup içi bir koltuk değişimi olup bağımsızlık veya stratejik yönde değişiklik yoktur.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698566": {
-      "analysis_points": [
-        "Rutin genel kurul tescili → şirketin operasyonel veya finansal yapısına doğrudan etkisi bulunmuyor, mali tabloları değiştirmeyecek"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "b9c27d2de73e94d8",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., 16.11.2026 tarihinde 2025 Yılı Olağan Genel Kurul Toplantısı'nın tescil edildiğini bildirdi. Bu bildirim rutin bir idari ve yasal süreci yansıtmakta olup şirketin finansal yapısında veya kredi profilinde doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698567": {
-      "analysis_points": [
-        "İstifa nedeni açıklanmamış → yönetim kararlılığı üzerindeki etkisi izlenmeli, KAP ekine bakılmalı",
-        "Yeni üye ataması ve genel kurul onayı süreci → 15.05.2027'ye kadar geçici boşluk oluşabilir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "608a984b0a34f1a2",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Galatasaray Sportif Sınai ve Ticari Yatırımlar A.Ş. Yönetim Kurulu üyesi Abdullah Kavukcu istifa etmiştir. İstifa nedeni ve yerine gelecek kişi bildirilmemiştir. Rutin bir üye değişikliği olup şirketin operasyonel veya finansal profilini doğrudan değiştiren bir unsuru yoktur.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698572": {
-      "analysis_points": [
-        "Rutin genel kurul açıklaması → finansal tablolar veya borç yapısı üzerinde somut bir etkisi yoktur"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "4768dcbd56680708",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Avrupa Yatırım Holding A.Ş., 2025 yılı olağan genel kurul toplantısının gerçekleştirildiğine dair bildirimde bulunmuştur. Bildirim, standart bir kurumsal yönetim prosedürü niteliğindedir. Şirketin bilanço, borç veya nakit akış yapısına doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698589": {
-      "analysis_points": [
-        "Alacakların sermayeye dönüştürülmesi → Bağlı ortaklığın nakit ihtiyacının karşılanması ve bilançosunun güçlendirilmesi, Baydöner'in konsolide borçluluk yapısında nötr etki yaratır",
-        "APK Gıda'nın özkaynak yapısı → Sermaye artırımı sonrası bağlı ortaklığın yatırım kapasitesi ve operasyonel nakit akışı izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "7dee181bc1bd1ecd",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Baydöner Restoranları A.Ş., %100 bağlı ortaklığı APK Gıda'nın sermayesini 250 bin TL'den 40,25 milyon TL'ye çıkarmıştır. 40 milyon TL'lik sermaye artırımı, Baydöner'in APK Gıda'dan olan alacaklarının mahsup edilmesi yoluyla gerçekleştirilmiştir.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698597": {
-      "analysis_points": [
-        "İhraç tutarı açıklanmadı → Şirketin likidite ihtiyacı ve borç çevirme rasyoları üzerindeki etkisi için ihraç tavanı takip edilmeli",
-        "İhraç vadesi ve faiz oranı belirsiz → Finansman maliyetinin şirketin FAVÖK marjı üzerindeki baskısı izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "ebab8bfed5bc68f2",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Arçelik A.Ş., yurt içinde borçlanma aracı ihracı için karar alarak SPK'ya başvuru yapmıştır. Şirketin borçlanma tavanı ve ihraç miktarı gibi detaylar henüz açıklanmamıştır.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698604": {
-      "analysis_points": [
-        "Belge metni boş → İşlemin finansal büyüklüğü ve şirket üzerindeki etkisi hesaplanamıyor, detaylı açıklama beklenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "a2c38cef32396771",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Bildirim içeriğinde işlemin mahiyetine dair bilgi bulunmaması"
-      ],
-      "summary": "MİA Teknoloji A.Ş. tarafından yapılan birleşme işlemine ilişkin bildirimde, ekli dosyada herhangi bir somut finansal veri veya işlem detayı yer almamaktadır. Belge içeriği yalnızca doğrulama kodlarından ibaret olup, işlemin kapsamı, tarafları veya finansal etkileri hakkında bilgi içermemektedir.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698608": {
-      "analysis_points": [
-        "Kredi notu A- (tr)'den BBB (tr)'ye indirildi → borçlanma maliyetleri artar ve finansmana erişim koşulları zorlaşır",
-        "Kısa vadeli finansal borçlar ve capex arttı → serbest nakit akışı daraldığı için borç servis kapasitesi izlenmelidir",
-        "Görünüm Negatif → kaldıraç oranları düşürülemezse önümüzdeki dönemde ilave not indirimleri gündeme gelebilir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "32c0a542e39e1b96",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Tedarik dinamiklerindeki değişimler kaynaklı artan işletme sermayesi ihtiyacı",
-        "Yüksek tutarlı yatırım harcamalarının (capex) faaliyetlerden nakit akışını ve serbest nakit akışını daraltması",
-        "Kısa vadeli finansal borçluluktaki önemli artışın kaldıraç ve likidite üzerinde oluşturduğu baskı"
-      ],
-      "summary": "JCR Avrasya, Kuzey Boru Anonim Şirketi'nin kredi notunu A- (tr)'den BBB (tr)'ye indirmiş ve görünümü Negatif olarak belirlemiştir. Uzun vadeli uluslararası not BB (Durağan), kısa vadeli ulusal not J2 (tr) (Durağan) olarak teyit edilmiştir. Tedarik dinamiklerindeki değişimler nedeniyle artan işletme sermayesi ihtiyacı, yüksek tutarlı yatırım harcamaları ve kısa vadeli finansal borçlardaki artış not indiriminin ana gerekçeleri olarak gösterilmiştir.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698610": {
-      "analysis_points": [
-        "Rutin genel kurul tescili → şirketin operasyonel veya finansal yapısına doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "0a5d887c655f4a42",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Katmerciler Üstü Ekipman Sanayi ve Ticaret A.Ş., 2025 yılı olağan genel kurul toplantısına ilişkin tescil ve ilan işlemlerinin tamamlandığını bildirdi. Bildirim, olağan idari ve kurumsal bir süreci kapsamakta olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır. Analist açısından kritik bir finansal etki barındırmamaktadır.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698611": {
-      "analysis_points": [
-        "982 milyon TL tutarlı finansman bonosu ödenemedi → şirketin likidite sıkıntısı temerrüt ile sonuçlandı, diğer borçlar için çapraz temerrüt riski incelenmeli",
-        "Notlar prD (Temerrüt) seviyesine indi → yeni borçlanma maliyetleri imkansızlaşır ve regülasyon nezdindeki faaliyet koşulları zorlaşır",
-        "Nakit akışı ve likidite tamponları tükendi → borç yeniden yapılandırma veya sermaye enjeksiyonu zorunlu hale geldi"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "41ed0fd27ed84ff6",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "13.11.2026 itfa tarihli 982 milyon TL nominal tutarlı finansman bonosunun ödenememesi ve temerrüt",
-        "Uzun vadeli uluslararası notun prD (Temerrüt) seviyesinde olması",
-        "Kısa vadeli ulusal notun prD (tr) (Negatif) seviyesine gerilemesi"
-      ],
-      "summary": "JCR Avrasya, Bulls Yatırım Menkul Değerler Anonim Şirketi'nin kredi notunu CC (tr) seviyesine indirerek görünümü Negatif olarak güncellemiştir. Uzun vadeli uluslararası not prD (Negatif), kısa vadeli ulusal not prD (tr) (Negatif) olarak belirlenmiştir. Şirketin 13.11.2026 itfa tarihli 982 milyon TL nominal tutarlı finansman bonosunun anapara ve kupon ödemesini vadesinde gerçekleştiremeyerek temerrüde düşmesi not indiriminin temel gerekçesini oluşturmuştur.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698612": {
-      "analysis_points": [
-        "İlişkili taraf alacaklarının dönen varlıklar içindeki payı artıyor → tahsilat yapılmazsa nakit akışı ve işletme sermayesi baskı altında kalır",
-        "Uzun vadeli ulusal not BBB- (tr) sınır seviyede → görünüm Negatif olduğu için olası bir kademe indiriminde yatırım yapılabilir seviyenin altına düşer",
-        "Kısa vadeli ulusal not J3 (tr) (Durağan) → kısa vadeli borç servis kapasitesi mevcut seviyede korunuyor ancak likidite izlenmeli"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "d7c930fdcad60ff8",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "2026 yılı ilk 9 aylık dönem sonu itibarıyla ilişkili taraflardan alacakların artış eğilimini sürdürmesi",
-        "İlişkili taraf alacaklarının tahsilat sürecine ilişkin devam eden belirsizlikler",
-        "Uzun vadeli uluslararası görünümün Negatif olması"
-      ],
-      "summary": "JCR Avrasya, Erciyas Çelik Boru Sanayi A.Ş.'nin kredi notunu Uzun Vadeli Ulusal BBB- (tr), görünümü Negatif olarak teyit etmiştir. Uzun vadeli uluslararası not BB- (Negatif), kısa vadeli ulusal not ise J3 (tr) (Durağan) olarak belirlenmiştir. Bildirimde, ilişkili taraflardan alacakların yüksek seviyelerde artış eğilimini sürdürmesi ve tahsilat sürecindeki belirsizlikler kredi kalitesi açısından risk unsuru olarak vurgulanmıştır.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698614": {
-      "analysis_points": [
-        "Belge metni sağlanmamış → KAP'tan tam mali tablolar indirilip likidite, borçlanma, karlılık ve capex metrikleri hesaplanmalı",
-        "9 aylık net borç/FAVÖK, cari oran, serbest nakit akışı gibi kredi metrikleri rapor eline geçene kadar hesaplanamaz"
-      ],
-      "category": "Finansal rapor",
-      "has_document": false,
-      "hash": "3fae56b5e4b358cf",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "BURÇELİK VANA SANAYİ VE TİCARET A.Ş. 01.01.2026-30.09.2026 dönemi mali tablolarını yayımladı. Belge metni sağlanmadığı için bilanço, kar/zarar, nakit akışı ve özkaynak kalemleri bu çıktıda değerlendirilemedi.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698616": {
-      "analysis_points": [
-        "Belge metni sağlanmamış → KAP'tan tam metin indirilip ciro, FAVÖK, net borç, capex ve özkaynak değişimleri incelenmeli",
-        "9 aylık karlılık trendi ve nakit akışı yönü belirsiz → tam rapor eline geçene kadar pozisyon alma riski yüksek"
-      ],
-      "category": "Finansal rapor",
-      "has_document": false,
-      "hash": "a7bcc595ba19cb74",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "BURÇELİK VANA SANAYİ VE TİCARET A.Ş. 01.01.2026-30.09.2026 dönemi faaliyet raporunu yayımladı. Belge metni sağlanmadığı için sayısal detaylar (ciro, kâr, nakit, borç, yatırım) ve yönetim değerlendirmesi bu çıktıda değerlendirilemedi.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698621": {
-      "analysis_points": [
-        "1 Ocak 2027 münhasır distribütörlük → Şirketin 2027 yılı ciro beklentisine doğrudan katkı potansiyeli, pazar payı hedefleri üzerinden değerlendirilmeli",
-        "Üretim iş birliği → Yerli üretim avantajının maliyet yapısına ve vergi teşviklerine etkisi izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "64c0dd832c7f4b53",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Mobiltel İletişim, Realme markalı ürünlerin Türkiye'de satışı, pazarlanması ve dağıtımı için distribütörlük sözleşmesi imzalamıştır. 1 Ocak 2027 itibarıyla münhasır distribütörlük yetkisi kazanılacak olup, üretim Mıstaçoğlu Grup iştiraki AGM Teknoloji tarafından yapılacaktır.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698625": {
-      "analysis_points": [
-        "Kar dağıtımı teklifi yok (zarar) → nakit akışı ve özkaynak pozisyonu 2026/27 bütçesinde dış finansman ihtiyacını belirleyecek",
-        "Denetim firması Any Partners olarak önerildi → bağımsız denetim süreci ve rapor kalitesi izlenmeli",
-        "Yönetim kurulu ücretleri yeniden belirlenecek → G&A gider kalemindeki trend ve nakit akışı etkisi takip edilmeli"
-      ],
-      "category": "Genel Kurul",
-      "has_document": true,
-      "hash": "e7448c53064bd8ad",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Dönem zararı → kar dağıtımı yok, özkaynak beslemesi sınırlı, transfer/faaliyet finansmanı dış kaynaklara bağımlı olabilir"
-      ],
-      "summary": "TRABZONSPOR SPORTİF YATIRIM A.Ş. 01.06.2025-31.05.2026 hesap dönemi için 11.12.2026 tarihinde olağan genel kurul toplantısı çağıracak. Gündemde 2025/26 döneminde zarar oluşması nedeniyle kar dağıtımı yapılamayacağına ilişkin yönetim kurulu teklifi, yönetim kurulu üyelerinin ibrası, yeni dönem denetim firmasının (Any Partners) atanması ve yönetim kurulu ücretlerinin tespiti yer alıyor.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698628": {
-      "analysis_points": [
-        "Net kar 183,8 mn TL (+36,3% YoY) → esas faaliyet karı düz ama finansman/vergi giderleri/gelirleri net kârı yukarı çekti, kalite ayrımı yapmalı",
-        "Brüt kar marjı %8,0 (%12,5'den) → birim maliyet artışı veya satış fiyatı baskısı, 2026 yıl sonu hedefleri için Q4'te marj iyileşmesi gerekli",
-        "Özkaynak karlılığı (ROE) 9 ayda ~%20,4 (183,8/898,9) → sermaye verimliliği yüksek, temettü kapasitesi ve yeniden yatırım alanı geniş"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "87d387388e061bd0",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Hasılat %5,7 düştü ama brüt kar %40 düştü → maliyet baskısı ve/veya fiyatlama gücü zayıflaması, 2026 Q4 marj toparlanması kritik",
-        "İlişkili taraflara ticari borç 400,7 mn TL (31.12.2025: 185,2 mn TL) → işleyiş kapitali ve nakit çevrim süresi üzerindeki etkisi izlenmeli"
-      ],
-      "summary": "BOSCH FREN SİSTEMLERİ A.Ş. 30.09.2026 tarihli ara dönem mali tablolarını yayımladı. 9 aylık hasılat 2,525 mn TL (önceki yıl: 2,677 mn TL, -5,7%), brüt kar 201,4 mn TL (335,5 mn TL, -40%), esas faaliyet karı 147,6 mn TL (146,3 mn TL, +0,9%), net dönem karı 183,8 mn TL (134,9 mn TL, +36,3%). Brüt kar marjı %8,0'ye (önceki yıl %12,5) düştü. Nakit ve nakit benzerleri 349,8 mn TL, toplam özkaynaklar 898,9 mn TL.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698629": {
-      "analysis_points": [
-        "Nakit 349,8 mn TL (+78,6% YTD) → operasyonel nakit üretimi güçlü, 9 ayda 153,8 mn TL artış",
-        "İlişkili taraflara ticari borç 400,7 mn TL (%116 artış) → anahtar tedarikçi/ana ortak (Robert Bosch GmbH) ödeme takvimi ve koşulları takip edilmeli",
-        "Toplam özkaynaklar 898,9 mn TL (31.12.2025: 715,4 mn TL) → 9 ayda 183,5 mn TL artış, karlılık ve özkayağın güçlenmesi devam ediyor"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "8180ac13581a2e26",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "İlişkili taraflara ticari borçlar 9 aylık dönemde 215,5 mn TL arttı → nakit döngüsü ve işleyiş kapitali yönetimi izlenmeli"
-      ],
-      "summary": "BOSCH FREN SİSTEMLERİ A.Ş. 01.01.2026-30.09.2026 ara dönem faaliyet raporunu yayımladı. Nakit ve nakit benzerleri 349,8 mn TL'ye (31.12.2025: 195,9 mn TL) yükseldi. Ticari alacaklar 604,7 mn TL'ye (708,5 mn TL) düştü, stoklar 153,4 mn TL'ye (204,2 mn TL) geriledi. İlişkili taraflara ticari borçlar 400,7 mn TL'ye (185,2 mn TL) 116% arttı, toplam kısa vadeli yükümlülükler 633,4 mn TL'ye (705,5 mn TL) düştü. Yönetim Kurulu Başkanı Daniel Archip Werner Korioth 30.07.2026'da istifa etti, Karin Gabriele Gilges aynı tarihten itibaren atandı.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698630": {
-      "analysis_points": [
-        "Not BBB (tr) / Negatif → bir sonraki indirimde BB+ (tr) (spekülatif seviye) → banka kredilerinde temerrüt tetikleyicileri (covenant breach) ve fon maliyeti artışı beklenir; 2025-2026 borç matürite profili ve nakit pozisyonu test edilmeli",
-        "Faaliyet nakit akışı ince, yatırım harcamaları yüksek → serbest nakit akışı (FCF) 2025-2026'da negatif mi? Negatifse dış finansman olmadan likidite kaç ay dayanır? Hesaplanmalı",
-        "Kısa vadeli borçlanma artışı → 2025 sonu kısa vadeli borç / toplam borç oranı ve cari oran izlenmeli; cari oran 1.0 altına düşerse acil likidite planı gerekir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "afd93f62cb481448",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Not iki notch indirildi (A- → BBB) ve görünüm Negatif → bir sonraki gözlemde BB+ (tr) veya altına düşme riski (yüksek yield/ speculative grade eşiği)",
-        "Faaliyetlerden nakit akışı ve serbest nakit akışı 'ince' tanımlandı → borç ödeme kapasitesi zayıf, yeniden finansman riski yüksek",
-        "Kısa vadeli finansal borçlulukta 'önemli artış' → refinansman rollover riski, faaliyet nakit akışıyla karşılanamıyorsa likidite darboğazı"
-      ],
-      "summary": "JCR Avrasya, Kuzey Boru A.Ş.'nin uzun vadeli ulusal kredi notunu A- (tr)'den BBB (tr)'ye iki notch indirmiş, görünüm 'Negatif' tutmuştur. Uzun vadeli uluslararası not BB (Durağan), kısa vadeli ulusal not J2 (tr) (Durağan). İndirim gerekçeleri: tedarik dinamiklerindeki değişimden dolayı artan işletme sermayesi ihtiyacı ve yüksek yatırım harcamalarının etkisiyle faaliyetlerden nakit akışı ve serbest nakit akışının ince olması; yatırım harcamalarından kaynaklanan kısa vadeli finansal borçluluktaki önemli artışın 2025 itibarıyla kaldıraç ve likidite göstergeleri üzerinde baskı oluşturması.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698634": {
-      "analysis_points": [
-        "Personel sayısında %29,71 azalış → Operasyonel giderlerde (OPEX) tasarruf beklentisi, ancak gelir yaratma kapasitesinde daralma riski incelenmeli",
-        "Organizasyonel yapılanma → Şirketin stratejik odak değişikliği veya faaliyet hacmindeki daralma neticesi takip edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "b518e0eff49093ab",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Kısa sürede yüksek oranlı personel azaltımı",
-        "Operasyonel küçülme sinyali"
-      ],
-      "summary": "İnfo Yatırım Menkul Değerler A.Ş., organizasyonel yapılanma gerekçesiyle personel sayısında 30.09.2026 tarihine göre %29,71 oranında küçülmeye gitmiştir. Çalışan sayısı 276'dan 194'e düşürülmüştür.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698652": {
-      "analysis_points": [
-        "87 Milyon TL ibra geliri (net 61 Milyon TL kâr etkisi) bir kezlik → 9M2026 net kârından çıkarılınca çekirdek kârlılık ne kadar? Hesaplanmalı",
-        "13 Milyon TL serbest karşılık iptali → 30.09.2026 bilançosunda karşılıklar 13 Milyon TL azalmış, kâr da 13 Milyon TL düşmüş; CAR etkisi izlenmeli",
-        "27 Milyon TL ertelenmiş vergi hatası (2024) → 2025 ve 2026 vergisi üzerindeki etkisi netleşmeli, nakit vergi ödemeleri değişebilir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "845c570e5461f9a0",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Sınırlı olumlu görüş (iki ayrı düzeltme) → muhasebe kontrol zayıflığı, düzenleyici inceleme riski",
-        "İbra edilen 87 Milyon TL gelir bir kezlik → tekrar edecek nitelikte değil, çekirdek kârlılığıyı abartıyor",
-        "TMS 12 ve TMS 37 uyumsuzlukları → iç kontrol ve finansal raporlama sürecinde sistematik hata"
-      ],
-      "summary": "Turkland Bank A.Ş. 30 Eylül 2026 tarihli 9 aylık solo finansal tablolarında EY 'sınırlı olumlu görüş' vermiştir. İki ana neden: (1) Bankmed S.A.L. ile imzalı yönetim sözleşmesi kapsamındaki yükümlülüklerin ibrası sonucu 87 Milyon TL 'Diğer Faaliyet Gelirleri' ve 26 Milyon TL 'Ertelenmiş Vergi Gideri' muhasebeleştirilmiş, net 61 Milyon TL kâr etkisi Özkaynaklar'da 'Geçmiş Yıllar Karı' altına alınmış (Özkaynaklar toplamı değişmemiş). (2) 31.12.2024'te TMS 12 uyarınca 27 Milyon TL ertelenmiş vergi varlığı/gideri kaçırılmış, 31.03.2025'te düzeltilmiş; karşılaştırmalı tablolarda Dönem Net Karı ve Ertelenmiş Vergi Gelir Etkisi etkilenmiş. Ayrıca 18 Milyon TL TMS 37 kriterlerini karşılamayan serbest karşılık ve 5 Milyon TL ertelenmiş vergi varlığı iptal edilerek 13 Milyon TL onceki yıl zararı olu",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
-    "1698654": {
-      "analysis_points": [
-        "610 Milyon TL serbest karşılık BDDK dışı → bu tutar özkaynaklardan düşülürse standart sermaye oranları (CAR) ne kadar etkilenecek? Hesaplanmalı",
-        "Şartlı görüş süresi 30.09.2026 → yıl sonu 31.12.2026 tablolarında karşılık iptal edilmiş mi? Yıllık denetim raporu izlenmeli",
-        "Konsolide tablo kapsamında UPT, Aktif Portföy, N Kolay, Aktif Menkul, Kazakhstan Ijara yer alıyor → alt şirketlerin performansı banka kârına ne oranda katkı sağlıyor? Segment bazlı analiz gerekli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "1e443f994463acea",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Şartlı denetim görüşü (serbest karşılık 610 Milyon TL) → BDDK mevzuatı uyumsuzluğu, düzenleyici baskı riski",
-        "Serbest karşılık BDDK dışı ayrılmış → tazminat/ceza ve sermaye yeterliliği hesaplamalarını etkileyebilir"
-      ],
-      "summary": "Aktif Yatırım Bankası A.Ş. 30 Eylül 2026 tarihli 9 aylık konsolide finansal tablolarında Deloitte 'şartlı olumlu görüş' vermiştir. Nedeni: BDDK mevzuatı dışında geçmiş dönemde ayrılan 610 Milyon TL serbest karşılığın muhasebeleştirilmesi. Bu karşılık iptal edilmeseydi diğer karşılıklar 610 Milyon TL daha az, geçmiş yıllar kârları 610 Milyon TL daha fazla olurdu. Banka 30.09.2026 itibarıyla BDDK mevzuatına uygun hazırlanmış, ancak bu fark nedeniyle şartlı görüş almıştır.",
-      "ts": "2026-11-16T19:00:56.847628+03:00"
-    },
     "1698661": {
       "analysis_points": [
         "Kolaylaştırılmış usulde birleşme → Hukuki ve operasyonel süreçlerin hızlanması beklenmeli",
@@ -5991,8 +5657,384 @@
       "red_flags": [],
       "summary": "Dap Gayrimenkul Geliştirme A.Ş.'de Mali İşlerden sorumlu Genel Müdür Yardımcısı (CFO) Cengiz Sinanoğlu 30.11.2026 itibarıyla görevinden ayrılmış olup grup içinde kalmaya devam edecektir. Boşalan CFO pozisyonuna 01.12.2026 tarihi itibarıyla Savaş Kölemen atanmıştır. Bu üst düzey yönetim değişikliği finansal raporlama süreçlerinde geçici bir uyum dönemi yaratabilir.",
       "ts": "2026-11-30T18:01:02.584535+03:00"
+    },
+    "1703888": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not AA- (tr) ve görünüm Negatif → nakit akışındaki zayıflama devam ederse not indirimi riski bulunur",
+        "2024-2025 yıllarındaki istikrarlı nakit yaratma kapasitesi → mevcut yatırım dönemi sonrasında nakit akışının normale dönmesi beklenmeli",
+        "Negatif serbest nakit akışı → borç servis rasyoları ve capex harcamalarının fonlenme yapısı yakından izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "0ec967c40ebb26d7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Devam eden yatırım kaynaklı nakit çıkışları sonrasında 2026 ilk yarıyılında negatif serbest faaliyet nakit akışı oluşması"
+      ],
+      "summary": "JCR Avrasya, Sarten Ambalaj Sanayi ve Ticaret Anonim Şirketi'nin uzun vadeli ulusal kredi notunu AA- (tr) olarak teyit ederken görünümü Negatif olarak belirlemiştir. Uzun vadeli uluslararası not BB (Durağan) ve kısa vadeli ulusal not J1+ (tr) olmuştur. Devam eden yatırımlar nedeniyle 2026 ilk yarıyılında negatif serbest faaliyet nakit akışı bildirilmiştir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703890": {
+      "analysis_points": [
+        "Olağanüstü genel kurul gündemi → şirket ana sözleşmesi veya yönetim yapısında olası değişiklikler KAP ekinden incelenmeli",
+        "Tarih ve gündem detayları → genel kurul kararları yatırımcı ilişkileri açısından takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": false,
+      "hash": "c80896039c00f600",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Katılımevim Tasarruf Finansman A.Ş., 2026 yılı için Olağanüstü Genel Kurul Toplantısı davetinde bulunmuştur. Toplantı gündemi ve kararları şirket içi yönetim ve idari süreçleri ilgilendirmektedir. Doğrudan kritik bir finansal risk veya varlık değişimi içermemektedir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703893": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisi ayrıldı → şirketin mali yapısına ve operasyonlarına doğrudan bir etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "e6eac67ad776552b",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "SOHO GİYİM VE ENERJİ A.Ş., Yatırımcı İlişkileri Bölüm Yöneticisi ve Kurumsal Yönetim Komitesi Üyesi Erdi Acet'in görevlerinden ayrıldığını bildirmiştir. Açıklama rutin bir idari değişikliği kapsamaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703896": {
+      "analysis_points": [
+        "Bağlı ortaklık sermaye artırımı tutarı açıklanmadı → ana ortaklığın nakit çıkışı ve fon ihtiyacı rapordan incelenmeli",
+        "Grup içi kaynak aktarımı söz konusu → konsolide borçluluk ve likidite üzerindeki net etkisi izlenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "5eb8f1a05323c953",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türker Vangölü Enerji Yatırım A.Ş., bağlı ortaklıklarının sermaye artırımlarına gittiğini bildirdi. Bu karar grup içi nakit akışını ve bağlı ortaklıkların finansal kaldıraç yapısını etkilemektedir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703899": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisi görevden ayrıldı → yeni atama yapılana kadar SPK düzenlemeleri kapsamında geçici süreç işletilecek, finansal bir risk oluşturmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "2cc33d24eda6e12b",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DERLÜKS YATIRIM HOLDİNG A.Ş., Yatırımcı İlişkileri Bölüm Yöneticisi ve Kurumsal Yönetim Komitesi Üyesi Erdi Acet'in görevlerinden ayrıldığını açıklamıştır. Yeni görevlendirmenin daha sonra duyurulacağı belirtilmiştir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703904": {
+      "analysis_points": [
+        "Yeniden değerleme yapılıyor → Maddi duran varlık artışı özkaynakları ve borçlanma rasyolarını (özkaynak/aktif) olumlu etkiler",
+        "Tutar açıklanmadı → değerleme raporu sonrasındaki bilanço etkisi takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "e3522489e595d293",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bantaş Bandırma Ambalaj Sanayi ve Ticaret A.Ş., varlıkları için yeniden değerleme yaptırılması kararını açıkladı. Bu işlem duran varlıkların bilanço değerini güncelleyerek özkaynak yapısını etkileyebilir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703912": {
+      "analysis_points": [
+        "Üst düzey yönetici değişikliği gerçekleşti → stratejik yönelimde olası değişiklikler izlenmeli",
+        "Finansal yapıya doğrudan etkisi yok → operasyonel süreklilik takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": false,
+      "hash": "4875a11c420268d8",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Koç Holding A.Ş., üst düzey yönetici değişikliğine ilişkin bildirimde bulundu. Söz konusu atama veya ayrılma rutin kurumsal yönetim süreçleri kapsamında gerçekleşti.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703913": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not A+ (tr) ve görünüm Stabil → mevcut kredi kalitesi korunuyor",
+        "Güçlü tedarik zinciri ve depolama altyapısı → sektörel giriş engelleri rekabetçi konumu destekliyor",
+        "Akreditif bağımlılığı → faiz oranları ve emtia fiyatlarındaki dalgalanmalar net işletme sermayesini doğrudan etkiler"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "5e2664244628e5f8",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Akreditiflere dayalı emtia ticareti nedeniyle işletme sermayesi finansmanında finansal piyasa koşullarına bağımlılık",
+        "İşletme sermayesi dalgalanmalarından kaynaklanan nakit akışı göstergelerindeki oynaklık"
+      ],
+      "summary": "JCR Avrasya, Ulusoy Un Sanayi ve Ticaret Anonim Şirketi'nin uzun vadeli ulusal kredi notunu A+ (tr) olarak teyit etmiş ve görünümünü Stabil tutmuştur. Uzun vadeli uluslararası not BB (Durağan), kısa vadeli ulusal not ise J1+ (tr) olarak duyurulmuştur. İş modeli akreditiflere dayalı emtia ticaretine dayandığından, finansal piyasa koşullarına bağımlılık nakit akışında oynaklık yaratabilmektedir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703914": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not A (tr) ve görünüm Pozitif → not artış potansiyeli taşıyor, finansman maliyetleri olumlu etkilenebilir",
+        "Kısa vadeli ulusal not J1 (tr) → kısa vadeli borç servis kapasitesi yeterli seviyede",
+        "Uluslararası not BB (Durağan) → ülke kredi notu tavanına sınırlı kalındığını gösterir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "deeab07af8b4d728",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Avrasya, Dyo Boya Fabrikaları Sanayi ve Ticaret Anonim Şirketi'nin uzun vadeli ulusal kredi notunu A (tr) olarak teyit etmiş ve görünümünü Pozitif olarak belirlemiştir. Uzun vadeli uluslararası not BB (Durağan) ve kısa vadeli ulusal not J1 (tr) olarak teyit edilmiştir. Görünümün Pozitif olması, şirketin finansal yapısında veya operasyonel performansında yukarı yönlü potansiyele işaret etmektedir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703916": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not AAA (tr) ve görünüm Stabil → kredi profilinde değişiklik yok, mevcut borçlanma maliyetleri korunur",
+        "Likidite karşılama oranının güçlü seviyede olması → kısa vadeli likidite risklerini sınırlar",
+        "Takipteki krediler artış eğiliminde → 2026/2027 bilançolarında karşılık giderleri ve varlık kalitesi yakından izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "f68e55b54ae616d0",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Takipteki kredilerde yukarı yönlü trendin varlık kalitesinde bozulmaya işaret etmesi",
+        "Aktiften silme veya takip portföy satışının olmaması"
+      ],
+      "summary": "JCR Avrasya, Türkiye Halk Bankası A.Ş.'nin uzun vadeli ulusal kredi notunu AAA (tr) olarak teyit etmiş ve görünümü Stabil belirlemiştir. Uzun vadeli uluslararası not BB (Durağan), kısa vadeli ulusal not ise J1+ (tr) olarak açıklanmıştır. Takipteki kredilerdeki yukarı yönlü trend varlık kalitesinde risk oluştururken, güçlü likidite karşılama oranı likidite profilini desteklemektedir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703917": {
+      "analysis_points": [
+        "Kayıtlı sermaye tavanı 1.140 mn TL'den 4.500 mn TL'ye çıkarıldı → gelecekteki olası sermaye artırımları için esneklik sağlandı",
+        "Çıkarılmış sermaye 900 mn TL → geçmiş yıl karlarından 300 mn TL bedelsiz artırım potansiyeli özkaynak tabanını güçlendirir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "688f171c2ce66d13",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Fiba Faktoring A.Ş. yönetim kurulu, 1.140.000.000 TL olan kayıtlı sermaye tavanını 4.500.000.000 TL'ye yükseltme ve geçerlilik süresini 2026-2030 yıllarını kapsayacak şekilde uzatma kararı aldı. Şirketin mevcut çıkarılmış sermayesi 900.000.000 TL olup, geçmiş yıl karlarının ilavesiyle 300.000.000 TL'lik bedelsiz sermaye artırımı kararı metinde yer almaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703919": {
+      "analysis_points": [
+        "Kredi notu BB+ (tr)'den B (tr)'ye indirildi → ana ortağın mali sıkıntıları şirketin kredi profilini doğrudan aşağı çekti",
+        "FAVÖK azaldı ve finansal borçluluk arttı → kaldıraç oranları sürdürülebilir eşiğin üzerine çıktı",
+        "Uluslararası not CCC seviyesine geriledi → operasyonel kârlılıktaki düşüş borç servisini imkânsızlaştırabilir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "0965698e46b46b17",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Ana ortak Vestel Elektronik'in Kasım/2026 kupon ödemesini gerçekleştirememesi",
+        "FAVÖK üretiminde azalış ve artan finansal borçluluk nedeniyle kaldıraç ile karşılama profillerinde kayda değer bozulma"
+      ],
+      "summary": "JCR Avrasya, Vestel Beyaz Eşya Sanayi ve Ticaret Anonim Şirketi'nin kredi notunu BB+ (tr) seviyesinden B (tr) seviyesine indirmiş ve görünümü Negatif yapmıştır. Uzun vadeli uluslararası not CCC / (Negatif), kısa vadeli ulusal not J4 (tr) / (Negatif) olarak belirlenmiştir. Ana ortak Vestel Elektronik'in Eurobond kupon ödemesini gerçekleştirememesi ve şirketin çeyreklik FAVÖK üretimindeki azalış ile artan finansal borçluluğu not indirimini tetiklemiştir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703920": {
+      "analysis_points": [
+        "Kredi notu BBB'den BBB- (tr)'ye indirildi → yatırım yapılabilir seviyenin en alt sınırına geriledi",
+        "Faaliyetlerden sağlanan fonlar borç servisini karşılamakta yetersiz → kısa vadeli borçların çevrilmesinde refinansman riski arttı",
+        "Kısa vade ağırlıklı fonlama yapısı sürüyor → faiz ve kur şoklarına karşı hassasiyet yükseldi"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "29f929f76657e521",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Likidite yönetimi üzerinde baskı yaratan kısa vade ağırlıklı fonlama yapısı",
+        "Yetersiz düzeydeki faaliyetlerden sağlanan fonların borç servisini karşılama oranı"
+      ],
+      "summary": "JCR Avrasya, Demisaş Döküm Emaye Mamulleri Sanayi Anonim Şirketi'nin kredi notunu BBB (tr) seviyesinden BBB- (tr) seviyesine indirmiş, görünümü Stabil tutmuştur. Uzun vadeli uluslararası not BB- / (Durağan), kısa vadeli ulusal not J3 (tr) / (Durağan) olarak açıklanmıştır. Kısa vade ağırlıklı fonlama yapısı ve yetersiz faaliyet kârı borç servisini baskılamaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703922": {
+      "analysis_points": [
+        "Kredi notu BB+ (tr)'den B (tr)'ye iki kademeden fazla düştü → temerrüt riskine yaklaşım netleşti",
+        "Kasım/2026 kupon ödemesi yapılmadı → borç servis kapasitesinde doğrudan aksama yaşanıyor",
+        "Uluslararası not CCC seviyesine indi → dış kaynaklı borçlanma maliyetleri ve refinansman imkânları kısıtlandı"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "bca9a1fb84d785b0",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kasım/2026 itibariyle Eurobond kupon ödemesinin gerçekleştirilmemesi",
+        "Devam eden Eurobond yapılandırma müzakereleri ve finansal taahhüt hükümlerinin askıya alınması"
+      ],
+      "summary": "JCR Avrasya, Vestel Elektronik Sanayi ve Ticaret Anonim Şirketi'nin kredi notunu BB+ (tr) seviyesinden B (tr) seviyesine indirmiş ve görünümü Negatif olarak belirlemiştir. Uzun vadeli uluslararası not CCC / (Negatif), kısa vadeli ulusal not J4 (tr) / (Negatif) olarak güncellenmiştir. Kasım/2026 itibariyle Eurobond kupon ödemesinin gerçekleştirilmemiş olması not indiriminin ana gerekçesini oluşturmaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703924": {
+      "analysis_points": [
+        "Kredi notu BBB- (tr) seviyesinde → yatırım yapılabilir eşiğin alt sınırında bulunuyor",
+        "Önceki not bilgisi ve aksiyon belirtilmemiş → değişim yönü ve hızı net olarak hesaplanamıyor",
+        "Görünüm Stabil → kısa vadede not artış ya da azalış baskısı öngörülmüyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "0a68afc22baf5316",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Demisaş Döküm Emaye Mamulleri Sanayi A.Ş.'nin kredi derecelendirme notu JCR Avrasya tarafından BBB- (tr) olarak belirlenmiş ve görünüm Stabil tutulmuştur. Bildirimde önceki nota veya detaylı aksiyona yer verilmemiştir. Şirketin mevcut notu yatırım yapılabilir seviyenin sınırında yer almaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703933": {
+      "analysis_points": [
+        "Finansal tabloya veya nakit akışına doğrudan etkisi yok → operasyonel maliyetler üzerindeki marjinal etkileri dönemsel raporda izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "630dd1e86e40f394",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Gedik Yatırım Menkul Değerler A.Ş., şube organizasyonel yapısında değişikliğe gidildiğini bildirdi. Söz konusu bildirim rutin bir idari işlem niteliğinde olup şirketin finansal yapısına veya kredi profiline doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703936": {
+      "analysis_points": [
+        "İhraç tavanı tutarı ve vadesi açıklanmadı → borçlanma maliyeti ve refinansman kapasitesi hesaplanamıyor, KAP ekine bakılmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "acfbb6ac25d51867",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "MEKSA YATIRIM MENKUL DEĞERLER A.Ş., borçlanma aracı ihracı için SPK onayı aldığını duyurdu. Bu işlem şirketin borçlanma tavanı ve likidite yönetimi açısından önem arz etmektedir. İhraç tutarı ve koşulları bildirimde yer almamaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703937": {
+      "analysis_points": [
+        "1.000.000 adet ve 1.000.000 TL nominal bedelli hisse alındı → bağlı ortaklık tam konsolidasyona geçecek, şirketin finansal tablolarındaki kontrol yapısı değişecek"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "1d251324b6d7c9fe",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "BİRKO BİRLEŞİK KOYUNLULULAR MENSUCAT TİCARET VE SANAYİ A.Ş., %51 ortaklığı bulunan Neva Prestij Yapı İnşaat Taahhüt Otomotiv Sanayi Ticaret Anonim Şirketi'nin kalan hisselerinin tamamını nominal bedel ile satın alarak tek pay sahipliğine geçtiğini duyurdu. İşlem 30.11.2026 tarihli ve 417 numaralı Türkiye Ticaret Sicil Gazetesi'nde tescil edildi.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703942": {
+      "analysis_points": [
+        "Pay devir sözleşmesi sona erdi → Murat Hakan Çil'in pay satışı gerçekleşmeyecek, ortaklık yapısı mevcut halinde kalacak"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "b855929b3ecb82f7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Pay devir sözleşmesinin sona erdirilmesi ortaklar arası anlaşmazlık veya strateji değişikliği sinyali verebilir"
+      ],
+      "summary": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş., Murat Hakan Çil ile aralarındaki pay devir sözleşmesinin sona erdirilmesi nedeniyle daha önce Sermaye Piyasası Kurulu'na yapılan Pay Satış Bilgi Formu onay başvurusunun geri çekildiğini bildirdi. Bu durum ortaklık yapısındaki planlanan pay devri sürecinin iptal edildiğini göstermektedir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703943": {
+      "analysis_points": [
+        "Ödül ve iş birliği devam ediyor → distribütörlük hacmine ve ciroya yansıması finansal raporlarda izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "705a9e5c886704d1",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "PENTA TEKNOLOJİ ÜRÜNLERİ DAĞITIM TİCARET A.Ş., Logitech ile yürüttüğü iş birliği sonucunda \"Fark Yaratan Ekip\" ve \"Birlikte Başarı\" ödüllerine layık görüldü. Bu gelişme operasyonel bir başarıyı yansıtmakta olup finansal tablolar üzerinde doğrudan ve ölçülebilir bir etkisi bulunmamaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703957": {
+      "analysis_points": [
+        "270.000.000 TL borçlanma aracı ihracı reddedildi → kısa vadeli likidite yönetimi ve borç refinansmanı için alternatif banka kredileri veya sermaye artırımı değerlendirilmeli",
+        "İhraç tavanı izni alınamadı → şirketin borçlanma maliyetleri ve borçlanma kapasitesi olumsuz etkilenebilir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "0e611a1ee82e2991",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "270.000.000 TL tutarındaki ihraç tavanı başvurusu SPK tarafından reddedildi",
+        "Şirketin alternatif finansman kaynakları üzerinde baskı oluşabilir"
+      ],
+      "summary": "GALATA MENKUL DEĞERLER A.Ş.'nin 270.000.000 TL tutarına kadar borçlanma aracı ihraç tavanı izni alması amacıyla Sermaye Piyasası Kurulu'na yaptığı başvuru, SPK'nın 30.11.2026 tarihli yazısıyla olumlu karşılanmamıştır. Bu durum, şirketin borçlanma yoluyla likidite sağlama planlarını doğrudan kısıtlamaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703967": {
+      "analysis_points": [
+        "Atamalar ilk Genel Kurul onayına sunulacak → katılım bankacılığı faaliyetlerinin denetimi ve uyum süreçleri bu komite üzerinden yürütülecek"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "98141a4f97aebd43",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş., Katılım Esaslarına Uyum Tebliği kapsamında Danışma Komitesi'ne Sn. Gürbüz Orhan Taştekil, Sn. Dr. Nazan Lila ve Sn. Dr. Mustafa Ateş'in atandığını ve ilk Genel Kurul'un onayına sunulacağını açıkladı. Bu atama rutin bir kurumsal yönetim ve uyum sürecidir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703978": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisi değişti → SPK II-17.1 sayılı Kurumsal Yönetim Tebliği uyumu sağlandı, operasyonel veya finansal bir etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "eef68f6855237e7c",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "GSD DENİZCİLİK GAYRİMENKUL İNŞAAT SANAYİ VE TİCARET A.Ş., Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komitesi Üyesi İbrahim Sinan Aklar'ın ayrılma talebinin kabul edildiğini ve yerine lisanslı Melis Çete'nin atandığını duyurmuştur. Bu değişiklik rutin bir kurumsal yönetim ve idari atama niteliğindedir.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703982": {
+      "analysis_points": [
+        "Devir bedeli ve portföy büyüklüğü metinde yer almıyor → nakit çıkışı veya tahsilat performansı etki analizi yapılamıyor, 19.11.2026 tarihli ilk KAP bildirimi incelenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "8850617b0da91626",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İşleme ait portföy büyüklüğü veya devir bedeli belgede belirtilmedi"
+      ],
+      "summary": "GELECEK VARLIK YÖNETİMİ A.Ş., 19.11.2026 tarihli özel durum açıklamasının güncellendiğini bildirmiştir. Belge metninde ihale sonrası devir ve temlik işlemlerinin tamamlandığına dair detaylı finansal tutar veya oran yer almamaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703983": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not A+ (tr) teyit edildi → borçlanma maliyetlerinde ani bir değişim beklenmez",
+        "Kısa vadeli ulusal not J1+ (tr) seviyesinde → kısa vadeli borç servisi ve likidite kapasitesi yeterli",
+        "Nakit akışı göstergelerinde oynaklık var → işletme sermayesi ve akreditif yükümlülükleri dönemsel olarak izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "25ab981f19beee9a",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Akreditiflere dayalı emtia ticareti iş modeli kapsamında işletme sermayesi ihtiyaçlarının finansmanında mevcut finansal piyasa koşullarına bağımlılık",
+        "İşletme sermayesindeki dalgalanmalardan kaynaklanan nakit akışı göstergelerindeki oynaklık"
+      ],
+      "summary": "JCR Avrasya, Ulusoy Un Sanayi ve Ticaret A.Ş.'nin uzun vadeli ulusal kredi notunu A+ (tr) olarak teyit etmiş ve görünümü Stabil belirlemiştir. Uzun vadeli uluslararası notu BB / (Durağan) ve kısa vadeli ulusal notu J1+ (tr) / (Durağan) olarak açıklanmıştır. Akreditiflere dayalı emtia ticareti ve işletme sermayesi dalgalanmaları nakit akışı üzerinde oynaklık yaratmaktadır.",
+      "ts": "2026-11-30T19:01:14.924013+03:00"
     }
   },
-  "updated_at": "2026-11-30T18:01:02.584535+03:00",
+  "updated_at": "2026-11-30T19:01:14.924013+03:00",
   "version": 1
 }
