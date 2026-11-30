@@ -866,8 +866,31 @@
         "source": "jcrer_Şok Marketler_SPK_ BİLDİRİM FORMU_2026 .pdf"
       },
       "ts": "2026-11-27T21:00:57.402188+03:00"
+    },
+    "1703499": {
+      "hash": "0bdc151046737157",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99501a22aff80d24270"
+        ],
+        "current": "BBB (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan Görünüm)",
+          "Kısa vadeli ulusal: J2 (tr) / (Durağan Görünüm)"
+        ],
+        "entity": "İŞBİR SENTETİK DOKUMA SANAYİ ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "2025 yıl ında kaldıraç metriklerinde görülen bozulmanın, işletme sermayesi ihtiyacı nedeniyle 2026 yılı dokuz aylık finansallarına göre de devam etmesi."
+        ],
+        "source": "jcrer_İşbir_Sentetik_SPK_KAP_Bildirim_Formu_2026.pdf"
+      },
+      "ts": "2026-11-30T10:00:58.154379+03:00"
     }
   },
-  "updated_at": "2026-11-30T09:00:56.354810+03:00",
+  "updated_at": "2026-11-30T10:00:58.154379+03:00",
   "version": 1
 }

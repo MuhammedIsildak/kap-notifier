@@ -1,112 +1,5 @@
 {
   "items": {
-    "1698233": {
-      "analysis_points": [
-        "Düzeltilmiş net borç 2,163 milyar TL'den 1,153 milyar TL'ye geriledi ve net borç/FAVÖK oranı 1,83'ten 0,92'ye düştü → Finansman maliyetlerindeki düşüşün 2026 son çeyrek net kârına olumlu yansıması izlenmelidir",
-        "Maddi duran varlık satışından 1,4 milyar TL nakit girişi sağlandı → Bu nakdin 529 milyon TL'lik 9 aylık capex harcaması düşüldükten sonra kalan kısmının borç servisindeki etkinliği takip edilmelidir",
-        "3. çeyrekte satışların maliyeti 1.186 milyon TL (satışların maliyeti oranı %85) olarak gerçekleşti → Operasyonel kârlılık üzerindeki maliyet baskısının sürdürülebilirliği incelenmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "274afe6ce1fcdf29",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Esas faaliyet kârındaki yüksek artışın temel sebebi operasyonel büyümeden ziyade 884 milyon TL'lik tek seferlik duran varlık satış kârından kaynaklanmaktadır",
-        "3. çeyrekte satışların maliyetinin net satışlara oranı %85'e yükselmiş olup, hekimlerin bordrolu sisteme geçişinin marjlar üzerindeki baskısı devam etmektedir"
-      ],
-      "summary": "Lokman Hekim Engürüsağ A.Ş.'nin 2026 ilk dokuz aylık konsolide hasılatı geçen yılın aynı dönemine göre %9,3 artarak 4,2 milyar TL'ye, FAVÖK'ü ise %9,2 artışla 912 milyon TL'ye ulaştı. Maddi duran varlık satışından sağlanan 1,4 milyar TL nakit girişi ve 884 milyon TL satış kârının etkisiyle ana ortaklık net dönem kârı %438 artarak 835 milyon TL'ye yükseldi. Elde edilen nakdin borç kapatmada kullanılmasıyla düzeltilmiş net borç 1,153 milyar TL'ye gerilerken, net borç/FAVÖK oranı 0,92'ye düştü.",
-      "ts": "2026-11-16T09:00:57.378569+03:00"
-    },
-    "1698257": {
-      "analysis_points": [
-        "Sözleşme tutarı yaklaşık 18.000.000 ABD Doları (905.000.000 TL) → 2026 son çeyreği ve 2027 ilk yarısında konsolide ciroya katkı sağlar",
-        "Ürünlerin büyük bölümü teslim alındı → Kısa vadede stok ve işletme sermayesi kalemlerinde nakit çıkışı veya borçlanma etkisi izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "25bb3eccba3ec9d5",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Efor Yatırım Sanayi Ticaret A.Ş.'nin bağlı ortaklığı Efor Gübre Madencilik Sanayi Ticaret A.Ş., yurt dışında yerleşik uluslararası bir gübre tedarikçisiyle yaklaşık 18.000.000 ABD Doları (yaklaşık 905.000.000 TL) tutarında gübre alım anlaşması imzalamıştır. Ürünlerin büyük bölümü teslim alınmış olup kalan kısmın yakın zamanda teslim alınması beklenmektedir. Bu anlaşma, 2026 yılı son çeyreği ve 2027 yılı ilk yarısında konsolide ciroya katkı sağlayacaktır.",
-      "ts": "2026-11-16T10:00:56.734692+03:00"
-    },
-    "1698258": {
-      "analysis_points": [
-        "9 aylık konsolide sunum yayımlandı → Net kâr, FAVÖK ve net borç kalemleri incelenmeli",
-        "Türkçe yatırımcı sunumu esas alınacak → Metinler arası mutabakat kontrol edilmeli",
-        "Belgede finansal özet rakam verilmemiş → Şirket internet sitesindeki sunum dosyası incelenmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "11a283c389a5c936",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Özyaşar Tel ve Galvanizleme Sanayi A.Ş., 2026 yılı 9 aylık konsolide İngilizce finansal sonuç sunumunu kurumsal internet sitesinde yayımlamıştır. Bu bildirim, dönemsel mali verilerin kamuya duyurulması amacıyla yapılan rutin finansal raporlama faaliyetidir. Asıl analitik değerlendirme, sunum içerisindeki kârlılık, borçluluk ve nakit akışı metriklerindeki değişimler üzerinden yapılmalıdır.",
-      "ts": "2026-11-16T10:00:56.734692+03:00"
-    },
-    "1698262": {
-      "analysis_points": [
-        "Sipariş tutarı 17.227.200 USD (866.235.297 TL) → Tripy'nin ve konsolide cirosunun büyümesine dönemsel katkı sağlar",
-        "10 yıllık uzun vadeli çerçeve sözleşme ve ek hizmet gelirleri → Şirketin düzenli nakit akışı yaratma kapasitesini destekler",
-        "Sürücüsüz otonom araç ve altyapı tedariki → Ar-Ge harcamalarının ticari ürüne dönüşüm oranını gösterir"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "a2bcef8028699d58",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Mia Teknoloji A.Ş. bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., Türkiye'nin büyük telekomünikasyon şirketlerinden biriyle imzalanan 10 yıllık çerçeve sözleşme kapsamında KDV dâhil 17.227.200 USD (866.235.297 TL) tutarında sipariş almıştır. Sözleşme; otonom araçlar, kamyonlar, elektrikli bisikletler ile ilgili yazılım ve teknik altyapı tedarikini kapsamakta olup, bakım ve lisans gibi 10 yıllık ek hizmetler ayrıca ücretlendirilecektir. Bu anlaşma, şirketin otonom mobilite alanındaki teknolojik yetkinliğini ve yüksek ölçekli proje kapasitesini kanıtlayan önemli bir ticari gelişmedir.",
-      "ts": "2026-11-16T10:00:56.734692+03:00"
-    },
-    "1698263": {
-      "analysis_points": [
-        "Şube adresi Finanskent Mahallesi Finans Caddesi N30 İç Kapı N 17 Ümraniye/İSTANBUL olarak değiştirildi → Müşteri erişimi ve operasyonel süreklilik açısından izlenmeli",
-        "Finansal etki belirtilmedi → Mali tablolar üzerinde doğrudan bir etkisi bulunmuyor",
-        "Rutin idari işlem → Ek analiz gerektirmiyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "9c92d8e5d94af093",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Vakıf Finansal Kiralama A.Ş., İstanbul Anadolu Şubesi'nin adresini Ümraniye'deki yeni lokasyonuna taşımıştır. Bu bildirim operasyonel ve idari nitelikte rutin bir değişikliktir. Şirketin finansal tablolarına, borç yapısına veya varlık kalitesine etkisi bulunmamaktadır.",
-      "ts": "2026-11-16T10:00:56.734692+03:00"
-    },
-    "1698268": {
-      "analysis_points": [
-        "Sermaye artış bedeli 200.000 USD (26.000.000 KES) → Kalekim'in nakit pozisyonu üzerinde sınırlı etki yaratır",
-        "İştirak payı %50 oranında korunuyor → Yönetim ve ortaklık yapısında kontrol dengesi değişmiyor",
-        "Artışın gerekçesi işletme sermayesi ve büyüme → İştirakin operasyonel kârlılığı ve nakit yaratma kapasitesi izlenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "ce9d856f3b4d0a9a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kalekim Kimyevi Maddeler Sanayi ve Ticaret A.Ş., %50 oranında iştirak ettiği Kenya'daki Kalekim East Africa Limited'in sermaye artırımına katılım kararı almıştır. Şirket, büyüme ve işletme sermayesi ihtiyacını karşılamak amacıyla 50.000.000 KES olan ödenmiş sermayenin 52.000.000 KES artırılarak 102.000.000 KES'e çıkarılması sürecinde, yeni pay alma hakkını kullanarak 26.000.000 KES (200.000 USD) nakit ödeme yapacaktır. Bu işlem, şirketin yurtdışı iştirak operasyonlarını ve bölgesel büyüme stratejisini destekleyen bir sermaye tahsisidir.",
-      "ts": "2026-11-16T10:00:56.734692+03:00"
-    },
-    "1698269": {
-      "analysis_points": [
-        "Pay devri süreci devam ediyor → Pay dağılımındaki değişim genel kurul ve ortaklık yapısı açısından izlenmeli",
-        "Belgede finansal tutar veya oran belirtilmemiş → Şirket değerlemesine doğrudan etki hesaplanamıyor",
-        "Yazışmaların tamamlanma tarihi açıklanmadı → Sürecin sonuçlanması beklenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "a3cdc0776ead7672",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Gülermak Ağır Sanayi İnşaat ve Taahhüt A.Ş., Pusula Portföy Birinci Hisse Senedi Serbest (TL) Fon portföyünde bulunan şirket paylarının devri için kurum ve kuruluşlarla yazışmaların sürdürüldüğünü güncellemiştir. Bu bildirim, rutin bir pay sahipliği ve idari süreç güncellemesi niteliğindedir. Şirketin ana faaliyetlerini veya finansal yapısını doğrudan etkileyecek kritik bir unsur içermemektedir.",
-      "ts": "2026-11-16T10:00:56.734692+03:00"
-    },
     "1698294": {
       "analysis_points": [
         "SPK'nın 06.11.2026 tarihli yazısına istinaden İzmir Şubesi 16.11.2026'da tescil edildi → Yeni şubenin operasyonel giderlere yansıması ve komisyon gelirlerine katkısı gelecek dönem finansal raporlarında takip edilmeli"
@@ -5727,8 +5620,142 @@
       "red_flags": [],
       "summary": "Kimteks Poliüretan Sanayi ve Ticaret A.Ş., EcoVadis 2026 değerlendirmesinde puanını 79'dan 88'e yükselterek Altın Madalya almıştır. Şirket, kimya sektöründe en iyi %1'lik dilimde yer almıştır. Bu gelişme şirketin sürdürülebilirlik performansını gösterse de, doğrudan finansal tabloları veya borç yapısını etkileyen bir nakit akışı veya finansman unsuru içermemektedir.",
       "ts": "2026-11-30T09:00:56.354810+03:00"
+    },
+    "1703497": {
+      "analysis_points": [
+        "Cezanın tutarı 680.478.379 TL → Şirketin dönem kârı ve özkaynak büyüklüğü üzerinden doğrudan fon çıkışı yaratır",
+        "Ödeme koşulları ve olası yasal itiraz süreçleri açıklanmamış → Nakit akış tablosundaki dönemsel etkisi netleşmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "7645ca7b9be19cb2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "680.478.379 TL tutarında büyük ölçekli idari para cezası",
+        "Yazım ve fiyatlama politikalarına yönelik regülasyon yaptırımı"
+      ],
+      "summary": "Quick Sigorta A.Ş. nezdinde yapılan denetimler sonucunda, SEDDK Kurulu kararıyla şirkete toplam 680.478.379 TL idari para cezası verilmiştir. Bu büyüklükteki bir ceza şirketin özkaynaklarını ve karlılığını olumsuz etkileyecek düzeydedir. Şirketin likidite durumu ve ödeme planına ilişkin detaylar takip edilmelidir.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703498": {
+      "analysis_points": [
+        "Genel kurul tescili tamamlandı → Operasyonel veya finansal yapı üzerinde doğrudan ek bir etki yaratmaz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": false,
+      "hash": "0dd1c3d0318a625b",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Enpara Bank A.Ş., 25.11.2026 tarihli Olağanüstü Genel Kurul tescil işlemlerinin tamamlandığını duyurmuştur. Açıklama, bankanın yasal süreçlerinin ve tescil prosedürlerinin yerine getirilmesine ilişkin rutin bir işlemdir. Finansal tablolar üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703499": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not BBB (tr) teyit edildi, görünüm Stabil → Borçlanma maliyetlerinde ani bir değişim beklenmez",
+        "Kaldıraç metriklerinde bozulma ve işletme sermayesi ihtiyacı devam ediyor → Kısa vadeli likidite ve nakit akışı baskı altında kalmaya devam edecek"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "0bdc151046737157",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2025 yılında kaldıraç metriklerinde görülen bozulmanın, işletme sermayesi ihtiyacı nedeniyle 2026 yılı dokuz aylık finansallarına göre de devam etmesi"
+      ],
+      "summary": "JCR Avrasya, İşbir Sentetik Dokuma Sanayi A.Ş.'nin kredi derecelendirmesinde uzun vadeli ulusal notunu BBB (tr) olarak teyit etmiş ve görünümü Stabil tutmuştur. Uzun vadeli uluslararası not BB (Durağan), kısa vadeli ulusal not ise J2 (tr) (Durağan) olarak belirlenmiştir. 2025 yılında kaldıraç metriklerinde görülen bozulmanın işletme sermayesi ihtiyacı nedeniyle 2026 yılı 9 aylık finansallarında devam ettiği vurgulanmıştır.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703505": {
+      "analysis_points": [
+        "Satış tutarı 567.000 USD, alım tutarı 29.575.000 TL → Döviz cinsi satış ile TL cinsi maliyetler arasındaki kur riski izlenmelidir",
+        "İşlem büyüklüğü şirketin bilançosunu sarsacak düzeyde değil → Rutin ticari faaliyet marjlarına sınırlı katkı sağlar"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "1f9cca47d65c95bb",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DCT Dış Ticaret A.Ş., bir yurt içi alıcıya 567.000 USD tutarında Yunan pamuğu satış sözleşmesi ve iki ayrı tedarikçiden toplam 29.575.000 TL tutarında Türk pamuğu alım anlaşması imzalamıştır. Söz konusu ticari işlemler şirketin olağan ticari faaliyetlerinin bir parçasını oluşturmaktadır. Bu sözleşmeler dönemsel ciroya katkı sağlasa da finansal yapıyı kökten değiştirecek büyüklükte değildir.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703512": {
+      "analysis_points": [
+        "Başlangıç taahhüdü 1.750.000.000 TL, azami limit 4.250.000.000 TL → Şirketin 30 aylık yatırım ve borç ödeme kapasitesini kökten değiştirebilir",
+        "Taban fiyat kademeleri sırasıyla 35,00 TL, 45,00 TL ve 55,00 TL → Piyasa fiyatı bu seviyelerin altına inerse fonlama hızı yavaşlar veya mekanizma tetiklenir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "9e5cfe2bc3d3be3f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sermaye artırımları ve pay ihraçları nedeniyle mevcut ortaklarda yüksek sulanma (dilution) riski",
+        "Knockout mekanizması ve piyasa fiyatı dalgalanmalarına bağlı olarak fonlama tutarının kesintiye uğrama ihtimali"
+      ],
+      "summary": "Gersan Elektrik Ticaret ve Sanayi A.Ş., Global Corporate Finance ve Sterling Atlantic ile toplam 4.250.000.000 TL'ye varan özkaynak bazlı finansman için Sermaye Taahhüdü Yatırım Sözleşmesi imzalamıştır. Başlangıç taahhüdü 1.750.000.000 TL olup, ilave opsiyonla 4.250.000.000 TL'ye çıkarılabilecektir. Bu işlem şirkete yüksek tutarlı özkaynak sağlarken, pay ihraçları nedeniyle mevcut ortaklık yapısında sulanma riski barındırmaktadır.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703513": {
+      "analysis_points": [
+        "Finansal büyüklük veya ciro etkisi açıklanmadı → Şirketin operasyonel kârlılığına veya finansallarına doğrudan etki etmez"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "089a2f32fdc37b61",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş., Uzakrota Travel Awards 2026 kapsamında 27.11.2026 tarihinde 'Orta Doğu'nun En İyi 50 Online Seyahat Acentesi' ödülünü almıştır. Bu açıklama finansal veya operasyonel bir büyüklük içermeyen kurumsal iletişim niteliğindedir. Şirketin kredi profiline veya nakit akışına doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703514": {
+      "analysis_points": [
+        "Genel kurul kararlarının içeriği detaylandırılmadı → Şirketin sermaye veya temettü politikasında somut bir değişiklik okunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "76b76937e2af4eae",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Balsu Gıda Sanayi ve Ticaret A.Ş., Olağan Genel Kurul toplantı kararlarının tescil edildiğini bildirmiştir. Bildirim metninde temettü dağıtımı, sermaye artırımı veya esas sözleşme değişikliği gibi finansal yapıyı etkileyen kritik unsurlara yer verilmemiştir. Rutin idari ve kurumsal bir süreçtir.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703517": {
+      "analysis_points": [
+        "Sermaye 23.850.000 TL'den 310.050.000 TL'ye çıkıyor (12.98 kat artış) → Hisse başına nominal değer ve fiyat teknik olarak aynı oranla bölünecektir",
+        "A grubu (51.740.000 adet) ve B grubu (258.310.000 adet) imtiyaz yapısı korunuyor → Yönetim kontrolünde bir değişiklik yaratmaz"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "b16539f5e3681c0f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Oncosem Onkolojik Sistemler A.Ş.'nin iç kaynaklardan gerçekleştireceği bedelsiz sermaye artırımı kapsamında çıkarılmış sermayesi 23.850.000 TL'den 310.050.000 TL'ye yükseltilmiştir. Şirketin pay adedi 23.850.000 adetten 310.050.000 adete çıkmıştır. Bu işlem şirketin özkaynak yapısında fon girişine yol açmazken, payların piyasadaki likiditesini ve fiyat yapısını değiştirecektir.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703522": {
+      "analysis_points": [
+        "Cezanın net nakit etkisi 1.509.912.319 TL → Şirketin serbest nakit akışını ve kısa vadeli likiditesini doğrudan daraltır",
+        "Ödeme sonrası sermaye yeterlilik oranı %151,2 → Yasal sınırın üzerinde olsa da tampon miktarının azaldığı izlenmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c0f93f41a8fb9421",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "1.509.912.319 TL tutarında yüksek nakit çıkışı yaratacak idari para cezası",
+        "Sigortacılık düzenlemelerine uyum konusunda geçmişte de denetim riski bulunması"
+      ],
+      "summary": "Ray Sigorta A.Ş. hakkında SEDDK tarafından 2.013.216.425 TL idari para cezası uygulanmış olup, şirket peşin ödeme indirimiyle 1.509.912.319 TL ödeme yapacağını açıklamıştır. Bu ceza bilançoda önemli bir nakit çıkışı yaratacak ve karlılığı doğrudan baskılayacaktır. Şirket, ödeme sonrasında sermaye yeterlilik oranının %151,2 seviyesinde kalarak yasal asgari sınırın üzerinde seçeceğini belirtmiştir.",
+      "ts": "2026-11-30T10:00:58.154379+03:00"
     }
   },
-  "updated_at": "2026-11-30T09:00:56.354810+03:00",
+  "updated_at": "2026-11-30T10:00:58.154379+03:00",
   "version": 1
 }
