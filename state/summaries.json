@@ -1,20 +1,5 @@
 {
   "items": {
-    "1698681": {
-      "analysis_points": [
-        "Halka arzdan sağlanan 2.131.891.552 TL net kaynağın tamamı 13.11.2026 itibarıyla tüketilmiştir → Şirketin operasyonel nakit akışı ve işletme sermayesi döngüsü bundan sonraki süreçte öz kaynaklar ve faaliyet kârı üzerinden yürümelidir",
-        "Finansal borç ödemelerine 442.314.596 TL aktarılmıştır → Kısa ve orta vadeli borç yükündeki bu azalışın şirketin finansman giderlerine ve 2026 sonu faiz oranlarına yansıması finansal tablolardan izlenmelidir",
-        "İşletme sermayesi için 1.689.576.956 TL stok finansmanı ve ürün tedarikine harcanmıştır → Artan stok seviyelerinin stok devir hızı ve brüt kâr marjı üzerindeki etkisi takip edilmelidir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "bd197b2c68c7d576",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Saat ve Saat Sanayi ve Ticaret A.Ş., 16 Temmuz 2026'da Borsa İstanbul'da işlem görmeye başlayan halka arzında brüt 2.249.350.488 TL kaynak elde etmiştir. 13.11.2026 tarihli raporuna göre, 117.458.936 TL halka arz maliyeti düşüldükten sonra kalan 2.131.891.552 TL net kaynağın tamamı planlandığı şekilde harcanmıştır. Net fonun %79,25'ine denk gelen 1.689.576.956 TL işletme sermayesine, %20,75'ine denk gelen 442.314.596 TL ise finansal borçların ödenmesine tahsis edilmiştir.",
-      "ts": "2026-11-16T23:00:52.809584+03:00"
-    },
     "1698685": {
       "analysis_points": [
         "Depolama kapasitesi 2.000 tondan 15.000 tona yükseldi (%650 artış) → 2026 sonu ve 2027 operasyonlarında taze meyve stoklama ve tedarik zinciri yönetimi güçlenecek",
@@ -6143,8 +6128,54 @@
       ],
       "summary": "ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.'nin Finans Direktörlüğü (CFO) görevini yürüten Gökhan Tarıyan'ın görevi 30.11.2026 tarihi itibarıyla sona ermiştir. Bu ayrılış rutin bir üst düzey yönetici değişimi olup, finansal raporlama ve mali kontrol süreçlerinde yeni atamanın yapılıp yapılmayacağı takip edilmelidir. Şirketin finansal operasyonlarında olası bir aksama riskine karşı yeni CFO'nun atanma süreci önem arz etmektedir.",
       "ts": "2026-11-30T22:00:57.424015+03:00"
+    },
+    "1704017": {
+      "analysis_points": [
+        "Kısa vadeli borçlanmalar 740.543.228 TL ve uzun vadeli borçlanmaların kısa vadeli kısımları 1.321.963.479 TL → Toplam kısa vadeli finansal borç yükü 2.062.506.707 TL olup 770.549.322 TL nakit ile kısa vadede refinansman ihtiyacı doğurur",
+        "Ana ortaklığa ait özkaynaklar 23.547.168.882 TL → Yüksek özkaynak tabanı zararı absorbe etse de zarar trendinin sürmesi sermaye erimesi riskini artırır"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "24f657537c283549",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "9 aylık net dönem zararı 1.875.362.208 TL seviyesine ulaşmıştır",
+        "Kısa vadeli yükümlülükler (11.140.127.421 TL) dönen varlıkları (7.239.782.071 TL) aşarak net işletme sermayesi açığı yaratmıştır"
+      ],
+      "summary": "Batıçim Batı Anadolu Sanayi ve Ticaret A.Ş.'nin 30.09.2026 tarihli konsolide finansal tablolarına göre şirket 30 Eylül 2026'da sona eren dokuz aylık dönemde 1.875.362.208 TL net dönem zararı açıklamıştır. Toplam kısa vadeli yükümlülükler 11.140.127.421 TL'ye yükselirken, nakit ve nakit benzerleri 770.549.322 TL seviyesindedir.",
+      "ts": "2026-11-30T23:00:57.618046+03:00"
+    },
+    "1704018": {
+      "analysis_points": [
+        "Çıkarılmış sermaye 5.580.000.000 TL → Sermaye tavanı 10.000.000.000 TL içinde artırım kapasitesi mevcuttur",
+        "İstifa eden bağımsız üye Ufuk Bala Yücel yerine Rengin Akıllıoğlu'nun adaylığı SPK'ya bildirilmiştir → Kurumsal yönetim komitelerinin işleyişi takip edilmelidir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "01e70b912fffc203",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bağımsız yönetim kurulu üyesinin dönem içinde görevden ayrılması kurumsal yönetim yapısında izlenmelidir"
+      ],
+      "summary": "Batıçim Batı Anadolu Sanayi ve Ticaret A.Ş., 01.01.2026 – 30.09.2026 ara dönem faaliyet raporunu açıklamıştır. Raporda 10.000.000.000 TL kayıtlı sermaye tavanı, 5.580.000.000 TL çıkarılmış sermaye yapısı ve yönetim kurulu değişiklikleri yer almakta olup, bağımsız yönetim kurulu üyeliğinde istifa ve yeni adaylık süreçleri bildirilmiştir.",
+      "ts": "2026-11-30T23:00:57.618046+03:00"
+    },
+    "1704020": {
+      "analysis_points": [
+        "Rutin genel kurul tescil süreci → Şirketin finansal görünümüne veya nakit akışına doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "bc0f1243e72f9393",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Trabzon Liman İşletmeciliği A.Ş., 2025 yılı olağan genel kurul kararlarının tescil tarihine ilişkin Elektronik Ticari Defter Sistemi (ETDS) doğrulama belgelerini yayımlamıştır. Bu bildirim rutin idari ve tescil süreçlerini içermekte olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-11-30T23:00:57.618046+03:00"
     }
   },
-  "updated_at": "2026-11-30T22:00:57.424015+03:00",
+  "updated_at": "2026-11-30T23:00:57.618046+03:00",
   "version": 1
 }
