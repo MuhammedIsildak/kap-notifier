@@ -1,22 +1,5 @@
 {
   "items": {
-    "1698432": {
-      "analysis_points": [
-        "Uzun vadeli ulusal not CC (tr) ve kısa vadeli ulusal not prD (tr) seviyesinde → şirketin mevcut borçlarını çevirmekte zorlandığı ve temerrüt riskinin yüksek olduğu anlamına gelir",
-        "Görünümün Negatif olması → yakın vadede not artışı beklenmemesini, aksine borç yapılandırma veya ödeme gecikmesi risklerinin artabileceğini gösterir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "c1719f8f96531143",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kısa ve uzun vadeli notların temerrüt seviyesine işaret eden prD (Default) ve CC seviyesinde olması",
-        "Kredi notu görünümünün Negatif olması"
-      ],
-      "summary": "JCR Avrasya, PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ için kredi derecelendirme notunu güncelleyerek uzun vadeli ulusal notu CC (tr), görünümü ise Negatif olarak belirlemiştir. Ayrıca uzun vadeli uluslararası notu prD ve kısa vadeli ulusal notu prD (tr) olarak açıklamıştır. Bu derecelendirme, şirketin borç servis kapasitesinde ve likidite profilinde ciddi sıkıntılara işaret ettiği için kredi riski açısından kritik önem taşımaktadır.",
-      "ts": "2026-11-16T16:00:55.893897+03:00"
-    },
     "1698450": {
       "analysis_points": [
         "İhraç tavanı tutarı açıklanmadı → Bankanın fon toplama kapasitesi ve likidite yönetimi için SPK onayı sonrası tutar izlenmeli"
@@ -5792,8 +5775,207 @@
       "red_flags": [],
       "summary": "Beta Enerji ve Teknoloji A.Ş., Ankara Ticaret Sicili Müdürlüğü tarafından 30.11.2026 tarihinde tescil edilen ve aynı tarihli Ticaret Sicili Gazetesi'nde ilan edilen kararla Ankara Şubesi'nin açılış işlemlerini tamamlamıştır. Şube açılışı operasyonel bir idari gelişme olup şirketin finansal yapısında doğrudan maddi bir etki yaratmamaktadır.",
       "ts": "2026-11-30T15:01:13.687455+03:00"
+    },
+    "1703693": {
+      "analysis_points": [
+        "Mahkeme kararıyla üç aylık geçici mühlet verilmesi → finansal yükümlülüklerin ödenmesinde yasal koruma kalkanına geçildiğini ve temerrüt riskinin somutlaştığını gösterir",
+        "Uzun vadeli notun CC (tr) ve kısa vadeli notun J5 (tr) olması → borç servis kapasitesinin ciddi ölçüde zayıfladığını teyit eder"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "bcc667fda97f58b9",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Konkordato başvurusunda bulunulması ve 27.11.2026 tarihli mahkeme kararıyla üç aylık geçici mühlet verilmesi",
+        "Uzun vadeli ulusal notun BB- (tr)'den CC (tr)'ye birden fazla kademe düşürülmesi",
+        "Kısa vadeli ulusal notun J5 (tr) seviyesine inmesi"
+      ],
+      "summary": "JCR Avrasya, Tuğçelik Alüminyum ve Metal Mamülleri Sanayi ve Ticaret Anonim Şirketi'nin uzun vadeli ulusal kredi notunu BB- (tr) seviyesinden CC (tr) seviyesine düşürmüş ve görünümünü Negatif ilan etmiştir. Uzun vadeli uluslararası notu C (Durağan), kısa vadeli ulusal notu ise J5 (tr) (Durağan) olarak güncellenmiştir. Not indiriminin temel sebebi, şirketin konkordato başvurusunda bulunması ve 27.11.2026 tarihli mahkeme kararıyla üç aylık geçici mühlet verilmesidir.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703694": {
+      "analysis_points": [
+        "Esas faaliyet nakit akışı negatif → likidite yapısının sürdürülebilirliği için alternatif nakit yaratma kanalları izlenmeli",
+        "Görünümün Negatif olması → operasyonel nakit akışı düzelmezse önümüzdeki dönemde not indirimi riski barındırır"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "19e2a05b4705980d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2026 yılının ilk dokuz aylık döneminde esas faaliyetlerden kaynaklanan nakit akışının negatif gerçekleşmesi"
+      ],
+      "summary": "JCR Avrasya, Quick Sigorta Anonim Şirketi'nin uzun vadeli ulusal kredi notunu A (tr) olarak teyit ederken, görünümünü Negatif olarak belirlemiştir. Uzun vadeli uluslararası notu BB (Durağan), kısa vadeli ulusal notu J1 (tr) (Durağan) düzeyinde tutulmuştur. Teyit işlemine rağmen görünümün negatif olması, 2026 ilk 9 ayda esas faaliyetlerden nakit akışının negatif gerçekleşmesine bağlanmıştır.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703695": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not AA- (tr) ve görünüm Pozitif → not artış potansiyeli taşıyor, borçlanma maliyetlerini olumlu etkiler",
+        "Kısa vadeli ulusal not J1+ (tr) → en yüksek kısa vadeli kredi kalitesini ifade eder, kısa vadeli borç servis riskinin çok düşük olduğunu gösterir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "5846416a230b9859",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Avrasya, Konya Kağıt Sanayi ve Ticaret Anonim Şirketi'nin uzun vadeli ulusal kredi notunu AA- (tr), görünümünü Pozitif olarak teyit etmiştir. Uzun vadeli uluslararası notu BB (Durağan), kısa vadeli ulusal notu J1+ (tr) (Durağan) olarak belirlenmiştir. Bu teyit, şirketin güçlü cari oran ve pozitif net işletme sermayesi ile desteklenen likidite pozisyonunu koruduğunu göstermektedir.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703696": {
+      "analysis_points": [
+        "Serbest faaliyet nakit akışı negatif → Yatırımların finansmanı için borçlanma ihtiyacı artabilir",
+        "Görünüm Negatif → Yatırım dönemi sonrasında nakit akışı pozitife dönmezse kredi metriklerinde bozulma riski var"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "3d086a9c1bc9ea99",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırım harcamaları kaynaklı 2026 ilk yarıyılda negatif serbest faaliyet nakit akışı"
+      ],
+      "summary": "JCR Avrasya, Sarten Ambalaj Sanayi ve Ticaret Anonim Şirketi'nin kredi derecelendirme notunu AA- (tr) ve görünümünü Negatif olarak teyit etmiştir. Devam eden yatırım kaynaklı nakit çıkışları nedeniyle 2026 yılının ilk yarıyılında serbest faaliyet nakit akışı negatif gerçekleşmiştir. Şirketin geçmiş yıllardaki istikrarlı nakit yaratma kapasitesi ve güçlü ortaklık yapısı notu desteklemiştir.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703700": {
+      "analysis_points": [
+        "Rapor tarihi 29.12.2026'ya ertelendi → Üçüncü çeyrek finansal performansı ve borç/nakit durumu yıl sonuna yakın görülebilecek",
+        "Ek süre gerekçesi detaylandırılmadı → Denetim sürecinde ya da muhasebe kayıtlarında aksama olup olmadığı takip edilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "ee8ea4022c12d724",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "30.09.2026 finansal raporları için 29.12.2026'ya kadar ek süre alındı → Bilanço verilerine erişimde gecikme"
+      ],
+      "summary": "Sermaye Piyasası Kurulu (SPK), Papilon Savunma Teknoloji ve Ticaret A.Ş.'nin 30.09.2026 tarihli finansal raporlarının KAP'a bildirimi için 29.12.2026 tarihine kadar ek süre verilmesini uygun görmüştür. Bu durum şirketin finansal tablolarının kamuya açıklanmasında gecikme yaşanacağına işaret etmektedir. Ek süre talebi, raporlama sürecindeki olası operasyonel veya denetim gecikmelerini göstermektedir.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703701": {
+      "analysis_points": [
+        "Net kiralama alacakları 19,5 milyar TL (2025/06: 15,8 milyar TL) → Yıllık %23,2 büyüme ile aktif kalitesi korunuyor",
+        "NPL oranı %1,0 (sektör ortalaması %1,9) → Aktif kalitesi sektörün üzerinde seyrediyor",
+        "Yabancı para pozisyonu (-) 110,6 milyon TL → Kur ataklarına karşı hassasiyet yönetilebilir seviyede"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "b33f269dd010f12a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2026 1. yarıyıl sonunda (-) 110,6 milyon TL yabancı para pozisyonu açığı bulunuyor"
+      ],
+      "summary": "SAHA Kurumsal Yönetim ve Kredi Derecelendirme Hizmetleri, BNP Paribas Finansal Kiralama A.Ş.'nin uzun vadeli ulusal notunu AA ve kısa vadeli ulusal notunu A1+ olarak teyit etmiş, görünümü Stabil belirlemiştir. Şirketin net finansal kiralama alacakları 2026 1. yarıyıl sonunda 19,5 milyar TL'ye ulaşırken, NPL oranı %1,0 ile sektör ortalamasının altında kalmıştır. Güçlü ortaklık yapısı ve düşük kur riski notu destekleyen unsurlar olmuştur.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703708": {
+      "analysis_points": [
+        "İhraç tutarı ve vadesi açıklanmadı → Şirketin borçluluk yapısı ve nakit akış projeksiyonu üzerindeki etkisi hesaplanamıyor, ek KAP bildirimi beklenmelidir",
+        "İhraç türü (borçlanma aracı mı, pay mı) → Şirketin özkaynak yapısı veya net borçluluk rasyoları üzerindeki etkisi izlenmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "b8d8aa847cc97be4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç detaylarının (tutar, vade, faiz) açıklanmaması belirsizlik yaratmaktadır"
+      ],
+      "summary": "Kapital Gayrimenkul Yatırımı Geliştirme ve İşletmecilik A.Ş., sermaye piyasası aracı ihracına ilişkin Yönetim Kurulu kararı alındığını bildirmiştir. Ancak bildirimde ihraç edilecek aracın türü, tutarı, vadesi ve faiz oranı gibi temel finansal veriler yer almamaktadır.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703709": {
+      "analysis_points": [
+        "Tutar ve vade açıklanmadı → İhracat veya borçlanma maliyeti netleşene kadar bilanço etkisi hesaplanamaz",
+        "Yönetim kurulu ihraç kararı → Şirketin yakın vadede likidite veya refinansman ihtiyacı doğabilir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "9c454f45ff602705",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı KAP özetinde belirtilmedi → Borçlanma kapasitesinin ölçeği belirsiz"
+      ],
+      "summary": "Kapital Gayrimenkul Yatırımı Geliştirme ve İşletmecilik A.Ş., sermaye piyasası aracı ihracına ilişkin yönetim kurulu kararı alarak ihraç tavanı başvurusunda bulunmuştur. Bu işlem şirketin borçlanma limitlerinin güncellenmesi ve olası finansman hamleleri için zemin hazırlamaktadır. İhracın tutarı, vadesi ve faiz oranına ilişkin detaylar henüz açıklanmamıştır.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703711": {
+      "analysis_points": [
+        "Faaliyet nakit akışı negatif → Likidite tamponları azalıyorsa kısa vadeli yükümlülüklerin çevrilebilirliği izlenmeli",
+        "Görünüm Negatif → 2026 yıl sonu finansallarında nakit akışı düzelmezse not indirimi riski doğar"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "e8b2122262d608fb",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2026 ilk 9 ayda esas faaliyetlerden kaynaklanan nakit akışının negatif gerçekleşmesi"
+      ],
+      "summary": "JCR Avrasya, Quick Sigorta A.Ş.'nin uzun vadeli ulusal kredi notunu A (tr), görünümünü Negatif olarak teyit etmiştir. 2026'nın ilk dokuz ayında esas faaliyetlerden kaynaklanan nakit akışının negatif gerçekleşmesi risk unsuru olarak vurgulanmıştır. Güçlü likidite yapısının sürdürülmesi notun teyit edilmesinde etkili olmuştur.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703713": {
+      "analysis_points": [
+        "İhale 18.12.2026 tarihinde yapılacak → İhale sonucu ve teklif edilen hasılat paylaşım oranları, şirketin beklenen kârlılık marjlarını doğrudan etkiler",
+        "Proje büyüklüğü henüz açıklanmadı → İhale sonrası açıklanacak sözleşme bedeli, şirketin 2027-2028 dönemi satış hedefleriyle karşılaştırılmalıdır"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "db4367832338d066",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut GYO, İstanbul Esenler Atışalanı Kuzey 1. Etap Kat Karşılığı İnşaat İşi ihalesinin 1. oturumunun 18.12.2026 tarihinde yapılacağını duyurmuştur. İhale süreci, şirketin gelecek dönem proje portföyü ve ciro beklentileri açısından önem arz etmektedir.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703716": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisinin görevden alınması → Yeni atamanın SPK tebliğlerine uygunluğu ve kurumsal iletişim sürekliliği izlenmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "7ae62bb41f6787b0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Bulls Girişim Sermayesi Yatırım Ortaklığı A.Ş.'de Yatırımcı İlişkileri Bölümü Yöneticisi Zeynep Apaydın'ın görevine son verilerek aynı bölümde personel olarak atanmasına karar verilmiştir. Bu değişiklik, şirketin idari yapısında gerçekleşen rutin bir görev değişikliği niteliğindedir.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703722": {
+      "analysis_points": [
+        "Not teyidi ve pozitif görünüm → Şirketin finansal borçlanma maliyetleri ve banka limitleri üzerindeki olumlu etkisi izlenmelidir",
+        "Güçlü cari oran ve pozitif net işletme sermayesi → Şirketin kısa vadeli likidite riskinin düşük olduğu teyit edilmiştir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "ff8d07207a9bbeda",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Avrasya, Konya Kağıt Sanayi ve Ticaret A.Ş.'nin kredi notunu AA- (tr) olarak teyit etmiş ve görünümü Pozitif olarak belirlemiştir. Şirketin uzun vadeli uluslararası notu BB (Durağan), kısa vadeli ulusal notu ise J1+ (tr) (Durağan) seviyesindedir.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
+    },
+    "1703724": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisinin görevden alınması → Yeni atamanın SPK tebliğlerine uygunluğu ve kurumsal iletişim sürekliliği izlenmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "8579f83280c2a4d3",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Dünya Holding A.Ş.'de Yatırımcı İlişkileri Bölümü Yöneticisi Zeynep Apaydın'ın görevine son verilerek aynı bölümde personel olarak atanmasına karar verilmiştir. Söz konusu değişiklik, kurumsal yönetim yapısında idari bir düzenleme olup finansal tablo veya operasyonel faaliyetler üzerinde doğrudan bir etki yaratmamaktadır.",
+      "ts": "2026-11-30T16:00:59.590483+03:00"
     }
   },
-  "updated_at": "2026-11-30T15:01:13.687455+03:00",
+  "updated_at": "2026-11-30T16:00:59.590483+03:00",
   "version": 1
 }
