@@ -1116,8 +1116,55 @@
         "source": "ULUSOY UN JCR RATING TR.pdf"
       },
       "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703988": {
+      "hash": "65fea35155deed75",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a22d39e1165165"
+        ],
+        "current": "B (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: CCC / (Negatif)",
+          "Kısa vadeli ulusal: J4 (tr) / (Negatif)"
+        ],
+        "entity": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BB+ (tr)",
+        "red_flags": [
+          "Şirketin ana ortağı olan Vestel Elektronik firmasının devam eden Eurobond yapılandırma müzakereleri kapsamında, finansal taahhüt hükümlerinin askıya alınmasına ilişkin onayın ardından Kasım/2026 itibariyle kupon ödemesinin gerçekleştirilmem",
+          "Çeyreğinde FAVÖK üretimindeki azalışın ve artan finansal borçluluğun etkisiyle kaldıraç ve karşılama profillerinde kayda değer bozulma."
+        ],
+        "source": "jcrer_vestelbeyazeşya_spk_bildirim_2026.pdf"
+      },
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703990": {
+      "hash": "3a236b54ca2ea0df",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a22d3327cd50ef"
+        ],
+        "current": "B (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: CCC / (Negatif)",
+          "Kısa vadeli ulusal: J4 (tr) / (Negatif)"
+        ],
+        "entity": "VESTEL ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BB+ (tr)",
+        "red_flags": [
+          "Devam eden Eurobond yapılandırma müzakereleri kapsamında, finansal taahhüt hükümlerinin askıya alınmasına ilişkin onayın ardından Kasım/2026 itibariyle kupon ödemesinin gerçekleştirilmemesi."
+        ],
+        "source": "jcrer_vestelelektronik_SPK_Bildirim_2026.pdf"
+      },
+      "ts": "2026-11-30T20:01:10.672424+03:00"
     }
   },
-  "updated_at": "2026-11-30T19:01:14.924013+03:00",
+  "updated_at": "2026-11-30T20:01:10.672424+03:00",
   "version": 1
 }

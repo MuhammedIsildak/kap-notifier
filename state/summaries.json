@@ -1,50 +1,5 @@
 {
   "items": {
-    "1698661": {
-      "analysis_points": [
-        "Kolaylaştırılmış usulde birleşme → Hukuki ve operasyonel süreçlerin hızlanması beklenmeli",
-        "Grup içi şirketlerin birleşmesi → Konsolide bilançoda özkaynak yapısı ve borç dağılımı üzerindeki etkisi incelenmeli"
-      ],
-      "category": "M&A",
-      "has_document": false,
-      "hash": "ec3802c1df8536c3",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Anel Elektrik Proje Taahhüt ve Ticaret A.Ş., bağlı ortaklıkları Anel Net Teknik Hizmetleri, Anelyapı Gayrimenkul ve Anel Holding ile kolaylaştırılmış usulde birleşme kararı almıştır. İşlem, grup içi yapılandırma niteliğinde olup operasyonel ve finansal konsolidasyon süreçlerini etkileyecektir.",
-      "ts": "2026-11-16T20:00:59.516878+03:00"
-    },
-    "1698673": {
-      "analysis_points": [
-        "Sınırlı denetim raporu → Denetçi görüşünde bir kısıtlama bulunmuyor, finansal verilerin doğruluğu teyit edilmiş",
-        "Konsolidasyon kapsamı → DK Girişim Sermayesi ve DK Portföy gibi iştiraklerin ana banka bilançosuna katkısı ve risk ağırlıklı varlıklar üzerindeki etkisi 9 aylık dipnotlardan analiz edilmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "75f9c8716ca4e1eb",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Dünya Katılım Bankası A.Ş.'nin 30 Eylül 2026 tarihli konsolide finansal tabloları sınırlı denetimden geçmiş olup, denetçi PwC tarafından olumsuz bir hususa rastlanmadığı belirtilmiştir. Rapor, bankanın konsolidasyon kapsamındaki iştiraklerini ve finansal raporlama standartlarına uyumunu içermektedir.",
-      "ts": "2026-11-16T20:00:59.516878+03:00"
-    },
-    "1698675": {
-      "analysis_points": [
-        "Kira sertifikası ödemesinin yapılamaması → Şirketin diğer finansal yükümlülükleri için temerrüt riski ve çapraz temerrüt (cross-default) maddeleri tetiklenebilir",
-        "Nakit akış tablosu → Kısa vadeli borç çevirme oranları ve nakit pozisyonu acilen gözden geçirilmeli"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "e08f38e71f92dee9",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Vadesi gelen borcun ödenememesi (temerrüt)",
-        "Likidite krizi sinyali"
-      ],
-      "summary": "Peker Gayrimenkul Yatırım Ortaklığı A.Ş., 13.11.2026 vadeli TRDTERVK2618 ISIN kodlu kira sertifikasına ilişkin anapara ve kâr payı ödemesini vade tarihinde gerçekleştirememiştir. Bu durum şirketin likidite sıkışıklığı yaşadığını ve borç ödeme kapasitesinin zayıfladığını göstermektedir.",
-      "ts": "2026-11-16T20:00:59.516878+03:00"
-    },
     "1698677": {
       "analysis_points": [
         "Bağımsız denetim görüşünden kaçınılması → 30 Eylül 2026 finansal tablolarının doğruluğu ve güvenilirliği doğrulanamıyor",
@@ -6033,8 +5988,133 @@
       ],
       "summary": "JCR Avrasya, Ulusoy Un Sanayi ve Ticaret A.Ş.'nin uzun vadeli ulusal kredi notunu A+ (tr) olarak teyit etmiş ve görünümü Stabil belirlemiştir. Uzun vadeli uluslararası notu BB / (Durağan) ve kısa vadeli ulusal notu J1+ (tr) / (Durağan) olarak açıklanmıştır. Akreditiflere dayalı emtia ticareti ve işletme sermayesi dalgalanmaları nakit akışı üzerinde oynaklık yaratmaktadır.",
       "ts": "2026-11-30T19:01:14.924013+03:00"
+    },
+    "1703986": {
+      "analysis_points": [
+        "İhraç tavanı 35.000.000.000 TL → bankanın bilanço büyüklüğü ve fonlama tabanı içinde önemli bir likidite kaynağı oluşturuyor",
+        "Tahsisli ve/veya nitelikli yatırımcılara satış → ihraç maliyetleri ve talep seviyesi fonlama giderlerini etkiler",
+        "Sermaye Piyasası Kurulu ve ilgili makamlara başvuru süreci → onay aşaması ve ilk tertip ihraç tarihi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "2c70769bb7b8d275",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Dünya Katılım Bankası A.Ş., %100 bağlı ortaklığı DK Varlık Kiralama A.Ş. aracılığıyla yurt içinde 35.000.000.000 TL ihraç tavanı ile sınırlı kira sertifikası ihracı için karar aldığını bildirdi. Türk Lirası cinsinden ve çeşitli vadelerde gerçekleştirilecek bu ihraç, bankanın orta vadeli fonlama yapısını ve likidite yönetimini doğrudan etkileyecektir.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703987": {
+      "analysis_points": [
+        "Bildirimde yeni bir not veya finansal veri yok → kredi profiline etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "623ba96af8764f34",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Halk Bankası A.Ş., JCR Eurasia Rating notu hakkında güncellememe ve düzeltme olmadığını belirten rutin bir açıklama yaptı. Bildirimde herhangi bir kredi derecelendirme notu değişikliği veya finansal veri yer almamaktadır.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703988": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not BB+ (tr)'den B (tr)'ye 3 kademe düştü → yeni borçlanma maliyetleri ve teminat talepleri artar",
+        "Kısa vadeli ulusal not J4 (tr) ve görünüm Negatif → kısa vadeli borç çevirme riski yükseldi"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "65fea35155deed75",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Ana ortak Vestel Elektronik'in Kasım/2026 kupon ödemesini gerçekleştirememesi",
+        "FAVÖK üretimindeki azalış ve artan finansal borçluluk nedeniyle kaldıraçta kayda değer bozulma",
+        "Uzun vadeli uluslararası notun CCC / (Negatif) seviyesinde bulunması"
+      ],
+      "summary": "JCR Avrasya, Vestel Beyaz Eşya Sanayi ve Ticaret A.Ş.'nin kredi notunu BB+ (tr) seviyesinden B (tr) seviyesine düşürdü ve görünümü Negatif olarak belirledi. Not indiriminde ana ortağın kupon ödemesini gerçekleştirememesi ve şirketin FAVÖK üretimindeki azalış ile artan finansal borçluluğunun kaldıraç profilini bozması etkili oldu.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703989": {
+      "analysis_points": [
+        "İhraç tutarı ve vadesi açıklanmadı → fonlama maliyeti ve likidite etkisi belirsiz, ihraç belgesi beklenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "a963da134eaef1c3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DK Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alındığını bildirdi. Bu işlem, şirketin borçlanma tavanı ve fon temin süreçlerinin rutin bir parçasıdır. Doğrudan bir finansal risk veya taahhüt içermemektedir.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703990": {
+      "analysis_points": [
+        "Kredi notu B (tr) seviyesine ve Negatif görünüme indi → borçlanma maliyetleri keskin şekilde artar, yeni finansmana erişim zorlaşır",
+        "Kasım 2026 kupon ödemesi yapılmadı → temerrüt riskinin cross-default (çapraz temerrüt) tetikleyip tetiklemediği kredi sözleşmelerinden incelenmeli",
+        "Eurobond yapılandırma müzakereleri devam ediyor → yeniden yapılandırma şartlarının şirketin nakit akışına ve vade yapısına etkisi takip edilmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "3a236b54ca2ea0df",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "JCR Avrasya notu BB+ (tr)'den B (tr)'ye iki kademe indirildi",
+        "Kasım/2026 itibarıyla Eurobond kupon ödemesi gerçekleştirilemedi",
+        "Finansal taahhüt hükümlerinin askıya alınmasına rağmen borç servisinde aksama yaşandı"
+      ],
+      "summary": "Vestel Elektronik Sanayi ve Ticaret A.Ş.'nin kredi derecelendirme notu JCR Avrasya tarafından BB+ (tr)'den B (tr)'ye indirildi ve görünüm Negatif olarak belirlendi. JCR Avrasya, devam eden Eurobond yapılandırma müzakereleri kapsamında finansal taahhüt hükümlerinin askıya alınması sonrasında Kasım 2026 itibarıyla kupon ödemesinin gerçekleştirilmediğini belirtti. Bu durum şirket için kritik düzeyde likidite ve temerrüt riski barındırmaktadır.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703992": {
+      "analysis_points": [
+        "Genel Müdür istifası → yeni atanacak ismin şirketin stratejik projelerine ve operasyonel yönetimine etkisi izlenmeli",
+        "Boşalan pozisyona vekâleten veya asaleten atama tarihi duyurulmadı → yönetim boşluğunun süresi takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "5f74dc21710a3fda",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Genel Müdür pozisyonunda ani istifa gerçekleşti"
+      ],
+      "summary": "Avrasya Gayrimenkul Yatırım Ortaklığı A.Ş., Genel Müdür olarak görev yapan Çiğdem Öztürk Pulatoğlu'nun istifasının 30.11.2026 tarihli yönetim kurulu kararıyla kabul edildiğini açıkladı. Üst düzey yönetimdeki bu ani değişiklik, şirketin stratejik yönelimi ve operasyonel sürekliliği açısından yakından izlenmesi gereken bir gelişmedir.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703993": {
+      "analysis_points": [
+        "Rutin idari ayrılış → finansal tablolara veya operasyonel risk profiline doğrudan bir etkisi bulunmuyor",
+        "Denetim birimi kadro değişimi → iç kontrol ve teftiş faaliyetlerinde bir aksama olup olmadığı takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "48d06582527d9c06",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Metro Yatırım Ortaklığı A.Ş., şirkette müfettiş olarak görev yapan Kaan Şahin'in 30.11.2026 tarihi itibarıyla görevinden ayrıldığını duyurdu. Bu bildirim rutin bir idari personel ayrılışı niteliğinde olup şirketin finansal yapısı veya operasyonel devamlılığı üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1703997": {
+      "analysis_points": [
+        "Tutar ve ihraç fiyatı açıklanmadı → sermaye artırımının brüt fon girişi ve pay başına seyreltme etkisi hesaplanamıyor, detaylı yönetim kurulu kararı beklenmeli",
+        "Tahsisli satış yöntemi → mevcut ortakların rüçhan hakları kısıtlandığından ortaklık pay yapısındaki değişim oranı kontrol edilmeli",
+        "Elde edilecek fonun kullanım yeri → fonun kısa vadeli borç ödemesinde mi yoksa işletme sermayesinde mi kullanılacağı netleşmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "48b4d85c8626442c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Tahsisli sermaye artırımının fiyatı ve kime yapılacağı henüz açıklanmadı"
+      ],
+      "summary": "Viking Kağıt ve Selüloz A.Ş., tahsisli satış yöntemi suretiyle bedelli sermaye artırımı yapılmasına karar verildiğini bildirdi. Bu işlem, şirketin özkaynak yapısını güçlendirmek ve finansal esneklik kazanmak amacıyla gerçekleştirilmektedir. Analist için bu gelişme, şirketin sermaye yapısı ve mevcut ortakların pay sahipliği oranındaki seyreltme etkisi açısından izlenmelidir.",
+      "ts": "2026-11-30T20:01:10.672424+03:00"
     }
   },
-  "updated_at": "2026-11-30T19:01:14.924013+03:00",
+  "updated_at": "2026-11-30T20:01:10.672424+03:00",
   "version": 1
 }
