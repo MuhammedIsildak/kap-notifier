@@ -1,18 +1,5 @@
 {
   "items": {
-    "1698333": {
-      "analysis_points": [
-        "Yeni atanan Mali ve İdari İşler Direktörünün adı ve özgeçmişi belgede belirtilmemiş → KAP ekindeki yönetim kurulu kararından kontrol edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "bc90dadb11c33da5",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "NETCAD YAZILIM A.Ş., 16.11.2026 tarihli Yönetim Kurulu kararıyla Mali ve İdari İşler Direktörü ataması yapıldığını bildirmiştir. Açıklamada yeni atanan kişinin kimliğine veya özgeçmişine ilişkin bilgi verilmemiştir. Bu bildirim rutin bir idari atama niteliğinde olup, şirketin finansal yapısına veya borç profiline doğrudan etkisi bulunmamaktadır.",
-      "ts": "2026-11-16T12:00:57.026731+03:00"
-    },
     "1698353": {
       "analysis_points": [
         "Metin içeriğinde detay veya finansal veri bulunmuyor → etki hesaplanamıyor, KAP sistemindeki orijinal duyuru metni kontrol edilmeli"
@@ -5742,8 +5729,43 @@
       "red_flags": [],
       "summary": "MOPAŞ Marketçilik Gıda Sanayi ve Ticaret A.Ş., Hedef Portföy Para Piyasası Katılım Fonu'ndaki (HPH) finansal yatırımının tasfiye sürecinde kalan %27,2'lik kısmını tahsil etmiştir. Yaklaşık 514 milyon TL tutarındaki fon yatırımının %100'ü tahsil edilerek tasfiye süreci tamamlanmıştır. Bu gelişme, şirketin likidite pozisyonuna ve kısa vadeli nakit varlıklarına doğrudan olumlu katkı sağlamaktadır.",
       "ts": "2026-11-30T11:01:01.709949+03:00"
+    },
+    "1703563": {
+      "analysis_points": [
+        "Fon kullanıcısı konkordato kesin mühletinde → kira sertifikası kupon ve anapara ödemeleri durdurulabilir veya ertelenebilir",
+        "İhraççı Hedef Varlık Kiralama A.Ş. üzerindeki yasal takip süreçleri → yatırımcıya yapılacak ödemelerin fon havuzundaki nakit ile karşılanma durumu incelenmeli",
+        "Belgede toplam borç tutarı belirtilmemiş → ihraç büyüklüğü ve teminat yapısı KAP ekinden kontrol edilmeli"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "0b4d54aec4e6f0c3",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Fon kullanıcısı İnfinia Advanced Elektronik A.Ş. için 1 yıl süreyle kesin mühlet verilmiştir",
+        "Kira sertifikası ödemelerinin tahsilatında gecikme veya temerrüt riski doğmuştur"
+      ],
+      "summary": "Hedef Varlık Kiralama A.Ş.'nin fon kullanıcısı olan İnfinia Advanced Elektronik A.Ş. ile kefilleri hakkında T.C. Ankara 3. Asliye Ticaret Mahkemesinin 2026/555 Esas sayılı dosyası kapsamında 03.12.2026 tarihinden itibaren 1 yıl süreyle kesin mühlet verilmesine karar verilmiştir. Bu karar, kira sertifikası ihracına konu fon kullanıcısının ödeme güçlüğüne girdiğini ve hukuki koruma altında olduğunu göstermektedir. İhraççı konumundaki varlık kiralama şirketinin nakit akışını ve kupon/anapara ödemelerini doğrudan riske atmaktadır.",
+      "ts": "2026-11-30T12:01:02.399892+03:00"
+    },
+    "1703567": {
+      "analysis_points": [
+        "İşlem tutarı ve fonlama yapısı belirsiz → sermaye ihtiyacı veya borçlanma yaratıp yaratmayacağı finansal tablolardan izlenmeli",
+        "Rekabet Kurulu onayı ve ortaklık yapısı → sürecin tamamlama süresi ve tarafların pay oranları sonraki açıklamalardan takip edilmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "ad7e46cf08be581f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Satın alma ve ortaklık işlemlerine ilişkin finansal büyüklük veya tutar metinde yer almamaktadır",
+        "Çoklu ortak yapısıyla yürütülecek sürecin operasyonel ve finansal yükü belirsizdir"
+      ],
+      "summary": "Reysaş Gayrimenkul Yatırım Ortaklığı A.Ş., Reysaş Taşımacılık ve Lojistik Ticaret A.Ş., Yönetim Kurulu Başkan Yardımcısı Egemen Döven ve Egemen Oto Kiralama A.Ş. ortaklığıyla bir satın alma görüşmesi başlatılmış ve Rekabet Kurulu onayı süreci gündeme alınmıştır. İşlemin detayları ve finansal büyüklüğü henüz tam olarak netleşmemekle birlikte şirketlerin ortak yapısını ve portföyünü etkileyecek stratejik bir adımdır. Ortaklık yapısındaki bu girişim şirketin varlık ve borç dengesinde değişim yaratabilecektir.",
+      "ts": "2026-11-30T12:01:02.399892+03:00"
     }
   },
-  "updated_at": "2026-11-30T11:01:01.709949+03:00",
+  "updated_at": "2026-11-30T12:01:02.399892+03:00",
   "version": 1
 }
