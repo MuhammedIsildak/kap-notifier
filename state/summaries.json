@@ -1,33 +1,5 @@
 {
   "items": {
-    "1698231": {
-      "analysis_points": [
-        "Unvan benzerliği nedeniyle piyasada oluşabilecek yanılgılar giderildi → operasyonel veya finansal bir etkisi bulunmuyor",
-        "İki şirket arasında ortaklık veya bağlılık yok → KARCL paylarındaki SPK yaptırım/incelemeleri KRDMA, KRDMB ve KRDMD hisselerini hukuki veya mali olarak etkilemez"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "cd25d85cdda573c9",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., SPK bülteninde yer alan işlemlerin başka bir unvan taşıyan Kardemir Çelik Sanayi A.Ş. (KARCL) ile ilgili olduğunu ve şirketleriyle hiçbir bağının bulunmadığını duyurmuştur. Bu açıklama, benzer unvan karışıklığı nedeniyle piyasada oluşabilecek yanlış anlamaları ve olası itibar riskini ortadan kaldırmaktadır. Şirket, 24.07.2026 tarihli önceki açıklamasına atıfta bulunarak iki tüzel kişilik arasındaki bağımsızlığı teyit etmiştir.",
-      "ts": "2026-11-15T17:00:51.603259+03:00"
-    },
-    "1698232": {
-      "analysis_points": [
-        "Sınırlı denetim raporunda olumsuz görüş veya şartlı tasdik bulunmuyor → finansal tablolar standartlara uygun olarak sunulmuştur",
-        "Rapor metninde detaylı finansal kalemler (net borç, FAVÖK, ciro) yer almamaktadır → dipnotlar ve tablolardaki ana kalemler ayrıca incelenmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "4fe99765354b246d",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Lokman Hekim Engürüsağ Sağlık, Turizm, Eğitim Hizmetleri ve İnşaat Taahhüt A.Ş.'nin 01.01.2026-30.09.2026 ara hesap dönemine ait konsolide finansal tabloları yayımlandı. Vezin Bağımsız Denetim A.Ş. tarafından gerçekleştirilen sınırlı denetim sonucunda, raporun TMS 34 Ara Dönem Finansal Raporlama Standardı'na uygun olmadığını düşündürecek herhangi bir hususa rastlanmadığı belirtildi. Bu bildirim, şirketin 9 aylık finansal performansının ve nakit akışlarının denetlenmiş resmi sonuçlarını ortaya koymaktadır.",
-      "ts": "2026-11-16T08:00:54.840017+03:00"
-    },
     "1698233": {
       "analysis_points": [
         "Düzeltilmiş net borç 2,163 milyar TL'den 1,153 milyar TL'ye geriledi ve net borç/FAVÖK oranı 1,83'ten 0,92'ye düştü → Finansman maliyetlerindeki düşüşün 2026 son çeyrek net kârına olumlu yansıması izlenmelidir",
@@ -5741,8 +5713,22 @@
       "red_flags": [],
       "summary": "Çitlekçi Mağazacılık Gıda A.Ş., İstanbul Güngören'de 2.950 m² alana sahip ve 30 personelin istihdam edildiği yeni şubesinin 29.11.2026 tarihi itibarıyla faaliyete geçtiğini bildirdi. Bu açılışla birlikte şirketin Türkiye genelindeki toplam mağaza sayısı 43'e ulaştı. Gerçekleştirilen bu fiziki kapasite artışı, şirketin ciro ve satış hacmini desteklemesi beklenen stratejik bir yatırım hamlesidir.",
       "ts": "2026-11-29T12:00:57.499981+03:00"
+    },
+    "1703485": {
+      "analysis_points": [
+        "EcoVadis skoru 79'dan 88'e yükseldi → Doğrudan finansal tabloya veya nakit akışına etkisi bulunmuyor",
+        "Kimya sektöründe en iyi %1'lik dilimde yer alındı → Sürdürülebilirlik odaklı borçlanma araçlarında (yeşil tahvil vb.) olumlu maliyet avantajı sağlayıp sağlamayacağı takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "7c86b7f501d4ec1b",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kimteks Poliüretan Sanayi ve Ticaret A.Ş., EcoVadis 2026 değerlendirmesinde puanını 79'dan 88'e yükselterek Altın Madalya almıştır. Şirket, kimya sektöründe en iyi %1'lik dilimde yer almıştır. Bu gelişme şirketin sürdürülebilirlik performansını gösterse de, doğrudan finansal tabloları veya borç yapısını etkileyen bir nakit akışı veya finansman unsuru içermemektedir.",
+      "ts": "2026-11-30T09:00:56.354810+03:00"
     }
   },
-  "updated_at": "2026-11-29T12:00:57.499981+03:00",
+  "updated_at": "2026-11-30T09:00:56.354810+03:00",
   "version": 1
 }
