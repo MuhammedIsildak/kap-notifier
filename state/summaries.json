@@ -1,24 +1,5 @@
 {
   "items": {
-    "1698677": {
-      "analysis_points": [
-        "Bağımsız denetim görüşünden kaçınılması → 30 Eylül 2026 finansal tablolarının doğruluğu ve güvenilirliği doğrulanamıyor",
-        "Yönetimin 1 Ekim 2026 itibarıyla TMSF'ye devri → Bankanın kredi değerliliği, operasyonel sürekliliği ve borç servisi risk altında",
-        "Eski yönetim hakkında adli süreç bulunması → Hukuki belirsizlikler ve olası operasyonel/mali yükler yakından izlenmeli"
-      ],
-      "category": "TMSF/devir",
-      "has_document": true,
-      "hash": "f0a8694d67192d12",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Bağımsız denetçinin denetim görüşü bildirmekten kaçınması",
-        "Bankanın yönetiminin TMSF'ye devredilmesi ve eski yönetim hakkında adli süreç olması",
-        "Yeni yönetim kurulunun 1 Ocak - 30 Eylül 2026 dönemine ait finansal tabloları onaylamaması ve sorumluluk beyanı sunmaması"
-      ],
-      "summary": "Hedef Yatırım Bankası A.Ş.'nin 30 Eylül 2026 sona eren 9 aylık finansal raporuna ilişkin bağımsız denetçi KPMG, denetimi tamamlayamayarak 'Sonuç Bildirmekten Kaçınma' görüşü vermiştir. BDDK kararları uyarınca bankadaki nitelikli pay sahiplerinin (Sibel Gökalp %10, Namık Kemal Gökalp %10, Hedef Holding AŞ %41, Hedef Girişim Sermayesi Yatırım Ortaklığı AŞ %30) temettü dışındaki ortaklık hakları TMSF tarafından devralınmış ve yönetim 1 Ekim 2026 itibarıyla TMSF atanan yönetim kuruluna geçmiştir. Eski yönetim hakkında adli süreç devam etmekte olup, yeni yönetim tablo ve sorumluluk beyanlarını onaylamamıştır.",
-      "ts": "2026-11-16T21:00:55.077863+03:00"
-    },
     "1698681": {
       "analysis_points": [
         "Halka arzdan sağlanan 2.131.891.552 TL net kaynağın tamamı 13.11.2026 itibarıyla tüketilmiştir → Şirketin operasyonel nakit akışı ve işletme sermayesi döngüsü bundan sonraki süreçte öz kaynaklar ve faaliyet kârı üzerinden yürümelidir",
@@ -6113,8 +6094,41 @@
       ],
       "summary": "Viking Kağıt ve Selüloz A.Ş., tahsisli satış yöntemi suretiyle bedelli sermaye artırımı yapılmasına karar verildiğini bildirdi. Bu işlem, şirketin özkaynak yapısını güçlendirmek ve finansal esneklik kazanmak amacıyla gerçekleştirilmektedir. Analist için bu gelişme, şirketin sermaye yapısı ve mevcut ortakların pay sahipliği oranındaki seyreltme etkisi açısından izlenmelidir.",
       "ts": "2026-11-30T20:01:10.672424+03:00"
+    },
+    "1704002": {
+      "analysis_points": [
+        "Proje bedeli 1.800.000,00 USD / 91.295.100,00 TL, 2025 hasılatının %1,93'ü → ciroya ve operasyonel kârlılığa katkısı sınırlı kalır",
+        "Proje teslimi 30.11.2026 itibarıyla tamamlandı → döviz cinsi nakit girişi 4. çeyrek nakit akış tablosunda likiditeyi destekler",
+        "İlave taleplerle bedel güncellendi → operasyonel maliyet kontrolü ve brüt kâr marjı Q4 finansallarında izlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "60330ad24f3242fc",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Hat-San Gemi İnşaa Bakım Onarım Deniz Nakliyat Sanayi ve Ticaret A.Ş., yurt dışında yerleşik bir firma ile yürütülen gemi tamir, bakım ve onarım projesinin 30.11.2026 tarihi itibarıyla başarıyla teslim edildiğini bildirdi. İlave taleplerle birlikte projenin nihai bedeli 1.800.000,00 USD (30.11.2026 TCMB kuruyla yaklaşık 91.295.100,00 TL) olarak gerçekleşti. Bu tutar, şirketin 2025 yılı hasılatının yaklaşık %1,93'üne denk gelmektedir.",
+      "ts": "2026-11-30T21:00:59.354584+03:00"
+    },
+    "1704004": {
+      "analysis_points": [
+        "Yeniden yapılandırma tarihi 31.12.2026 olarak uzatıldı → bu tarihe kadar ana para/faiz ödemelerinde olası aksamalar hukuki ve finansal riski artırır",
+        "Nakdi ve gayri nakdi borç tutarı belgesinde verilmedi → toplam borç yükü ve teminat yapısı KAP dipnotlarından incelenmeli",
+        "Süreç 31.12.2026'ya kadar uzatıldı → yıl sonu bilançosunda kısa vadeli/uzun vadeli borç sınıflandırması değişebilir, likidite oranları yeniden hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "93ae96b701916190",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yeniden yapılandırma sürecinin sürekli güncellenmesi ve nihayete erdirilememesi",
+        "Finansal borçların vadelendirilmesinde kalıcı bir mutabakata varılamamış olması"
+      ],
+      "summary": "ANEL Elektrik Proje Taahhüt ve Ticaret A.Ş., finans kuruluşları ile olan nakdi ve gayri nakdi kredilerine ilişkin Yeniden Yapılandırma Sözleşmesi süreçlerinin devam etmesi nedeniyle sürenin 31 Aralık 2026 tarihine kadar uzatıldığını açıkladı. Sürecin sürekli olarak ertelenmesi, şirketin borç servis kapasitesinde ve nakit akış dengesinde devam eden yapısal sıkıntılara işaret etmektedir. Kredi profilindeki bu belirsizlik kısa vadeli likidite risklerini artırmaktadır.",
+      "ts": "2026-11-30T21:00:59.354584+03:00"
     }
   },
-  "updated_at": "2026-11-30T20:01:10.672424+03:00",
+  "updated_at": "2026-11-30T21:00:59.354584+03:00",
   "version": 1
 }
