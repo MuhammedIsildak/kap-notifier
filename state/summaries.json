@@ -1,18 +1,5 @@
 {
   "items": {
-    "1698353": {
-      "analysis_points": [
-        "Metin içeriğinde detay veya finansal veri bulunmuyor → etki hesaplanamıyor, KAP sistemindeki orijinal duyuru metni kontrol edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "57eaa9692a4b5853",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kamuyu Aydınlatma Platformu tarafından genel nitelikli bir özel durum açıklaması yapılmıştır. Bildirim metninde ve ekinde herhangi bir finansal veri, kritik operasyonel gelişme veya kurumsal finansman işlemi yer almamaktadır. Bu nedenle şirketin finansal yapısı, borç servisi veya nakit akışı üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-16T15:01:10.596166+03:00"
-    },
     "1698432": {
       "analysis_points": [
         "Uzun vadeli ulusal not CC (tr) ve kısa vadeli ulusal not prD (tr) seviyesinde → şirketin mevcut borçlarını çevirmekte zorlandığı ve temerrüt riskinin yüksek olduğu anlamına gelir",
@@ -5777,8 +5764,36 @@
       "red_flags": [],
       "summary": "DCT Trading Dış Ticaret A.Ş., Sermaye Piyasası Kurulu Kurumsal Yönetim İlkeleri'ne uyum kapsamında Yönetici Sorumluluk Sigortası poliçesini yenilemiştir. Bu bildirim rutin bir idari ve yasal uyumluluk işlemidir, şirketin finansal yapısına veya kredi profiline doğrudan maddi bir etkisi bulunmamaktadır.",
       "ts": "2026-11-30T13:01:00.904079+03:00"
+    },
+    "1703642": {
+      "analysis_points": [
+        "Resmi yalanlama yapıldı, üretim tesisinde duruş bildirilmedi → faaliyetler normal seyrinde devam ediyor kabul edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "19fc09e1f568fb7c",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Basında çıkan olumsuz haberler operasyonel risk algısını geçici olarak artırabilir"
+      ],
+      "summary": "Smart Güneş Enerjisi Teknolojileri A.Ş., İzmir Aliağa'daki üretim tesisinde patlama meydana geldiği yönündeki basın haberlerinin gerçeği yansıtmadığını açıklamıştır. Üretim faaliyetlerinde aksama veya tesiste hasar olduğuna dair bir bilgi belgede yer almamaktadır.",
+      "ts": "2026-11-30T15:01:13.687455+03:00"
+    },
+    "1703675": {
+      "analysis_points": [
+        "Finansal tabloya doğrudan etkisi yok → operasyonel yayılım olarak izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c979e7d9d2c305b9",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Beta Enerji ve Teknoloji A.Ş., Ankara Ticaret Sicili Müdürlüğü tarafından 30.11.2026 tarihinde tescil edilen ve aynı tarihli Ticaret Sicili Gazetesi'nde ilan edilen kararla Ankara Şubesi'nin açılış işlemlerini tamamlamıştır. Şube açılışı operasyonel bir idari gelişme olup şirketin finansal yapısında doğrudan maddi bir etki yaratmamaktadır.",
+      "ts": "2026-11-30T15:01:13.687455+03:00"
     }
   },
-  "updated_at": "2026-11-30T13:01:00.904079+03:00",
+  "updated_at": "2026-11-30T15:01:13.687455+03:00",
   "version": 1
 }
