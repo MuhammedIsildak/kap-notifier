@@ -6127,8 +6127,24 @@
       ],
       "summary": "ANEL Elektrik Proje Taahhüt ve Ticaret A.Ş., finans kuruluşları ile olan nakdi ve gayri nakdi kredilerine ilişkin Yeniden Yapılandırma Sözleşmesi süreçlerinin devam etmesi nedeniyle sürenin 31 Aralık 2026 tarihine kadar uzatıldığını açıkladı. Sürecin sürekli olarak ertelenmesi, şirketin borç servis kapasitesinde ve nakit akış dengesinde devam eden yapısal sıkıntılara işaret etmektedir. Kredi profilindeki bu belirsizlik kısa vadeli likidite risklerini artırmaktadır.",
       "ts": "2026-11-30T21:00:59.354584+03:00"
+    },
+    "1704013": {
+      "analysis_points": [
+        "CFO ayrılışı 30.11.2026 itibarıyla gerçekleşti → yerine atanacak yeni kişinin geçmiş tecrübesi ve göreve başlama tarihi açıklanmalı",
+        "Ayrılış gerekçesi belirtilmedi → operasyonel veya stratejik bir anlaşmazlık olup olmadığı sonraki açıklamalardan izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "1d4840025f64313c",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "CFO pozisyonunun boş kalması mali kontrol süreçlerini zayıflatabilir"
+      ],
+      "summary": "ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.'nin Finans Direktörlüğü (CFO) görevini yürüten Gökhan Tarıyan'ın görevi 30.11.2026 tarihi itibarıyla sona ermiştir. Bu ayrılış rutin bir üst düzey yönetici değişimi olup, finansal raporlama ve mali kontrol süreçlerinde yeni atamanın yapılıp yapılmayacağı takip edilmelidir. Şirketin finansal operasyonlarında olası bir aksama riskine karşı yeni CFO'nun atanma süreci önem arz etmektedir.",
+      "ts": "2026-11-30T22:00:57.424015+03:00"
     }
   },
-  "updated_at": "2026-11-30T21:00:59.354584+03:00",
+  "updated_at": "2026-11-30T22:00:57.424015+03:00",
   "version": 1
 }
