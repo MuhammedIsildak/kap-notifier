@@ -1,31 +1,5 @@
 {
   "items": {
-    "1698294": {
-      "analysis_points": [
-        "SPK'nın 06.11.2026 tarihli yazısına istinaden İzmir Şubesi 16.11.2026'da tescil edildi → Yeni şubenin operasyonel giderlere yansıması ve komisyon gelirlerine katkısı gelecek dönem finansal raporlarında takip edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "cd77993a06a132dc",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "FİBA YATIRIM MENKUL DEĞERLER A.Ş., Sermaye Piyasası Kurulu'nun 06.11.2026 tarihli yazısına istinaden Konak/İzmir adresinde İzmir Şubesi'nin açıldığını ve 16.11.2026 tarih ve 11709 sayılı Türkiye Ticaret Sicil Gazetesi'nde ilan edildiğini duyurmuştur. Bu şube açılışı operasyonel genişlemeye işaret etmekle birlikte, şirketin ana finansal tabloları üzerinde kısa vadede doğrudan büyük bir etki yaratması beklenmemektedir.",
-      "ts": "2026-11-16T11:00:54.588043+03:00"
-    },
-    "1698301": {
-      "analysis_points": [
-        "Düzce Şubesi'nin kapatılması ve temsil yetkisinin iptali 13.11.2026 tarih ve 11708 sayılı Ticaret Sicili Gazetesi'nde tescil edildi → Bölgesel operasyonel maliyetlerde düşüş beklenmeli, gelir tablosuna etkisi şube bazlı karlılık raporlarından izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "f9938941ef81338b",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş., Düzce Şubesi'nin kapatılması ve Şube Müdürü'nün temsil yetkisinin iptaline ilişkin Yönetim Kurulu kararının 13.11.2026 tarihinde tescil edilerek Türkiye Ticaret Sicili Gazetesi'nde ilan edildiğini bildirmiştir. Bu idari işlem, operasyonel ağın daraldığını gösterse de şirketin finansal yapısı ve kredi profili üzerinde doğrudan kritik bir etki yaratmaz.",
-      "ts": "2026-11-16T11:00:54.588043+03:00"
-    },
     "1698333": {
       "analysis_points": [
         "Yeni atanan Mali ve İdari İşler Direktörünün adı ve özgeçmişi belgede belirtilmemiş → KAP ekindeki yönetim kurulu kararından kontrol edilmeli"
@@ -5754,8 +5728,22 @@
       ],
       "summary": "Ray Sigorta A.Ş. hakkında SEDDK tarafından 2.013.216.425 TL idari para cezası uygulanmış olup, şirket peşin ödeme indirimiyle 1.509.912.319 TL ödeme yapacağını açıklamıştır. Bu ceza bilançoda önemli bir nakit çıkışı yaratacak ve karlılığı doğrudan baskılayacaktır. Şirket, ödeme sonrasında sermaye yeterlilik oranının %151,2 seviyesinde kalarak yasal asgari sınırın üzerinde seçeceğini belirtmiştir.",
       "ts": "2026-11-30T10:00:58.154379+03:00"
+    },
+    "1703554": {
+      "analysis_points": [
+        "Yaklaşık 514 milyon TL nakit girişi tamamlandı → Şirketin likidite ve serbest nakit akışı pozisyonu güçlendi",
+        "Fon tasfiye süreci %100 oranında bitti → HPH'deki fon yatırımı riski sıfırlandı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "18781bdfd00b47b9",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "MOPAŞ Marketçilik Gıda Sanayi ve Ticaret A.Ş., Hedef Portföy Para Piyasası Katılım Fonu'ndaki (HPH) finansal yatırımının tasfiye sürecinde kalan %27,2'lik kısmını tahsil etmiştir. Yaklaşık 514 milyon TL tutarındaki fon yatırımının %100'ü tahsil edilerek tasfiye süreci tamamlanmıştır. Bu gelişme, şirketin likidite pozisyonuna ve kısa vadeli nakit varlıklarına doğrudan olumlu katkı sağlamaktadır.",
+      "ts": "2026-11-30T11:01:01.709949+03:00"
     }
   },
-  "updated_at": "2026-11-30T10:00:58.154379+03:00",
+  "updated_at": "2026-11-30T11:01:01.709949+03:00",
   "version": 1
 }
