@@ -1,39 +1,5 @@
 {
   "items": {
-    "1698987": {
-      "analysis_points": [
-        "Toplam 148.289.614,90 TL fon sağlandı, 81.542.913 TL bakiye kaldı → Fonun %56'sı henüz harcanmadı, yatırımlar öngörülen takvimin gerisinde kalmış olabilir",
-        "İşletme sermayesi için ayrılan 6.187.139,90 TL'nin tamamı ambalaj ve yardımcı malzeme alımında kullanıldı → Kısa vadeli operasyonel ihtiyaçlar fonla finanse edildi, nakit akışı üzerinde dönemsel rahatlama sağlandı",
-        "Kalan 81.542.913 TL risksiz bankacılık ürünlerinde tutuluyor → Yüksek faiz ortamında faiz geliri yaratır ancak ana faaliyet kârlılığına doğrudan katkısı sınırlı kalır"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "bec5f025a64c3ff1",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sözleşmeli tarım yatırımları için toplanan fonun çok büyük kısmının (81.542.913 TL) harcanmayarak bankada tutulması yatırım planlarında gecikmeye işaret ediyor"
-      ],
-      "summary": "Frıgo-Pak Gıda Maddeleri Sanayi ve Ticaret A.Ş., 147.102.475 TL tutarındaki çıkarılmış sermayesini %100 oranında bedelli artırarak 294.204.950 TL'ye ulaştırmış ve toplam 148.289.614,90 TL net fon elde etmiştir. 17.11.2026 tarihli denetim komitesi raporuna göre, elde edilen fonun 6.187.139,90 TL'si işletme sermayesine aktarılmış, sözleşmeli tarım yatırımları için planlanan kısmın ise çok küçük bir kısmı (58.509,56 TL) harcanmıştır. Kalan 81.542.913 TL'lik bakiye (%43,63) risksiz bankacılık ürünlerinde değerlendirilmektedir.",
-      "ts": "2026-11-17T14:00:56.895422+03:00"
-    },
-    "1699031": {
-      "analysis_points": [
-        "2025 yılı hasılat 2,33 milyar TL, net dönem kârı ~17,6 milyon TL → net kâr marjı %1'in altında gerçekleşti",
-        "Yatırım için ayrılan kaynağın şirket bünyesinde muhafaza edildiği ifade edildi → izahnamede belirtilen esas yatırımların nakit akışı ve capex planına yansımaları izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "2657d6c5182bef28",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "2,33 milyar TL hasılata karşılık net kârın 17,6 milyon TL seviyesinde kalması düşük net kâr marjına işaret ediyor",
-        "Enflasyon muhasebesi ve sermaye düzeltmelerinin net kâr üzerinde baskı yarattığı belirtildi"
-      ],
-      "summary": "Golda Gıda Sanayi ve Ticaret A.Ş.'nin 12/11/2026 tarihinde gerçekleştirilen 2025 yılı olağan genel kurul toplantı tutanağı yayımlandı. Toplantıda 250.000.000 TL çıkarılmış sermayeyi temsil eden 162.504.820 adet pay temsil edilirken, 2025 yılı finansal tabloları ve faaliyet raporu müzakere edilerek onaylandı. Pay sahiplerinin yönelttiği sorular üzerine şirket yönetimi, yaklaşık 2,33 milyar TL hasılata karşılık net kârın 17,6 milyon TL kalmasında enflasyon muhasebesinin etkili olduğunu ve yatırım kaynaklarının korunduğunu bildirdi.",
-      "ts": "2026-11-17T15:00:55.561715+03:00"
-    },
     "1699035": {
       "analysis_points": [
         "Kurulu güç 30 MWe → Önlisans onayı ve yatırım maliyeti (capex) netleşmeden finansman modeli kurulamaz",
@@ -6294,8 +6260,65 @@
       ],
       "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., Ballıca'daki kiralık tesisinden mülkiyeti grup şirketlerine ait olan yeni tesise taşındığını ve Şubat 2027'de sona erecek kira sözleşmesi giderlerinin ortadan kaldırılacağını bildirmiştir. Şirket merkezi Atakum/Samsun adresine taşınmış ve tescil edilmiştir. Ayrıca Samsun 1. Asliye Ticaret Mahkemesi'nin 2026/1923 E. sayılı dosyasında hakem kararının iptaline ilişkin davanın bekletici mesele yapılmasına karar verilmiştir.",
       "ts": "2026-12-01T13:01:02.844021+03:00"
+    },
+    "1704445": {
+      "analysis_points": [
+        "Yatırım tutarı 1.029.256.152 TL → Şirketin özkaynak ve kısa vadeli nakit projeksiyonuna etkisi incelenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "38a7eedc0ba3e8a5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., elektrikli mobilite yatırımları kapsamında 1.029.256.152 TL büyüklüğündeki motosiklet imalatı projesi için T.C. Sanayi ve Teknoloji Bakanlığı'ndan Öncelikli Finansman Belgesi almıştır. Belge, şirketin bu ölçekteki yatırımı için teşvik ve finansman imkanlarına erişimini düzenler.",
+      "ts": "2026-12-01T15:01:04.284399+03:00"
+    },
+    "1704461": {
+      "analysis_points": [
+        "İhraç tavanı 20.000.000.000 TL → Gerçekleşen ihraç tutarları ve maliyetleri fonlama portföyünde izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "72e3e070d0bfa168",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Garanti Finansal Kiralama A.Ş., Emlak Varlık Kiralama A.Ş. aracılığıyla 20.000.000.000 TL'ye kadar nominal değerde yurtiçinde tahsisli ve/veya nitelikli yatırımcılara satışa yönelik kira sertifikası ihracı için SPK'ya başvuru kararı almıştır. İşlem, fon kullanıcısı olarak şirketin borçlanma tavanı ve likidite çeşitliliğini artıracaktır.",
+      "ts": "2026-12-01T15:01:04.284399+03:00"
+    },
+    "1704462": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not BB+ (tr)'den B (tr)'ye düştü → Yeni borçlanma maliyetleri ve mevcut kredi limitleri gözden geçirilmeli",
+        "Kasım 2026 kupon ödemesi yapılmadı → Temerrüt riski ve yapılandırma sözleşmesinin koşulları takip edilmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "367cba1e5a8a71e4",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kasım 2026 itibarıyla kupon ödemesinin gerçekleştirilmemesi",
+        "Devam eden Eurobond yapılandırma müzakereleri ve finansal taahhütlerin askıya alınması",
+        "Uzun vadeli ulusal notun B (tr) seviyesine inmesi ve görünümün Negatif olması"
+      ],
+      "summary": "JCR Avrasya, Vestel Elektronik Sanayi ve Ticaret Anonim Şirketi'nin uzun vadeli ulusal kredi notunu BB+ (tr)'den B (tr)'ye indirmiş ve görünümü Negatif olarak belirlemiştir. Not indirimi, Eurobond yapılandırma müzakereleri sürerken Kasım 2026 itibarıyla kupon ödemesinin gerçekleştirilememesi ve finansal taahhüt hükümlerinin askıya alınması sonrasında gerçekleşmiştir.",
+      "ts": "2026-12-01T15:01:04.284399+03:00"
+    },
+    "1704467": {
+      "analysis_points": [
+        "Toplam sendikasyon 802 milyon ABD Doları (465 milyon USD + 306,5 milyon EUR) → Vade ve maliyet oranları dış borç çevirme rasyolarına işlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "cc4316ad82d84cb5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Halk Bankası A.Ş., 23 ülkeden 42 bankanın katılımıyla 465 milyon ABD Doları ve 306,5 milyon Euro olmak üzere iki dilimden oluşan toplam 802 milyon ABD Doları karşılığı sendikasyon kredisi temin etmiştir. Bu işlem bankanın dış kaynak çevirme oranını ve likidite yapısını doğrudan destekler.",
+      "ts": "2026-12-01T15:01:04.284399+03:00"
     }
   },
-  "updated_at": "2026-12-01T13:01:02.844021+03:00",
+  "updated_at": "2026-12-01T15:01:04.284399+03:00",
   "version": 1
 }
