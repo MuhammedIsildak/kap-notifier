@@ -6174,8 +6174,27 @@
       "red_flags": [],
       "summary": "Trabzon Liman İşletmeciliği A.Ş., 2025 yılı olağan genel kurul kararlarının tescil tarihine ilişkin Elektronik Ticari Defter Sistemi (ETDS) doğrulama belgelerini yayımlamıştır. Bu bildirim rutin idari ve tescil süreçlerini içermekte olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-11-30T23:00:57.618046+03:00"
+    },
+    "1704039": {
+      "analysis_points": [
+        "Son geçerli not prD (tr) / Durağan → Şirketin borç servisinde temerrüt durumunda olduğunu gösterir, yeni finansman sağlama imkanları kısıtlanır",
+        "Derecelendirme sözleşmesinin feshedilmesi → Bağımsız izlenebilirlik ortadan kalkar, mevcut borç sözleşmelerindeki teminat veya akit şartları (covenants) ihlal edilebilir",
+        "Alternatif bir derecelendirme kuruluşu ile anlaşma bilgisi verilmedi → Şeffaflık azalır, banka ve finans kuruluşlarının risk algısı olumsuz etkilenir"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "9815669406f61bf8",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi derecelendirme sözleşmesinin şirket talebiyle iptal edilmesi",
+        "Son açıklanan notların 'prD' (temerrüt) seviyesinde bulunması",
+        "Şirketin resmi derecelendirme takibinin dışına çıkması"
+      ],
+      "summary": "JCR Avrasya Derecelendirme A.Ş. ile Uşak Seramik Sanayi Anonim Şirketi arasında 13.12.2022 tarihinde imzalanan kredi derecelendirme sözleşmesi, şirket'in talebi üzerine iptal edilmiş ve derecelendirme süreci sonlandırılmıştır. Bu iptalle birlikte, 30.09.2026 tarihinde yayımlanan prD (tr) / (Durağan) seviyesindeki uzun/kısa vadeli ulusal ve uluslararası kredi rating notları geçerliliğini yitirmiştir. Mevcut notların 'prD' (temerrüt/default işareti) seviyesinde olması ve sözleşmenin feshedilmesi, kredi kalitesi ve izlenebilirliği açısından kritik bir risk oluşturmaktadır.",
+      "ts": "2026-12-01T09:00:59.404135+03:00"
     }
   },
-  "updated_at": "2026-11-30T23:00:57.618046+03:00",
+  "updated_at": "2026-12-01T09:00:59.404135+03:00",
   "version": 1
 }
