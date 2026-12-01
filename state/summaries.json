@@ -6317,8 +6317,64 @@
       "red_flags": [],
       "summary": "Türkiye Halk Bankası A.Ş., 23 ülkeden 42 bankanın katılımıyla 465 milyon ABD Doları ve 306,5 milyon Euro olmak üzere iki dilimden oluşan toplam 802 milyon ABD Doları karşılığı sendikasyon kredisi temin etmiştir. Bu işlem bankanın dış kaynak çevirme oranını ve likidite yapısını doğrudan destekler.",
       "ts": "2026-12-01T15:01:04.284399+03:00"
+    },
+    "1704480": {
+      "analysis_points": [
+        "Belgede tutar belirtilmemiş → İhraç tutarı ve vadesi belirsiz, sonraki KAP açıklamaları izlenmeli",
+        "Yönetim kurulu kararı alındı → İlgili SPK başvuruları ve ihraç tavanı detayları takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "47579ec8c5fbc245",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "EMLAK VARLIK KİRALAMA A.Ş. tarafından kira sertifikası ihracına ilişkin yönetim kurulu kararı alınmıştır. Bildirim metninde tutar veya vade detayına yer verilmemiş olup süreç hakkında genel bir yönetim kurulu kararı duyurulmuştur. Bu işlem şirketin varlık kiralama yoluyla fon temin etme faaliyetlerinin bir parçasıdır.",
+      "ts": "2026-12-01T16:00:59.767104+03:00"
+    },
+    "1704490": {
+      "analysis_points": [
+        "Borçlanma aracı limiti 3.500.000.000 TL → Satış sonuçları beklenecek, ihraç edilen net tutar ve maliyetler finansal borç yükünü doğrudan artıracak",
+        "İşlem yeri BİST Kesin Alım Satım Pazarı (nitelikli yatırımcı) → İhraç sonrası faiz ödemeleri ve anapara itfa takvimi şirketin nakit akış projeksiyonlarına işlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "88052b1a222cd739",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "3.500.000.000 TL tutarındaki devasa borçlanma limiti şirketin mevcut özkaynak yapısına kıyasla yüksek kaldıraç riski yaratabilir"
+      ],
+      "summary": "MARKA MAĞAZACILIK A.Ş. tarafından nitelikli yatırımcılara ihraç edilmek üzere planlanan 3.500.000.000 TL'ye kadar nominal değerli borçlanma araçlarının Borsa İstanbul Borçlanma Araçları Piyasası Kesin Alım Satım Pazarı'nda işlem görmesi BİST tarafından uygun görülmüştür. Satış sonuçlarının ulaştırılmasını takiben işlem görme tarihi ayrıca duyurulacaktır. Bu ihraç limiti şirketin kısa vadeli borçlanma ve likidite yönetimi açısından yüksek hacimli bir finansman kapasitesi sağlamaktadır.",
+      "ts": "2026-12-01T16:00:59.767104+03:00"
+    },
+    "1704496": {
+      "analysis_points": [
+        "Katılma payı başına 0,072656666 TL kâr payı hesaplandı → İlgili dönemde yatırımcılara bu tutar üzerinden nakit çıkışı sağlanacak"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "276b71895dcbcd56",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "OSMANLI PORTFÖY BIST TEMETTÜ 25 ENDEKSİ HİSSE SENEDİ YOĞUN (TL) BORSA YATIRIM FONU, 2026 Kasım ayı için katılma payı başına 0,072656666 TL kâr payı ödemesi hesaplandığını duyurmuştur. Ödeme, fon izahnamesinin 12. maddesi çerçevesinde gerçekleştirilmektedir. Bu açıklama, fonun yatırımcılarına yönelik dönemsel nakit getiri dağıtımının gerçekleştiğini göstermektedir.",
+      "ts": "2026-12-01T16:00:59.767104+03:00"
+    },
+    "1704497": {
+      "analysis_points": [
+        "Kasım ayında nakit temettü elde edilmedi → Kasım dönemi için kâr payı dağıtımı sıfır olarak gerçekleşti"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "a2fbfd2722e35f90",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "OSMANLI PORTFÖY KAR PAYI ÖDEYEN BIST GYO ENDEKSİ HİSSE SENEDİ YOĞUN (TL) BORSA YATIRIM FONU, 2026 yılı Kasım ayı içerisinde portföyündeki ortaklık paylarından nakit temettü elde etmediğini açıklamıştır. Bu nedenle fon tarafından Kasım ayı için kâr payı ödemesi yapılmayacaktır. Bu durum fonun nakit akışı ve yatırımcıya yapacağı aylık düzenli getiri beklentisi açısından rutin bir dönemsel gelişmedir.",
+      "ts": "2026-12-01T16:00:59.767104+03:00"
     }
   },
-  "updated_at": "2026-12-01T15:01:04.284399+03:00",
+  "updated_at": "2026-12-01T16:00:59.767104+03:00",
   "version": 1
 }
