@@ -6269,8 +6269,52 @@
       ],
       "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş., Ali Ercan hakkında devam eden adli süreç kapsamında mahkeme tarafından adli kontrol tedbiriyle serbest bırakılmasına karar verildiğini bildirdi. Şirket, turizm ve diğer operasyonel faaliyetlerinin kesintisiz devam ettiğini açıkladı.",
       "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704125": {
+      "analysis_points": [
+        "Uzun vadeli (TR) AA ve kısa vadeli (TR) A1+ notları teyit edildi, görünüm Stabil → Borçlanma maliyetlerinde değişim beklenmez",
+        "Net kiralama alacakları 2026/06 itibarıyla 19,5 milyar TL'ye ulaştı (%23,2 artış) → Aktif büyümesi likidite oranlarıyla uyumlu izlenmeli",
+        "NPL oranı %1,0 ile %1,9 olan sektör ortalamasının altında kaldı → Kredi risk kalitesi sektörden olumlu ayrışıyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "bf41562cf9a7684e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sektördeki pazar payının %5,1'den %4,5'e gerilemesi",
+        "2026 yılı 1. yarıyıl sonunda (-) 110,6 milyon TL yabancı para pozisyonu açığı"
+      ],
+      "summary": "Saha Kurumsal Yönetim ve Kredi Derecelendirme Hizmetleri A.Ş., BNP Paribas Finansal Kiralama A.Ş.'nin uzun vadeli ulusal kredi notunu (TR) AA ve kısa vadeli ulusal kredi notunu (TR) A1+ olarak teyit etmiştir. Şirketin kredi notu görünümü \"Stabil\" olarak belirlenmiştir. Güçlü ortaklık yapısı, düşük NPL oranları (%1,0) ve artan net kiralama alacakları (19,5 milyar TL) notun teyit edilmesinde etkili olmuştur.",
+      "ts": "2026-12-01T11:00:56.886170+03:00"
+    },
+    "1704150": {
+      "analysis_points": [
+        "İrtibat bürosunun operasyonel hacme etkisi belirsiz → mali tablolar üzerindeki tasarruf etkisi izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "6b73220f632f3fc9",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Piramit Menkul Kıymetler A.Ş., Balıkesir İrtibat Bürosu'nun 30.11.2026 tarihi itibarıyla kapatılmasına karar vermiştir. Kapanış kararı 06.11.2026 tarihli ve 2026/34 numaralı yönetim kurulu toplantısında alınmıştır. Bu işlem şirketin operasyonel ağını daraltan rutin bir idari karardır.",
+      "ts": "2026-12-01T11:00:56.886170+03:00"
+    },
+    "1704221": {
+      "analysis_points": [
+        "Yeni atanacak yöneticinin lisans ve tecrübe durumu → SPK uyum süreci takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "f61c095fa799c3ac",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Akenerji Elektrik Üretim A.Ş.'de Finansman ve Mali İşler Genel Müdür Yardımcılığı ve Kurumsal Yönetim Komitesi Üyeliği görevini yürüten Özge Özen Aksoy 01.12.2026 tarihi itibarıyla görevinden ayrılmıştır. Sermaye Piyasası Kurulu düzenlemeleri uyarınca ilgili lisanslara sahip yeni bir yöneticinin atanması için süreç başlatılmıştır. Bu değişiklik, rutin bir üst düzey yönetici istifası olup şirketin operasyonel veya finansal yapısında doğrudan bir risk teşkil etmemektedir.",
+      "ts": "2026-12-01T11:00:56.886170+03:00"
     }
   },
-  "updated_at": "2026-12-01T10:00:59.042457+03:00",
+  "updated_at": "2026-12-01T11:00:56.886170+03:00",
   "version": 1
 }
