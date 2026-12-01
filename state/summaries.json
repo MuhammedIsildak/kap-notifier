@@ -1,241 +1,5 @@
 {
   "items": {
-    "1699179": {
-      "analysis_points": [
-        "Komite yapısı → Kurumsal yönetim ilkeleri çerçevesinde komite başkanlıklarının bağımsız üyelerce üstlenilmesi uyum açısından izlenmelidir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "71dc45ef6b6a5fe6",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Sekuro Plastik Ambalaj Sanayi A.Ş., yönetim kurulu bünyesindeki komitelerin üyelik ve görev dağılımlarını yeniden belirlemiştir. Bağımsız yönetim kurulu üyeleri Sanlı Baş ve Mehmet Adnan Dabak, komite başkanlıkları ve üyeliklerine atanmıştır.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699184": {
-      "analysis_points": [
-        "Net fon tutarı 99.560.194,89 TL → Tamamı yeni leasing işlemlerine aktarılarak işlem hacmine dönüştürülmüştür",
-        "Özkaynaklar 30.09.2026'da 1.225.733 bin TL (30.06.2026: 1.067.085 bin TL) → Sermaye artışı bilançoya ve toplam aktif büyüklüğüne (7.163.414 bin TL) doğrudan yansımıştır"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "e3c02dfe26a92b9c",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Finansal kiralama sektöründe kaldıraç oranları yüksek olduğundan, artan özkaynak tabanının varlık kalitesine etkisi izlenmelidir"
-      ],
-      "summary": "Şeker Finansal Kiralama A.Ş., 100.000.000 TL olan sermayesini nakden 200.000.000 TL'ye yükseltme sürecinde rüçhan hakları ve birincil piyasa satışıyla toplam 101.035.927,28 TL nakit girişi sağlamıştır. 1.475.732,38 TL maliyet düşüldükten sonra elde edilen 99.560.194,89 TL net fon, izahnameye uygun olarak tamamıyla yeni leasing işlemlerinde kullanılmak üzere değerlendirilmiştir. Bu sermaye artırımı sayesinde şirketin özkaynakları 30.09.2026 itibarıyla 1.225.733 bin TL'ye ulaşmış ve finansal kiralama faaliyet hacmi desteklenmiştir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699189": {
-      "analysis_points": [
-        "Net halka arz geliri 2.431.368.461 TL → Şirketin özkaynak tabanı ve yatırım kapasitesi önemli ölçüde güçlenmiştir",
-        "Fon kullanımının %75'i yenilenebilir enerji projelerine ayrıldı → Orta vadede aktif büyüklüğünde GES ve RES yatırımlarının payı artacak"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "f3789e9e8bdb0ae5",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Halka arz maliyetleri 81 milyon TL'yi aşmaktadır; fonların projeye dönüş süreci yakından izlenmelidir"
-      ],
-      "summary": "Masfen Enerji A.Ş., 22-24 Temmuz 2026 tarihlerindeki halka arzı sonucunda çıkarılmış sermayesini 500.000.000 TL'den 555.000.000 TL'ye çıkarmıştır. Halka arzda 2.512.400.000 TL brüt gelir elde edilmiş, 81.031.539 TL maliyet düşüldükten sonra net 2.431.368.461 TL fon sağlanmıştır. Elde edilen net fonun %75'inin yenilenebilir enerji yatırımlarında, %25'inin ise yurtiçi/yurtdışı mühendislik ve proje geliştirme işletme sermayesinde kullanılması planlanmaktadır.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699194": {
-      "analysis_points": [
-        "9 milyon USD nakit çıkışı → Şirketin mevcut nakit pozisyonu ve borç ödeme kapasitesi üzerindeki etkisi değerlendirilmelidir",
-        "Finansman maliyeti → Tahvilin kupon oranı ile mevcut piyasa faiz oranları karşılaştırılarak, itfanın net faiz giderine etkisi hesaplanmalıdır",
-        "Bilanço optimizasyonu → Net borç/FAVÖK rasyosundaki değişim, itfa sonrası takip edilmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "324364d79a5671e8",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "9 milyon USD'lik nakit çıkışının likidite üzerindeki etkisi",
-        "Erken itfa maliyetlerinin finansal sonuçlara etkisi"
-      ],
-      "summary": "Destek Yatırım Menkul Değerler A.Ş., 15.05.2026 tarihinde ihraç edilen 9 milyon USD nominal tutarlı tahvilin tamamının geri alınmasına karar vermiştir. Şirket, bu işlemi finansman maliyetlerini azaltmak ve bilanço yapısını optimize etmek amacıyla gerçekleştireceğini belirtmiştir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699198": {
-      "analysis_points": [
-        "Satış bedeli KDV dahil 35.000.000 TL (ilk alım maliyeti 23.754.000 TL) → İşlemden nominal bazda olumlu portföy kârı yazılır",
-        "Balpınar Enerji'nin paylarının %100'ü devredildi → Meta Mobilite'nin kurulu güç ve D-GES portföyü küçülür, nakit pozisyonu güçlenir"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "1d58bea5d04e4056",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kısa süre önce alım anlaşması duyurulan bir projenin lisans aşamasında devredilmesi, yatırım stratejisinde hızlı değişime işaret edebilir"
-      ],
-      "summary": "1000 Yatırımlar Holding bağlı ortaklığı Meta Mobilite Enerji A.Ş., daha önce 23.754.000 TL bedelle alım sözleşmesi imzaladığı Balpınar Enerji Üretim A.Ş. paylarının tamamını KDV dahil 35.000.000 TL bedelle Türkiye'de yerleşik iki şirkete devretmiştir. Bu varlık satışı ile holding, yatırım portföyünü etkin yönetme ve sermaye verimliliğini artırma amacıyla ilgili projeden çıkış yapmıştır. İşlem sonucunda şirketin nakit pozisyonunda ve iştirak portföyünde realizasyon gerçekleşmiştir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699217": {
-      "analysis_points": [
-        "Not indirimi → Şirketin finansman maliyetlerinde artış ve kredi limitlerinde kısıtlama riski doğurabilir",
-        "Konkordato etkisi → İştirakin finansal tablolara yansıyan değer düşüklüğü ve nakit akışına etkisi 2026 yıl sonu raporlarında netleştirilmelidir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "4e11f895e13ad05d",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Nakit akış metriklerinde bozulma ve likit varlıklarda gerileme",
-        "Özkaynak yöntemiyle değerlenen yatırımın konkordato süreci",
-        "Kredi notunun iki kademe düşürülmesi"
-      ],
-      "summary": "JCR Avrasya, Grainturk Holding Anonim Şirketi'nin kredi notunu A+ (tr) seviyesinden BBB+ (tr) seviyesine indirmiş ve görünümü Stabil olarak belirlemiştir. Not indirimine gerekçe olarak nakit akışındaki bozulma ve iştiraklerden birinin konkordato süreci gösterilmiştir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699221": {
-      "analysis_points": [
-        "Not teyidi ve pozitif görünüm → Şirketin borç çevirme kapasitesinin piyasa koşullarında güçlü kaldığını gösterir",
-        "FAVÖK marjı iyileşmesi → 2026 yılı sonu finansallarında marjın korunup korunmadığı takip edilmelidir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "3017f697df51197f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Çeyrek finansallarında gözlemlenen sınırlı bozulma",
-        "Likidite yönetiminin 2025 yılı verilerine dayalı olması"
-      ],
-      "summary": "JCR Avrasya, Yataş Yatak ve Yorgan Sanayi Ticaret A.Ş.'nin kredi notunu A+ (tr) olarak teyit etmiş, görünümü Pozitif olarak korumuştur. Derecelendirme kuruluşu, şirketin likidite yönetimini ve FAVÖK marjındaki iyileşmeyi notun temel dayanakları olarak belirtmiştir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699225": {
-      "analysis_points": [
-        "Satın alma bedeli → Nominal değer üzerinden gerçekleştiği belirtilmiş olup, şirketin bilançosuna etkisi sınırlı görünmektedir",
-        "Stratejik uyum → DR Nar Gıda'nın faaliyet alanı ve Vanet Gıda'nın operasyonel verimliliğine katkısı izlenmelidir"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "b0be627c0cfb4f65",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Vanet Gıda Sanayi İç ve Dış Ticaret A.Ş., 1,5 milyon TL sermayeli DR Nar Gıda Sanayi ve Ticaret A.Ş.'nin paylarının tamamını satın alarak tek ortak haline geldiğini teyit etmiştir. Satın alma işlemi, şirketin büyüme stratejisi kapsamında daha önce duyurulan bir sürecin tamamlanmasıdır.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699226": {
-      "analysis_points": [
-        "Bağımsız üye değişikliği → Kurumsal yönetim komitesi raporu ve SPK onayı sonrası görev dağılımı kesinleşecektir",
-        "Görev süresi → Yeni üye, selefinin kalan görev süresini tamamlayacaktır"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "b9a23d3803602152",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Erciyas Çelik Boru Sanayi A.Ş., istifa eden bağımsız yönetim kurulu üyesi Hakan Avdan'ın yerine Hayrettin Kaplan'ın aday gösterildiğini ve SPK onay sürecinin başlatıldığını duyurmuştur. Bu değişiklik, kurumsal yönetim uyum süreci kapsamında rutin bir atama niteliğindedir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699244": {
-      "analysis_points": [
-        "Pınar Süt'ün iştirak payı oranı %46,63 → 600 milyon TL'lik bedelli artırımda şirketin ödeyeceği tutar ~279,78 milyon TL olarak hesaplanmaktadır",
-        "Nakit çıkışı → Şirketin kısa vadeli nakit akışı ve serbest nakit akışı (FCF) üzerindeki baskı izlenmelidir",
-        "İştirak finansal performansı → Yaşar Birleşik Pazarlama'nın son dönem finansalları, yatırımın geri dönüş süresi açısından incelenmelidir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "f1366fcc5134befd",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "İştirak sermaye ihtiyacının büyüklüğü",
-        "Nakit çıkışının Pınar Süt'ün likidite pozisyonuna etkisi"
-      ],
-      "summary": "Pınar Süt Mamülleri Sanayii A.Ş., %46,63 oranında iştiraki olan Yaşar Birleşik Pazarlama'nın 600 milyon TL bedelli sermaye artırımına mevcut pay oranında katılma kararı almıştır. Şirketin iştirak yapısındaki sermaye ihtiyacını karşılamaya yönelik bu işlem, Pınar Süt'ün nakit çıkışını ve iştirak portföyündeki sermaye taahhüdünü etkileyecektir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699246": {
-      "analysis_points": [
-        "Finansman tutarı 242,5 milyon ABD doları → Bankanın dış kaynaklı kredi portföyüne ve uzun vadeli pasif yapısına doğrudan katkı sağlar",
-        "Kullanım alanı KOBİ ve orta-büyük ölçekli işletmelerin yeşil/dijital dönüşümü → Ticari kredi büyümesinde hedefli ve teşvik belgeli segment ağırlığı artar"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "4595f25f8eeedc9f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Dış borcun ikrazı yöntemiyle sağlandığı için Hazine ve Maliye Bakanlığı garantisi veya risk paylaşım mekanizmaları detaylı incelenmelidir"
-      ],
-      "summary": "VakıfBank, Sanayi ve Teknoloji Bakanlığı programları kapsamında KOBİ ve orta-büyük ölçekli işletmelerin yeşil ve dijital dönüşüm yatırımlarının finansmanı için Dünya Bankası (IBRD) kaynaklı 242,5 milyon ABD doları tutarında kredi anlaşması imzalamıştır. Sağlanan bu dış kaynak, bankanın bilançosunda uzun vadeli dış borçlanma pasifini ve buna karşılık tahsisli kredi varlıklarını artıracaktır. İşlem, bankanın sektörel dönüşüm kredilerindeki porsiyonunu ve likidite yapısını güçlendirecektir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699248": {
-      "analysis_points": [
-        "Finansal tabloların içeriği açıklanmamıştır → Şirketin net borç/FAVÖK ve özkaynak değişimlerini görmek için tam set finansal raporlar incelenmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": false,
-      "hash": "d8d7842215c45d11",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "TÜMOSAN Motor ve Traktör Sanayi A.Ş.'nin 30.09.2026 tarihli finansal raporu yayımlanmıştır. Bildirim içeriğinde detaylı finansal tablolar bulunmamaktadır.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699249": {
-      "analysis_points": [
-        "9 aylık dönemde toplam satış geliri 9.146 milyon TL olarak gerçekleşmiştir → Yıllık ciro projeksiyonu için 4. çeyrek satış hızı izlenmelidir",
-        "Çalışan sayısı 531 seviyesinde korunmuştur → Operasyonel kapasitede bir daralma veya genişleme sinyali bulunmamaktadır"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "78b99393273dc081",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Yurtdışı satışların toplam satışlar içindeki payının düşük seyretmesi",
-        "Üretim ve satış adetlerinde dönemler arası dalgalanmalar"
-      ],
-      "summary": "TÜMOSAN Motor ve Traktör Sanayi A.Ş.'nin 01.01.2026 – 30.09.2026 dönemine ilişkin yönetim kurulu faaliyet raporu yayımlanmıştır. Raporda şirketin üretim, satış verileri, Ar-Ge faaliyetleri ve genel finansal durumuna dair bilgiler yer almaktadır.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699250": {
-      "analysis_points": [
-        "Toplam kredi tutarı 500.000.000 ABD doları → Bankanın dış kaynaklı fonlama tabanını ve bilanço pasif vadesini uzatır",
-        "400 milyon dolar 20 yıl vade (Hazine garantili), 100 milyon dolar 5 yıl vade (garantisiz) → Farklı risk ve vade yapısıyla maliyet optimizasyonu sağlar"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "188605016d9718ac",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "400 milyon dolarlık dilimin 20 yıl vadeli olması uzun vadeli döviz yükümlülüğü yaratırken, Hazine garantisi kamu risk üstlenmesini artırmaktadır"
-      ],
-      "summary": "VakıfBank, Asya Kalkınma Bankası (ADB) ile toplam 500.000.000 ABD doları tutarında iki dilimli kredi anlaşması imzalamıştır. Finansmanın Hazine ve Maliye Bakanlığı garantili 400.000.000 ABD doları tutarındaki kısmı 20 yıl vadeli, garantisiz 100.000.000 ABD doları tutarındaki kısmı ise 5 yıl vadelidir. Sağlanan bu uzun vadeli dış kaynak, bankanın hem orta-uzun vadeli likidite profilini hem de dış borçlanma vadesini destekleyecektir.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699255": {
-      "analysis_points": [
-        "Toplantı nisabı 49.400.102,999 TL itibari değerli pay ile sağlanmıştır → Şirket yönetiminin kontrol yapısında bir değişiklik gözlenmemektedir",
-        "Faaliyet raporu ve yönetim kurulu ibrası oy çokluğu ile kabul edilmiştir → Yönetimsel bir uyuşmazlık veya hukuki ihtilaf sinyali bulunmamaktadır"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "085a57948201f810",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Arena Bilgisayar Sanayi ve Ticaret A.Ş.'nin 1 Nisan 2025 – 31 Mart 2026 hesap dönemine ait olağan genel kurul toplantısı 17 Kasım 2026 tarihinde gerçekleştirilmiştir. Toplantıda faaliyet raporu ve yönetim kurulu işlemleri pay sahiplerinin onayına sunulmuş olup, toplantı nisabı sağlanarak gündem maddeleri karara bağlanmıştır.",
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
     "1699267": {
       "analysis_points": [
         "Net halka arz geliri 1.537.831.982 TL → Şirket özkaynaklarını ve likiditesini doğrudan güçlendirmiştir",
@@ -6383,8 +6147,196 @@
       ],
       "summary": "Uşak Seramik Sanayi A.Ş., JCR Avrasya Derecelendirme A.Ş. ile 13.12.2022 tarihinde imzalanan Kredi Derecelendirme Sözleşmesi'ni iptal ederek derecelendirme sürecini sonlandırmıştır. Bu durum, şirketin dışsal kredi derecelendirme izlemesinden çıkmasına ve finansman maliyetlerinin veya borçlanma koşullarının şeffaflığının değerlendirilmesinde ek bilgi ihtiyacına yol açmaktadır.",
       "ts": "2026-12-01T18:01:04.897767+03:00"
+    },
+    "1704770": {
+      "analysis_points": [
+        "İhraç tavanı 150.000.000 ABD Doları'na kadar onaylandı → Bankanın ana sermaye tabanı ve bilanço büyüme kapasitesi güçlenecek",
+        "24.11.2027 vadeli ihraç için ek 200 milyon ABD Doları geri alım/geri ödeme yetkisi verildi → Likidite ve borç vade yönetimi esnekliği artırıldı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "7c6a42276539d071",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Fibabanka A.Ş., bankanın büyümesini desteklemek amacıyla yurt dışında 150.000.000 ABD Doları veya muadili tutara kadar, üç tertibi aşmayacak şekilde İlave Ana Sermaye Hesaplamasına Dahil Edilebilir Borçlanma Aracı ihracı için BDDK onayı almıştır. Ayrıca, bu ihracın gerçekleşmesi durumunda 24.11.2027 vadeli ihracın halihazırdaki 70 milyon ABD Doları geri alım onayına ek olarak ilave 200 milyon ABD Doları daha geri alım/geri ödeme yapılması uygun bulunmuştur.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704782": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri birimine Sn. Ali Nihat Özel atandı → Kurumsal iletişim ve paydaş yönetimi süreçlerinde rutin atama gerçekleşti, operasyonel ve finansal etki bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "1f48eabf517180c4",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Seyitler Kimya Sanayi A.Ş., 01.12.2026 tarihli yönetim kurulu toplantısında Yatırımcı İlişkileri Birim Yöneticisi ve Kurumsal Yönetim Kurulu Üyeliği görevlerine Sn. Ali Nihat Özel'in atanmasına karar vermiştir. Bu atama rutin bir kurumsal yönetim ve idari işlemdir.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704788": {
+      "analysis_points": [
+        "Yurt içi ihraç tavanı SPK tarafından onaylandı → Belgede tutar belirtilmediği için finansman kapasitesine etkisi hesaplanamıyor, KAP ekindeki ihraç belgesi kontrol edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "4bd5813285f033f0",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Midas Menkul Değerler A.Ş.'nin yurt içi borçlanma aracı ihraç tavanı başvurusunun SPK tarafından onaylandığı bildirilmiştir. İlgili belgede SPK doküman doğrulama kodları paylaşılmış olup tavan tutarına yer verilmemiştir.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704793": {
+      "analysis_points": [
+        "Yurt dışı ihraç tavanı SPK tarafından onaylandı → Belgede tutar belirtilmediği için limit ve ihraç maliyeti etkileri hesaplanamıyor, detaylar için SPK onaylı ihraç belgesi incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "77f661f3527142a5",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Midas Menkul Değerler A.Ş.'nin yurt dışı borçlanma aracı ihraç tavanı başvurusunun SPK tarafından onaylandığı bildirilmiştir. Belge metninde SPK doküman doğrulama kodları yer almakta olup finansal tutar belirtilmemiştir.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704814": {
+      "analysis_points": [
+        "Yatırım bedeli 190.000 USD + KDV (toplam 228.000 USD) → Tamamı özkaynaklarla karşılandı, kısa vadeli borçlanma yaratmadı",
+        "Montaj 14-23 Kasım 2026 tarihlerinde planlı duruşta yapıldı → 4. çeyrek üretim hacminde ve operasyonel kârlılıkta kayıp oluşmadı"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "34acae417068ed5e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "SUMAŞ Suni Tahta ve Mobilya Sanayii A.Ş., Edremit fabrikasında elektrik altyapısı modernizasyon projesinin ilk fazını 190.000 USD + KDV (toplam 228.000 USD) maliyetle tamamlamıştır. Ödemeler Mayıs-Kasım 2026 döneminde tamamen özkaynaklarla yapılmış ve montaj 14-23 Kasım 2026 tarihleri arasında planlı üretim duruşunda gerçekleştirilmiştir. Bu yatırım, üretim hatlarında elektrik kaynaklı arıza riskini azaltarak enerji sürekliliğini ve verimliliğini artırmayı hedeflemektedir.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704816": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not BBB- -> BB (tr) indirildi ve görünüm Negatif → Şirketin refinansman riski belirgin şekilde artmıştır",
+        "Kısa vadeli ulusal not J3 (tr) / (Durağan) → Kısa vadeli borç servis kapasitesi zayıflamakta olup nakit akışı yakından izlenmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "976e488f6f199809",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kısa vadeli finansal borçlarda artış yaşanırken FAVÖK üretimi oldukça sınırlı kalmaktadır",
+        "Yüksek kaldıraç metrikleri ve likidite üzerindeki baskı temerrüt riskini artırmaktadır"
+      ],
+      "summary": "JCR Avrasya, İzmir Demir Çelik San. A.Ş.'nin kredi derecelendirme notunu güncellemiştir. Uzun vadeli ulusal notu 'BBB-' seviyesinden 'BB (tr)' seviyesine iki kademe düşürülmüş ve görünüm Negatif olarak teyit edilmiştir. Artan kısa vadeli finansal borçluluk ve sınırlı FAVÖK üretimi şirketin kaldıraç metrikleri üzerinde baskı oluşturmaktadır.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704818": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not BBB- -> BB+(tr) indirildi ve görünüm Negatif → Bankanın yeni borçlanma maliyetleri artar, toptan fonlama maliyetleri yukarı yönlü baskılanır",
+        "Kısa vadeli ulusal not J3 (tr) / (Durağan) → Kısa vadeli likidite çevriminde mevcut limitlerin korunması bankanın ana likidite testi olacaktır"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "0ee732706f656977",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Uzun vadeli ulusal not yatırım yapılabilir seviyenin altına (speculative/alt kategoriye) düşmüştür",
+        "Görünümün Negatif olması ilave not indirimi riskini artırmaktadır"
+      ],
+      "summary": "JCR Avrasya, Q Yatırım Bankası Anonim Şirketi'nin kredi notunu revize etmiştir. Uzun vadeli ulusal notu 'BBB-' seviyesinden 'BB+ (tr)' seviyesine indirilmiş ve görünüm Negatif olarak belirlenmiştir. Bu not indirimi bankanın borçlanma maliyetlerini artırabileceği gibi likidite ve finansal gücüne yönelik aşağı yönlü riskler barındırmaktadır.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704819": {
+      "analysis_points": [
+        "BDDK onayı bekleniyor → Onay süreci tamamlanana kadar atama resmiyet kazanmaz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "03e6fe8c3f472d34",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Vakıf Faktoring A.Ş.'de 1 Aralık 2026 tarihinde yapılan Yönetim Kurulu toplantısında, Yönetim Kurulu Üyesi Sultan Dilek Akkaş istifaen ayrılmıştır. Yerine, BDDK onayına tabi olmak üzere Hüseyin Terlemez atanmıştır. Bu değişiklik rutin bir idari atama olup şirketin operasyonel ve finansal yapısında doğrudan bir etki yaratmamaktadır.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704833": {
+      "analysis_points": [
+        "Rutin kurumsal yönetim politikası güncellemesi → şirketin finansal yapısına veya nakit akışına doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "ac936d0216b8a73b",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Z Gayrimenkul Yatırım Ortaklığı A.Ş., bağış ve yardım politikası ile bilgilendirme politikasını yasal düzenlemeler çerçevesinde belirlemiştir. Söz konusu politikalar esas sözleşme hükümleri ve SPK ilkeleri uyumlu olarak güncellenmiştir.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704834": {
+      "analysis_points": [
+        "ESG puanı 81'e yükseldi → uluslararası sürdürülebilirlik kriterli borçlanmalarda maliyet avantajı sağlayabilir",
+        "Not '2' olarak teyit edildi → mevcut ÇSY performansında istikrar korunuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "f861c64b330e2676",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Galata Wind Enerji A.Ş.'nin Sustainable Fitch tarafından yürütülen ÇSY (ESG) Kurumsal Derecelendirme süreci tamamlanmıştır. Şirketin kurumsal derecelendirme notu '2' olarak teyit edilmiş, toplam puanı ise bir önceki döneme kıyasla 3 puan artarak 81 seviyesine yükselmiştir.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704836": {
+      "analysis_points": [
+        "Zorunlu pay alım teklifi onaylandı → şirketin nakit çıkışı ve fonlama ihtiyacı teklif tutarına göre şekillenecek",
+        "Süreç geçmiş tarihlerden bu yana devam ediyor → fon çıkışının zamanlaması likidite planından takip edilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "50733decb643e09a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Pay alım teklifinin toplam tutarı belgede yer almıyor"
+      ],
+      "summary": "Polisan Holding A.Ş., zorunlu pay alım teklifi sürecine ilişkin SPK başvurusunun onaylandığını bildirmiştir. Açıklamada daha önceki tarihli başvuru süreçlerine atıfta bulunulmuştur.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704847": {
+      "analysis_points": [
+        "Yönetim kademesinde rutin değişiklik → operasyonel veya finansal yapı üzerinde doğrudan ani bir etki beklenmiyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "dcb6315488c36fbd",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Avrasya Gayrimenkul Yatırım Ortaklığı A.Ş., 01.12.2026 tarihli Yönetim Kurulu kararıyla Genel Müdürlük görevine İsmail Erten'in atandığını duyurmuştur. Bu atama rutin bir idari yönetim değişikliği niteliğindedir.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704852": {
+      "analysis_points": [
+        "Satın alma bedeli ve finansman yöntemi açıklanmadı → konsolide borçlanma ve nakit pozisyonuna etkisi netleştirilmeli",
+        "Güntner Group GmbH'in ciro ve FAVÖK büyüklüğü belirtilmedi → Koç Holding konsolide finansallarına operasyonel katkısı hesaplanamıyor",
+        "Münhasır müzakere aşamasında → bağlayıcı sözleşme imzalanana kadar işlem risk taşımaya devam ediyor"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "0491edabe3517f36",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İşlemin büyüklüğü ve satın alma bedeli belgede açıklanmadı",
+        "Kapanış şartları ve müzakerelerin sonucu belirsiz"
+      ],
+      "summary": "Koç Holding A.Ş., Almanya merkezli Güntner Group GmbH'in paylarının satın alınması amacıyla bağlayıcı teklif vererek münhasır müzakere sürecine başlamıştır. İşlem kapsamında Güntner'in hisselerinin kontrolünün Koç Holding bünyesinde kalacak şekilde çoğunluğunun satın alınması öngörülmektedir. Süreç daha önce 18 Eylül 2026 tarihli bağlayıcı olmayan teklif aşamasında rekabet ve pazarlık gücünün korunması amacıyla ertelenmiş olup, taraflar arasında bağlayıcı sözleşmelerin imzalanması ve kapanış şartlarının tamamlanmasına bağlıdır.",
+      "ts": "2026-12-01T19:01:08.398017+03:00"
     }
   },
-  "updated_at": "2026-12-01T18:01:04.897767+03:00",
+  "updated_at": "2026-12-01T19:01:08.398017+03:00",
   "version": 1
 }

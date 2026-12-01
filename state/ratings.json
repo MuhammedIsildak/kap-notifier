@@ -1,53 +1,5 @@
 {
   "items": {
-    "1699217": {
-      "hash": "4e11f895e13ad05d",
-      "info": {
-        "action": "Not indirimi",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328ca17e4f5f01a1e95b7a401987"
-        ],
-        "current": "BBB+ (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: BB / (Durağan)",
-          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
-        ],
-        "entity": "GRAINTURK HOLDİNG ANONİM ŞİRKETİ",
-        "outlook": "Stabil",
-        "previous": "A+ (tr)",
-        "red_flags": [
-          "Çeyrek itibarıyla nakit akış metriklerindeki bozulmanın yanı sıra likit varlıkların seviyesindeki gerileme.",
-          "Özkaynak yöntemiyle değerlenen yatırımın diğer ortağı hakkında konkordato kararı alınmış olmasının, söz konusu şirketin yükümlülüklerini karşılamasında yaratabileceği olası baskı, Esas itibarıyla yukarıdaki hususlar kapsamında \"GRAINTURK HO"
-        ],
-        "source": "GRAINTURK HOLDİNG ANONİM ŞİRKETİ.pdf"
-      },
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
-    "1699221": {
-      "hash": "3017f697df51197f",
-      "info": {
-        "action": "Teyit",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328ca17e4f5f01a1e94ac9451715"
-        ],
-        "current": "A+ (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: BB / (Durağan)",
-          "Kısa vadeli ulusal: J1 (tr) / (Durağan)"
-        ],
-        "entity": "YATAŞ YATAK VE YORGAN SANAYİ TİCARET ANONİM ŞİRKETİ",
-        "outlook": "Pozitif",
-        "previous": "",
-        "red_flags": [
-          "2025 yılında net işletme sermayesi fazlası ve pozitif nakit akışı göstergeleri sayesinde likidite yönetiminin belirli ölçüde desteklenmesi.",
-          "Çeyrek finansallarında gözlemlenen sınırlı bozulmaya rağmen 2025 yılında FAVÖK marjındaki iyileşmenin desteğiyle temel kârlılık göstergelerinin makul seviyelerde korunması."
-        ],
-        "source": "YATAŞ YATAK VE YORGAN SANAYİ TİCARET ANONİM ŞİRKETİ.pdf"
-      },
-      "ts": "2026-11-17T19:01:03.898509+03:00"
-    },
     "1699976": {
       "hash": "69d91ba2bdeb0b49",
       "info": {
@@ -1186,8 +1138,54 @@
         "source": "jcrer_vestelelektronik_SPK_Bildirim_2026 (1).pdf"
       },
       "ts": "2026-12-01T15:01:04.284399+03:00"
+    },
+    "1704816": {
+      "hash": "976e488f6f199809",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99501a231d47baa0dca"
+        ],
+        "current": "BB (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: B+ / (Negatif)",
+          "Kısa vadeli ulusal: J3 (tr) / (Durağan)"
+        ],
+        "entity": "İZMİR DEMİR ÇELİK SAN.A.Ş.",
+        "outlook": "Negatif",
+        "previous": "BBB- (tr)",
+        "red_flags": [
+          "Çeyrek itibarıyla likidite üzerinde baskı oluşturan ve artan kısa vadeli finansal borçluluğa karşın oldukça sınırlı FAVÖK üretimi nedeniyle yüksek kaldıraç metrikleri."
+        ],
+        "source": "İZMİR DEMİR ÇELİK SAN. A.Ş..pdf"
+      },
+      "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704818": {
+      "hash": "0ee732706f656977",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99501a231d5de650efb"
+        ],
+        "current": "BB+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: B+ / (Durağan)",
+          "Kısa vadeli ulusal: J3 (tr) / (Durağan)"
+        ],
+        "entity": "Q YATIRIM BANKASI ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BBB- (tr)",
+        "red_flags": [
+          "Yukarıda bahsedilen hususların Banka’nın faaliyetlerine yönelik oluşturduğu aşağı yönlü riskler ve finansal gücüne ilişkin yarattığı belirsizlik Esas itibarıyla yukarıdaki hususlar kapsamında \"Q YATIRIM BANKASI ANONİM ŞİRKETİ\" nin Uzun Vade"
+        ],
+        "source": "Q YATIRIM BANKASI ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-01T19:01:08.398017+03:00"
     }
   },
-  "updated_at": "2026-12-01T18:01:04.897767+03:00",
+  "updated_at": "2026-12-01T19:01:08.398017+03:00",
   "version": 1
 }
