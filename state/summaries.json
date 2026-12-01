@@ -1,77 +1,5 @@
 {
   "items": {
-    "1699035": {
-      "analysis_points": [
-        "Kurulu güç 30 MWe → Önlisans onayı ve yatırım maliyeti (capex) netleşmeden finansman modeli kurulamaz",
-        "Proje kaynağı Jeotermal → Çevresel etki değerlendirme ve sondaj maliyetleri ilk etapta nakit çıkışı yaratır"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "50030a998123433a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Margün Enerji Üretim Sanayi ve Ticaret A.Ş., bağlı ortaklığı Margün Jeotermal Enerji Üretim A.Ş. aracılığıyla Denizli Buldan'da 30 MWm / 30 MWe gücünde MARGÜN BULDAN JES-1 tesisi için EPDK'ya önlisans başvurusunda bulundu. Bu başvuru, şirketin yenilenebilir enerji kapasite artışı ve gelecekteki operasyonel nakit akışı potansiyeli açısından önem taşımaktadır. Önlisans süreci ve sonrasındaki yatırımlar şirket capex planını etkileyecektir.",
-      "ts": "2026-11-17T16:00:59.790158+03:00"
-    },
-    "1699040": {
-      "analysis_points": [
-        "İşlem idari nitelikte → Finansal tablolara ve borç servisine doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "af4313687f6ca780",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "İş Gayrimenkul Yatırım Ortaklığı A.Ş., 2025 yılı gayrimenkul değerleme firmalarının seçimine ilişkin daha önce 30.01.2026 tarihinde yapılan açıklamada güncellenmeye gidildiğini bildirdi. Bu bildirim rutin bir kurumsal yönetim ve idari süreç güncellemesidir. Şirketin finansal yapısı, nakit akışı veya borç ödeme kapasitesi üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-17T16:00:59.790158+03:00"
-    },
-    "1699084": {
-      "analysis_points": [
-        "23 Aralık 2026 tarihindeki Olağanüstü Genel Kurul gündemi → TSRS uyumlu denetçi seçimi ve yönetim kurulu atamalarının onayı gerçekleştirilecek",
-        "Türk Ticaret Kanunu'nun 363. maddesi kapsamındaki atamalar → Kurumsal yönetim yapısındaki ara dönem değişikliklerinin genel kurul tarafından onay süreci takip edilecek"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "278b191d74a0f671",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Pasha Yatırım Bankası A.Ş., Yönetim Kurulu'nun 17 Kasım 2026 tarihli kararı ile 2026 yılı Olağanüstü Genel Kurul Toplantısı'nın 23 Aralık 2026 tarihinde gerçekleştirileceğini duyurmuştur. Toplantı gündeminde Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS) kapsamında denetçi seçimi ve yıl içinde boşalan Yönetim Kurulu üyelikleri için yapılan atamaların onayı yer almaktadır.",
-      "ts": "2026-11-17T17:00:57.640303+03:00"
-    },
-    "1699090": {
-      "analysis_points": [
-        "17 Kasım 2026 tarihi itibarıyla Serkan Uğraş Kaygalak'ın göreve başlaması → Şirketin stratejik yöneliminde ve operasyonel yönetiminde üst düzey liderlik değişimi gerçekleşti",
-        "Yönetmeliğin 6. maddesi gereği Yönetim Kurulu doğal üyesi olunması → Yürütme ve denetim mekanizmalarında karar alma süreçlerinin tek elde birleşmesi izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "40d8e1e0634d29ef",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Anadolu Anonim Türk Sigorta Şirketi'nde Zekai Mehmet Tuğtan'dan boşalan Genel Müdürlük görevine yasal izin sürecinin tamamlanmasının ardından 17 Kasım 2026 tarihi itibarıyla Serkan Uğraş Kaygalak atanmıştır. Atanan yeni Genel Müdür, ilgili mevzuat gereği aynı zamanda Yönetim Kurulu'nun doğal üyesi olarak da görev yapacaktır.",
-      "ts": "2026-11-17T17:00:57.640303+03:00"
-    },
-    "1699094": {
-      "analysis_points": [
-        "01.07.2026 tarihinden itibaren 5746 sayılı Kanun kapsamındaki teşvik ve desteklerden yararlanılamayacak → Ar-Ge vergi teşviklerinin kaybının vergi giderlerine ve net kâra yansıması mali tablolarda izlenmeli",
-        "Ürün geliştirme faaliyetlerinin Proje ve Yönetim & Tasarım yöneticiliğine devredilmesi → Şirketin inovasyon kapasitesi ve katma değerli üretim gücü üzerindeki operasyonel etkileri takip edilmeli",
-        "Şirket yönetimi finansal tablolara önemli bir etki beklemediğini beyan etti → Gelecek dönem bilançolarında Ar-Ge harcamalarının gider kalemlerindeki değişimi kontrol edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "5592ee0511dffb40",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Ar-Ge faaliyetlerinin sürdürülebilmesi için gerekli asgari şartların, ekonomik etkenler ve personel yapısı nedeniyle sağlanamaması"
-      ],
-      "summary": "Burçelik Bursa Çelik Döküm Sanayii A.Ş., Sanayi ve Teknoloji Bakanlığı'na yaptığı başvuru sonucunda Ar-Ge Merkezinin kapatılmasına karar verildiğini 17.11.2026 tarihinde duyurmuştur. İşletme dışı ekonomik etkenler ve personel sayısı nedeniyle asgari şartların sürdürülemediği belirtilirken, 01.07.2026 tarihinden itibaren teşvik ve desteklerden yararlanılamayacak olup finansal tablolara önemli bir etkisinin olması beklenmemektedir. Ürün geliştirme faaliyetleri Proje ve Yönetim & Tasarım yöneticiliği bünyesinde sürdürülecektir.",
-      "ts": "2026-11-17T17:00:57.640303+03:00"
-    },
     "1699111": {
       "analysis_points": [
         "17.11.2026 itibarıyla tesiste üretime başlandı → Çelemli Fabrikası'nın hammadde maliyetlerinde düşüş ve operasyonel verimlilik artışı beklenmeli",
@@ -6373,8 +6301,71 @@
       "red_flags": [],
       "summary": "OSMANLI PORTFÖY KAR PAYI ÖDEYEN BIST GYO ENDEKSİ HİSSE SENEDİ YOĞUN (TL) BORSA YATIRIM FONU, 2026 yılı Kasım ayı içerisinde portföyündeki ortaklık paylarından nakit temettü elde etmediğini açıklamıştır. Bu nedenle fon tarafından Kasım ayı için kâr payı ödemesi yapılmayacaktır. Bu durum fonun nakit akışı ve yatırımcıya yapacağı aylık düzenli getiri beklentisi açısından rutin bir dönemsel gelişmedir.",
       "ts": "2026-12-01T16:00:59.767104+03:00"
+    },
+    "1704568": {
+      "analysis_points": [
+        "Toplam 432,2 MW kurulu güç için 2027 YEKDEM başvurusu tamamlandı → USD bazlı sabit fiyat garantisi nakit akışının öngörülebilirliğini destekler",
+        "YEKDEM süresi biten santrallerin elektriği piyasa takas fiyatından satacağı belirtildi → Spot piyasa fiyat hareketleri 2027 gelir volatilitesini etkileyebilir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "fbe878c834312527",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Akfen Yenilenebilir Enerji A.Ş., toplam 432,2 MW kurulu güce sahip 12 lisanslı santral (HES, GES, RES) için 2027 takvim yılı kapsamında EPDK'ya YEKDEM başvurusunu tamamlamıştır. USD bazında sabit fiyat garantisi sunan YEKDEM mekanizması, şirketin nakit akışı öngörülebilirliği ve döviz bazlı gelir yapısı açısından kritik önem taşımaktadır.",
+      "ts": "2026-12-01T17:01:02.035970+03:00"
+    },
+    "1704571": {
+      "analysis_points": [
+        "İhraç tutarı ve vade bilgisi belgede yok → Etki hesaplanamıyor, başvuru detayları KAP ekinden kontrol edilmelidir",
+        "SPK başvuru süreci başlatıldı → Onaylanan ihraç tutarı şirketin fonlama maliyetlerine ve borç vadesine yansır"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "3fb4a689f4bb31a6",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Belge metni bulunmuyor ve ihraç tutarı açıklanmadı"
+      ],
+      "summary": "KT Kira Sertifikaları Varlık Kiralama A.Ş. tarafından kira sertifikası ihracı için SPK başvurusunda bulunulmuştur. İlgili bildirim için metin veya ek detay sağlanmamıştır. Varlık kiralama şirketlerinin ihraç başvuruları fonlama yapısı ve borçlanma maliyetleri açısından izlenmektedir.",
+      "ts": "2026-12-01T17:01:02.035970+03:00"
+    },
+    "1704593": {
+      "analysis_points": [
+        "Belge metninde tutar belirtilmemiş → Etki hesaplanamıyor, KAP ekindeki SPK onaylı ihraç tavanı belgesi incelenmelidir",
+        "İhraç tavanı onayı alındı → Şirketin borçlanma araçları yoluyla likidite sağlama kapasitesi takip edilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "b3a4c4b2f4ce6773",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Belge metninde ihraç tutarı veya limite dair bilgi bulunmuyor"
+      ],
+      "summary": "Bilkom Bilişim Hizmetleri A.Ş. tarafından ihraç tavanına ilişkin SPK onay sürecine dair bildirim yayımlanmıştır. Belge metninde yalnızca doğrulama kodları yer almakta olup finansal tutar veya limit bilgisi belirtilmemiştir. İhraç tavanı limiti netleştiğinde şirketin borçlanma maliyeti ve likidite yönetimi ayrıca değerlendirilmelidir.",
+      "ts": "2026-12-01T17:01:02.035970+03:00"
+    },
+    "1704595": {
+      "analysis_points": [
+        "Ali Ercan hakkında adli kontrol tedbiri uygulanması → Şirket yönetiminde ve operasyonel kararlarda olası aksamalar izlenmelidir",
+        "Faaliyetlerin kesintisiz devam ettiği açıklaması → Ticari ilişkiler, banka limitleri ve kredi derecelendirmeleri üzerindeki olası yansımalar takip edilmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "07b4b7717bd7e0c5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetici/hissedar hakkında devam eden adli süreç",
+        "Adli kontrol tedbiri uygulanması"
+      ],
+      "summary": "Q Yatırım Holding A.Ş.'de devam eden adli süreç kapsamında Ali Ercan mahkeme kararıyla adli kontrol tedbiriyle serbest bırakılmıştır. Şirket faaliyetlerinin kesintisiz devam ettiği belirtilmiştir. Yönetim kademesini ve ana hissedar yapısını yakından ilgilendiren hukuki süreçler operasyonel riskler açısından takip edilmelidir.",
+      "ts": "2026-12-01T17:01:02.035970+03:00"
     }
   },
-  "updated_at": "2026-12-01T16:00:59.767104+03:00",
+  "updated_at": "2026-12-01T17:01:02.035970+03:00",
   "version": 1
 }
