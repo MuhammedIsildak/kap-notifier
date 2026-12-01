@@ -1,54 +1,5 @@
 {
   "items": {
-    "1698685": {
-      "analysis_points": [
-        "Depolama kapasitesi 2.000 tondan 15.000 tona yükseldi (%650 artış) → 2026 sonu ve 2027 operasyonlarında taze meyve stoklama ve tedarik zinciri yönetimi güçlenecek",
-        "Yatırım tutarı bildirimde belirtilmedi → Yatırımın özkaynak mı yoksa yabancı kaynak ile mi finanse edildiği finansal rapordan kontrol edilmeli",
-        "Kapasite artışının şirketin cirosuna ve FAVÖK marjına dönemsel yansıması 2027 bilançolarında takip edilmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "153cf3fe718c21a5",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırımın toplam maliyeti ve finansman kaynağı bildirimde açıklanmadı"
-      ],
-      "summary": "Göknur Gıda Maddeleri Enerji İmalat İthalat İhracat Ticaret ve Sanayi A.Ş., Afyonkarahisar Dinar'daki 6.840 m² kapalı alana sahip ilave soğuk hava deposu yatırımını tamamlayarak işletmeye almıştır. Bu yatırımla şirketin toplam meyve soğuk hava depolama kapasitesi 2.000 tondan 15.000 tona yükselmiş ve %650 oranında kapasite artışı sağlanmıştır. Gerçekleşen bu kapasite artışı, şirketin taze meyve pazarındaki büyüme stratejisi ve operasyonel verimliliği açısından önem taşımaktadır.",
-      "ts": "2026-11-17T09:01:04.699498+03:00"
-    },
-    "1698718": {
-      "analysis_points": [
-        "Alım tutarı 90.165.000 TL → şirketin işletme sermayesi ve kısa vadeli nakit çıkış projeksiyonuna dahil edilmeli",
-        "Ödeme planı ve vade bilgisi verilmedi → işletme sermayesi üzerindeki net nakit yükü vade tarihlerine göre modellenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "ceeb43ff27766422",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Alım sözleşmesinin vade ve ödeme koşulları açıklanmadı"
-      ],
-      "summary": "DCT Trading Dış Ticaret A.Ş., 2026/2027 sezonu yurt içi pamuk alımları kapsamında 90.165.000 TL tutarında pamuk alım anlaşması imzalamıştır. 17.11.2026 tarihinde yapılan açıklamada işlemin dönemsel ticari faaliyete yönelik olduğu belirtilmiştir. Bu sözleşme, şirketin sezonluk hammadde tedarikini ve buna bağlı işletme sermayesi ihtiyacını doğrudan belirler.",
-      "ts": "2026-11-17T10:00:57.557970+03:00"
-    },
-    "1698719": {
-      "analysis_points": [
-        "İhraç tavanı ve döviz cinsi belgede belirtilmemiş → uluslararası piyasalarda ihraç büyüklüğü ve maliyeti netleşmeden nakit akışına etkisi hesaplanamaz",
-        "Yurt dışı borçlanma maliyeti → mevcut döviz cinsi borçların ortalama faiz maliyeti ile karşılaştırılmalı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "7715c0876b76d723",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tutarı, vade ve faiz oranına ilişkin bilgi verilmedi"
-      ],
-      "summary": "YEO Teknoloji Enerji ve Endüstri A.Ş., yurt dışında borçlanma aracı ihracına ilişkin SPK onayını almıştır. 17.11.2026 tarihinde yapılan bildirime göre ihraç tavanı için SPK onayı belgelenmiştir. Bu gelişme, şirketin uluslararası borçlanma kanallarını açarak likidite ve finansman yapısını çeşitlendirmesine olanak tanır.",
-      "ts": "2026-11-17T10:00:57.557970+03:00"
-    },
     "1698887": {
       "analysis_points": [
         "Adana şubesinin kapatılması → fiziksel operasyon giderlerinde düşüş, müşteri kaybı olup olmadığı internet/çağrı merkezi hacimlerinden izlenmeli",
@@ -6193,8 +6144,133 @@
       ],
       "summary": "JCR Avrasya Derecelendirme A.Ş. ile Uşak Seramik Sanayi Anonim Şirketi arasında 13.12.2022 tarihinde imzalanan kredi derecelendirme sözleşmesi, şirket'in talebi üzerine iptal edilmiş ve derecelendirme süreci sonlandırılmıştır. Bu iptalle birlikte, 30.09.2026 tarihinde yayımlanan prD (tr) / (Durağan) seviyesindeki uzun/kısa vadeli ulusal ve uluslararası kredi rating notları geçerliliğini yitirmiştir. Mevcut notların 'prD' (temerrüt/default işareti) seviyesinde olması ve sözleşmenin feshedilmesi, kredi kalitesi ve izlenebilirliği açısından kritik bir risk oluşturmaktadır.",
       "ts": "2026-12-01T09:00:59.404135+03:00"
+    },
+    "1704048": {
+      "analysis_points": [
+        "Toplam 1 milyar ABD Doları eşdeğerinde sendikasyon kredisi temin edildi ve geçen yıla göre %100'ün üzerinde yenilendi → dış finansmana erişim gücünü ve likiditeyi korur, döviz cinsi borç vadesini uzatır",
+        "Kredi 456,5 milyon USD, 369 milyon EUR ve 460,5 milyon CNY olmak üzere üç farklı para biriminden oluşuyor → bilanço döviz sepeti risk yönetimi ve maliyetler takip edilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "180e0789570d61f6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "TÜRKİYE VAKIFLAR BANKASI T.A.O., 23 ülkeden 43 bankanın katılımıyla üç dilimden oluşan toplam 1 milyar ABD Doları eşdeğerinde (456,5 milyon ABD Doları, 369 milyon Euro ve 460,5 milyon Çin Yuanı) sürdürülebilirlik temalı sendikasyon kredisi temin etmiştir. Banka, söz konusu sendikasyon kredisini geçen yılın aynı dönemine göre %100'ün üzerinde yenilemiştir.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704065": {
+      "analysis_points": [
+        "Kasım 2026 enerji satışı 433.978 MWh ve 1.137.637.537,94 TL (KDV hariç) → şirketin ilgili dönem cirosuna doğrudan nakit ve gelir girişi sağlar, kârlılığı destekler"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "eba7543676243edf",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.'nin bağlı ortaklığı Aras Elektrik Perakende Satış A.Ş., Kasım 2026 dönemi için 433.978 MWh enerji satışı gerçekleştirmiştir. Gerçekleşen satışın KDV hariç toplam tutarı 1.137.637.537,94 TL olarak açıklanmıştır.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704066": {
+      "analysis_points": [
+        "Mevcut sermaye 5.000.000.000 TL, bedelli artırım 10.000.000.000 TL → Sermaye tabanı %200 oranında güçlenerek 15.000.000.000 TL'ye ulaşır",
+        "Rüçhan hakkı kısıtlanan tutar 0 TL → Mevcut ortakların pay oranlarının korunması sağlanır"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "ee2ddfa1546fe9ba",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Emlak Katılım Bankası A.Ş., 27.10.2026 tarihli yönetim kurulu kararıyla mevcut 5.000.000.000 TL olan sermayesini 10.000.000.000 TL bedelli artırımla 15.000.000.000 TL'ye yükseltme kararı aldı. Artırımın tamamı rüçhan hakkı kullandırılan tutar olarak gerçekleştirilecek olup kısıtlanan tutar bulunmuyor.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704067": {
+      "analysis_points": [
+        "Aralık 2026 enerji satışı 223.200 MWh ve 772.891.120 TL (KDV hariç) → piyasa fiyatlarına bağlı olarak ciro ve kârlılığı olumlu etkiler, nihai tutar piyasa koşullarına göre şekillenir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "1e919ec3526ea647",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.'nin bağlı ortaklığı Aras Elektrik Perakende Satış A.Ş., Aralık 2026 dönemi için 223.200 MWh enerji satış anlaşması imzalamıştır. Anlaşmaya konu KDV hariç toplam tutar 772.891.120,00 TL olup, piyasa fiyatlarına bağlı olarak toplam tutar değişebilecektir.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704073": {
+      "analysis_points": [
+        "Yatırım tutarı ~170.000 EUR → 2,5 yılda amortisman öngörüsü ile yıllık ~68.000 EUR operasyonel tasarruf/katkı sağlar"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "6bad225c4b027ff1",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırım tutarının şirket ölçeğine göre nakit akışına etkisi izlenmeli"
+      ],
+      "summary": "DCT Trading Dış Ticaret A.Ş., bağlı ortaklığı YAKA IKE'nin Yunanistan'daki yaban mersini üretim faaliyetleri için yaklaşık 170.000 EUR tutarında paketleme makinesi yatırımı yapılmasına karar verdi. Bu yatırım, 500 tonluk hedef hasadın otomasyonla hızla paketlenmesini sağlayarak işçilik tasarrufu ve operasyonel verimlilik getirecek. Yatırım maliyetinin 2,5 yılda amorti edilmesi öngörülüyor.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704095": {
+      "analysis_points": [
+        "Belgede mağaza sayısı veya finansal veri belirtilmemiş → etki hesaplanamıyor, KAP ekine veya detaylı rapora bakılmalı"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "7b50e5f18e369a4c",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DAGİ GİYİM SANAYİ VE TİCARET A.Ş., Kasım 2026 dönemi mağaza sayısına ilişkin açıklama yapmıştır. Belge metninde herhangi bir sayısal veri, mağaza adedi veya finansal tutar yer almamaktadır.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704097": {
+      "analysis_points": [
+        "Bükreş stok ve dağıtım noktası faaliyete geçti → AB ve Balkan pazarlarında teslimat süreleri kısalır, ihracat hacmine olumlu yansır"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "f28e02966703a1b8",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kuzey Boru A.Ş., Avrupa Birliği ve Balkan pazarlarındaki ihracatını artırmak amacıyla Romanya'nın başkenti Bükreş'te stok ve dağıtım noktası üzerinden satışlara başladığını açıkladı. Bu adım, şirketin bölgedeki lojistik ve dağıtım kabiliyetini doğrudan destekleyecek.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704101": {
+      "analysis_points": [
+        "Adli kontrol ile serbest bırakılma → Üretim ve satış faaliyetleri kesintisiz sürüyor, dava gelişmeleri takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "1b24118f25ce354b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetici kadrosuna yönelik adli süreçler devam etmektedir"
+      ],
+      "summary": "Qua Granite Hayal Yapı ve Ürünleri Sanayi Ticaret A.Ş., Ali Ercan ve Hakkı Çatman hakkında devam eden adli süreçte ilgili mahkeme tarafından adli kontrol tedbiriyle serbest bırakılmalarına karar verildiğini duyurdu. Şirket, üretim, satış ve diğer tüm operasyonel faaliyetlerin kesintisiz sürdüğünü belirtti.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
+    },
+    "1704102": {
+      "analysis_points": [
+        "Adli kontrol tedbiriyle serbest bırakılma → Şirket operasyonları kesintisiz devam ediyor, hukuki sürecin nihai sonucu izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "6ca6391a5d3d866a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Ana ortak veya üst düzey yönetim üzerindeki hukuki süreçler operasyonel risk yaratabilir"
+      ],
+      "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş., Ali Ercan hakkında devam eden adli süreç kapsamında mahkeme tarafından adli kontrol tedbiriyle serbest bırakılmasına karar verildiğini bildirdi. Şirket, turizm ve diğer operasyonel faaliyetlerinin kesintisiz devam ettiğini açıkladı.",
+      "ts": "2026-12-01T10:00:59.042457+03:00"
     }
   },
-  "updated_at": "2026-12-01T09:00:59.404135+03:00",
+  "updated_at": "2026-12-01T10:00:59.042457+03:00",
   "version": 1
 }
