@@ -1184,8 +1184,31 @@
         "source": "Q YATIRIM BANKASI ANONİM ŞİRKETİ.pdf"
       },
       "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704878": {
+      "hash": "b1047abedf50fb30",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a23256a85d130d"
+        ],
+        "current": "BB (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: B+ / (Negatif)",
+          "Kısa vadeli ulusal: J3 (tr) / (Durağan)"
+        ],
+        "entity": "İZMİR DEMİR ÇELİK SAN.A.Ş.",
+        "outlook": "Negatif",
+        "previous": "BBB- (tr)",
+        "red_flags": [
+          "Çeyrek itibarıyla likidite üzerinde baskı oluşturan ve artan kısa vadeli finansal borçluluğa karşın oldukça sınırlı FAVÖK üretimi nedeniyle yüksek kaldıraç metrikleri."
+        ],
+        "source": "jcrer İzmir Demir Çelik Bildirim 011226.pdf"
+      },
+      "ts": "2026-12-01T20:01:07.180726+03:00"
     }
   },
-  "updated_at": "2026-12-01T19:01:08.398017+03:00",
+  "updated_at": "2026-12-01T20:01:07.180726+03:00",
   "version": 1
 }

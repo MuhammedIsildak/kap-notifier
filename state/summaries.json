@@ -6335,8 +6335,151 @@
       ],
       "summary": "Koç Holding A.Ş., Almanya merkezli Güntner Group GmbH'in paylarının satın alınması amacıyla bağlayıcı teklif vererek münhasır müzakere sürecine başlamıştır. İşlem kapsamında Güntner'in hisselerinin kontrolünün Koç Holding bünyesinde kalacak şekilde çoğunluğunun satın alınması öngörülmektedir. Süreç daha önce 18 Eylül 2026 tarihli bağlayıcı olmayan teklif aşamasında rekabet ve pazarlık gücünün korunması amacıyla ertelenmiş olup, taraflar arasında bağlayıcı sözleşmelerin imzalanması ve kapanış şartlarının tamamlanmasına bağlıdır.",
       "ts": "2026-12-01T19:01:08.398017+03:00"
+    },
+    "1704856": {
+      "analysis_points": [
+        "60 mn TL nakit çıkışı → Alkim Alkali'nin kısa vadeli likidite durumu ve serbest nakit akışı üzerinde baskı oluşturup oluşturmadığı kontrol edilmeli",
+        "İştirak performansı → Alkim Kağıt'ın sermaye artırımından elde edeceği fonun kullanım amacı, konsolide kârlılığa katkısı açısından izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "79051804ffc60f7d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Sermaye avansının nakit akışına etkisi"
+      ],
+      "summary": "Alkim Alkali Kimya A.Ş., iştiraki Alkim Kağıt Sanayi ve Ticaret A.Ş.'nin bedelli sermaye artırımına iştirak etmek amacıyla 60.000.000 TL sermaye avansı ödemesine karar vermiştir. Bu tutarın 30.000.000 TL'lik kısmı 01.12.2026 tarihinde ödenmiştir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704870": {
+      "analysis_points": [
+        "Bağımsız üye ataması → Kurumsal yönetim ilkeleri uyum notuna etkisi izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "28eb9bfcb8301d2f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Koç Holding A.Ş., bağımsız yönetim kurulu üyesi adayı Thierry Breton'un atanması için Sermaye Piyasası Kurulu'na uygun görüş başvurusunda bulunmuştur. Süreç, kurumsal yönetim tebliğine uygun olarak yürütülmektedir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704871": {
+      "analysis_points": [
+        "İhraç tutarı açıklanmadı → SPK onayından sonraki ihraç belgesi ile vade ve maliyet yapısı incelenmeli",
+        "Faktoring şirketinin fonlama maliyeti → İhraç faiz oranı, mevcut kredi portföyü getiri marjı ile kıyaslanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "3d10b281a5973624",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç tutarının belirsiz olması"
+      ],
+      "summary": "Yapı Kredi Faktoring A.Ş., borçlanma aracı ihracı için Sermaye Piyasası Kurulu'na başvuru yapmıştır. İhraç tavanı tutarı bildirimde belirtilmemiştir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704873": {
+      "analysis_points": [
+        "Kullanılmayan 1,14 milyar TL'nin finansal gelir etkisi → 2026 sonu net kâr marjını geçici olarak destekleyebilir",
+        "Planlanan borç azaltma ve enerji yatırımlarının gerçekleşme takvimi → 2027 nakit akış projeksiyonları için izlenmeli",
+        "Yatırım teşvik belgesi kullanımı → Operasyonel verimlilik ve vergi avantajı üzerinden FAVÖK marjına katkısı takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "864987f431d40f89",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Fonun %94'ünün henüz yatırıma dönüşmemiş olması",
+        "Planlanan yatırım kalemlerinde (enerji, borç azaltma) henüz gerçekleşme olmaması"
+      ],
+      "summary": "İsvea Seramik ve Banyo Ürünleri Sanayi A.Ş., 1.214.499.000 TL net halka arz fonunun %5,91'ini (71.820.000 TL) makine ve ekipman yatırımı için kullanmıştır. Fonun %94,09'luk kısmı (1.142.679.000 TL) henüz kullanılmamış olup finansal enstrümanlarda değerlendirilmektedir. Şirket, izahnamede belirtilen kullanım amaçlarına ve dağılım oranlarına uygun hareket ettiğini beyan etmiştir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704875": {
+      "analysis_points": [
+        "Reform Bağımsız Denetim A.Ş.'nin denetçi olarak seçilmesi → 2026 hesap dönemi bağımsız denetim sürecinin yürütülmesi sağlanacaktır",
+        "23.10.2026 tarihli pay geri alım programı bilgilendirmesi → Şirketin hisse geri alımındaki fon kullanımı ve gerçekleşme oranları incelenmelidir"
+      ],
+      "category": "Genel Kurul",
+      "has_document": true,
+      "hash": "d3007d7aeb115cd1",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İsvea Seramik ve Banyo Ürünleri Sanayi A.Ş., 28 Aralık 2026 tarihinde olağanüstü genel kurul toplantısı yapacağını açıklamıştır. Gündemde bağımsız denetim kuruluşu seçimi, pay geri alım programının mevcut durumu hakkında bilgilendirme ve bağış sınırlarının belirlenmesi yer almaktadır. Bu toplantı şirketin idari ve denetim süreçlerinin yürütülmesi açısından rutin nitelik taşımaktadır.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704878": {
+      "analysis_points": [
+        "Uzun vadeli ulusal notun BB (tr) seviyesine inmesi ve görünümün Negatif olması → Mevcut banka kredi limitleri ve yenileme maliyetleri olumsuz etkilenecektir",
+        "Kısa vadeli borçluluk ve sınırlı FAVÖK üretimi → Nakit akışı dengesi ve borç servis oranları yakından takip edilmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "b1047abedf50fb30",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi notunun yatırım yapılabilir seviyenin altına (BB tr) düşmesi",
+        "Artan kısa vadeli finansal borçlar ve sınırlı FAVÖK üretimi nedeniyle yüksek kaldıraç"
+      ],
+      "summary": "JCR Avrasya, İzmir Demir Çelik Sanayi A.Ş.'nin kredi derecelendirme notunu 'BBB- (tr)'den 'BB (tr)' seviyesine indirmiş ve görünümü 'Negatif' olarak belirlemiştir. Not indirimi, çeyrek itibarıyla likidite üzerinde baskı oluşturan ve artan kısa vadeli finansal borçluluğa karşın oldukça sınırlı FAVÖK üretimi nedeniyle yüksek kalan kaldıraç metriklerinden kaynaklanmaktadır. Bu durum şirket için finansal risklerin arttığını göstermektedir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704879": {
+      "analysis_points": [
+        "Kâr dağıtımı yapılmaması önerisi → Şirketin nakdini operasyonel veya yatırımlara yönlendirdiği izlenmeli, temettü verimi beklentileri güncellenmelidir",
+        "24.12.2026 tarihli genel kurul toplantısı → Finansal tabloların ve bağımsız denetim raporunun nihai onay durumu takip edilmelidir"
+      ],
+      "category": "Genel Kurul",
+      "has_document": true,
+      "hash": "10db88c5edc22fe7",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2025 yılı için kâr dağıtımı yapılmaması önerisi"
+      ],
+      "summary": "Z Gayrimenkul Yatırım Ortaklığı A.Ş., 2025 yılına ait olağan genel kurul toplantısını 24.12.2026 tarihinde gerçekleştireceğini duyurmuştur. Yönetim kurulunun 2025 yılı hesap dönemine ilişkin kâr dağıtımı yapılmaması önerisi genel kurulun onayına sunulacaktır. Bu gelişme, şirketin mevcut nakit ve temettü politikasının şekillenmesi açısından önem arz etmektedir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704884": {
+      "analysis_points": [
+        "IDR notunun RD seviyesine gerilemesi ve CC seviyesinde kalması → Borçlanma maliyetlerinde kalıcı artış ve yeni finansman imkanlarının kısıtlanması izlenmelidir",
+        "Eurobond sahiplerinin %97 onay oranı → Yakem vadeli döviz cinsi yükümlülüklerin refinansman koşulları ve nakit akışı sürdürülebilirliği incelenmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "8721cac5b85ecd5e",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi notunun kupon ödeme ertelemesi nedeniyle 'RD' (Kısıtlı Temerrüt) seviyesine düşmesi",
+        "Borç servisinde yaşanan sıkıntılar ve Eurobond sahipleriyle muvafakat süreci zorunluluğu"
+      ],
+      "summary": "Fitch Ratings, Zorlu Enerji Elektrik Üretim A.Ş.'nin IDR notunu kupon ödemesinin ertelenmesine yönelik Eurobond sahipleriyle yürütülen muvafakat sürecinde 'RD' seviyesine revize etmiş, erteleme hususunda Eurobond sahiplerinin %97'sinin onayını takiben 'CC' seviyesine yükseltmiştir. Bu gelişmeye paralel olarak üst düzey teminatlı borç notu da 'CC' seviyesine yükseltilirken, senior secured debt için Recovery Rating (RR4) teyit edilmiştir. Bu durum, şirketin borç servis kapasitesinde ciddi sıkıntılar yaşandığını ve yeniden yapılandırma süreçlerinin aktif olarak yürütüldüğünü göstermektedir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1704885": {
+      "analysis_points": [
+        "Nominal bedel ile alım → İştirakin özkaynak değerlemesi veya borç durumu hakkında detaylı inceleme yapılmalı",
+        "Konsolidasyon etkisi → %100 sahiplik sonrası Neva Capital'in borçlarının Birko bilançosuna tam yansıması izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "ca4c4048512510d3",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Neva Capital'in finansal durumu ve borç yükü hakkında bilgi verilmemesi"
+      ],
+      "summary": "Birko Birleşik Koyunlulular Mensucat Ticaret ve Sanayi A.Ş., %51 ortağı olduğu Neva Capital Yapı İnşaat Taahhüt Otomotiv Sanayi Ticaret A.Ş.'nin kalan %49 hissesinin tamamını nominal bedel üzerinden satın alma kararı almıştır. Bu işlemle şirket, iştirakini %100 bağlı ortaklık haline getirmektedir.",
+      "ts": "2026-12-01T20:01:07.180726+03:00"
     }
   },
-  "updated_at": "2026-12-01T19:01:08.398017+03:00",
+  "updated_at": "2026-12-01T20:01:07.180726+03:00",
   "version": 1
 }
