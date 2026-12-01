@@ -1,46 +1,5 @@
 {
   "items": {
-    "1698957": {
-      "analysis_points": [
-        "Genel kurul tescili tamamlandı → yönetim kurulu yetkilendirmeleri yasallaştı, operasyonel süreklilik sağlanır"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "e21ccc49ed0efd28",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "EYG Gayrimenkul Yatırım Ortaklığı A.Ş., 03.11.2026 tarihli Olağan Genel Kurul Toplantısı'nın tescil edildiğini duyurdu. Pay sahipleri ve yönetim yapısının tescili kurumsal yönetim açısından standart bir idari süreçtir. Finansal tablolar üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-17T13:00:57.557331+03:00"
-    },
-    "1698960": {
-      "analysis_points": [
-        "Şube kapatılması tescil edildi → operasyonel maliyet tasarrufu sağlar ancak bölgesel gelir tabanını daraltabilir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "0509df34d7f91d68",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Neo Menkul Değerler A.Ş. Kalamış Şubesi'nin kapanışı 10.11.2026 tarihinde Ticaret Sicili'nde tescil edilerek ilan edildi. Şube operasyonlarının sonlandırılması, operasyonel verimlilik veya küçülme hamlesi olarak değerlendirilebilir. Şirketin genel komisyon gelirlerine etkisi takip edilmelidir.",
-      "ts": "2026-11-17T13:00:57.557331+03:00"
-    },
-    "1698961": {
-      "analysis_points": [
-        "İhraç tavanı tutarı ve vadesi açıklanmadı → fonlama kapasitesindeki daralma belirsiz, başvuru detayları incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "2e6fd60e797d1228",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Borçlanma aracı ihraç başvurusunun işlemden kaldırılması alternatif likidite maliyetini artırabilir"
-      ],
-      "summary": "Bulls Yatırım Menkul Değerler A.Ş., borçlanma aracı ihraç başvurusunun işlemden kaldırıldığını bildirdi. İhraç tavanı başvurusunun sonuçsuz kalması, şirketin kısa vadeli borçlanma enstrümanlarıyla likidite sağlama planlarını doğrudan etkiler. Alternatif fonlama maliyetleri izlenmelidir.",
-      "ts": "2026-11-17T13:00:57.557331+03:00"
-    },
     "1698987": {
       "analysis_points": [
         "Toplam 148.289.614,90 TL fon sağlandı, 81.542.913 TL bakiye kaldı → Fonun %56'sı henüz harcanmadı, yatırımlar öngörülen takvimin gerisinde kalmış olabilir",
@@ -6299,8 +6258,44 @@
       "red_flags": [],
       "summary": "DK Yıldız Varlık Kiralama A.Ş., 01.12.2026 tarihli Yönetim Kurulu kararıyla kira sertifikası (sukuk) ihracı için ihraç tavanına ilişkin karar almıştır. Bu bildirim, şirketin borçlanma araçları yoluyla fonlama temin etme sürecini başlattığını göstermektedir. Detaylı ihraç tutarı ve vade bilgisi bu aşamada yer almamaktadır.",
       "ts": "2026-12-01T12:01:00.811039+03:00"
+    },
+    "1704331": {
+      "analysis_points": [
+        "İhraç tavanı 10.000.000.000 TL → Halka arz edilmeksizin tahsisli/nitelikli yatırımcıya satış vade ve faiz maliyetleri açısından fonlama yapısını doğrudan etkiler",
+        "BDDK ihraç limiti aşım sorumluluğu bankaya ait → Limit takibi ve asgari vade kurallarına uyum risk yönetimi açısından izlenmelidir",
+        "Tescil gerekmeyen ihraç belgesi → Satıştan en az bir gün önce KAP'ta ilan edilerek borçlanma süreci başlatılmalıdır"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "701f15634c5aafab",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "13.04.2026 tarihli yönetim kurulu kararının zamanında açıklanmaması nedeniyle SPK tarafından uyarı alması",
+        "İhraç limitinin talep edilen 30 milyar TL'den 10 milyar TL'ye düşürülmesi"
+      ],
+      "summary": "Sermaye Piyasası Kurulu, Türk Ekonomi Bankası A.Ş.'nin 30.000.000.000 TL tutarındaki başvurusunu 10.000.000.000 TL olarak onaylamıştır. Borçlanma araçları halka arz edilmeksizin nitelikli yatırımcılara veya tahsisli olarak ihraç edilecektir. Kurul, bankanın daha önceki bir yönetim kurulu kararını zamanında açıklamaması nedeniyle uyarılmasına karar vermiştir.",
+      "ts": "2026-12-01T13:01:02.844021+03:00"
+    },
+    "1704342": {
+      "analysis_points": [
+        "Ballıca'daki kiralık tesisten mülkiyeti ait yeni tesise geçiş → Kira giderlerinin ortadan kalkması FAVÖK marjını olumlu etkiler",
+        "Samsun 1. Asliye Ticaret Mahkemesi 2026/1923 E. sayılı dava → Hakem kararının iptali süreci hukuki risk olarak takip edilmelidir",
+        "Şubat 2027'de sona eren kira sözleşmesi → Taşınma maliyetlerinin amortisman ve nakit akışına etkisi finansal tablolardan izlenmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "ded37d7d01af522a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Samsun 1. Asliye Ticaret Mahkemesi 2026/1923 E. sayılı dosyada hakem kararının iptali davasının bekletici mesele yapılması",
+        "Şubat 2027'de sona erecek kira sözleşmesi ve operasyonel taşınma süreci"
+      ],
+      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., Ballıca'daki kiralık tesisinden mülkiyeti grup şirketlerine ait olan yeni tesise taşındığını ve Şubat 2027'de sona erecek kira sözleşmesi giderlerinin ortadan kaldırılacağını bildirmiştir. Şirket merkezi Atakum/Samsun adresine taşınmış ve tescil edilmiştir. Ayrıca Samsun 1. Asliye Ticaret Mahkemesi'nin 2026/1923 E. sayılı dosyasında hakem kararının iptaline ilişkin davanın bekletici mesele yapılmasına karar verilmiştir.",
+      "ts": "2026-12-01T13:01:02.844021+03:00"
     }
   },
-  "updated_at": "2026-12-01T12:01:00.811039+03:00",
+  "updated_at": "2026-12-01T13:01:02.844021+03:00",
   "version": 1
 }
