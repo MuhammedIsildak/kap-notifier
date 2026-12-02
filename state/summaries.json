@@ -1,18 +1,5 @@
 {
   "items": {
-    "1699762": {
-      "analysis_points": [
-        "Bağımsız üye adayı Ercan Baldemir akademik kariyere sahip → Şirketin yönetim kurulundaki bağımsız üye sayısı ve komite yapıları güncellenir, operasyonel veya finansal yapıya doğrudan etki etmez"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "39548a64e2ecd31b",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Hedef Holding A.Ş. yönetim kurulu üyeliklerine Prof. Dr. Ercan Baldemir bağımsız üye adayı olarak gösterilmiştir. 18.11.2026 tarihli açıklamada adayın özgeçmişi ve SPK mevzuatına uygun bağımsızlık beyanı paylaşılmıştır. Bu gelişme rutin bir kurumsal yönetim ve yönetim kurulu yapılandırma işlemidir.",
-      "ts": "2026-11-18T17:01:03.478749+03:00"
-    },
     "1699818": {
       "analysis_points": [
         "Geçici mühlet süresi 10.11.2026 tarihinde başladı → 10.02.2027 tarihine kadar icra-iflas takipleri durduruldu, bu sürede finansal yeniden yapılandırma planı sunulmalı",
@@ -6418,8 +6405,51 @@
       "red_flags": [],
       "summary": "Trend Gayrimenkul Yatırım Ortaklığı A.Ş., 2025 yılı olağan genel kurul ikinci toplantısına ilişkin gündem maddelerini ve yönetim kurulu üye adaylarının özgeçmişlerini açıklamıştır. Şirketin sermayesi 69.000.000 TL olup kayıtlı sermaye tavanı 300.000.000 TL'dir.",
       "ts": "2026-12-02T16:00:58.543801+03:00"
+    },
+    "1705356": {
+      "analysis_points": [
+        "Tutar açıklanmadı → bilanço içindeki borçlanma yapısına etkisi hesaplanamıyor, SPK süreci takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "9935a7694b83a10f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı limiti ve vadesi belirtilmedi"
+      ],
+      "summary": "Huzur Faktoring A.Ş., ihraç tavanına ilişkin bildirimde bulundu. Bu işlem şirketin borçlanma araçları yoluyla likidite sağlama kapasitesini belirleyecektir. Başvuru tutarı ve koşulları hakkında metinde detay verilmemiştir.",
+      "ts": "2026-12-02T17:01:12.667874+03:00"
+    },
+    "1705393": {
+      "analysis_points": [
+        "Şube adresi Yenişehir Mah. Ankara Cad. 360 Office N405A Pendik/İstanbul → ek kira veya operasyonel gider yansıması finansal raporda izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "8a364170849e5b16",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Beta Enerji ve Teknoloji A.Ş., İstanbul Pendik'te yeni bir şube açılışının 02.12.2026 tarihinde İstanbul Ticaret Sicili Müdürlüğü tarafından tescil edildiğini duyurdu. Söz konusu işlem idari ve rutin bir organizasyonel gelişmedir. Şirketin operasyonel ve finansal yapısı üzerinde doğrudan kritik bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-02T17:01:12.667874+03:00"
+    },
+    "1705408": {
+      "analysis_points": [
+        "İhraç tutarı açıklanmadı → fonlama maliyeti ve vadesi belirsiz, SPK onay belgesi beklenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "bfb298eeece9b137",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç limitine ilişkin tutar ve vade bilgisi verilmedi"
+      ],
+      "summary": "K2 Faktoring A.Ş., borçlanma aracı ihraç limitine ilişkin SPK'ya başvuru yapıldığını bildirdi. Gerçekleşmesi durumunda şirketin fonlama çeşitliliği ve likidite yapısı etkilenecektir. İhraç tutarı ve vadesine ilişkin detaylar açıklama metninde yer almamaktadır.",
+      "ts": "2026-12-02T17:01:12.667874+03:00"
     }
   },
-  "updated_at": "2026-12-02T16:00:58.543801+03:00",
+  "updated_at": "2026-12-02T17:01:12.667874+03:00",
   "version": 1
 }
