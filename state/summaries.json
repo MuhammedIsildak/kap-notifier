@@ -1,37 +1,5 @@
 {
   "items": {
-    "1699818": {
-      "analysis_points": [
-        "Geçici mühlet süresi 10.11.2026 tarihinde başladı → 10.02.2027 tarihine kadar icra-iflas takipleri durduruldu, bu sürede finansal yeniden yapılandırma planı sunulmalı",
-        "Mühlet süresi 3 ay → Süre sonunda kesin mühlet verilmezse iflas riskine geçiş tetiklenir, banka kredileri takipteki alacaklar (NPL) sınıfına devredilebilir",
-        "Filo kiralama faaliyetleri → Araç kiralama gelirlerinin tahsilatında ve operasyonel nakit akışında aksama yaşanır, finansal borçlar temerrüde düşer"
-      ],
-      "category": "Temerrüt/Konkordato",
-      "has_document": true,
-      "hash": "0afaf5d8ada74a1e",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "T.C. Ankara Batı 1. Asliye Ticaret Mahkemesi'nden üç aylık geçici konkordato mühleti alınması",
-        "Şirketin kısa vadeli borç ödeme kabiliyetinin yasal koruma gerektirecek düzeyde zayıflaması"
-      ],
-      "summary": "KAYATUR FİLO KİRALAMA A.Ş., T.C. Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2026/1015 E. sayılı dosyası üzerinden 10.11.2026 tarihinden itibaren geçerli olmak üzere üç ay süreyle geçici konkordato mühleti almıştır. Bu karar, şirketin yakın vadeli borç servis kapasitesinin tıkandığını ve yasal koruma kalkanına ihtiyaç duyduğunu göstermektedir. Alacaklı finansal kurumlar ve ticari tedarikçiler açısından risk primi doğrudan artmış olup, nakit akışlarında kesinti yaşanması beklenmektedir.",
-      "ts": "2026-11-18T18:01:10.944051+03:00"
-    },
-    "1699865": {
-      "analysis_points": [
-        "Bağımsız yönetim kurulu üyesi istifa etti → İlk genel kurulda pay sahiplerinin onayına sunulacak yeni üye ataması yapılana kadar yönetim kurulu yeter sayısı ve komite yapıları incelenmeli",
-        "II-17.1 sayılı Kurumsal Yönetim Tebliği → Yeni bağımsız üye atama süreci tebliğ kurallarına uygun yürütülmeli, aksi takdirde kurumsal yönetim uyum derecesi etkilenebilir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "9733a1de1960a3f4",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Sümer Varlık Yönetim A.Ş. bağımsız yönetim kurulu üyesi Sn. Ferhun Ateş'in istifa ettiğini açıklamıştır. Boşalan bağımsız üyelik için II-17.1 sayılı Kurumsal Yönetim Tebliği hükümleri çerçevesinde değerlendirme süreci devam etmektedir. Şirketin ana operasyonlarını, kredi profilini veya finansal yapısını doğrudan etkileyecek nitelikte bir gelişme değildir.",
-      "ts": "2026-11-18T18:01:10.944051+03:00"
-    },
     "1699968": {
       "analysis_points": [
         "Kullanılan fon 657,9 mn TL → Halka arz sonrası planlanan yatırımların gerçekleşme oranı izlenmeli",
@@ -6563,8 +6531,149 @@
       "red_flags": [],
       "summary": "Emlak Varlık Kiralama A.Ş., yurt dışında kira sertifikası ihracı için yönetim kurulu kararı alındığını bildirmiştir. Belge metni sağlanmadığı için tutar, vade ve koşullar belirlenememiştir.",
       "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705589": {
+      "analysis_points": [
+        "Kira süresi 25 yıl ve ihale KAPEX LLC uhdesinde tamamlandı → Özbekistan'daki tesis yatırımının inşaat takvimi ve capex bütçesi izlenmelidir",
+        "Sözleşme bedeli veya maliyeti belgede belirtilmemiş → yatırımın şirketin nakit akışına ve bilanço büyüklüğüne etkisi KAP ekindeki maliyet detaylarından incelenmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "81507c059a111465",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kapeks Kimya Sanayi A.Ş., Özbekistan'daki üretim tesisi yatırımı kapsamında tesislerin kurulacağı ek araziye ilişkin 25 yıllık kira hakkı ihalesinin bağlı ortaklıkları KAPEX LLC lehine sonuçlandığını ve sözleşmelerin imzalandığını bildirmiştir. Bu gelişme, şirketin yurtdışı üretim kapasitesini artırma stratejisinin operasyonel bir adımıdır. Yatırımın arazi temini aşamasının resmi olarak tamamlandığını göstermektedir.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705591": {
+      "analysis_points": [
+        "Çalışan sayısı 226'dan 185'e geriledi (%18,14 azalış) → Personel giderlerinde düşüş sağlarken, aracı kurum faaliyet hacmi ve gelir üretme kapasitesi üzerindeki olası kısıtlar izlenmeli",
+        "Organizasyonel yapılanma kararları → Dönem sonu finansal raporlarında personel gider kalemi ve kârlılık marjlarına yansıması takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "1adb595d598479e8",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Çalışan sayısının kısa sürede %18,14 oranında azalması operasyonel kapasitede daralma riski taşır"
+      ],
+      "summary": "A1 Capital Yatırım Menkul Değerler A.Ş., organizasyonel yapılanma ve operasyonel kararlar doğrultusunda toplam çalışan sayısının 30.09.2026 tarihindeki 226 kişiden 02.12.2026 itibarıyla 185 kişiye gerilediğini açıkladı. Bu azalış %18,14 oranına karşılık gelmektedir. Personel sayısındaki bu ölçekteki daralma operasyonel maliyet optimizasyonuna işaret edebileceği gibi iş hacminde olası daralma riskini de barındırır.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705592": {
+      "analysis_points": [
+        "Teklif tutarı 75.100.000 ABD Doları → ihale onaylandığı takdirde iştiraklerin finansal yapısına ve borç ödeme kapasitesine etkisi hesaplanmalıdır",
+        "Basmane Projesi ihtilafları → ihale kesinleşirse dava ve uyuşmazlıkların kapanma takvimi netleştirilmelidir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "e3c35205dc467fd2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "TMSF tarafından resmi ihale sonucunun henüz açıklanmamış olması",
+        "Haberlerin basın kaynaklı kalması ve şirkete resmi tebligat yapılmaması"
+      ],
+      "summary": "Egeplast Ege Plastik Ticaret ve Sanayi A.Ş., Basmane Projesi kapsamındaki 'Ege Dünya Ticaret Merkezi Ticari ve İktisadi Bütünlüğü' için 02.12.2026 tarihinde yapılan ihalede 75.000.000 ABD Doları muhammen bedelle Folkart Yapı'nın 75.100.000 ABD Doları teklif verdiğinin basında yer aldığını duyurmuştur. Şirket, TMSF'den henüz resmi bir bilgilendirme yapılmadığını ve sürecin takip edildiğini belirtmiştir. Bu ihale, şirketin iştirak yapısındaki varlıkların satışı ve hukuki ihtilafların sonlanması açısından belirleyicidir.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705593": {
+      "analysis_points": [
+        "TRFBORL12613 ISIN kodlu tahvil itfası yapılamadı → temerrüt koşulları devreye girer, diğer finansal borçlarda çapraz temerrüt (cross-default) riski incelenmelidir",
+        "Şirketin likidite pozisyonu yetersiz → nakit akış tablosu ve vade yapısı yeniden yapılandırma zorunluluğu açısından acilen denetlenmelidir"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "ac04938e9cffc0fc",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Borçlanma aracının 1 Aralık 2026 vadeli kupon ve anapara ödemesinin yapılamaması",
+        "Şirketin mevcut finansal koşullarının ödemeye yetersiz kalması"
+      ],
+      "summary": "Borlease Otomotiv A.Ş., TRFBORL12613 ISIN kodlu borçlanma aracına ilişkin 1 Aralık 2026 vadeli 4. kupon ödemesini ve anapara itfasını şirketin mevcut finansal koşulları nedeniyle gerçekleştiremediğini açıklamıştır. Bu durum, borçlanma aracında doğrudan temerrüt (default) yaşandığını göstermektedir. Şirketin kısa vadeli likidite sıkıntısı çektiğini ve finansal yükümlülüklerini yerine getiremediğini doğrulamaktadır.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705595": {
+      "analysis_points": [
+        "Muhammen bedel 75.000.000 ABD Doları, teklif 75.100.000 ABD Doları → ihale resmiyet kazanırsa elde edilecek gelir ve borç tasfiye etkisi hesaplanmalıdır",
+        "İhale resmi sonucu ve devir süreci → grup şirketlerinin bilançosuna ve Basmane Projesi ihtilaflarının kapanmasına olan etkisi takip edilmelidir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "53e3210b1f4480c5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Resmi ihale sonucunun henüz şirkete bildirilmemiş olması",
+        "Basına yansıyan bilgiler ile resmi süreç arasındaki belirsizlik"
+      ],
+      "summary": "Mazhar Zorlu Holding A.Ş., grup şirket iştiraki Güçyapı İnşaat'ın da dahil olduğu Basmane Projesi kapsamındaki 'Ege Dünya Ticaret Merkezi Ticari ve İktisadi Bütünlüğü'nün TMSF tarafından gerçekleştirilen ihalesinde Folkart Yapı'nın 75.100.000 ABD Doları teklif verdiğinin basında yer aldığını bildirmiştir. Şirket, TMSF tarafından henüz resmi bir ihale sonuç açıklaması yapılmadığını belirtmiştir. İhale süreci, ilgili gayrimenkul ihtilaflarının çözümü ve grup varlıklarının nakde dönüştürülmesi açısından kritik önem taşımaktadır.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705600": {
+      "analysis_points": [
+        "Sabit yatırım tutarı 794.220.307 TL → şirketin mevcut özkaynak ve nakit akışı projeksiyonlarına göre finansman modeli (özkaynak vs. yabancı kaynak) incelenmelidir",
+        "Yatırımın tamamlama tarihi 23.07.2029 → nakit çıkışlarının ve kapasite artışından doğacak ciro katkısının yıllara göre dağılımı takip edilmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "c1da804fd1b5707f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "BAK Ambalaj Sanayi ve Ticaret A.Ş., T.C. Sanayi ve Teknoloji Bakanlığı'ndan tevsi ve modernizasyon cinsi yatırımlar için 23.07.2029 tarihine kadar geçerli, toplam 794.220.307 TL sabit yatırımlı ve ilave istihdam kapasiteli Yatırım Teşvik Belgesi almıştır. Belge kapsamında gümrük vergisi muafiyeti, KDV istisnası ve yatırım bedelinin azami %20'sine kadar kurumlar vergisi avantajı sağlanacaktır. Bu durum, şirketin orta vadeli kapasite artışı ve vergi avantajı yaratacak büyük ölçekli sermaye harcaması (capex) planladığını göstermektedir.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705604": {
+      "analysis_points": [
+        "Geçmiş yıl karları TFRS'de 3.960.449.896 TL, yasal kayıtlarda 1.472.966.521 TL → 31.12.2026 tarihine kadar yapılacak kâr dağıtımının net nakit pozisyonuna ve işletme sermayesine etkisi hesaplanmalı",
+        "Yönetim kurulu üyelerinin 3 yıl süreyle yeniden seçilmesi ve kâr dağıtım takvimi → Şirketin kısa vadeli nakit çıkış planlaması ve finansal borç ödeme dengesi gözden geçirilmeli"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "a65f5dd5369725bf",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Geçmiş yıl karlarından yapılacak yüksek tutarlı kâr dağıtımı şirketin serbest nakit akışını ve likiditesini azaltabilir"
+      ],
+      "summary": "Bor Şeker A.Ş., 25.11.2026 tarihli olağanüstü genel kurul tescil bildiriminde, TFRS finansal tablolarında 3.960.449.896 TL ve yasal kayıtlarında 1.472.966.521 TL yer alan geçmiş yıl karlarından karşılanmak üzere kâr dağıtımı yapılmasını onayladı. Kar dağıtımının 31.12.2026 tarihine kadar tamamlanması kararlaştırıldı. Bu büyüklükteki nakit/kar çıkışı şirketin serbest nakit akışını ve likidite tamponlarını doğrudan etkileyecektir.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705618": {
+      "analysis_points": [
+        "İç kaynaklardan bedelsiz sermaye artırımı → Şirketin ödenmiş sermayesi artarken özkaynak büyüklüğü değişmez, nakit akışı yaratmaz",
+        "Piyasa çarpanları ve hisse derinliği → Nominal pay fiyatı bölünme oranında düşer, operasyonel veya finansal borç servisi üzerinde doğrudan etkisi bulunmaz"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "9e9a06462b07dcdd",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Pergamon Status Dış Ticaret A.Ş. tarafından bedelsiz sermaye artırımına ilişkin SPK onayının alındığı bildirilmiştir. Bu işlem şirketin özkaynak yapısında fonların içsel kaynaklardan aktarılmasını sağlasa da, toplam özkaynak büyüklüğünde yaratımsal bir nakit girişi veya operasyonel etki oluşturmaz. Şirketin finansal yapısı ve kredi profili açısından nötr niteliktedir.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705649": {
+      "analysis_points": [
+        "Zorunlu pay alım teklifi süreci devam ediyor → Şirket ortaklık yapısı ve olası pay alım maliyeti fon çıkışları açısından izlenmeli",
+        "SPK onaylı bilgi formu güncellemeleri → Teklif koşullarında yatırımcıları etkileyecek vade ve fiyat değişiklikleri kontrol edilmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "e1c8ac17e44e3f9d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Zorunlu pay alım teklifi nedeniyle şirketin veya hâkim ortağın yapacağı olası fon çıkışı likiditeyi etkileyebilir"
+      ],
+      "summary": "Polisan Holding A.Ş., zorunlu pay alım teklifi sürecine ilişkin SPK onaylı bilgi formunun güncellendiğini bildirdi. Söz konusu süreç, şirket ortaklık yapısı ve sermaye piyasası yükümlülükleri açısından stratejik önem taşımaktadır. İşlem, fon çıkışı ve sahiplik yapısının değişimi potansiyeli barındırmaktadır.",
+      "ts": "2026-12-02T19:01:02.523838+03:00"
     }
   },
-  "updated_at": "2026-12-02T18:01:05.732604+03:00",
+  "updated_at": "2026-12-02T19:01:02.523838+03:00",
   "version": 1
 }
