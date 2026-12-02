@@ -1,18 +1,5 @@
 {
   "items": {
-    "1699498": {
-      "analysis_points": [
-        "Bildirim içeriği detay içermiyor → somut finansal etki hesaplanamıyor, KAP ekindeki tam metin incelenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "8ceb696af3f53777",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "KAMUYU AYDINLATMA PLATFORMU tarafından 18.11.2026 tarihinde Özel Durum Açıklaması (Genel) yayımlanmıştır. Bildirim içeriğinde şirketin finansal veya operasyonel yapısını doğrudan etkileyecek somut bir veri veya işlem yer almamaktadır. Rutin nitelikteki bu bildirim, şirket profili üzerinde herhangi bir finansal ya da risk etkisi yaratmamaktadır.",
-      "ts": "2026-11-18T12:00:56.639426+03:00"
-    },
     "1699507": {
       "analysis_points": [
         "Sermaye 4.900.000 TL'den 10.000.000 TL'ye %104 oranında artırılmaktadır → Rüçhan haklarının tamamen kısıtlanması mevcut ortakların pay oranlarında seyreltmeye yol açacaktır",
@@ -6369,8 +6356,38 @@
       "red_flags": [],
       "summary": "Huzur Faktoring A.Ş., İzmir şubesinin adres değişikliğinin 23/11/2026 tarihli YKK ile gerçekleştiğini ve 01/12/2026 tarih ve 11720 sayılı TTSG ile tescil edildiğini bildirmiştir. Bu bildirim rutin bir idari işlem olup şirketin finansal yapısı veya kredi profili üzerinde doğrudan bir etki yaratmamaktadır.",
       "ts": "2026-12-02T11:01:03.291792+03:00"
+    },
+    "1705055": {
+      "analysis_points": [
+        "Kredi notu TR AA- ve görünüm Stabil olarak açıklandı → Şirketin tahvil ihraçlarında ve banka borçlanmalarında referans faiz oranlarını olumlu etkileyebilir",
+        "Tahsili gecikmiş alacak (TGA) oranında sektör ortalamalarının üzerine çıkma riski var → Aktif kalitesi ve tahsilat performansı periyodik olarak izlenmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "9eb7850cc16564bb",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Burgan Leasing Seçilmiş Finansal Göstergeleri (1.000 TL) Aktif Toplamı 2026/06 itibarıyla 23.619.170 TL seviyesindedir",
+        "Tahsili gecikmiş alacak (TGA) oranında sektör ve peer grup ortalamalarının belirgin şekilde üzerine çıkacak kalıcı bir bozulma yaşanması risk unsuru oluşturmaktadır"
+      ],
+      "summary": "İstanbul Uluslararası Derecelendirme Hizmetleri A.Ş. (Turkrating), Burgan Leasing'in kredi derecelendirmesine ilişkin basın özetini yayımlamıştır. Şirketin kredi notu TR AA- olarak belirlenmiş ve görünüm Stabil olarak açıklanmıştır. Bu gelişme şirketin borçlanma maliyetleri ve sermaye piyasalarındaki finansman erişimi açısından önem taşımaktadır.",
+      "ts": "2026-12-02T12:01:07.076928+03:00"
+    },
+    "1705076": {
+      "analysis_points": [
+        "Takvim tarihleri 22/01/2027 ve 23/07/2027 olarak belirlendi → Bu tarihlerde yayımlanacak raporlar Türkiye'nin ülke kredi risk primini ve borçlanma maliyetlerini etkileyebilir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "46ce56599b9a04b9",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Dünya Kredi Derecelendirme A.Ş. (WR-World Rating), Türkiye'nin 2027 yılına ilişkin Sovereign Rating raporlarının gözden geçirilme ve açıklanma takvimini duyurmuştur. Buna göre ilk gözden geçirme 22/01/2027, ikinci gözden geçirme ise 23/07/2027 tarihlerinde yapılacaktır. Bildirim rutin bir takvim açıklaması olup şirketlerin operasyonel veya finansal yapısını doğrudan etkilememektedir.",
+      "ts": "2026-12-02T12:01:07.076928+03:00"
     }
   },
-  "updated_at": "2026-12-02T11:01:03.291792+03:00",
+  "updated_at": "2026-12-02T12:01:07.076928+03:00",
   "version": 1
 }

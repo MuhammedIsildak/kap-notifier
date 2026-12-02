@@ -1207,8 +1207,29 @@
         "source": "jcrer İzmir Demir Çelik Bildirim 011226.pdf"
       },
       "ts": "2026-12-01T20:01:07.180726+03:00"
+    },
+    "1705055": {
+      "hash": "9eb7850cc16564bb",
+      "info": {
+        "action": "Not artırımı",
+        "agency": "Turkrating",
+        "attachments": [
+          "4028328da1fcbb9e01a235d226ab2089"
+        ],
+        "current": "TR AA-",
+        "details": [],
+        "entity": "Burgan Leasing Basın Özeti_2026_Nihai",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "Burgan Leasing Seçilmiş Finansal Göstergeleri (1.000 TL) 2021 2022 2023 2024 2025 2026/06 Aktif Toplamı 5.204.101 7.741.780 12.292.576 13.762.185 20.629.670 23.619.170 Aktif Büyüme Oranı (%) 33,1 43,6 64,5 12,0 49,9 14,5 Toplam Leasing Alac",
+          "Tahsili gecikmiş alacak (TGA) oranında sektör ve peer grup ortalamalarının belirgin şekilde üzerine çıkacak kalıcı bir bozulma yaşanması, yeniden yapılandırılan müşterilerde ödeme güçlüğü yaşanması / risk yoğunlaşmasında artış, Burgan Bank "
+        ],
+        "source": "Burgan Leasing Basın Özeti_2026_Nihai.pdf"
+      },
+      "ts": "2026-12-02T12:01:07.076928+03:00"
     }
   },
-  "updated_at": "2026-12-02T11:01:03.291792+03:00",
+  "updated_at": "2026-12-02T12:01:07.076928+03:00",
   "version": 1
 }
