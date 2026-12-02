@@ -1,24 +1,5 @@
 {
   "items": {
-    "1699507": {
-      "analysis_points": [
-        "Sermaye 4.900.000 TL'den 10.000.000 TL'ye %104 oranında artırılmaktadır → Rüçhan haklarının tamamen kısıtlanması mevcut ortakların pay oranlarında seyreltmeye yol açacaktır",
-        "TTK 376 maddesi kapsamında yürütülen çalışmalar gündemdedir → Özkaynak yapısının durumu ve olası sermaye tamamlama veya borç yapılandırma ihtiyacı incelenmelidir",
-        "Şirketin zarara uğratılmasına ilişkin tahsil süreçleri takip edilmelidir → Tahsilatların nakit akışına ve bilanço dışı varlık kazanımlarına olası etkisi izlenmelidir"
-      ],
-      "category": "Sermaye kaybı",
-      "has_document": true,
-      "hash": "ca7a874e10c20ca0",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "TTK 376 kapsamında sermaye kaybı ve borca batıklık süreci yürütülmektedir",
-        "Geçmiş dönem işlemleri nedeniyle şirketin zarara uğratıldığı ve faillerden tahsil için adli/idari süreç başlatıldığı belirtilmiştir",
-        "Mevcut ortakların rüçhan haklarının tamamen sınırlandırılması suretiyle tahsisli sermaye artırımı öngörülmektedir"
-      ],
-      "summary": "CASA Emtia Petrol Kimyevi ve Türevleri Sanayi ve Ticaret A.Ş., 18.12.2026 tarihinde yapılacak 2025 yılı Olağan Genel Kurul toplantı gündemini yayımlamıştır. Gündemde şirketin sermaye kaybı ve Türk Ticaret Kanunu'nun (TTK) 376. maddesi kapsamındaki çalışmaların değerlendirilmesi yer almaktadır. Ayrıca şirket esas sermayesinin 4.900.000 TL'den 10.000.000 TL'ye çıkarılması ve artırılacak 5.100.000 TL'lik kısmın rüçhan hakları tamamen kısıtlanarak tahsisli satış yöntemiyle gerçekleştirilmesi görüşülecektir.",
-      "ts": "2026-11-18T13:00:58.036111+03:00"
-    },
     "1699570": {
       "analysis_points": [
         "14.11.2025 tarihli eski notlar geçerli → Yeni not henüz açıklanmadı, revizyon süreci devam ediyor",
@@ -6386,8 +6367,21 @@
       "red_flags": [],
       "summary": "Dünya Kredi Derecelendirme A.Ş. (WR-World Rating), Türkiye'nin 2027 yılına ilişkin Sovereign Rating raporlarının gözden geçirilme ve açıklanma takvimini duyurmuştur. Buna göre ilk gözden geçirme 22/01/2027, ikinci gözden geçirme ise 23/07/2027 tarihlerinde yapılacaktır. Bildirim rutin bir takvim açıklaması olup şirketlerin operasyonel veya finansal yapısını doğrudan etkilememektedir.",
       "ts": "2026-12-02T12:01:07.076928+03:00"
+    },
+    "1705121": {
+      "analysis_points": [
+        "Sermaye 69.000.000 TL, mevcut toplantı nisabı 11.231.227 TL → Asgari toplantı nisabı sağlanamadığı için karar alınamamıştır, yeni toplantı tarihi beklenmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "48e0a9d7e6f649df",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.'nin 02.12.2026 tarihli genel kurul toplantısına ilişkin hazır bulunanlar listesi yayımlanmıştır. Şirketin 69.000.000 TL sermayesine karşılık mevcut toplantı nisabı 11.231.227 TL olarak gerçekleşmiştir. Bildirim rutin bir genel kurul prosedürü olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-02T13:01:01.414142+03:00"
     }
   },
-  "updated_at": "2026-12-02T12:01:07.076928+03:00",
+  "updated_at": "2026-12-02T13:01:01.414142+03:00",
   "version": 1
 }
