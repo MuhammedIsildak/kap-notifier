@@ -6380,8 +6380,82 @@
       "red_flags": [],
       "summary": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.'nin 02.12.2026 tarihli genel kurul toplantısına ilişkin hazır bulunanlar listesi yayımlanmıştır. Şirketin 69.000.000 TL sermayesine karşılık mevcut toplantı nisabı 11.231.227 TL olarak gerçekleşmiştir. Bildirim rutin bir genel kurul prosedürü olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-02T13:01:01.414142+03:00"
+    },
+    "1705163": {
+      "analysis_points": [
+        "Yatırımcı sunumu yayımlandı → Şirketin güncel operasyonel ve finansal hedefleri sunum üzerinden teyit edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "9f39e6b8d877c43a",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "PC İletişim ve Medya Hizmetleri Sanayi Ticaret A.Ş., 14 Aralık 2026 tarihinde bir yatırımcı bilgilendirme toplantısı düzenleyeceğini duyurdu. Toplantı detayları ve katılım linki şirket web sitesinde paylaşılmıştır.",
+      "ts": "2026-12-02T15:01:00.568180+03:00"
+    },
+    "1705166": {
+      "analysis_points": [
+        "Yönetim kurulu üye değişiklikleri → Şirketin stratejik karar alma süreçlerinde bir değişiklik olup olmadığı izlenmeli",
+        "İstifa eden üyelerin yerine atanacak isimler → Kurumsal yönetim ilkeleri açısından değerlendirilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "866a5f6e4f648bd2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Yönetim kurulunda toplu istifa süreci",
+        "Yönetim yapısında belirsizlik"
+      ],
+      "summary": "Quick Sigorta A.Ş.'nin 02.12.2026 tarihli Olağanüstü Genel Kurulu'nda, Levent Uluçeçen'in istifasıyla boşalan yönetim kurulu üyeliğine Mustafa Necat Özdemir'in seçimi onaylandı. Ayrıca toplantı sırasında mevcut yönetim kurulu üyelerinden bazılarının istifa ettiği bilgisi paylaşıldı.",
+      "ts": "2026-12-02T15:01:00.568180+03:00"
+    },
+    "1705177": {
+      "analysis_points": [
+        "TSRS uyum süreci → Şirketin regülasyon uyum maliyetleri ve raporlama şeffaflığı açısından takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "2793ed9a81140caa",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Quick Sigorta A.Ş., 2026 yılı sürdürülebilirlik raporu güvence denetimi için Güreli Yeminli Mali Müşavirlik ve Bağımsız Denetim Hizmetleri A.Ş.'yi seçti. Karar, 02.12.2026 tarihli Olağanüstü Genel Kurul'da onaylandı.",
+      "ts": "2026-12-02T15:01:00.568180+03:00"
+    },
+    "1705179": {
+      "analysis_points": [
+        "4 milyar TL borçlanma tavanı → Şirketin net borç/FAVÖK rasyosuna etkisi ve faiz yükü hesaplanmalı",
+        "Vade 2 yıl → Şirketin nakit akış projeksiyonları ile borç geri ödeme takvimi uyumu kontrol edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "57cfbf439d63bd08",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "4 milyar TL'lik yüksek borçlanma tavanı",
+        "Kısa vadeli (2 yıl) borçlanma yapısı"
+      ],
+      "summary": "Tiryaki Agro Gıda Sanayi ve Ticaret A.Ş., halka arz edilmeksizin 4 milyar TL'ye kadar borçlanma aracı ihracı için Yönetim Kurulu'na 15 ay süreyle yetki verdi. İhraç işlemleri için Ziraat Yatırım ile aracılık sözleşmesi imzalanmasına karar verildi.",
+      "ts": "2026-12-02T15:01:00.568180+03:00"
+    },
+    "1705184": {
+      "analysis_points": [
+        "Pay oranı %11,08'e yükseldi → Hissedar yapısındaki konsolidasyonun yönetim üzerindeki etkisi izlenmeli",
+        "İşlem tutarı 1,25 mn TL → Şirket paylarına olan güvenin bir göstergesi olarak değerlendirilmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "2fece100d4c2082d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "GÜRİŞ İnşaat ve Mühendislik A.Ş., 02.12.2026 tarihinde 7,91 TL ortalama fiyattan 158.011 TL nominal değerli MOGAN Enerji payı alımı gerçekleştirdi. Bu işlemle birlikte GÜRİŞ'in MOGAN sermayesindeki payı %11,0838 seviyesine ulaştı.",
+      "ts": "2026-12-02T15:01:00.568180+03:00"
     }
   },
-  "updated_at": "2026-12-02T13:01:01.414142+03:00",
+  "updated_at": "2026-12-02T15:01:00.568180+03:00",
   "version": 1
 }
