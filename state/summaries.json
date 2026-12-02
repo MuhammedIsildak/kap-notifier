@@ -6610,8 +6610,80 @@
       ],
       "summary": "SÜMER FAKTORİNG A.Ş. yönetiminde Tasarruf Mevduatı Sigorta Fonu (TMSF) Kurulu kararıyla üst düzey değişiklik yapılmıştır. 25.11.2026 tarihli ve 2026/817 iş sayılı karar uyarınca Genel Müdürlük görevine İsmail Hatunoğlu, CEO'luk görevine Arif Kürşad Orhun atanırken, eski Genel Müdür Serhat Kutlu'nun görevi sona ermiştir.",
       "ts": "2026-12-02T20:01:02.410714+03:00"
+    },
+    "1705683": {
+      "analysis_points": [
+        "Bedelsiz sermaye artırımı tescil edildi → Şirketin ödenmiş sermayesi güncellendi, hisse adetleri ve fiyatı piyasada bölünmeye uğradı"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "de0f1cb66bae72ff",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Flap Kongre Toplantı Hizmetleri Otomotiv ve Turizm A.Ş.'nin bedelsiz sermaye artırımı tescil edilmiştir. Bu işlem şirketin özkaynak yapısında nominal bir değişim yaratırken, piyasa değerini doğrudan etkileyen operasyonel bir nakit akışı yaratmaz.",
+      "ts": "2026-12-02T21:01:00.412280+03:00"
+    },
+    "1705706": {
+      "analysis_points": [
+        "Cezalı vergi tarhiyatı kaldırıldı → Şirketin nakit akışı üzerinde olası dava karşılığı riski ortadan kalktı",
+        "İstinaf süreci lehte tamamlandı → Temyiz aşaması ve olası Danıştay süreçleri takip edilmelidir"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "c44c36f646fec80a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "CASA Emtia Petrol Kimyevi ve Türevleri Sanayi ve Ticaret A.Ş.'nin 16.02.2026 tarihli açıklamasına konu olan vergi uyuşmazlığında, İstanbul Bölge İdare Mahkemesi 4. Vergi Dava Dairesi şirket lehine karar vermiştir. Cezalı vergi tarhiyatlarının kaldırılmasına hükmedilmiştir. Bu karar, şirketin nakit çıkışı yaratabilecek potansiyel bir vergi yükümlülüğünden kurtulması açısından finansal risklerin azalması yönünde olumludur.",
+      "ts": "2026-12-02T21:01:00.412280+03:00"
+    },
+    "1705708": {
+      "analysis_points": [
+        "Net kar payı 2.163.498.324 TL, ödeme tarihi 07.12.2026 → Şirketin bu tarihteki likidite ve nakit pozisyonu doğrudan azalacak",
+        "Genel kanuni yedek akçe 243.082.789 TL ayrıldı → Yasal yedekler artarken özkaynak kalemi kardan düşülerek güncellenecek"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "b49afddb2d86297e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2.163.498.324 TL net nakit çıkışı şirketin likidite ve net nakit/borç pozisyonunu etkileyecektir"
+      ],
+      "summary": "Oyak Çimento Fabrikaları A.Ş.'nin 02.12.2026 tarihli Olağanüstü Genel Kurulunda, geçmiş yıl karlarından 2.430.827.892 TL brüt kar payı dağıtılması ve 243.082.789 TL genel kanuni yedek akçe ayrılması kararlaştırılmıştır. Pay sahiplerine toplam 2.430.827.892 TL brüt, 2.163.498.324 TL net nakit kar payının tek seferde 07.12.2026 tarihinde ödenmesi teklifi oy çokluğuyla kabul edilmiştir. Bu yüksek tutarlı nakit temettü dağıtımı şirketin serbest nakit akışından önemli bir nakit çıkışına işaret etmektedir.",
+      "ts": "2026-12-02T21:01:00.412280+03:00"
+    },
+    "1705709": {
+      "analysis_points": [
+        "Toplam alım bedeli 8.833.864.400 TL → Emlak Konut'un kısa vadeli nakit çıkışı ve fonlama maliyeti artabilir",
+        "Payların %75'i üç GYO'ya devredildi → Emlak Konut'un nihai payı %5'e düşerek konsolide edilecek risk ve proje maliyeti paylaştırıldı"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "6b9329c3391ca98c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "8.833.864.400 TL tutarındaki büyük nakit/finansman çıkışının şirket likiditesine ve borçlanma ihtiyacına etkisi izlenmelidir"
+      ],
+      "summary": "Emlak Konut GYO, TOKİ ile imzaladığı protokol kapsamında İstanbul Başakşehir Mahmutbey'deki 195.736,34 m²'lik taşınmazların %80 payını 8.833.864.400 TL bedelle satın almıştır. Bu tutarın %75'lik kısmı Ziraat GYO, Halk GYO ve Vakıf GYO'ya eşit olarak (%25'er) devredilmiş; nihai paylar Emlak Konut %5, TOKİ %20 ve üç kamu GYO'su %25'er olarak belirlenmiştir. İşlem, büyük ölçekli bir gayrimenkul portföy edinimi ve kamusal GYO'lar arası iş birliği içermektedir.",
+      "ts": "2026-12-02T21:01:00.412280+03:00"
+    },
+    "1705723": {
+      "analysis_points": [
+        "Sigorta 1 yıl süreyle yenilendi → Kurumsal yönetim uyum kriteri karşılandı, finansal tabloya maddi bir etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "44c0e1d94e90cf4e",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Oyak Çimento Fabrikaları A.Ş., SPK Kurumsal Yönetim İlkeleri gereğince Yönetici Sorumluluk Sigortası'nı 1 yıl süreyle yenilemiştir. Bu bildirim rutin kurumsal yönetim uygulaması niteliğindedir.",
+      "ts": "2026-12-02T21:01:00.412280+03:00"
     }
   },
-  "updated_at": "2026-12-02T20:01:02.410714+03:00",
+  "updated_at": "2026-12-02T21:01:00.412280+03:00",
   "version": 1
 }
