@@ -1,139 +1,5 @@
 {
   "items": {
-    "1699968": {
-      "analysis_points": [
-        "Kullanılan fon 657,9 mn TL → Halka arz sonrası planlanan yatırımların gerçekleşme oranı izlenmeli",
-        "Kalan fonun nemalandırılması → Şirketin nakit yönetim stratejisi ve faiz geliri performansı takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "8c922b2183dc39b8",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Vişne Madencilik, halka arzdan elde edilen net 876,1 milyon TL fonun 30.09.2026 itibarıyla 657,9 milyon TL'sinin izahnamede belirtilen amaçlar doğrultusunda kullanıldığını açıklamıştır. Kalan tutarın değerinin korunması amacıyla nemalandırıldığı belirtilmiştir.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1699976": {
-      "analysis_points": [
-        "JCR Avrasya ulusal notu AAA (tr) olarak teyit etti, görünüm Negatif kaldı → borçlanma maliyetlerinde artış riski ve refinancing koşulları izlenmeli",
-        "Uluslararası not BB+ (Negatif) seviyesinde → döviz bazlı borç servisi ve dış finansman erişimi açısından risk barındırıyor"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "69d91ba2bdeb0b49",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Uzun vadeli uluslararası ve ulusal not görünümleri Negatif olarak belirlenmiştir",
-        "Likidite yönetiminde etkinlik ve sürdürülebilir faaliyetlerden nakit akışı yaratma kapasitesi risk unsuru olarak vurgulanmıştır"
-      ],
-      "summary": "JCR Avrasya, AG Anadolu Grubu Holding A.Ş.'nin kredi derecelendirme notunu teyit etmiştir. Uzun vadeli ulusal not AAA (tr) olarak korunurken, görünüm Negatif olarak belirlenmiştir. Uzun vadeli uluslararası not ise BB+ ve görünümü Negatif olarak teyit edilmiştir.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1699981": {
-      "analysis_points": [
-        "Bağımsız üye ataması → Şirketin stratejik kararlarında değerleme disiplini ve kurumsal yönetim kalitesinde değişim potansiyeli izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "fac2492911fbb4d4",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Tek-Art İnşaat, yönetim kuruluna bağımsız üye adayı olarak kurumsal finansman ve M&A uzmanı Berke Sertoğlu'nun önerildiğini duyurmuştur. Adayın özgeçmişi, şirket değerleme ve sermaye piyasası işlemleri üzerine yoğunlaşmaktadır.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1699988": {
-      "analysis_points": [
-        "SPK suç duyurusu → Şirket paylarındaki manipülasyon iddialarının kurumsal itibar ve yatırımcı algısı üzerindeki etkisi izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "01e7599726c09a68",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Kardemir Çelik, SPK'nın 13 Kasım 2026 tarihli bülteninde KARCL paylarında işlem yapan bazı kişiler hakkında suç duyurusunda bulunulmasına karar verildiğini ancak bu kişilerin şirket yönetimi, hakim ortaklar veya çalışanlar olmadığını açıklamıştır. Şirket, faaliyetlerin kesintisiz devam ettiğini belirtmiştir.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1700003": {
-      "analysis_points": [
-        "Nakit ve nakit benzerleri 477 mn TL'den 239.5 mn TL'ye düştü → likidite tamponunda daralma var, kısa vadeli yükümlülüklerin çevrilebilirliği izlenmeli",
-        "Ticari alacaklar 7.761.482.529 TL seviyesinde bulunuyor → tahsilat hızı ve işletme sermayesi ihtiyacı yakından takip edilmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "5916360075583b1c",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Nakit ve nakit benzerleri 31 Mart 2026'daki 477.077.913 TL seviyesinden 30 Eylül 2026 itibarıyla 239.533.595 TL'ye gerilemiştir"
-      ],
-      "summary": "Arena Bilgisayar ve bağlı ortaklıklarının 30 Eylül 2026 tarihli ara dönem özet konsolide finansal tabloları yayımlanmıştır. Şirketin dönen varlıkları 10.691.774.181 TL, toplam varlıkları ise 11.549.241.280 TL olarak gerçekleşmiştir. Rapor dönemi itibarıyla sınırlı denetimden geçen tablolarda olumsuz bir husus yer almamıştır.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1700004": {
-      "analysis_points": [
-        "Arena Connect'in %100 hissesi kolaylaştırılmış birleşmeyle devralındı → konsolidasyon yapısı sadeleşti, operasyonel maliyet tasarrufları izlenmeli",
-        "Faaliyet raporu sınırlı denetimden geçti ve olumsuz görüşe rastlanmadı → finansal tabloların güvenilirliği teyit edildi"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "5c9e5cd0780f6b53",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Arena Bilgisayar, 30 Eylül 2026 sona eren döneme ait ara dönem faaliyet raporunu ve bağımsız denetim raporunu yayımlamıştır. Raporda, Arena Connect'in kolaylaştırılmış birleşme yöntemiyle devralındığı bilgisi yer almaktadır. Bu gelişme, operasyonel maliyetlerin azaltılması ve iştirak yapısının sadeleştirilmesi açısından önem taşımaktadır.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1700008": {
-      "analysis_points": [
-        "Olağanüstü yedeklerden dağıtılacak tutar ve tarih belgede belirtilmedi → genel kurul gündem maddesi kesinleştiğinde nakit çıkışı ve temettü verimi hesaplanmalı",
-        "Öneri 21 Aralık 2026'daki Genel Kurul'da oylanacak → onaylanması durumunda yıl sonu net nakit pozisyonu ve borçlanma ihtiyacı yeniden gözden geçirilmeli"
-      ],
-      "category": "Temettü",
-      "has_document": true,
-      "hash": "06de7329719c278c",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Aygaz A.Ş., 21 Aralık 2026 tarihinde olağanüstü yedeklerden ve geçmiş yıl karlarından kar dağıtımı yapılması önerisini görüşmek üzere Olağanüstü Genel Kurul toplantısına çağrı yapmıştır. Bu karar, şirketin nakit temettü ödemesi veya ortaklara sermaye iadesi/temettü avansı niteliğinde ek likidite transferi yapabileceğini göstermektedir. Analist için bu durum, şirketin serbest nakit akışı ve temettü verimliliği beklentilerini doğrudan etkiler.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1700010": {
-      "analysis_points": [
-        "Uluslararası not 'BB+' ve 'Negatif' görünüm → Dış borçlanma maliyetleri ve refinansman riskleri üzerindeki baskı izlenmeli",
-        "Ulusal not 'AAA' → Yerel piyasalardaki kredi itibarının ve borç çevirme kapasitesinin güçlü olduğu teyit edilmiştir"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "44d81681c88c7805",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Uluslararası not görünümünün 'Negatif' olması"
-      ],
-      "summary": "JCR Eurasia Rating, AG Anadolu Grubu Holding'in ulusal notlarını \"AAA (tr)\" ve \"J1+ (tr)\" olarak stabil görünümle teyit etmiştir. Uluslararası not ise \"BB+\" seviyesinde ve \"Negatif\" görünümle teyit edilmiştir.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
-    "1700011": {
-      "analysis_points": [
-        "412,5 mn TL nakit çıkışı → Aygaz'ın kısa vadeli likidite pozisyonu ve nakit akışı üzerindeki etkisi değerlendirilmeli",
-        "İştirakin 1,55 milyar TL'lik sermaye artırımı → İştirakin operasyonel sürdürülebilirliği ve Aygaz'ın iştirak değerlemesi üzerindeki etkisi izlenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "e10ca2a03ca5bd19",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "İştirakin yüksek tutarlı geçmiş yıl ve cari dönem zararları",
-        "Sermayenin 5 milyon TL'ye düşürülmesi (teknik iflas riski)"
-      ],
-      "summary": "Aygaz A.Ş., %27,5 pay sahibi olduğu iştiraki Kolay Gelsin Dağıtım Hizmetleri A.Ş.'nin sermaye artırımına katılarak 412,5 milyon TL rüçhan hakkını 30 Kasım 2026'ya kadar ödeyeceğini duyurmuştur. İştirakin sermayesi, eş zamanlı olarak geçmiş yıl ve cari dönem zararlarının mahsubu ile 5 milyon TL'ye düşürülmüştür.",
-      "ts": "2026-11-18T19:01:04.229481+03:00"
-    },
     "1700056": {
       "analysis_points": [
         "Şahsi malvarlığı tedbiri kaldırıldı → Şirketin ticari ve operasyonel faaliyetlerinin süreç boyunca etkilenmediği belirtilmiştir"
@@ -6672,8 +6538,80 @@
       ],
       "summary": "Polisan Holding A.Ş., zorunlu pay alım teklifi sürecine ilişkin SPK onaylı bilgi formunun güncellendiğini bildirdi. Söz konusu süreç, şirket ortaklık yapısı ve sermaye piyasası yükümlülükleri açısından stratejik önem taşımaktadır. İşlem, fon çıkışı ve sahiplik yapısının değişimi potansiyeli barındırmaktadır.",
       "ts": "2026-12-02T19:01:02.523838+03:00"
+    },
+    "1705658": {
+      "analysis_points": [
+        "Bedelli ve bedelsiz sermaye artırımı SPK onaylandı → Şirketin özkaynak tabanı güçlenirken pay başına hisse değeri ve rüçhan hakları süreci takip edilmeli",
+        "Bedelli sermaye artışı tutarı KAP ekinde yer alıyor → Şirkete girecek net nakit girişi ve fonun kullanım yeri incelenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "d43e628c896b849b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "BURSA ÇİMENTO FABRİKASI A.Ş., şirket sermayesinin bedelli ve bedelsiz artırımına ilişkin Sermaye Piyasası Kurulu (SPK) onayını duyurmuştur. Bu işlem şirketin özkaynak yapısını ve ödenmiş sermayesini doğrudan değiştirecektir.",
+      "ts": "2026-12-02T20:01:02.410714+03:00"
+    },
+    "1705664": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisi istifa etti → Şirketin kamuyu aydınlatma süreçlerinde geçici aksama olup olmadığı yeni atamayla izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "bc76e454cffe61a3",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ATLANTİS YATIRIM HOLDİNG A.Ş. bünyesinde 12.09.2025 tarihinden beri Yatırımcı İlişkileri Bölümü Yöneticisi olan Burak Deniz 02.12.2026 tarihi itibarıyla görevinden istifa etmiştir. Bu ayrılış rutin bir idari personel değişikliği olup şirketin finansal yapısına veya kredi profiline doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-02T20:01:02.410714+03:00"
+    },
+    "1705665": {
+      "analysis_points": [
+        "Haklar bedelsiz olarak devralındı → Şirketin varlık tabanında ve operasyonel hacminde potansiyel büyüme yaratıp yaratmadığı yeni projelerle takip edilmeli",
+        "Devre ilişkin finansal büyüklük veya maliyet metinde belirtilmedi → Ek sözleşme şartları ve taahhütler incelenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "0c64c17affc6ab62",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş., Emlak Konut GYO A.Ş. ve Bainbridge Gayrimenkul Ticaret A.Ş. ile akdedilen Sözleşme Devri Protokolü ile Emlak Konut GYO ve Bainbridge arasındaki iş birliği protokolünün tarafı haline gelmiştir. Bainbridge Gayrimenkul adına düzenlenen tüm haklar bedelsiz olarak Katılımevim'e geçmiştir.",
+      "ts": "2026-12-02T20:01:02.410714+03:00"
+    },
+    "1705672": {
+      "analysis_points": [
+        "İhraç tavanı için SPK'ya başvuru yapıldı → Onaylanacak tavan tutarı ve borçlanma maliyetleri şirketin finansman stratejisini belirler",
+        "İhracın vadesi ve faiz yapısı açıklanmadı → Gerçekleşmesi durumunda kısa vadeli borç stoku ve faiz gideri yüküne etkisi hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "fdfab68c976fc523",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "KOÇ SİSTEM BİLGİ VE İLETİŞİM HİZMETLERİ A.Ş., ihraç tavanına ilişkin 02.12.2026 tarihinde Sermaye Piyasası Kurulu'na (SPK) başvuru gerçekleştirmiştir. Bu başvuru şirketin gelecekteki borçlanma araçları ihracı yoluyla finansman sağlaması açısından önem taşımaktadır.",
+      "ts": "2026-12-02T20:01:02.410714+03:00"
+    },
+    "1705679": {
+      "analysis_points": [
+        "TMSF kararıyla yönetim değişti → Şirketin operasyonel devamlılığı, kredi limitleri ve borç servis kapasitesi risk altında olabilir",
+        "Eski genel müdürün görevi sona erdi ve yeni CEO/Genel Müdür atandı → Yeni yönetimin ilk bilançoda açıklayacağı strateji ve karşılık politikaları izlenmeli"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "4981b427aadab8c6",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "TMSF Kurul kararıyla yönetim ve üst düzey atama yapılması",
+        "Genel Müdür ve CEO pozisyonlarında ani değişim"
+      ],
+      "summary": "SÜMER FAKTORİNG A.Ş. yönetiminde Tasarruf Mevduatı Sigorta Fonu (TMSF) Kurulu kararıyla üst düzey değişiklik yapılmıştır. 25.11.2026 tarihli ve 2026/817 iş sayılı karar uyarınca Genel Müdürlük görevine İsmail Hatunoğlu, CEO'luk görevine Arif Kürşad Orhun atanırken, eski Genel Müdür Serhat Kutlu'nun görevi sona ermiştir.",
+      "ts": "2026-12-02T20:01:02.410714+03:00"
     }
   },
-  "updated_at": "2026-12-02T19:01:02.523838+03:00",
+  "updated_at": "2026-12-02T20:01:02.410714+03:00",
   "version": 1
 }
