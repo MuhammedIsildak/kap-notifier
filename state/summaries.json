@@ -1,64 +1,5 @@
 {
   "items": {
-    "1700056": {
-      "analysis_points": [
-        "Şahsi malvarlığı tedbiri kaldırıldı → Şirketin ticari ve operasyonel faaliyetlerinin süreç boyunca etkilenmediği belirtilmiştir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "8b4f98e195440beb",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ŞA-RA ENERJİ İNŞAAT TİCARET VE SANAYİ A.Ş. pay sahibi ve Yönetim Kurulu üyesi Şadi Türk'ün şahsi malvarlığına yönelik tedbirlerin adli makam kararıyla kaldırıldığını bildirdi. Açıklamaya göre tedbirler şahsi olup şirketin malvarlığına, banka hesaplarına veya operasyonlarına yansımamıştır.",
-      "ts": "2026-11-18T21:01:10.822306+03:00"
-    },
-    "1700068": {
-      "analysis_points": [
-        "Kredi notu B2'den B3'e indirildi → Borçlanma maliyetlerinde artış ve yeni finansman maliyetlerinin yükselmesi beklenmelidir",
-        "Görünüm Negatif'ten Durağan'a revize edildi → Yönetimin refinansman riskini bertaraf edici adımları ve azalan capex programı nakit akışı toparlanması için yakından izlenmelidir"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "c1322ea71c6faa81",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kredi notu B3 seviyesine (çöp seviye alt sınırı / yüksek risk) düşürüldü",
-        "Temel pazarlarda arz fazlası ve durgun talep baskısı devam ediyor"
-      ],
-      "summary": "Uluslararası kredi derecelendirme kuruluşu Moody's, 18.11.2026 tarihinde TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.'nin kredi notunu B2'den B3'e indirmiş ve görünümünü Negatif'ten Durağan'a revize etmiştir. Not indirimine Avrupa'daki arz fazlası/durgun talep ile yoğun yatırım programının serbest nakit akışı üzerindeki baskısı gerekçe gösterilirken, borç vade profilini iyileştirme adımları ve azalan capex beklentisi Durağan görünümü desteklemiştir.",
-      "ts": "2026-11-18T21:01:10.822306+03:00"
-    },
-    "1700079": {
-      "analysis_points": [
-        "Değerleme kuruluşu seçimi güncellendi → Şirketin finansal tablolarına veya nakit akışına doğrudan bir etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "d5a55eb346e7f91c",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., 2026 yılı için portföye alınabilecek varlıklar adına değerleme hizmeti alacağı kuruluşları Yetkin Gayrimenkul Değerleme ve Danışmanlık A.Ş. ve Terra Gayrimenkul Değerleme ve Danışmanlık A.Ş. olarak SPK onayıyla güncellemiştir. Bu bildirim rutin idari ve operasyonel bir güncelleme niteliğinde olup şirketin finansal yapısına veya kredi profiline doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-18T21:01:10.822306+03:00"
-    },
-    "1700082": {
-      "analysis_points": [
-        "Toplam yatırım tutarı 10.000.000 ABD Doları → 31.12.2030 tarihine kadar kademeli ödenecek olup dönemsel nakit çıkışları ATP Capital'in likidite projeksiyonlarına yansıtılmalıdır",
-        "Hedef şirketlerde %51 pay edinimi planlanıyor → İşlem tamamlandığında Nuclean ve BA Steel konsolidasyon kapsamına girebilir, bu da grup finansallarına yeni varlık ve yükümlülükler ekleyecektir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "ac67f5dfebece99d",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırım taahhüdünün 31.12.2030 tarihine kadar zamana yayılması nakit çıkış planlamasının uzun vadeli ve kademeli olacağını gösterir"
-      ],
-      "summary": "ATP Yazılım ve Teknoloji A.Ş. bağlı ortaklığı ATP Capital'in %45,10 ortak olduğu Ata Temiz Enerji, Nuclean ve BA Steel şirketlerine sermayeye katılım yoluyla yatırım yapma kararı almıştır. 18.11.2026 tarihinde imzalanan sözleşmeler kapsamında, Ata Temiz Enerji 31.12.2030 tarihine kadar her bir şirkete 5.000.000 ABD Doları olmak üzere toplam 10.000.000 ABD Doları yatırım yapacaktır ve bu işlemler sonucunda her iki şirkette de %51 oranında pay sahibi olması planlanmaktadır. Bu işlem grubun enerji ve savunma sanayii teknolojilerine yönelik sermaye tahsisini artırmaktadır.",
-      "ts": "2026-11-18T22:01:07.364956+03:00"
-    },
     "1700112": {
       "analysis_points": [
         "İhraç tavanı tutarı belgede belirtilmemiş → SPK bülteni veya ilgili ihraç belgesi kontrol edilerek limit öğrenilmeli",
@@ -6682,8 +6623,22 @@
       "red_flags": [],
       "summary": "Oyak Çimento Fabrikaları A.Ş., SPK Kurumsal Yönetim İlkeleri gereğince Yönetici Sorumluluk Sigortası'nı 1 yıl süreyle yenilemiştir. Bu bildirim rutin kurumsal yönetim uygulaması niteliğindedir.",
       "ts": "2026-12-02T21:01:00.412280+03:00"
+    },
+    "1705726": {
+      "analysis_points": [
+        "Proje bedeli 21-22 milyon USD aralığında → döviz bazlı ciroya doğrudan katkı sağlar, kur riskine karşı doğal hedge oluşturur",
+        "Tamamlanma tarihi 2027 yıl sonu → nakit akışı ve gelir tabanına yansımalar 2027 vadesine yayılacaktır"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "3c32547df9dd8047",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Prysmian Kablo ve Sistemleri A.Ş., yurt dışında yerleşik bir müşterinin enerji gemilerinin kablo tedariki işine ilişkin teklifinin onaylandığını bildirdi. Projenin toplam bedelinin KDV hariç 21.000.000 USD ile 22.000.000 USD arasında olması öngörülürken, tamamlanma tarihi 2027 yıl sonu olarak planlandı. Bu büyük ölçekli uluslararası sözleşme, şirketin döviz bazlı gelir tabanını ve ihracat hacmini doğrudan destekleyecektir.",
+      "ts": "2026-12-02T23:01:07.890305+03:00"
     }
   },
-  "updated_at": "2026-12-02T21:01:00.412280+03:00",
+  "updated_at": "2026-12-02T23:01:07.890305+03:00",
   "version": 1
 }
