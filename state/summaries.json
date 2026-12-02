@@ -6448,8 +6448,123 @@
       ],
       "summary": "K2 Faktoring A.Ş., borçlanma aracı ihraç limitine ilişkin SPK'ya başvuru yapıldığını bildirdi. Gerçekleşmesi durumunda şirketin fonlama çeşitliliği ve likidite yapısı etkilenecektir. İhraç tutarı ve vadesine ilişkin detaylar açıklama metninde yer almamaktadır.",
       "ts": "2026-12-02T17:01:12.667874+03:00"
+    },
+    "1705480": {
+      "analysis_points": [
+        "360.000.000 TL sermayeden 73.202.900 TL sermaye temsil edildi → erteleme nedeniyle nisap aranmadı, kararlar oy çokluğuyla alındı",
+        "Net kâr dağıtılmayıp geçmiş yıl karlarına aktarıldı → dağıtılabilir nakit temettü akışı gerçekleşmeyecek"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "eb60ce85a5426b7d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2025 yılı net kârının ortaklara dağıtılmayarak geçmiş yıl karlarına aktarılması nakit temettü verimini sıfırlamaktadır"
+      ],
+      "summary": "Tuğçelik Alüminyum ve Metal Mamulleri Sanayi ve Ticaret A.Ş., ilk toplantıda nisap sağlanamaması nedeniyle 02.12.2026 tarihinde 2. Olağan Genel Kurul toplantısını gerçekleştirmiştir. Toplantıda 2025 yılı finansal tabloları onaylanmış, yönetim kurulu ibra edilmiş ve 2025 yılı net dönem kârının dağıtılmayarak geçmiş yıl karlarına aktarılmasına karar verilmiştir.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705484": {
+      "analysis_points": [
+        "İhrac tavanı 3 mld TL → TL cinsinden önemli kaynak temini, mevcut TL likiditesini destekler (vade, kupon, ihrac fiyatı belgede belirtilmemiş → maliyet ve nakit akışı etkisi hesaplanamıyor, SPK onayı ve ihrac koşulları beklenmeli)",
+        "Farklı vadelerde ihraç → vade profili yönetimi esnekliği",
+        "Münhasıran yetkili yatırım kuruluşu Türkiye Emlak Katılım Bankası → dağıtım kanalı garantili, talep riski azalır"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "ed7e2bfbf8ac3895",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Alternatif Finansal Kiralama A.Ş., Emlak Varlık Kiralama A.Ş. aracılığıyla yurt içinde 3.000.000.000 TL nominal değerde, farklı vadelerde kira sertifikası ihracı kararı almıştır. Şirket fon kullanıcısı, Türkiye Emlak Katılım Bankası münhasıran yetkili yatırım kuruluşu olacak.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705485": {
+      "analysis_points": [
+        "İhrac tavanı 20 mn USD/EUR → şirketin yabancı kaynaklı finansman çeşitliliği artar, döviz cinsinden nakit girişi beklentisi (tutar, vade, kupon ve ihrac fiyatı belgede belirtilmemiş → maliyet ve nakit akışı etkisi hesaplanamıyor, SPK onayı ve ihrac koşulları beklenmeli)",
+        "Farklı vadelerde ihraç → vade profili uzatma imkanı, yeniden finansman riskinin dağıtılması",
+        "Emlak VKŞ aracılığıyla sukuk yapısı → katılım finansmanı kanalı, konvensiyonel borçlanmaya alternatif"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "63fb829d8562ec0c",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Alternatif Finansal Kiralama A.Ş., Emlak Varlık Kiralama A.Ş. aracılığıyla yurt dışında 20.000.000 USD/EUR nominal değerde, farklı vadelerde kira sertifikası ihracı kararı almıştır. Şirket fon kullanıcısı olacak, SPK'ya başvuru yapılacaktır.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705487": {
+      "analysis_points": [
+        "SPK onayı alındı → ihraç tutarı, kupon oranı ve vade koşulları netleştiğinde döviz borç servisi maliyeti hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "e9405f97cf05023f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Vestel Elektronik Sanayi ve Ticaret A.Ş., yurt dışı tahvil (Eurobond) ihracı için Sermaye Piyasası Kurulu'ndan (SPK) onay almıştır. Bu gelişme, şirketin döviz cinsinden borçlanma ve uluslararası piyasalardan uzun vadeli likidite sağlama sürecinde kritik bir aşamadır.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705518": {
+      "analysis_points": [
+        "Yönetim kurulu başkan ve vekili aile üyelerinden oluşuyor → kurumsal yönetimde bağımsız denetim/denge açısından izlenmesi gereken yapı, mali tabloya doğrudan etkisi yok",
+        "Rutin görev dağılımı → kredi profili, borç yapısı veya nakit akışı üzerinde anlık etkisi yok"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "642f160746c93a80",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Tuğçelik Alüminyum A.Ş., 2 Aralık 2026 tarihli Olağan Genel Kurul sonrası Mehmet Nergiz'i Yönetim Kurulu Başkanı, Burak Nergiz'i Başkan Vekili olarak atamıştır. Aile içi yönetim yapısı devam etmektedir.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705538": {
+      "analysis_points": [
+        "Satın alma tutarı 10,1 mn USD → brüt borç stoğunda azalma, faiz giderinde yıllık ~kupon oranı kadar tasarruf (kupon oranı belgede belirtilmemiş → tam etki hesaplanamıyor, KAP ekine bakılmalı)",
+        "İşlem 100,80 fiyatından (parın üstünde) → yeniden yapılandırma veya indirimli satın alma değil, rutin borç yönetimi",
+        "Vade 2029 → yakın vadeli ödeme yükümlülüğü yok, likidite üzerindeki etki 10,1 mn USD tek seferlik çıkış"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "9268eb91dc391541",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Türk Telekomünikasyon A.Ş., 2 Aralık 2026 tarihinde 2029 vadeli Eurobond (ISIN: XS2820499619) nominal 10.000.000 USD değerinde 100,80 fiyatından satın almıştır. Kupon tahakkuku dahil toplam ödeme 10.108.680,56 USD gerçekleşmiştir. İşlem, şirketin açık piyasada kendi borcunu geri almasıdır.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705546": {
+      "analysis_points": [
+        "İhraç tutarı ve vadesi açıklanmadı → fonlama maliyeti ve vade yapısı belirsiz, ihraç belgesi beklenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "642d79f709f7a4f9",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Varlık Kiralama A.Ş. yurt içinde kira sertifikası ihracına ilişkin yönetim kurulu kararı almıştır. Bu bildirim rutin bir ihraç tavanı hazırlığı niteliğinde olup, şirketin borçlanma araçları yoluyla likidite temin etme hamlesini gösterir.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
+    },
+    "1705547": {
+      "analysis_points": [
+        "Belge metni yok → ihrac tavanı, vade, kupon ve para birimi bilgisi yok → etki hesaplanamıyor, KAP'te tam bildirim ve SPK onayı beklenmeli",
+        "Alternatif Finansal Kiralama'nın yurt dışı ihracı (1705485) ile aynı VKŞ üzerinden → 20 mn USD/EUR tavanı bu şirket için de geçerli olabilir, doğrulama gerekir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "6f00ff4afc888773",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Emlak Varlık Kiralama A.Ş., yurt dışında kira sertifikası ihracı için yönetim kurulu kararı alındığını bildirmiştir. Belge metni sağlanmadığı için tutar, vade ve koşullar belirlenememiştir.",
+      "ts": "2026-12-02T18:01:05.732604+03:00"
     }
   },
-  "updated_at": "2026-12-02T17:01:12.667874+03:00",
+  "updated_at": "2026-12-02T18:01:05.732604+03:00",
   "version": 1
 }
