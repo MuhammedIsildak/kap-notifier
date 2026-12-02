@@ -1,39 +1,5 @@
 {
   "items": {
-    "1699389": {
-      "analysis_points": [
-        "Satın alma bedeli belirtilmedi → Palmet Mühendislik'in konsolide borçlanma ihtiyacı ve kaldıraç oranına etkisi şu an ölçülemiyor",
-        "27 Ağustos 2026 tarihli stratejinin ilk yatırımı → Trakya'daki saha ve üretim entegrasyonu için ilave capex (sermaye harcaması) bütçesi açıklanmalı"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "7e4188cfd7f8cdf6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Satın alma bedeli ve finansman yapısı paylaşılmadı → likidite ve nakit akışı üzerindeki yükü belirsiz",
-        "Kapanış koşullarının gerçekleşmesi regülasyon onaylarına tabi → süreç uzayabilir"
-      ],
-      "summary": "Palmet Mühendislik Taahhüt Servis Endüstri ve Ticaret A.Ş.'nin tamamına sahip olduğu bağlı ortaklığı Palmet Upstream Enerji Arama ve Üretim A.Ş., TBNG, Corporate Resources B.V. ve Thrace Basin Enerji A.Ş. paylarının devri için Pay Alım Sözleşmesi imzalamıştır. Bu adım, 27 Ağustos 2026 tarihli açıklamada duyurulan stratejinin ilk doğrudan yatırım hamlesidir. İşlemin tamamlanması düzenleyici kurum onaylarına ve kapanış koşullarının yerine getirilmesine bağlıdır.",
-      "ts": "2026-11-18T11:00:56.110993+03:00"
-    },
-    "1699390": {
-      "analysis_points": [
-        "İşlem bedeli ve finansman kaynağı (özkaynak vs. borç) açıklanmadı → devir sonrası net borç/FAVÖK oranı hesaplanamıyor, KAP ekine veya detaylara bakılmalı",
-        "Pay devri henüz gerçekleşmedi ve düzenleyici onaylara bağlı → 18.11.2026 itibarıyla konsolide finansallara etkisi onaylar sonrasında netleşecek"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "d1503a787658afd5",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İşlem tutarı ve ödeme koşulları açıklanmadı → fonlama maliyeti ve bilanço etkisi belirsiz",
-        "Kapanış düzenleyici onaylara bağlı → onay süreçlerinde gecikme riski mevcut"
-      ],
-      "summary": "Palmet Enerji A.Ş.'nin bağlı ortaklığı Palmet Upstream Enerji Arama ve Üretim A.Ş., Thrace Basin Natural Gas (Türkiye) Corporation (TBNG), Corporate Resources B.V. ve Thrace Basin Enerji A.Ş. paylarının devralınması için Pay Alım Sözleşmesi imzalamıştır. İşlem ile şirket Trakya'da doğal gaz arama ve üretim faaliyetlerine adım atmayı hedeflemektedir. Pay devri henüz tamamlanmamış olup, süreç ilgili kamu ve düzenleyici kurum onaylarına ile kapanış koşullarına bağlıdır.",
-      "ts": "2026-11-18T11:00:56.110993+03:00"
-    },
     "1699498": {
       "analysis_points": [
         "Bildirim içeriği detay içermiyor → somut finansal etki hesaplanamıyor, KAP ekindeki tam metin incelenmeli"
@@ -6349,8 +6315,62 @@
       "red_flags": [],
       "summary": "Türkiye İş Bankası A.Ş., toplamda 417,5 milyon ABD Doları ve 329 milyon Euro tutarında 367 gün vadeli ile 207,5 milyon ABD Doları ve 64 milyon Euro tutarında 736 gün vadeli olmak üzere dört dilimden oluşan sürdürülebilir sendikasyon kredisi anlaşması imzalamıştır. 367 gün vadeli dilimlerin maliyeti SOFR+%1,25 ve Euribor+%1,00, 736 gün vadeli dilimlerin maliyeti ise SOFR+%1,75 ve Euribor+%1,45 olarak gerçekleşmiştir. Bu işlem, bankanın dış kaynak maliyetini ve likidite yönetimini doğrudan etkileyen önemli bir borçlanma gelişmesidir.",
       "ts": "2026-12-02T10:00:59.210593+03:00"
+    },
+    "1704989": {
+      "analysis_points": [
+        "Uzun Vadeli Yabancı/Yerel Para Notu BB- / Durağan görünüm (01.12.2026) → yatırım yapılabilir seviyenin altında kalıyor, uluslararası borçlanma maliyetlerini doğrudan etkiler",
+        "Ulusal Uzun Vadeli Notu AA-(tur) / Durağan → yerel piyasada tahvil ihraçlarında referans seviye oluşturur",
+        "Hissedar Destek Notu BB- → ana hissedarın destek kapasitesi not seviyesini sınırlıyor, borçlanma koşullarında hissedar bağımlılığı sürecek"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "d72af5af515ffbe6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Fitch Ratings, 01.12.2026 tarihinde Vakıf Finansal Kiralama A.Ş.'ye ilk kez kredi derecelendirme notları atamıştır. Uzun Vadeli Yabancı ve Yerel Para Notu BB- / Durağan görünüm, Kısa Vadeli Yabancı ve Yerel Para Notu B, Ulusal Uzun Vadeli Notu AA-(tur) / Durağan ve Hissedar Destek Notu BB- olarak belirlenmiştir. Bu notlar şirketin borçlanma maliyetlerini ve sermaye piyasalarındaki borçlanma kapasitesini doğrudan etkileyecektir.",
+      "ts": "2026-12-02T11:01:03.291792+03:00"
+    },
+    "1705023": {
+      "analysis_points": [
+        "Denizli şubesi kapatıldı (30/11/2026 TTSG) → operasyonel maliyetlerde düşüş veya bölgesel hacim kaybı doğurur, finansallardaki kompozisyon değişimi izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "51cddf90f132f1fb",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Huzur Faktoring A.Ş., Denizli şubesinin 24/11/2026 tarihli YKK kararıyla kapatıldığını ve kapanışın 30/11/2026 tarihli 11719 sayılı TTSG'de yayımlandığını duyurmuştur. Şube kapanışları operasyonel daralma veya maliyet optimizasyonu açısından izlenmelidir, ancak tek başına kritik bir finansal bozulma sinyali vermez.",
+      "ts": "2026-12-02T11:01:03.291792+03:00"
+    },
+    "1705038": {
+      "analysis_points": [
+        "Şube adres değişikliği → kredi riskine veya borç servisine doğrudan etkisi yok"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "e9eb27dc75764003",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Huzur Faktoring A.Ş., Ankara şubesinin adres değişikliğinin 05/11/2026 tarihli YKK ile gerçekleştiğini ve 11/11/2026 tarih ve 11706 sayılı TTSG ile tescil edildiğini bildirmiştir. Bu açıklama operasyonel bir güncelleme niteliğinde olup mali yapı üzerinde bir değişiklik içermemektedir.",
+      "ts": "2026-12-02T11:01:03.291792+03:00"
+    },
+    "1705040": {
+      "analysis_points": [
+        "İdari işlem ve adres değişikliği → finansal tabloya veya nakit akışına etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c9c521fb7122553c",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Huzur Faktoring A.Ş., İzmir şubesinin adres değişikliğinin 23/11/2026 tarihli YKK ile gerçekleştiğini ve 01/12/2026 tarih ve 11720 sayılı TTSG ile tescil edildiğini bildirmiştir. Bu bildirim rutin bir idari işlem olup şirketin finansal yapısı veya kredi profili üzerinde doğrudan bir etki yaratmamaktadır.",
+      "ts": "2026-12-02T11:01:03.291792+03:00"
     }
   },
-  "updated_at": "2026-12-02T10:00:59.210593+03:00",
+  "updated_at": "2026-12-02T11:01:03.291792+03:00",
   "version": 1
 }
