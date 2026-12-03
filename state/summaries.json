@@ -6606,8 +6606,53 @@
       ],
       "summary": "MİA Teknoloji A.Ş. Yönetim Kurulu Başkanı Ali Gökhan Beltekin sağlık nedenleriyle 03.12.2026 itibarıyla şirket ile bağlı ortaklığı Tripy Mobility Teknoloji A.Ş.'deki yönetim kurulu başkanlığı ve üyeliği görevlerinden istifa etmiştir. Boşalan yönetim kurulu başkanlığına İhsan Ünal atanırken, başkan vekilliğine Muhammed Burak Görmez getirilmiş ve yönetim kuruluna Arzu Şahdalaman Gül seçilmiştir. Kurucu/üst düzey yönetimdeki bu ani değişiklik, şirket stratejisi ve karar alma süreçleri açısından yakından izlenmelidir.",
       "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706320": {
+      "analysis_points": [
+        "Fon kullanım raporu kabul edildi → fonların kısa vadeli borç ödemesinde mi yoksa işletme sermayesinde mi kullanılacağı KAP ekindeki rapordan kontrol edilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "6e14e37b2435393e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Fon kullanım raporundaki projelere tahsis edilen nakit tutarları metinde belirtilmedi"
+      ],
+      "summary": "VİKİNG KAĞIT VE SELÜLOZ A.Ş., 26.11.2026 tarihli tahsisli sermaye artırımına ilişkin fon kullanım yeri raporunun 03.12.2026 tarihli Yönetim Kurulu kararıyla kabul edildiğini duyurdu. SPK Pay Tebliği'nin 33. Maddesi kapsamında hazırlanan rapor, elde edilecek fonların şirketin finansal yapısında hangi alanda kullanılacağını göstermesi açısından kritik önemdedir. Belgede fonun tahsis edileceği spesifik tutar veya proje detayları metin içinde yer almamaktadır.",
+      "ts": "2026-12-03T20:01:00.363258+03:00"
+    },
+    "1706369": {
+      "analysis_points": [
+        "Tahsisli sermaye tutarı ve fiyatı açıklanmadı → mevcut pay sahiplerindeki seyreltme oranı SPK onayından sonra netleşecek"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "53736fffed2d40ca",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Tahsisli sermaye artırımının tutarı ve ihraç fiyatı bildirimde açıklanmadı"
+      ],
+      "summary": "VİKİNG KAĞIT VE SELÜLOZ A.Ş., tahsisli sermaye artırımına ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirdi. 03.12.2026 tarihinde yapılan bu açıklama, şirketin özkaynak yapısını güçlendirme ve finansman sağlama hamlesi olarak önem taşımaktadır. Tahsisli sermaye artışının tutarı ve kimlere yapılacağı sürecin mali etkisini belirleyecektir.",
+      "ts": "2026-12-03T20:01:00.363258+03:00"
+    },
+    "1706371": {
+      "analysis_points": [
+        "İhraç tavanı limiti belirtilmedi → SPK onayından sonra çıkacak toplam borçlanma sınırı bankanın bilanço büyüklüğüne oranlanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "94deef5d00e81666",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı limiti ve borçlanma aracının türü açıklanmadı"
+      ],
+      "summary": "ŞEKERBANK T.A.Ş., borçlanma aracı ihraç edilmesi amacıyla 03.12.2026 tarihinde Sermaye Piyasası Kurulu'na (SPK) ihraç tavanı başvurusunda bulundu. Banka bilançolarında fonlama çeşitliliğini artıran ve likidite yönetimi sağlayan bu başvuru, bankanın gelecekteki borçlanma maliyetleri ve vade yapısı için önem arz etmektedir. İhraç tavanı limiti ve türü bildirimde yer almamaktadır.",
+      "ts": "2026-12-03T20:01:00.363258+03:00"
     }
   },
-  "updated_at": "2026-12-03T19:01:00.593790+03:00",
+  "updated_at": "2026-12-03T20:01:00.363258+03:00",
   "version": 1
 }
