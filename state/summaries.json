@@ -1,32 +1,5 @@
 {
   "items": {
-    "1700160": {
-      "analysis_points": [
-        "Canlı sunum tarihi 19.11.2026 → Sunum içeriğindeki borç yapılandırma ve nakit akışı güncellemeleri finansal modellere yansıtılmalı"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "e96999735d95c4c5",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Zorlu Enerji Elektrik Üretim A.Ş., yatırımcılara yönelik 19 Kasım 2026 tarihinde bir canlı sunum (webcast) gerçekleştirileceğini ve katılım bağlantısının internet sitesinde yayımlandığını duyurdu. Bu bildirim rutin bir yatırımcı ilişkileri faaliyeti olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-19T12:01:01.191943+03:00"
-    },
-    "1700187": {
-      "analysis_points": [
-        "Mevcut sermaye 22.750.000 TL, artırılan tutar 277.250.000 TL (%1218,68 oranında artış) → Pay başına fiyat ve likidite yapısı bu oranda bölünerek yeniden şekillenir",
-        "Fon kaynağı Sermaye Düzeltmesi Olumlu Farkları → Şirkete taze nakit girişi sağlamaz, özkaynak kalemleri kendi içinde yer değiştirir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "1ee8688f08b0c9ae",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Plastikkart Akıllı Kart İletişim Sistemleri Sanayi ve Ticaret A.Ş., 22.750.000 TL olan ödenmiş sermayesini Sermaye Düzeltmesi Olumlu Farklarından karşılanmak suretiyle %1218,68131 oranında artırarak 300.000.000 TL'ye yükseltilmesine ilişkin SPK onayını aldı. Bu işlem iç kaynaklardan yapılan bedelsiz sermaye artırımı niteliğinde olup şirketin özkaynak yapısında nakit girişine yol açmayan bir muhasebe içi transferdir.",
-      "ts": "2026-11-19T12:01:01.191943+03:00"
-    },
     "1700249": {
       "analysis_points": [
         "Finansal borçlar için ayrılan 621,3 mn TL tamamen kullanıldı → kısa/uzun vadeli borç yükünde ve finansman giderlerinde azalış izlenmeli",
@@ -6626,8 +6599,22 @@
       ],
       "summary": "MİA Teknoloji A.Ş.'nin bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., Singapur merkezli küresel bir otonom mobilite şirketiyle otonom mobilite teknolojilerinin geliştirilmesi ve uluslararası pazarlarda yaygınlaştırılmasını kapsayan bir Mutabakat Zaptı imzalamıştır. Açıklanan anlaşmada finansal tutar veya taahhüt yer almamakla birlikte, iş birliği otonom araçlar ve yazılım altyapı sistemlerinde ortak Ar-Ge ve küresel pazarlara açılımı hedeflemektedir. Bu stratejik adım, şirketin gelecekteki büyüme potansiyeli ve uluslararası gelir çeşitliliği açısından önem taşımaktadır.",
       "ts": "2026-12-03T11:01:02.108151+03:00"
+    },
+    "1706001": {
+      "analysis_points": [
+        "İşlem teknik ve idari güncelleme → finansal tablolara, nakit akışına veya borç servisine doğrudan etkisi bulunmuyor",
+        "SPK rehber uyumu → ilgili faaliyet başlığı altındaki yasal zorunlulukların yerine getirildiği anlamına gelir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c141f51c1b8c372c",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Ekonomi Bankası A.Ş., SPK'nın 17.06.2026 tarihli ve 37/1118 sayılı kararı uyarınca Yatırım Hizmet ve Faaliyetleri ile Yatırım Kuruluşlarına İlişkin Rehber'de açılan 'G. Alım Satım Aracılığı Faaliyeti' başlığı doğrultusunda 'Kamuyu Aydınlatma Esaslarına İlişkin Duyuru' belgesini güncellemiştir. Bu bildirim teknik ve idari bir güncelleme niteliğinde olup şirketin finansal yapısında veya operasyonlarında doğrudan maddi bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-03T14:01:05.103893+03:00"
     }
   },
-  "updated_at": "2026-12-03T11:01:02.108151+03:00",
+  "updated_at": "2026-12-03T14:01:05.103893+03:00",
   "version": 1
 }
