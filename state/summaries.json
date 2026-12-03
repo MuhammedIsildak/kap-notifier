@@ -1,49 +1,5 @@
 {
   "items": {
-    "1700340": {
-      "analysis_points": [
-        "Planet-Scan AG halka arz cezası yönetim kuruluna rücu gündemi yer alıyor → Şirket üzerindeki olası finansal yük veya tazminat riski takip edilmeli",
-        "2025 yılı kâr dağıtımı önerisi görüşülecek → Şirketin nakit temettü ödeme kapasitesi ve serbest nakit akışı finansal tablolardan kontrol edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "ccb67ddeae0452bb",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Planet-Scan AG'nin halka arz başvurusu ile ilgili cezanın yönetim kurulu üyelerine rücu edilmesi gündemi, olası bir hukuki veya idari yaptırıma işaret etmektedir"
-      ],
-      "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş., 2025 yılı Olağan Genel Kurul toplantısının 22 Aralık 2026 tarihinde yapılacağını duyurmuştur. Gündem maddeleri arasında kâr dağıtımı, yönetim kurulu üyelerinin ibrası ve Planet-Scan AG'nin İsviçre Borsası'nda halka arz başvurusu ile ilgili cezanın yönetim kurulu üyelerine rücu edilip edilmeyeceği hususu yer almaktadır. Bu durum, olası bir hukuki/mali sorumluluk riskini barındırması açısından analist için önem arz etmektedir.",
-      "ts": "2026-11-19T18:01:04.737742+03:00"
-    },
-    "1700341": {
-      "analysis_points": [
-        "İmtiyazlı pay sahipleri genel kurul daveti yapıldı → A grubu imtiyazlı payların yapısı ve hakları gündem maddelerine göre incelenmeli",
-        "Belgede tutar belirtilmemiş → Etki hesaplanamıyor, KAP ekine bakılmalı"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "697e14c140f78720",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş., İmtiyazlı Pay Sahipleri Genel Kurul Toplantı Daveti yapmıştır. Bildirim rutin bir idari ve kurumsal yönetim prosedürü niteliğindedir. Şirketin operasyonel veya finansal yapısına doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-19T18:01:04.737742+03:00"
-    },
-    "1700350": {
-      "analysis_points": [
-        "Sermaye 100.000.000 TL, toplantıda temsil edilen pay 49.400.102,999 TL → Nisap koşulu sağlandı, karar yeter sayısı oluştu",
-        "Redington Turkey Holdings S.A.R.L temsilcisi Yavuz İskit önerge verdi → Hakim ortak yönetim kararlarında aktif rol alıyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "9eed85828ae69af8",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Arena Bilgisayar Sanayi ve Ticaret A.Ş., 1 Nisan 2025 – 31 Mart 2026 hesap dönemine ilişkin ertelenen olağan genel kurul toplantısını 17 Kasım 2026 tarihinde gerçekleştirmiştir. Toplantıda 100.000.000 TL toplam sermayeyi temsilen 49.400.102,999 TL itibari değerli pay hazır bulunarak nisap sağlanmıştır. Bu bildirim olağan bir kurumsal yönetim prosedürü olup, şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-19T18:01:04.737742+03:00"
-    },
     "1700372": {
       "analysis_points": [
         "Genel Müdürlük pozisyonunun vekâleten yürütülmeye devam etmesi → Kurumsal yönetim sürekliliği açısından belirsizlik yaratabilir"
@@ -6593,8 +6549,76 @@
       "red_flags": [],
       "summary": "Link Bilgisayar Sistemleri Yazılımı ve Donanımı Sanayi ve Ticaret A.Ş., olağan genel kurul sonucunu açıkladı. Bu bildirim rutin şirket içi yönetsel süreçleri kapsamakta olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-03T17:01:01.757210+03:00"
+    },
+    "1706180": {
+      "analysis_points": [
+        "Toplantıda temsil edilen pay 27.037.914 adet (toplam 105.000.000 TL sermaye) → nisap sağlandı, karar yeter sayıları sağlandı",
+        "Bağımsız denetim raporu Note Office Uluslararası Bağımsız Denetim Danışmanlık A.Ş. tarafından sunuldu → raporda yer alan olası şartlı görüş veya kısıtlar finansal analizde dikkate alınmalı"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "2529a8587a10e45e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve Ticaret A.Ş., 01.01.2025-31.12.2025 hesap dönemine ait Olağan Genel Kurul Toplantı Sonucunu açıklamıştır. Toplantıda 105.000.000 TL sermayeyi temsilen 27.037.914 adet pay hazır bulunmuş, faaliyet raporu ve finansal tablolar oy çokluğu/oybirliğiyle kabul edilmiştir. Şirketin yıllık denetim ve genel kurul onay süreçlerinin tamamlandığını gösterir.",
+      "ts": "2026-12-03T18:01:13.523508+03:00"
+    },
+    "1706193": {
+      "analysis_points": [
+        "Görev dağılımı karar metni yönetim yapısının tescili niteliğinde → stratejik karar alma süreçlerinde değişiklik yaratıp yaratmadığı takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "6f0eb2755a8a170f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve Ticaret A.Ş., yönetim kurulu görev dağılımına ilişkin bildirimde bulunmuştur. Şirket içi yönetsel görevlerin yeniden organize edilmesi rutin bir kurumsal yönetim prosedürüdür. Şirketin finansal tablolarına veya kredi riskine doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-03T18:01:13.523508+03:00"
+    },
+    "1706218": {
+      "analysis_points": [
+        "Kasım 2026 e-ticaret satış tutarı 8.223.721,72 TL, adet bazında 1.464 ürün → toplam konsolide ciro içindeki payı ve kârlılığa katkısı ara dönem bilançosunda test edilmeli",
+        "Çalışan sayısı 31.12.2025'te 2 iken 30.09.2026'da 6'ya çıktı → operasyonel büyümenin getirdiği personel gider artışı brüt marjları baskılayıp baskılamadığı incelenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "b20bf5711868ca78",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., bağlı ortaklığı Reeder E-Ticaret ve Yapay Zeka Teknolojileri A.Ş.'nin Kasım 2026 faaliyet verilerini açıklamıştır. Kasım 2025'te 3.504.093,58 TL olan e-ticaret satış tutarı, Kasım 2026'da %134,7 artışla 8.223.721,72 TL'ye yükselmiştir. Dijital kanalların büyümesi, grup gelir çeşitliliği ve operasyonel nakit akışı kalitesi açısından olumlu bir gelişmedir.",
+      "ts": "2026-12-03T18:01:13.523508+03:00"
+    },
+    "1706219": {
+      "analysis_points": [
+        "Yönetim imza yetkilerinde münhasıran ve müşterek imza sınırları belirlendi → operasyonel onay süreçlerindeki yetki dağılımı teyit edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "e24fb1f064b3b80e",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve Ticaret A.Ş., yönetim kurulu görev dağılımını güncellemiştir. Diyaddin Kasımoğlu Yönetim Kurulu Başkanlığına, Süleyman Şemdinoğlu Başkan Vekilliğine seçilmiş olup, imza yetkilerinde düzenlemeye gidilmiştir. Bu idari atama şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-03T18:01:13.523508+03:00"
+    },
+    "1706235": {
+      "analysis_points": [
+        "İhraç tavanı tutarı KAP bildiriminde belirtilmedi → onaylanan net limit ve vade yapısı izlenmeli",
+        "Mevcut borçlanma maliyetleri ve piyasa faiz oranları → şirketin fonlama maliyetine etkisi hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "3281cd55b02b687c",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İş Yatırım Menkul Değerler A.Ş., Sermaye Piyasası Kurulu'na borçlanma aracı ihraç tavanı için başvuruda bulunmuştur. Bu işlem, aracı kurumun likidite yönetimi ve fon kaynaklarının çeşitlendirilmesi amacıyla yaptığı rutin bir sermaye piyasası başvurusudur. Kredi profili üzerinde ani bir baskı yaratmaz, ancak piyasa koşullarına göre borçlanma maliyetlerinin izlenmesini gerektirir.",
+      "ts": "2026-12-03T18:01:13.523508+03:00"
     }
   },
-  "updated_at": "2026-12-03T17:01:01.757210+03:00",
+  "updated_at": "2026-12-03T18:01:13.523508+03:00",
   "version": 1
 }
