@@ -1,21 +1,5 @@
 {
   "items": {
-    "1700443": {
-      "analysis_points": [
-        "Toplantı nisabı %25 (173.750.000 TL) yerine %4.24 seviyesinde (14.748.434 pay) kalmıştır → genel kurul kararları ve yönetim ibraları ileri bir tarihe ertelenmiştir",
-        "Şirket sermayesi 347.500.000 TL'dir → sonraki çağrıda da nisap sağlanamazsa karar alma süreçleri uzayabilir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "715e386c15e5791a",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Asgari toplantı nisabı (%25) olan 173.750.000 pay yerine yalnızca 14.748.434 pay katılım sağlamıştır -> hissedar katılımı ve ilgisi oldukça düşüktür"
-      ],
-      "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş.'nin 19.11.2026 tarihinde yapılan 2025 yılı olağan genel kurul toplantısı, gerekli asgari toplantı nisabı (%25) sağlanamadığı için Yönetim Kurulu'nun belirleyeceği ileri bir tarihe ertelenmiştir. 347.500.000 TL sermayeye sahip şirketin toplantısında sadece 14.748.434 adet pay temsil edilmiştir. Bu durum rutin idari ve kurumsal bir erteleme niteliğinde olup şirketin operasyonel veya finansal yapısını doğrudan değiştirmemektedir.",
-      "ts": "2026-11-19T22:00:58.561309+03:00"
-    },
     "1700449": {
       "analysis_points": [
         "Nakit ve nakit benzerleri 31.12.2025 tarihindeki 111.780 TL'den 30.09.2026'da 61.405 TL'ye düşmüştür → Kısa vadeli likidite tamponu zayıflamıştır, kısa vadeli yükümlülüklerin (161.244.266 TL) servis edilmesi için operasyonel nakit akışı veya ek finansman gerekecektir",
@@ -6636,8 +6620,21 @@
       "red_flags": [],
       "summary": "Smart Güneş Enerjisi Teknolojileri Araştırma Geliştirme Üretim Sanayi ve Ticaret A.Ş., Yönetim Kurulu Üyeleri ve Üst Düzey Yöneticileri için düzenlenen Yönetici Sorumluluk Sigortası poliçesini şirket sermayesinin %25'ini aşan tutar üzerinden 1 yıl süreyle yenilemiştir. Bu bildirim rutin bir kurumsal yönetim ve idari işlemdir; şirketin finansal yapısı, nakit akışı veya kredi profili üzerinde doğrudan bir etkisi bulunmamaktadır.",
       "ts": "2026-12-03T21:00:59.675978+03:00"
+    },
+    "1706436": {
+      "analysis_points": [
+        "Rutin genel kurul süreci → şirket operasyonlarına veya nakit akışına doğrudan maddi bir etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "d3595530c7e87b39",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Borlease Otomotiv A.Ş., 03.12.2026 tarihinde 2025 yılı Olağan Genel Kurul Daveti ve Bilgilendirme Dokümanı'na ilişkin bildirim yayımlamıştır. Bu bildirim rutin bir genel kurul hazırlığı olup şirketin finansal yapısında veya kredi profilinde doğrudan bir değişikliğe yol açmamaktadır.",
+      "ts": "2026-12-03T23:00:58.177259+03:00"
     }
   },
-  "updated_at": "2026-12-03T21:00:59.675978+03:00",
+  "updated_at": "2026-12-03T23:00:58.177259+03:00",
   "version": 1
 }
