@@ -6637,8 +6637,21 @@
       "red_flags": [],
       "summary": "Türk Prysmian Kablo ve Sistemleri A.Ş., yurt dışında yerleşik bir müşterinin enerji gemilerinin kablo tedariki işine ilişkin teklifinin onaylandığını bildirdi. Projenin toplam bedelinin KDV hariç 21.000.000 USD ile 22.000.000 USD arasında olması öngörülürken, tamamlanma tarihi 2027 yıl sonu olarak planlandı. Bu büyük ölçekli uluslararası sözleşme, şirketin döviz bazlı gelir tabanını ve ihracat hacmini doğrudan destekleyecektir.",
       "ts": "2026-12-02T23:01:07.890305+03:00"
+    },
+    "1705738": {
+      "analysis_points": [
+        "Atanan kişilerin isimleri ve unvanları metinde açıklanmadı → operasyonel etki belirsiz, yönetim kurulu karar metni incelenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "5fbd60bbc7d0cac6",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş., 02 Aralık 2026 tarihli Yönetim Kurulu kararıyla uluslararası faaliyetler ve coğrafi/sektörel uzmanlaşmanın artırılması amacıyla üst yönetim yapısının güçlendirilmesine yönelik atamalar yapılmasına karar verildiğini bildirmiştir. Belgede atanan kişilerin unvanları, isimleri veya sayısal bir etki belirtilmemiştir. Bu durum rutin bir kurumsal idari işlem niteliğindedir.",
+      "ts": "2026-12-03T09:00:58.646986+03:00"
     }
   },
-  "updated_at": "2026-12-02T23:01:07.890305+03:00",
+  "updated_at": "2026-12-03T09:00:58.646986+03:00",
   "version": 1
 }
