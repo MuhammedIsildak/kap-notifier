@@ -6613,8 +6613,22 @@
       "red_flags": [],
       "summary": "Türk Ekonomi Bankası A.Ş., SPK'nın 17.06.2026 tarihli ve 37/1118 sayılı kararı uyarınca Yatırım Hizmet ve Faaliyetleri ile Yatırım Kuruluşlarına İlişkin Rehber'de açılan 'G. Alım Satım Aracılığı Faaliyeti' başlığı doğrultusunda 'Kamuyu Aydınlatma Esaslarına İlişkin Duyuru' belgesini güncellemiştir. Bu bildirim teknik ve idari bir güncelleme niteliğinde olup şirketin finansal yapısında veya operasyonlarında doğrudan maddi bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-03T14:01:05.103893+03:00"
+    },
+    "1706008": {
+      "analysis_points": [
+        "Bedelli ve bedelsiz oranları metinde açıklanmadı → sermaye artırımının rüçhan hakkı kullanımı ve ortaklar üzerindeki nakit çıkışı etkisi SPK onaylı ihraç belgesinden incelenmeli",
+        "Artırılan tutar belirtilmedi → şirketin özkaynak tabanına sağlayacağı nominal ve efektif katkı finansal tablolardan takip edilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "929f04a414125562",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "BURSA ÇİMENTO FABRİKASI A.Ş., bedelli ve bedelsiz sermaye artırımına ilişkin SPK onayının alındığını bildirmiştir. Bu işlem şirketin özkaynak yapısını, ödenmiş sermayesini ve hissedarlık yapısını doğrudan değiştirecektir. Analist için bu sermaye hareketi, şirketin bilanço büyüklüğünü ve fonlama yapısını izlemek adına önem taşımaktadır.",
+      "ts": "2026-12-03T15:00:59.447027+03:00"
     }
   },
-  "updated_at": "2026-12-03T14:01:05.103893+03:00",
+  "updated_at": "2026-12-03T15:00:59.447027+03:00",
   "version": 1
 }
