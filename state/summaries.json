@@ -1,131 +1,5 @@
 {
   "items": {
-    "1700372": {
-      "analysis_points": [
-        "Genel Müdürlük pozisyonunun vekâleten yürütülmeye devam etmesi → Kurumsal yönetim sürekliliği açısından belirsizlik yaratabilir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "ed3a79786f62248f",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Pardus Girişim Sermayesi Yatırım Ortaklığı A.Ş.'de vekâleten Genel Müdürlük görevini yürüten Mustafa Ümit Tahmaz istifa etmiştir. Yerine Muhammet Çelik vekâleten Genel Müdür olarak atanmıştır. Şirketin operasyonel yönetiminde vekâleten yürütülen bir süreç devam etmektedir.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700377": {
-      "analysis_points": [
-        "386 milyon TL anapara büyüklüğü → Satın alma maliyeti (ödenen tutar) açıklanmalı, portföyün tahsilat projeksiyonu ile net bugünkü değer (NBD) analizi yapılmalı",
-        "Portföy alımı → Şirketin nakit çıkışı ve borçluluk yapısı üzerindeki etkisi 2026 son çeyrek finansallarında izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "c245f20d0548a84a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Gelecek Varlık Yönetimi A.Ş., Aktif Yatırım Bankası A.Ş.'nin satışa çıkardığı 386 milyon TL anapara büyüklüğündeki 2 bireysel tahsili gecikmiş alacak portföyünü ihale yoluyla satın almıştır. Bu işlem, şirketin varlık yönetim hacmini doğrudan artıran bir büyüme hamlesidir.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700382": {
-      "analysis_points": [
-        "Komite kurulumu → Şirketin ESG (Çevresel, Sosyal, Yönetişim) skorlaması ve uzun vadeli finansman maliyetleri üzerindeki etkisi izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "c2953adba641f615",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Şeker Yatırım Menkul Değerler A.Ş., kurumsal yönetim ve sürdürülebilirlik uyum süreçleri kapsamında Sürdürülebilirlik Komitesi kurmuş ve çalışma esaslarını belirlemiştir. Bu adım, regülasyon uyumu çerçevesinde idari bir düzenlemedir.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700383": {
-      "analysis_points": [
-        "Geri alım tutarı ve vadesi açıklanmadı → Şirketin nakit pozisyonu ve likidite üzerindeki etkisi için detaylı KAP açıklaması beklenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "357a2109a5ccaf61",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "İnfo Yatırım Menkul Değerler A.Ş., finansman bonosu geri alımı yapılmasına ilişkin Yönetim Kurulu kararı almıştır. İşlem, şirketin borçlanma aracı yönetimi kapsamında rutin bir sermaye piyasası faaliyetidir.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700385": {
-      "analysis_points": [
-        "Not indirimi → Şirketin borçlanma maliyetleri ve finansman koşulları üzerinde baskı oluşturabilir",
-        "BBB- notu → Yatırım yapılabilir seviyenin alt sınırına yakınlık, finansal rasyoların yakından takibini gerektirir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "e63a3208490c59b8",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Kredi notunda bir kademe indirim",
-        "Uzun vadeli uluslararası notun BB- seviyesinde kalması"
-      ],
-      "summary": "JCR Avrasya, Durukan Şekerleme Sanayi ve Ticaret A.Ş.'nin uzun vadeli ulusal kredi notunu 'BBB (tr)' seviyesinden 'BBB- (tr)' seviyesine indirmiştir. Görünüm 'Stabil' olarak korunmuştur.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700386": {
-      "analysis_points": [
-        "Dönen varlıklardaki 35,3 mn TL'lik azalma → Likidite pozisyonu ve işletme sermayesi ihtiyacı açısından nakit akış tablosu ile karşılaştırılmalı",
-        "Ticari alacakların toplam dönen varlığa oranı (~%46) → Alacak tahsilat süresi ve alacak kalitesi yakından izlenmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "9f330621dcc9dc89",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Dönen varlıklarda 31.12.2025'e göre yaklaşık %22,6 oranında düşüş (156,4 mn TL'den 121,1 mn TL'ye)",
-        "Ticari alacakların dönen varlıklar içindeki yüksek payı"
-      ],
-      "summary": "Saray Matbaacılık Kağıtçılık Kırtasiyecilik Ticaret ve Sanayi A.Ş.'nin 30.09.2026 tarihli finansal durum tablosuna göre dönen varlıklar 121,1 milyon TL seviyesindedir. Nakit ve nakit benzerleri 4,6 milyon TL, ticari alacaklar ise 55,7 milyon TL olarak raporlanmıştır.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700390": {
-      "analysis_points": [
-        "Şube kapatma → Operasyonel giderlerde (OPEX) tasarruf sağlayıp sağlamadığı takip edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "ec1ab526c14bb4d8",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Tacirler Yatırım Menkul Değerler A.Ş., Marmaris İrtibat Bürosu'nun 30.11.2026 tarihi itibarıyla kapatılmasına karar vermiştir. Müşteri hesapları Genel Müdürlüğe devredilecek olup operasyonel bir küçülme veya verimlilik adımıdır.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700391": {
-      "analysis_points": [
-        "Yönetim kurulu yetki sınırları ve iç yönerge hükümleri → Şirketin karar alma mekanizmalarının etkinliği açısından incelenmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "4ec2157fdce902cf",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Saray Matbaacılık Kağıtçılık Kırtasiyecilik Ticaret ve Sanayi A.Ş.'nin 01.01.2026 – 30.09.2026 dönemine ait yönetim kurulu faaliyet raporu yayımlanmıştır. Rapor, şirketin faaliyet alanı, yönetim kurulu yetki sınırları ve kurumsal yönetim ilkelerine uyum bilgilerini içermektedir.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
-    "1700407": {
-      "analysis_points": [
-        "Yolcu sayıları → Liman işletmeciliği gelir projeksiyonları ve FAVÖK beklentileri ile karşılaştırılmalı"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "c964a8af2d08b973",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Global Yatırım Holding A.Ş., dolaylı bağlı ortaklığı Global Ports Holding'in Ekim 2026 dönemine ait yolcu istatistiklerini yayınlamıştır. Bu veriler, şirketin ana faaliyet kolu olan liman işletmeciliğindeki operasyonel hacmi göstermektedir.",
-      "ts": "2026-11-19T19:00:58.399696+03:00"
-    },
     "1700434": {
       "analysis_points": [
         "Bedelsiz pay alma hakkı başlangıcı 19.11.2026 → Pay adetleri artar, hisse fiyatı teknik olarak düzeltmeye girer",
@@ -6617,8 +6491,123 @@
       "red_flags": [],
       "summary": "İş Yatırım Menkul Değerler A.Ş., Sermaye Piyasası Kurulu'na borçlanma aracı ihraç tavanı için başvuruda bulunmuştur. Bu işlem, aracı kurumun likidite yönetimi ve fon kaynaklarının çeşitlendirilmesi amacıyla yaptığı rutin bir sermaye piyasası başvurusudur. Kredi profili üzerinde ani bir baskı yaratmaz, ancak piyasa koşullarına göre borçlanma maliyetlerinin izlenmesini gerektirir.",
       "ts": "2026-12-03T18:01:13.523508+03:00"
+    },
+    "1706260": {
+      "analysis_points": [
+        "Katılımevim paylarının %65,67'si devralındı → Bankanın konsolide varlık büyüklüğü ve faiz dışı gelir yapısı değişir",
+        "SPK'dan 02.12.2026 tarihli muafiyet alındı → Zorunlu pay alım teklifi yükümlülüğü kalktı, sermaye çıkışı engellendi"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "59ac3d8dd4b14012",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Emlak Katılım Bankası A.Ş., Katılımevim Tasarruf Finansman A.Ş. sermayesinin %65,67'sini devralarak yönetim kontrolünü elde etmiştir. Bu kontrol değişimi nedeniyle doğan zorunlu pay alım teklifinden muafiyet tanınması için SPK'ya yapılan başvuru 02.12.2026 tarihli yazı ile olumlu karşılanmıştır. İşlem bankanın iştirak yapısını ve konsolide finansallarını doğrudan etkileyecektir.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706261": {
+      "analysis_points": [
+        "Beşiktaş İrtibat Bürosu 07.12.2026'da kapanıyor → Müşteriler Genel Müdürlüğe devrediliyor, operasyonel maliyet optimizasyonu sağlar ancak ciroya etkisi nötrdür"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "594417c2f0124743",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İnfo Yatırım Menkul Değerler A.Ş., Beşiktaş İrtibat Bürosu'nun 07.12.2026 tarihi itibariyle kapatılmasına karar vermiştir. Kapanış ile birlikte müşterilerin hesapları ve operasyonları Genel Müdürlüğe aktarılacaktır. Bu gelişme finansal tablolar üzerinde kayda değer bir etki yaratmayacak rutin bir operasyonel düzenlemedir.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706263": {
+      "analysis_points": [
+        "Önceki not CCC (tr) iken D (tr)'ye düştü → Fon borç yükümlülüklerini yerine getiremiyor, temerrüt süreci başladı",
+        "Görünüm Temerrüt → Fon varlıklarının tasfiyesi veya yeniden yapılandırılması gündeme gelecektir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "32329c4aab6fbef7",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi notunun D (tr) seviyesine düşmesi ve temerrüt ilan edilmesi",
+        "Uzun vadeli ve kısa vadeli notların tamamının temerrüt seviyesinde olması"
+      ],
+      "summary": "JCR Avrasya, TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu'nun kredi notunu önceki CCC (tr) seviyesinden D (tr) seviyesine indirmiştir. Uzun vadeli uluslararası ve kısa vadeli ulusal notlar D olarak güncellenirken görünüm Temerrüt olarak belirlenmiştir. Fonun temerrüt durumuna geçmesi yatırımcılar ve fonun borç servis kabiliyeti açısından kritik risk teşkil eder.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706273": {
+      "analysis_points": [
+        "III-48-5 sayılı Tebliğ m.22 kapsamında Teftiş birimine Kamil Fehmi Doğan atandı → rutin iç denetim kadro güncellemesi"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "bd2681cdbea58058",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Metro Yatırım Ortaklığı A.Ş., 03.12.2026 tarihli yönetim kurulu kararıyla Sermaye Piyasası Kurulu'nun III-48-5 sayılı Menkul Kıymetler Yatırım Ortaklıklarına İlişkin Esaslar Tebliği'nin 22. maddesi gereğince Teftiş birimine müfettiş görevlisi olarak Kamil Fehmi Doğan'ı atamıştır. Bu atama rutin iç denetim ve idari yapılandırma niteliğindedir.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706284": {
+      "analysis_points": [
+        "Başvuru Danista A.Ş. tarafından 27.11.2026'da geri çekildi → pay devri ve ortaklık yapısı değişimi gerçekleşmeyecek",
+        "347.500.000 TL çıkarılmış sermaye içinde 11.250.000 TL nominal değerli (A) grubu imtiyazlı pay devri iptal oldu → yönetim kontrolünde planlanan değişim rafa kalktı"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "e4ca644289e58c1e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş.'nin 347.500.000 TL çıkarılmış sermayesindeki Mustafa Mümtaz Özkaya'ya ait 11.250.000 TL nominal değerli (A) grubu imtiyazlı payların Danista Finansal Danışmanlık Hizmetleri A.Ş. tarafından devralınması için 27.08.2026 tarihinde SPK'ya yapılan izin başvurusu, Danista A.Ş.'nin talebiyle 27.11.2026 tarihinde işlemden kaldırılmıştır. Bu durum SPK tarafından 03.12.2026 tarihinde bildirilmiştir. Pay devri sürecinin sonlanması, ortaklık yapısında beklenen değişimin gerçekleşmediğini göstermektedir.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706292": {
+      "analysis_points": [
+        "Sözleşme bedeli 3.850.000 EUR → peşinat hesaba ulaştı, nakit girişi sağlandı",
+        "Sevkiyat 2027 son çeyreğinde planlanıyor → hasılat ve gelir yazımı 2027 Q4 döneminde gerçekleşecek"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "51614d26ad70976a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İmaş Makina Sanayi A.Ş., Afrika kıtasında mukim bir müşterisiyle 3.850.000 EUR bedelli un değirmeni kurulum sözleşmesi imzalamış ve peşinat ödemesini tahsil etmiştir. Sevkiyatın 2027'nin son çeyreğinde yapılması planlanmaktadır. Alınan yeni sipariş şirketin 2027 yılı cirosuna ve ihracat gelirlerine katkı sağlayacaktır.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706295": {
+      "analysis_points": [
+        "7.000.000 USD nominal değerli Eurobond 100,75 fiyattan geri alındı → toplam nakit çıkışı kupon dahil 7.076.878,47 USD oldu",
+        "2029 vadeli borçta azalış sağlandı → şirketin döviz cinsi borç servisi yükü sınırlı ölçüde hafifledi"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "b49b92c363a7c9b6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Telekomünikasyon A.Ş., 03.12.2026 tarihinde 7.000.000 ABD Doları nominal değerindeki 2029 vadeli XS2820499619 ISIN kodlu Eurobond'unu 100,75 ABD Doları fiyattan geri satın almıştır. Kupon tahakkuku dahil toplam ödenen tutar 7.076.878,47 ABD Doları olmuştur. Bu işlem şirketin döviz cinsinden borç stokunu azaltırken nakit pozisyonunda ilgili tutar kadar azalmaya yol açmıştır.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706302": {
+      "analysis_points": [
+        "Ali Gökhan Beltekin ana ortaklık ve Tripy Mobility'deki görevlerinden 03.12.2026 itibarıyla ayrıldı → bağlı ortaklık stratejilerinde yönetim sürekliliği takip edilmeli",
+        "Yönetim Kurulu Başkanlığına İhsan Ünal getirildi → ilk genel kurul toplantısında pay sahiplerinin onayı aranacak"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "e02dbd27eb2f6b74",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim kurulu başkanının sağlık gerekçesiyle ani istifası"
+      ],
+      "summary": "MİA Teknoloji A.Ş. Yönetim Kurulu Başkanı Ali Gökhan Beltekin sağlık nedenleriyle 03.12.2026 itibarıyla şirket ile bağlı ortaklığı Tripy Mobility Teknoloji A.Ş.'deki yönetim kurulu başkanlığı ve üyeliği görevlerinden istifa etmiştir. Boşalan yönetim kurulu başkanlığına İhsan Ünal atanırken, başkan vekilliğine Muhammed Burak Görmez getirilmiş ve yönetim kuruluna Arzu Şahdalaman Gül seçilmiştir. Kurucu/üst düzey yönetimdeki bu ani değişiklik, şirket stratejisi ve karar alma süreçleri açısından yakından izlenmelidir.",
+      "ts": "2026-12-03T19:01:00.593790+03:00"
     }
   },
-  "updated_at": "2026-12-03T18:01:13.523508+03:00",
+  "updated_at": "2026-12-03T19:01:00.593790+03:00",
   "version": 1
 }
