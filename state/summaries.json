@@ -6633,8 +6633,26 @@
       ],
       "summary": "Net Holding A.Ş. aleyhine, şirketin 24.12.2021 tarihli 144.799.536 nominal bedelli pay satışına ilişkin yönetim kurulu kararının geçersizliğinin tespiti istemiyle dava açılmıştır. Dava süreci şirket tarafından takip edilmekte olup, geçmiş tarihli sermaye ve pay tasarruflarının hukuki geçerliliğini hedef alması nedeniyle kurumsal yönetim ve ortaklık yapısı açısından önem arz etmektedir. Açıklamada dava değeri veya olası mali etki konusunda bir tutar belirtilmemiştir.",
       "ts": "2026-12-04T09:00:57.696904+03:00"
+    },
+    "1706469": {
+      "analysis_points": [
+        "Sözleşme bedeli açıklanmadı → kısa vadeli ciro ve kârlılık etkisi hesaplanamıyor, KAP ekine veya gelecek mali tablolara bakılmalı",
+        "Tripy Mobility Türkiye'de tek yetkili kılındı → otonom filo kiralama ve Robotaxi projelerinden elde edilecek gelirler operasyonel kârlılığı destekleyebilir",
+        "3,8 milyon saat mühendislik ve 100 bin saat yol testi tamamlandı → Ar-Ge harcamalarının ticarileşme aşamasına geçişi nakit çıkışlarını yavaşlatıp nakit girişine dönüştürebilir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "8369309662f720d4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme bedeli veya finansal büyüklüğü açıklanmadı",
+        "L4 otonom sürüş teknolojilerinin ticarileşme ve gelir yaratma takvimi belirtilmedi"
+      ],
+      "summary": "MİA Teknoloji A.Ş.'nin bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., yapay zekâ ve otonom sürüş teknolojileri geliştiricisi CalmCar ile Türkiye'de münhasırlık sözleşmesi imzalamıştır. Anlaşma kapsamında CalmCar'ın L4 otonom sürüş sistemleri, Robotaxi çözümleri ve yazılım/donanım altyapılarının Türkiye'de ticarileştirilmesi ve dağıtımı konusunda Tripy Mobility tek yetkili iş ortağı olmuştur. Bu stratejik ortaklık, şirketin teknoloji portföyünü genişletmesi ve yeni operasyonel gelir kalemleri yaratması açısından önem taşımaktadır.",
+      "ts": "2026-12-04T10:00:55.846534+03:00"
     }
   },
-  "updated_at": "2026-12-04T09:00:57.696904+03:00",
+  "updated_at": "2026-12-04T10:00:55.846534+03:00",
   "version": 1
 }
