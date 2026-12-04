@@ -1205,8 +1205,54 @@
         "source": "TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu.pdf"
       },
       "ts": "2026-12-03T19:01:00.593790+03:00"
+    },
+    "1706486": {
+      "hash": "9129c2f8eaca3465",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "Turkrating",
+        "attachments": [
+          "4028328da1fcbb9e01a23fe01ee10c6c"
+        ],
+        "current": "TR A-",
+        "details": [
+          "Kısa vadeli ulusal: TR A2"
+        ],
+        "entity": "Huzur Faktoring A.Ş. Basın Özeti_2026_Nihai",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "Sektörün Altında İşlem Hacmi ve Alacak Artışı: Büyümeden ziyade tahsili gecikmiş alacaklara giren müşteri sayısının sınırlanmasına odaklanan Huzur Faktoring’in işlem hacmi, Ocak-Haziran 2026 döneminde bir önceki yılın aynı dönemine göre %12",
+          "Tahsili gecikmiş alacak (TGA) oranında sektör ve peer grup ortalamalarının belirgin şekilde üzerine çıkacak kalıcı bir bozulma yaşanması, yeniden yapılandırılan müşterilerde ödeme güçlüğü yaşanması / risk yoğunlaşmasında artış, şahıs ortakl"
+        ],
+        "source": "Huzur Faktoring A.Ş. Basın Özeti_2026_Nihai.pdf"
+      },
+      "ts": "2026-12-04T11:00:57.445913+03:00"
+    },
+    "1706503": {
+      "hash": "0aff59b4d523e7ee",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "Turkrating",
+        "attachments": [
+          "4028328da1fcbb9e01a23fecee3c0d24"
+        ],
+        "current": "TR A-",
+        "details": [
+          "Kısa vadeli ulusal: TR A2"
+        ],
+        "entity": "Huzur Faktoring A.Ş. Basın Özeti_2026_Nihai",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "Sektörün Altında İşlem Hacmi ve Alacak Artışı: Büyümeden ziyade tahsili gecikmiş alacaklara giren müşteri sayısının sınırlanmasına odaklanan Huzur Faktoring’in işlem hacmi, Ocak-Haziran 2026 döneminde bir önceki yılın aynı dönemine göre %12",
+          "Tahsili gecikmiş alacak (TGA) oranında sektör ve peer grup ortalamalarının belirgin şekilde üzerine çıkacak kalıcı bir bozulma yaşanması, yeniden yapılandırılan müşterilerde ödeme güçlüğü yaşanması / risk yoğunlaşmasında artış, şahıs ortakl"
+        ],
+        "source": "Huzur Faktoring A.Ş. Basın Özeti_2026_Nihai.pdf"
+      },
+      "ts": "2026-12-04T11:00:57.445913+03:00"
     }
   },
-  "updated_at": "2026-12-04T10:00:55.846534+03:00",
+  "updated_at": "2026-12-04T11:00:57.445913+03:00",
   "version": 1
 }
