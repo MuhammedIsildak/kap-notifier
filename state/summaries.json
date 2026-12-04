@@ -6750,8 +6750,134 @@
       ],
       "summary": "Yapı Kredi Yatırım Menkul Değerler A.Ş., borçlanma aracı ihracına yönelik yönetim kurulu kararı alındığını duyurmuştur. İhraç tavanı ve detayları bildirimde yer almamaktadır.",
       "ts": "2026-12-04T18:01:09.037818+03:00"
+    },
+    "1706937": {
+      "analysis_points": [
+        "Sermaye benzeri tahvil ihracı → Bankanın sermaye yeterlilik rasyosuna (SYR) doğrudan katkısı ve ihraç maliyeti takip edilmeli",
+        "SPK onayı → İhracın piyasa koşullarına göre ne zaman gerçekleştirileceği ve talep düzeyi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "455d9cc3d7049e14",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye İş Bankası A.Ş., yurtiçinde sermaye benzeri tahvil ihracına ilişkin Sermaye Piyasası Kurulu (SPK) onayını almıştır. Söz konusu ihraç, bankanın özkaynak yapısını güçlendirmeye yönelik bir finansman adımıdır.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1706947": {
+      "analysis_points": [
+        "Şube kapatma maliyeti ve operasyonel verimlilik → Şirketin genel giderleri üzerindeki etkisi 2026 sonu finansallarında gözlemlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "188ece68e8eb639a",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Mondi Turkey'nin bağlı ortaklığı Doğal Kağıt Hammaddeleri'ne ait Adana Şubesi, 04.12.2026 tarihi itibarıyla kapatılarak ticaret sicilinden terkin edilmiştir. Söz konusu işlem, şirketin operasyonel yapısındaki idari bir küçülme veya yeniden düzenleme adımıdır.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1706948": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not 'AA- (tr)' teyidi → Şirketin borç ödeme kapasitesinin mevcut seviyede korunduğu görülüyor",
+        "Uluslararası not 'BB' → Şirketin döviz cinsi borçlanma maliyetleri ve ülke riski üzerindeki baskı izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "2f81ddd513767f9e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Avrasya Derecelendirme A.Ş., Tekfen Holding A.Ş.'nin uzun vadeli ulusal kredi notunu 'AA- (tr)' olarak teyit etmiş ve görünümü 'Stabil' olarak belirlemiştir. Uluslararası uzun vadeli not 'BB' (Durağan) ve kısa vadeli ulusal not 'J1+ (tr)' (Durağan) olarak korunmuştur.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1706960": {
+      "analysis_points": [
+        "Kalan 14.950.000 TL'lik taahhüt → Şirketin nakit çıkış planı ve likidite yönetimi açısından izlenmeli",
+        "Bağlı ortaklığın sermaye ihtiyacı → Otel projesinin finansal performansı ve yatırım geri dönüşü (ROI) takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "0bb908ee770098bf",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Kuzugrup GYO, %100 bağlı ortaklığı Kuzu Otel İşletmeciliği'nin sermaye artırımına iştirak kapsamında taahhüt ettiği 19.950.000 TL'lik sermaye taahhüdünün 5.000.000 TL'lik kısmını ödemiştir. Bu işlem, bağlı ortaklığın sermaye yapısını güçlendirmeye yönelik rutin bir sermaye aktarımıdır.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1706967": {
+      "analysis_points": [
+        "Esas faaliyet zararı 392,1 milyon TL → Şirketin operasyonel nakit yaratma kapasitesinin bulunmadığı teyit edilmeli",
+        "Kısa vadeli karşılıklar 410 milyon TL → Bu tutarın nakit çıkışına dönüşme vadesi ve likidite üzerindeki baskısı incelenmeli",
+        "Özkaynaklar 2,16 milyar TL → Zararın devam etmesi durumunda sermaye kaybı eşikleri ve olası sermaye artırımı ihtiyacı takip edilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "d7f1b8f30bd0c316",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Süregelen esas faaliyet zararı (392,1 milyon TL)",
+        "Yüksek kısa vadeli karşılık yükü (410 milyon TL)",
+        "Özkaynaklarda bir önceki yıla göre erime"
+      ],
+      "summary": "UMPAŞ Holding A.Ş.'nin 31 Aralık 2025 tarihli konsolide finansal tablolarına göre şirket 245,3 milyon TL net dönem zararı açıklamıştır. Esas faaliyetlerden 392,1 milyon TL zarar kaydedilmiş olup, şirketin özkaynakları 2,16 milyar TL seviyesine gerilemiştir. Şirketin 410 milyon TL tutarındaki kısa vadeli karşılıkları ve devam eden faaliyet zararları, finansal sürdürülebilirlik açısından ciddi risk teşkil etmektedir.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1706968": {
+      "analysis_points": [
+        "Nakit/Kısa Vadeli Borç oranı ~0.004x → Şirketin borç çevirme kabiliyetinin kalmadığı ve temerrüt riskinin çok yüksek olduğu görülmeli",
+        "Maddi duran varlıkların (3.22 milyar TL) toplam varlıklar içindeki ağırlığı → Varlıkların likiditeye dönüştürülme kabiliyeti ve değerleme raporlarının gerçekçiliği sorgulanmalı"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "8cf7ed5b2805107e",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Grup genelinde personel sayısının 2'ye düşmesi (operasyonel faaliyetin durma noktasına gelmesi)",
+        "Kısa vadeli borçların (51.197.107 TL) nakit ve nakit benzerlerine (231.483 TL) oranla çok yüksek olması",
+        "Şirketin SPK Kurumsal Yönetim İlkeleri'nden muaf olması"
+      ],
+      "summary": "Umpaş Holding'in 2025 yılı konsolide faaliyet raporu, şirketin ciddi bir operasyonel daralma ve finansal kırılganlık içinde olduğunu göstermektedir. 31.12.2025 itibarıyla grup bünyesinde sadece 2 personel istihdam edilmekte olup, finansal verilerin uygun olmaması nedeniyle kâr payı dağıtımı yapılmamıştır.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1707001": {
+      "analysis_points": [
+        "Satış bedeli → İştirak payı üzerinden Egeplast'ın konsolide finansallarına yansıyacak nakit girişi takip edilmeli",
+        "İhale sonrası Güçyapı İnşaat'ın faaliyet durumu → Şirketin operasyonel sürekliliği üzerindeki etkisi değerlendirilmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "2c3e0ccc6476745b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Satıştan elde edilecek net nakit girişi tutarı belirtilmemiş",
+        "İştirak değerlemesi üzerindeki olası zarar veya kâr etkisi belirsiz"
+      ],
+      "summary": "Egeplast Ege Plastik'in iştiraki Güçyapı İnşaat'ın taraf olduğu 'Ege Dünya Ticaret Merkezi Ticari ve İktisadi Bütünlüğü' ihalesi, 03.12.2026 tarihli TMSF Fon Kurulu kararı ile onaylanmıştır. Bu gelişme, şirketin iştirak yapısındaki varlıkların elden çıkarılması ve Basmane Projesi'ne dair hukuki sürecin nihayete erdirilmesi açısından önem arz etmektedir.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1707002": {
+      "analysis_points": [
+        "Satış bedeli ve ödeme takvimi açıklanmalı → Şirketin nakit akışına ve borç ödeme kapasitesine doğrudan etkisi hesaplanmalı",
+        "İhale onayı sonrası Basmane Projesi'ne ilişkin yükümlülüklerin bilançodan çıkışı → Özkaynak üzerindeki olası etkiler izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "819be32cf469bd43",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhale bedeli ve satışın şirketin net borç pozisyonuna etkisi açıklanmadı",
+        "Basmane Projesi'ne ilişkin geçmiş hukuki ihtilafların tam olarak sona erip ermediği belirsiz"
+      ],
+      "summary": "Mazhar Zorlu Holding iştiraki Güçyapı İnşaat'ın dahil olduğu 'Ege Dünya Ticaret Merkezi Ticari ve İktisadi Bütünlüğü'nün TMSF tarafından gerçekleştirilen ihalesi, TMSF Fon Kurulu tarafından 03.12.2026 tarihinde onaylanmıştır. Söz konusu satış, Basmane Projesi kapsamındaki uzun süreli ihtilafların çözümü ve varlıkların tasfiyesi sürecinde kritik bir aşamayı temsil etmektedir.",
+      "ts": "2026-12-04T19:01:02.809813+03:00"
     }
   },
-  "updated_at": "2026-12-04T18:01:09.037818+03:00",
+  "updated_at": "2026-12-04T19:01:02.809813+03:00",
   "version": 1
 }
