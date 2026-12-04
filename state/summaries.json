@@ -1,72 +1,5 @@
 {
   "items": {
-    "1700868": {
-      "analysis_points": [
-        "Sınırlı denetim sonucu → Finansal tabloların mevzuata uygun sunulduğu teyit edilmiştir",
-        "Solo finansal performans → Bankanın ana faaliyet kârlılığı ve aktif kalitesi, konsolide olmayan tablolar üzerinden değerlendirilmelidir",
-        "Dipnotlar → Bankanın risk yönetimi ve mali bünyesine ilişkin detaylar, 30 Eylül 2026 tarihli dipnotlardan analiz edilmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "c2e8bab1a74af586",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Anadolubank A.Ş., 30.09.2026 tarihli konsolide olmayan finansal raporlarını ve sınırlı denetim raporunu açıklamıştır. PwC tarafından gerçekleştirilen sınırlı denetim sonucunda, finansal tabloların BDDK Muhasebe ve Finansal Raporlama Mevzuatı'na uygunluğu konusunda herhangi bir olumsuz husus tespit edilmemiştir.",
-      "ts": "2026-11-20T20:01:01.997598+03:00"
-    },
-    "1700870": {
-      "analysis_points": [
-        "Sınırlı denetim raporu → Olumsuz görüş bildirilmemesi finansal verilerin güvenilirliği açısından olumlu",
-        "Konsolidasyon kapsamı → Bağlı ortaklıkların (Anadolu Yatırım, Anadolu Faktoring, Anadolubank Nederland NV) katkısı dipnotlardan analiz edilmeli",
-        "Finansal veriler → Milyon TL bazındaki dokuz aylık kâr/zarar ve özkaynak değişimi, önceki dönemlerle karşılaştırmalı olarak incelenmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "f9447b7b5c8d7fbc",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Anadolubank A.Ş., 30.09.2026 tarihli konsolide finansal raporlarını ve sınırlı denetim raporunu açıklamıştır. PwC tarafından yapılan sınırlı denetim sonucunda, finansal tabloların BDDK mevzuatına uygunluğu konusunda olumsuz bir hususa rastlanmamıştır. Rapor, bankanın bağlı ortaklıkları olan Anadolu Yatırım, Anadolu Faktoring ve Anadolubank Nederland NV'yi kapsamaktadır.",
-      "ts": "2026-11-20T20:01:01.997598+03:00"
-    },
-    "1700873": {
-      "analysis_points": [
-        "Hakim ortak üzerindeki kayyım kararı → Şirketin kredi limitleri ve banka ilişkileri gözden geçirilmeli",
-        "Yönetim kurulu değişikliği → Stratejik kararlar ve finansal raporlama süreçlerinde olası aksamalar izlenmeli",
-        "TMSF süreci → Şirketin faaliyet sürekliliği ve olası varlık satışları/tasfiye riskleri takip edilmeli"
-      ],
-      "category": "TMSF/devir",
-      "has_document": true,
-      "hash": "f3e92c0dec89c088",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Hakim ortağa kayyım atanması",
-        "Yönetim kurulunun TMSF tarafından yeniden oluşturulması",
-        "Hukuki süreç belirsizliği"
-      ],
-      "summary": "Destek Finans Faktoring A.Ş.'nin hakim ortağı Destek Holding A.Ş.'ye, İstanbul 4. Sulh Ceza Hâkimliği kararıyla TMSF kayyım olarak atanmıştır. TMSF Fon Kurulu, 20.11.2026 tarihinde şirketin yönetim kurulunu yeniden oluşturmuştur. Bu gelişme, şirketin yönetim kontrolünün değiştiğini ve operasyonel/finansal risklerin arttığını göstermektedir.",
-      "ts": "2026-11-20T20:01:01.997598+03:00"
-    },
-    "1700884": {
-      "analysis_points": [
-        "Taşınmazın defter değeri veya portföy içindeki payı belgede belirtilmemiş → aktif büyüklüğüne ve net varlık değerine etkisi finansal tablolardan incelenmeli",
-        "Üst hakkının terkini ve Hazine'ye devri → kira gelirleri veya gelecekteki proje geliştirme potansiyeli düşer",
-        "İşlemin 28.08.2026 tarihli genelge kapsamında yapıldığı ifade edilmiş → benzer nitelikte başka üst hakları varsa risk analizi yapılmalı"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "fd31d9259466990c",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Portföydeki bir taşınmazın üst hakkının kaybedilerek Maliye Hazinesi adına tescil edilmesi",
-        "Şirket varlık tabanında eksilme yaratması"
-      ],
-      "summary": "Martı Gayrimenkul Yatırım Ortaklığı A.Ş. portföyünde yer alan Antalya Kemer Çamyuva'daki 6.305 m² yüzölçümlü taşınmaz üzerindeki üst hakkının tapu sicilinden terkin edildiğini ve taşınmazın Maliye Hazinesi adına tescil edildiğini açıkladı. İşlem, Tapu ve Kadastro Genel Müdürlüğünün 28.08.2026 tarihli makam oluru ile güncellenen 1705 sayılı Genelgesi kapsamında gerçekleştirilmiştir. Bu gelişme, şirketin portföy büyüklüğünü ve maddi duran varlık tabanını doğrudan daraltmaktadır.",
-      "ts": "2026-11-20T21:01:12.452103+03:00"
-    },
     "1700887": {
       "analysis_points": [
         "İdari para cezası 1.019.069.577 TL → Şirketin kısa vadeli nakit pozisyonundan ödenecek, net nakit/borç rasyolarını olumsuz etkiler",
@@ -6612,8 +6545,24 @@
       ],
       "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş., 4 Aralık 2026 tarihinde 2025 yılı olağan genel kurul toplantısını gerçekleştirmiştir. Toplantıda toplam 250.000.000 TL sermayenin 189.576.605 TL'lik kısmının temsil edildiği görülmüştür. Yönetim kurulu üyeleri ve bağımsız üyeler seçilmiştir.",
       "ts": "2026-12-04T20:01:01.041804+03:00"
+    },
+    "1707036": {
+      "analysis_points": [
+        "Google Cloud bölgesi yatırımı 2028-2029 yıllarında faaliyete geçecek → 2026-2028 döneminde yüksek capex çıkışı yaratır, nakit akışı ve serbest nakit akışı daralır",
+        "Yatırımın toplam maliyeti ve Turkcell'in sermaye taahhüdü belirtilmedi → kaldıraç oranları ve borçlanma ihtiyacı üzerindeki net etkisi hesaplanamıyor, detaylar KAP ekinden incelenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "d9237cd968874065",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırımın toplam tutarı ve finansman yöntemi açıklanmadı"
+      ],
+      "summary": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş., Google Cloud ile daha önce 12.11.2025 tarihinde duyurulan stratejik iş birliği kapsamında Türkiye'de kurulacak Google Cloud bölgesinin 2028-2029 yıllarında faaliyete geçmesinin planlandığını açıklamıştır. Proje en az üç erişilebilirlik alanından (zone) oluşacaktır. Bu yatırım, şirketin bulut bilişim altyapısını ve uzun vadeli teknoloji harcamalarını (capex) doğrudan etkileyecektir.",
+      "ts": "2026-12-04T22:01:01.430567+03:00"
     }
   },
-  "updated_at": "2026-12-04T20:01:01.041804+03:00",
+  "updated_at": "2026-12-04T22:01:01.430567+03:00",
   "version": 1
 }
