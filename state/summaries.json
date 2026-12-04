@@ -1,36 +1,5 @@
 {
   "items": {
-    "1700598": {
-      "analysis_points": [
-        "Yatırımcı ilişkileri yöneticisi ataması için verilen 90 günlük ek süre 18.10.2026 tarihinde başladı → Yeni atamanın en geç Ocak 2027 ortasına kadar tamamlanması zorunludur"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "93a61dd86ea5f06f",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Teknosa İç ve Dış Ticaret A.Ş., Yatırımcı İlişkileri Bölümü Yöneticisi ataması için SPK'dan talep ettiği ek sürenin 18.10.2026 tarihinden itibaren 90 gün uzatıldığını duyurmuştur. Bu idari ve rutin bir süreç olup, şirketin operasyonel ve finansal yapısı üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-20T12:01:01.612679+03:00"
-    },
-    "1700608": {
-      "analysis_points": [
-        "JCR Ekim 2026 kredi notu BBB- olarak belirlendi → Yatırım yapılabilir seviyenin alt sınırında yer alıyor, maliyetler bu not üzerinden şekillenir",
-        "2026 yılı beklentisi 370 milyon ABD doları ciro ve 45 milyon ABD doları FAVÖK (%12 marj) → 2027'de FAVÖK marjının %15'e çıkarılması ve 50 milyon ABD dolarının aşılması hedefleniyor",
-        "Bono ve sukuk borçları kapatıldı, faktoring borçları 2026 sonunda bitecek → Borç kalitesi banka kredileri ile sınırlı hale geldi"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "1c2dc63980362936",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Bono, sukuk ve faktoring borçlarının kapatıldığı belirtilse de kısa vadeli banka kredi portföyünün çevrilme maliyetleri izlenmelidir",
-        "2027 yılı için hedeflenen %15 FAVÖK marjına ulaşılıp ulaşılamayacağı enflasyon ve maliyet baskıları nedeniyle risk oluşturabilir"
-      ],
-      "summary": "Niyazi Önen Holding A.Ş., Dardanel Grup şirketlerinin finansal durumuna ilişkin basın açıklaması yayımlamıştır. Açıklamada konkordato veya finansal yeniden yapılandırma ihtiyacı bulunmadığı, bono, sukuk ve faktoring borçlarının kapatıldığı/kapatılacağı, JCR tarafından kredi notunun BBB- olarak belirlendiği ve 2026 yılı için 370 milyon USD ciro ile 45 milyon USD FAVÖK (%12 marj) beklendiği ifade edilmiştir.",
-      "ts": "2026-11-20T12:01:01.612679+03:00"
-    },
     "1700641": {
       "analysis_points": [
         "Nezihpark Bahçekent projesinde kısmi geçici kabul 18.11.2026 tarihinde onaylandı → İlgili bloklar için anahtar teslimi ve kesin kabul sürecine geçilir, eksik imalat bedelleri düşülerek hakedişler netleşir",
@@ -6665,8 +6634,72 @@
       ],
       "summary": "JCR Eurasia Rating, Milk Academy Süt Ürünleri Sanayi ve Ticaret A.Ş.'nin Uzun Vadeli Ulusal Kurum Kredi Rating notunu 'BBB (tr)' olarak teyit etmiş ve not görünümünü 'Durağan' olarak korumuştur. Kısa Vadeli Ulusal Kurum Kredi Rating Notu 'J2 (tr)' (Durağan Görünüm), Uzun Vadeli Uluslararası Yabancı ve Yerel Para Kurum Kredi Rating Notları ise 'BB' (Durağan Görünüm) olarak belirlenmiştir. Bu derecelendirme, şirketin ciro ve FAVÖK artışını olumlu bulurken, kısa vadeli ağırlıklı fonlama yapısı ve yatırım harcamalarından kaynaklanan finansal kaldıraç baskısına dikkat çekmektedir.",
       "ts": "2026-12-04T12:00:59.430409+03:00"
+    },
+    "1706612": {
+      "analysis_points": [
+        "Faaliyetlerin 2 yıl durdurulması → şirketin gelir akışının kesilmesi ve sabit giderlerin özkaynakları eritmesi sonucu borç ödeme kapasitesinin tükenmesi",
+        "Müşteri varlıklarının durumu → yasal yükümlülükler ve olası tazminat talepleri şirketin bilançosunda ek yükümlülük yaratır",
+        "Faaliyet izni iptali riski → 2 yıllık sürenin sonunda lisansın tamamen iptal edilme ihtimali izlenmelidir"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "d40448947718ea08",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "2 yıl süreyle faaliyetlerin durdurulması",
+        "Operasyonel sürekliliğin kaybı",
+        "Lisans veya mevzuat uyumuna ilişkin ciddi riskler"
+      ],
+      "summary": "Metro Menkul Değerler A.Ş.'nin faaliyetleri, SPK'nın 03.12.2026 tarihli kararı uyarınca 04.12.2026 tarihinden itibaren 2 yıl süreyle geçici olarak durduruldu. Bu durum şirketin operasyonel sürekliliğinin sona erdiğini ve gelir yaratma kapasitesinin tamamen durduğunu göstermektedir.",
+      "ts": "2026-12-04T13:01:00.017172+03:00"
+    },
+    "1706632": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → şirketin borçlanma kapasitesi ve vadesi belirsiz",
+        "İhraç edilecek borçlanma araçlarının faiz yapısı → şirketin finansman maliyetini ve net faiz marjını doğrudan etkiler"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "65e7d78f86895a2b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "İş Yatırım Menkul Değerler A.Ş., borçlanma aracı ihracı için SPK'ya tavan başvurusunda bulundu. İhraç tavanı, şirketin likidite yönetimi ve piyasa koşullarına göre borçlanma esnekliğini belirleyen bir üst sınırdır.",
+      "ts": "2026-12-04T13:01:00.017172+03:00"
+    },
+    "1706633": {
+      "analysis_points": [
+        "Bedelsiz oranının açıklanması → hisse fiyatında oransal düzeltme gerçekleşir",
+        "İç kaynakların sermayeye eklenmesi → şirketin özkaynak yapısında bir değişim yaratmaz, sadece sermaye kalemleri arası transfer gerçekleşir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "ea1687c820f4e3c8",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Halk Gayrimenkul Yatırım Ortaklığı A.Ş.'nin bedelsiz sermaye artırımı SPK tarafından onaylandı. Bedelsiz sermaye artırımı şirketin nakit yapısını doğrudan değiştirmeyip sadece iç kaynakların sermayeye eklenmesini sağlayan muhasebesel bir işlemdir.",
+      "ts": "2026-12-04T13:01:00.017172+03:00"
+    },
+    "1706636": {
+      "analysis_points": [
+        "Tahsisli satış fiyatı piyasa değerinin altında kalırsa → özkaynaklarda değer kaybı ve hisse fiyatında baskı oluşur",
+        "İhraç edilecek tutar açıklanmadı → şirketin nakit ihtiyacının büyüklüğü ve kullanım alanı (borç ödeme vs. yatırım) KAP eklerinden netleştirilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "01cfee5fa99b4d5e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Tahsisli artırımın hangi fiyattan ve kime yapılacağı belirsiz",
+        "Mevcut pay sahipleri için seyreltme etkisi"
+      ],
+      "summary": "Viking Kağıt ve Selüloz A.Ş., tahsisli sermaye artırımı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını duyurdu. Tahsisli sermaye artırımı, mevcut ortakların rüçhan haklarının kısıtlanarak belirli yatırımcılara hisse ihracı anlamına geldiğinden, şirketin ortaklık yapısı ve hisse başına kâr üzerinde doğrudan etki yaratacaktır.",
+      "ts": "2026-12-04T13:01:00.017172+03:00"
     }
   },
-  "updated_at": "2026-12-04T12:00:59.430409+03:00",
+  "updated_at": "2026-12-04T13:01:00.017172+03:00",
   "version": 1
 }
