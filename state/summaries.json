@@ -6688,8 +6688,55 @@
       ],
       "summary": "BURSA ÇİMENTO FABRİKASI A.Ş., 04.12.2026 tarihinde bedelli ve bedelsiz sermaye artırımına ilişkin rüçhan hakkı kullanım tarihlerini açıkladı. Bu işlem şirketin özkaynak yapısını, ortaklık paylarını ve dolaşımdaki pay miktarını doğrudan etkileyecektir. Analist için bu sermaye hareketi, şirketin finansman yapısının ve hisse seyreltme etkisinin izlenmesi açısından önem taşımaktadır.",
       "ts": "2026-12-04T14:01:00.308709+03:00"
+    },
+    "1706714": {
+      "analysis_points": [
+        "3.000.000 Euro özkaynaklardan ödendi → şirketin döviz bazlı serbest nakit akımı ve likidite tamponu bu tutar kadar azaldı",
+        "Kapasite artışı ve lojistik maliyet azalması hedefi → Avrupa satış hacminde 2027 sonrasından itibaren ciro artışı ve marj iyileşmesi beklenmeli",
+        "Yurtdışı bağlı ortaklık yatırımı → Europen Srl'nin konsolide bilançodaki varlık tabanı ve yabancı para riskleri izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "092790c210570f9c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "3.000.000 Euro tutarındaki nakit çıkışı şirketin kısa vadeli likiditesini ve serbest nakit akımını etkiler"
+      ],
+      "summary": "Europen Endüstri'nin %100 bağlı ortaklığı Europen Srl, Romanya Cluj'daki Tetarom OSB'de 4.455 m2 kapalı alana sahip fabrika binasını 3.000.000 Euro bedelle nakit olarak özkaynaklarından satın aldı. İşlem, kapı ve pencere ürün grubunda kapasite artışı, lojistik maliyetlerin azalması ve Avrupa müşterilerine servis sürelerinin kısalması amacıyla gerçekleştirildi. Bu yatırım, şirketin özkaynak yapısından 3.000.000 Euro nakit çıkışı yaratırken, dış pazarlardaki operasyonel verimliliğini doğrudan etkileyecektir.",
+      "ts": "2026-12-04T15:01:02.061216+03:00"
+    },
+    "1706715": {
+      "analysis_points": [
+        "Genel kurul ertelendi → kâr payı dağıtımı, yönetim kurulu seçimi gibi kritik kararlar bir sonraki toplantı tarihine kadar ötelendi",
+        "Yatırımcı ilişkileri ve pay sahibi katılımı zayıf seyrediyor → sonraki toplantı için ilan edilecek tarih takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "758f153c8879312b",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yeterli çoğunluğun sağlanamaması kurumsal katılımda düşüklüğe işaret eder"
+      ],
+      "summary": "Işıklar Enerji ve Yapı Holding A.Ş.'nin 2025 yılına ait olağan genel kurul toplantısı, yeterli toplantı yeter sayısı sağlanamaması nedeniyle ertelendi. Toplantının ertelenmesi şirket yönetiminde veya operasyonlarında doğrudan bir nakit akışı ya da borç yükümlülüğü yaratmazken, kurumsal yönetim süreçlerinin aksadığını göstermektedir. Bu durum hissedarlar açısından karar süreçlerinin gecikmesine yol açmaktadır.",
+      "ts": "2026-12-04T15:01:02.061216+03:00"
+    },
+    "1706748": {
+      "analysis_points": [
+        "105.000.000 TL sermayenin 27.037.914 TL'si temsil edildi → toplantı nisabı sağlandı ancak katılım oranı %25.7 seviyesinde gerçekleşti",
+        "01.01.2025-31.12.2025 dönemi bağımsız denetim raporu Note Office Uluslararası Bağımsız Denetim A.Ş. tarafından sunuldu → raporda yer alan olası kısıtlar veya görüşler finansal analize dahil edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "0c5a964de0a714f1",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi A.Ş., 01.01.2025-31.12.2025 hesap dönemine ilişkin olağan genel kurul toplantısını 03.12.2026 tarihinde gerçekleştirdi. Toplantıda 105.000.000 TL toplam sermayeden 27.037.914 TL pay temsil edildi ve finansal tablolar okunarak müzakere edildi. Bu bildirim rutin bir kurumsal yönetim prosedürü olup, şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-04T15:01:02.061216+03:00"
     }
   },
-  "updated_at": "2026-12-04T14:01:00.308709+03:00",
+  "updated_at": "2026-12-04T15:01:02.061216+03:00",
   "version": 1
 }
