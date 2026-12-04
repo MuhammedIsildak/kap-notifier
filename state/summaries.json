@@ -6646,8 +6646,27 @@
       ],
       "summary": "Turkrating, Huzur Faktoring A.Ş.'nin uzun vadeli ulusal kredi notunu TR A- olarak belirlemiş ve kısa vadeli ulusal notunu TR A2, görünümünü ise Stabil olarak açıklamıştır; işlem notu 'Not indirimi' aksiyonu içermektedir. Şirket, Ocak-Haziran 2026 döneminde işlem hacminde %12 daralma yaşamış olup büyümeden ziyade tahsili gecikmiş alacakların sınırlandırılmasına odaklanmıştır. Bu durum likidite ve portföy kalitesi açısından yakından izlenmelidir.",
       "ts": "2026-12-04T11:00:57.445913+03:00"
+    },
+    "1706592": {
+      "analysis_points": [
+        "Uzun Vadeli Ulusal Kurum Kredi Rating notu 'BBB (tr)' ve görünüm 'Durağan' olarak korundu → Borçlanma maliyetlerinde ani bir değişim beklenmez, mevcut kredi koşulları geçerliliğini korur",
+        "Kısa vade ağırlıklı fonlama yapısı ve artan yabancı para açık pozisyonu mevcut → Nakit akışı ve işletme sermayesi ihtiyacı yakından izlenmeli, vade uyumsuzluğu likidite riskini artırabilir",
+        "Planlanan halka arz süreci ve dondurma segmenti yatırımları raporda yer alıyor → Öz kaynakların payının artması ve kaldıraç oranının gerilemesi için halka arz gelirlerinin borç kapatmada kullanımı takip edilmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "94a5df0221c2179b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırım harcamalarından kaynaklanan finansal kaldıraç oranının FAVÖK'e kıyasla karşılama kapasitesini azaltması",
+        "2025 yılında artan yabancı para açık pozisyonu ve oluşan kur zararları",
+        "Kısa vade ağırlıklı fonlama yapısının likidite metrikleri üzerinde baskı oluşturması ve uzun nakde dönüş süresi"
+      ],
+      "summary": "JCR Eurasia Rating, Milk Academy Süt Ürünleri Sanayi ve Ticaret A.Ş.'nin Uzun Vadeli Ulusal Kurum Kredi Rating notunu 'BBB (tr)' olarak teyit etmiş ve not görünümünü 'Durağan' olarak korumuştur. Kısa Vadeli Ulusal Kurum Kredi Rating Notu 'J2 (tr)' (Durağan Görünüm), Uzun Vadeli Uluslararası Yabancı ve Yerel Para Kurum Kredi Rating Notları ise 'BB' (Durağan Görünüm) olarak belirlenmiştir. Bu derecelendirme, şirketin ciro ve FAVÖK artışını olumlu bulurken, kısa vadeli ağırlıklı fonlama yapısı ve yatırım harcamalarından kaynaklanan finansal kaldıraç baskısına dikkat çekmektedir.",
+      "ts": "2026-12-04T12:00:59.430409+03:00"
     }
   },
-  "updated_at": "2026-12-04T11:00:57.445913+03:00",
+  "updated_at": "2026-12-04T12:00:59.430409+03:00",
   "version": 1
 }
