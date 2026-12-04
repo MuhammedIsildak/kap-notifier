@@ -1,32 +1,5 @@
 {
   "items": {
-    "1700720": {
-      "analysis_points": [
-        "Ödenmiş sermaye 1.500.000.000 TL → İhraç tavanı tutarı belgede belirtilmediği için borçlanma limitinin özkaynağa oranı KAP ekinden kontrol edilmeli",
-        "Yapı ve Kredi Bankası A.Ş. payı %99,998 → Ana ortaklık desteğiyle borçlanma maliyetleri grup sinerjisi ile optimize edilir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "5c40eead10607157",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Yapı Kredi Yatırım Menkul Değerler A.Ş., halka arz edilmeksizin borçlanma aracı ihracına ilişkin ihraç belgesi başvuru formunu yayımladı. Şirket'in 1.500.000.000 TL ödenmiş sermayesi bulunurken, sermayenin %99,998'i Yapı ve Kredi Bankası A.Ş.'ye aittir. Bu bildirim, aracı kurumun faaliyetlerini finanse etmek amacıyla borçlanma aracı ihraç tavanı süreçlerini başlattığını göstermektedir.",
-      "ts": "2026-11-20T17:01:03.320016+03:00"
-    },
-    "1700729": {
-      "analysis_points": [
-        "Sermayenin %25'ini aşan 2.000.000 USD limitli sigorta poliçesi → şirketin nakit akışına ve ana faaliyet kârına etkisi ihmal edilebilir düzeyde"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "aee6fd324c210620",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "AKMERKEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., Sermaye Piyasası Kurulu Kurumsal Yönetim Tebliği'nin 4.2.8 numaralı Kurumsal Yönetim İlkesi gereğince 2.000.000 USD sorumluluk limitli ve 1 yıl süreli Yönetici Sorumluluk Sigortası yaptırmıştır. Poliçe limiti şirketin sermayesinin %25'ini aşmaktadır. Bu işlem kurumsal yönetim uyumunun bir gereği olup, şirketin operasyonel veya finansal yapısı üzerinde doğrudan bir etki yaratmamaktadır.",
-      "ts": "2026-11-20T18:01:05.465647+03:00"
-    },
     "1700775": {
       "analysis_points": [
         "Yatırım tutarı açıklanmadı → şirketin sermaye harcamaları (capex) bütçesine etkisi bilinmiyor",
@@ -6745,8 +6718,40 @@
       "red_flags": [],
       "summary": "K2 FAKTORİNG A.Ş., 04.12.2026 tarihinde gerçekleştirilen olağanüstü genel kurul toplantısında alınan kararları açıklamıştır. Toplantı kapsamında yönetim kurulu başkan vekili İbrahim Yentür toplantı başkanlığına seçilmiş ve 2026 yılı için bağımsız denetçi olarak Birleşik Uzmanlar Yeminli Mali Müşavirlik ve Bağımsız Denetim A.Ş. 1 yıl süreyle seçilmiştir. Bu bildirim rutin bir kurumsal yönetim işlemidir.",
       "ts": "2026-12-04T17:00:58.259619+03:00"
+    },
+    "1706900": {
+      "analysis_points": [
+        "160 bağımsız bölümün ekspertiz değeri ve satış durumu soruldu → Şirketin stok yönetimi ve nakit akış projeksiyonları için bu sorulara verilecek yanıtlar takip edilmelidir",
+        "Genel kurulda 1 ret oyu kullanıldı → Yönetim kararlarına karşı azınlık pay sahiplerinin tutumu ve kurumsal yönetim uygulamaları izlenmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "3aae0b04aea958cf",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Pay sahiplerinden gelen gayrimenkul projelerine ilişkin şeffaflık eleştirisi"
+      ],
+      "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş.'nin 2025 yılı olağan genel kurul toplantısı 4 Aralık 2026 tarihinde gerçekleştirilmiştir. Toplantıda faaliyet raporu ve bağımsız denetim raporu okunmuş sayılmış, yönetim kurulu üyeleri ve bağımsız denetçi hazır bulunmuştur.",
+      "ts": "2026-12-04T18:01:09.037818+03:00"
+    },
+    "1706903": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → İhraç belgesi yayınlandığında borçlanma maliyeti ve vade yapısı şirketin likidite yönetimi açısından incelenmelidir",
+        "Borçlanma aracı türü (tahvil/bono) belirtilmedi → Şirketin mevcut borçluluk rasyoları üzerindeki etkisi, ihraç sonrası net borç/FAVÖK değişimine göre değerlendirilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "b5e83ebc16cbeaaf",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç tutarı ve vadesi açıklanmadı"
+      ],
+      "summary": "Yapı Kredi Yatırım Menkul Değerler A.Ş., borçlanma aracı ihracına yönelik yönetim kurulu kararı alındığını duyurmuştur. İhraç tavanı ve detayları bildirimde yer almamaktadır.",
+      "ts": "2026-12-04T18:01:09.037818+03:00"
     }
   },
-  "updated_at": "2026-12-04T17:00:58.259619+03:00",
+  "updated_at": "2026-12-04T18:01:09.037818+03:00",
   "version": 1
 }
