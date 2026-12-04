@@ -1,22 +1,5 @@
 {
   "items": {
-    "1700449": {
-      "analysis_points": [
-        "Nakit ve nakit benzerleri 31.12.2025 tarihindeki 111.780 TL'den 30.09.2026'da 61.405 TL'ye düşmüştür → Kısa vadeli likidite tamponu zayıflamıştır, kısa vadeli yükümlülüklerin (161.244.266 TL) servis edilmesi için operasyonel nakit akışı veya ek finansman gerekecektir",
-        "Ticari alacaklar 12.559.591 TL iken ticari borçlar 68.923.051 TL seviyesindedir → Net ticari borç pozisyonu şirketin işletme sermayesi açığına işaret etmektedir",
-        "Özkaynak yöntemiyle değerlenen yatırımlar 31.12.2025'teki 343.784 TL'den 30.09.2026'da 97.008.612 TL'ye yükselmiştir → Portföydeki iştirak yapısında büyüme veya yeni değerleme olmuştur, bu kalemin kâr/zarar etkileri dipnotlardan incelenmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "8945cb9d6fba0e6f",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Nakit ve nakit benzerleri 30.09.2026 itibarıyla 61.405 TL'ye gerilemiştir"
-      ],
-      "summary": "US Yatırım Holding A.Ş., 1 Ocak - 30 Eylül 2026 hesap dönemine ait konsolide finansal tablolarını yayımlamıştır. Şirketin toplam varlıkları 30.09.2026 tarihi itibarıyla 481.046.315 TL olarak gerçekleşirken, toplam kısa vadeli yükümlülükleri 161.244.266 TL seviyesindedir. Bu finansal rapor, şirketin dokuz aylık dönemdeki varlık, borç ve özkaynak yapısındaki değişimlerin izlenmesi açısından önem taşımaktadır.",
-      "ts": "2026-11-19T23:00:58.882841+03:00"
-    },
     "1700484": {
       "analysis_points": [
         "Mevcut toplantı nisabı %4.24 (14.748.434 / 347.500.000) kaldı → Asgari %25 nisap sağlanamadığı için genel kurul ileri bir tarihe ertelendi, yönetim yeni çağrı tarihi belirleyecek"
@@ -6633,8 +6616,25 @@
       "red_flags": [],
       "summary": "Borlease Otomotiv A.Ş., 03.12.2026 tarihinde 2025 yılı Olağan Genel Kurul Daveti ve Bilgilendirme Dokümanı'na ilişkin bildirim yayımlamıştır. Bu bildirim rutin bir genel kurul hazırlığı olup şirketin finansal yapısında veya kredi profilinde doğrudan bir değişikliğe yol açmamaktadır.",
       "ts": "2026-12-03T23:00:58.177259+03:00"
+    },
+    "1706446": {
+      "analysis_points": [
+        "144.799.536 nominal pay satışı dava konusu → mahkeme kararı ortaklık yapısını ve geçmiş işlemleri etkileyebilir",
+        "Dava dilekçesindeki tazminat veya mali talep tutarı belirsiz → hukuki riskin şirkete nakit çıkışı yaratıp yaratmayacağı dava dosyasından incelenmeli"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "f438a337ced5b9ff",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "144.799.536 nominal bedelli pay satış kararının geçersizliğinin istenmesi",
+        "Dava değerinin ve olası mali yükümlülüklerin açıklanmamış olması"
+      ],
+      "summary": "Net Holding A.Ş. aleyhine, şirketin 24.12.2021 tarihli 144.799.536 nominal bedelli pay satışına ilişkin yönetim kurulu kararının geçersizliğinin tespiti istemiyle dava açılmıştır. Dava süreci şirket tarafından takip edilmekte olup, geçmiş tarihli sermaye ve pay tasarruflarının hukuki geçerliliğini hedef alması nedeniyle kurumsal yönetim ve ortaklık yapısı açısından önem arz etmektedir. Açıklamada dava değeri veya olası mali etki konusunda bir tutar belirtilmemiştir.",
+      "ts": "2026-12-04T09:00:57.696904+03:00"
     }
   },
-  "updated_at": "2026-12-03T23:00:58.177259+03:00",
+  "updated_at": "2026-12-04T09:00:57.696904+03:00",
   "version": 1
 }
