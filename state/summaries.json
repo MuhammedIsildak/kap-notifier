@@ -1,34 +1,5 @@
 {
   "items": {
-    "1700670": {
-      "analysis_points": [
-        "60. taksit ödendi, toplam 72 ay vadeye göre kalan taksit sayısı 12'dir → 1 yıl içinde konkordato sürecinin tamamlanıp tamamlanmayacağı izlenmeli"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "b2333b957c703054",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Şirket hâlâ konkordato sürecindedir ve borçlar tamamen bitmemiştir"
-      ],
-      "summary": "Emini̇ş Ambalaj Sanayi̇ ve Ti̇caret A.Ş., Gebze Ticaret Asliye Mahkemesi tarafından 22 Haziran 2020'de tasdik edilen konkordato projesi kapsamında 60. taksit ödemesini gerçekleştirmiştir. Yapılandırma uyarınca borçlar 1,5 yıl geri ödemesiz ve 72 ay eşit taksitle ödenmekte olup, süreç tüm borçlar bitene kadar sürmektedir. Bu bildirim, şirketin hukuki ve finansal yeniden yapılandırma sürecinin devam ettiğini ve nakit çıkışlarının düzenli yapıldığını göstermektedir.",
-      "ts": "2026-11-20T16:00:58.214654+03:00"
-    },
-    "1700682": {
-      "analysis_points": [
-        "Makine ve ekipman alımı KDV hariç 610.000 ABD dolarıdır → Şirketin döviz cinsi borçluluğu ve kısa vadeli nakit çıkışı bu tutar kadar artar",
-        "Ödeme takvimi veya finansman kaynağı (özkaynak vs. kredi) belgede belirtilmemiştir → Nakit akışına ve borçlanma ihtiyacına etkisi için KAP ekindeki proforma fatura detayları incelenmelidir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "4df4c328b1b7a58b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Armada Gıda Ticaret Sanayi A.Ş., Armada-3 yatırım projesi kapsamında AKY Teknoloji Makina Reklamcılık Sanayi ve Ticaret Ltd. Şti. ile 20.11.2026 tarihinde KDV hariç 610.000 ABD doları tutarında makine ve ekipman alımı için mutabakata varmıştır. Bu yatırım projesi, şirketin üretim kapasitesini ve operasyonel altyapısını güçlendirmeyi hedeflemektedir. Döviz cinsinden yapılan bu harcama şirketin yatırım harcamaları (capex) yükümlülüğünü artırmaktadır.",
-      "ts": "2026-11-20T16:00:58.214654+03:00"
-    },
     "1700720": {
       "analysis_points": [
         "Ödenmiş sermaye 1.500.000.000 TL → İhraç tavanı tutarı belgede belirtilmediği için borçlanma limitinin özkaynağa oranı KAP ekinden kontrol edilmeli",
@@ -6735,8 +6706,47 @@
       "red_flags": [],
       "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi A.Ş., 01.01.2025-31.12.2025 hesap dönemine ilişkin olağan genel kurul toplantısını 03.12.2026 tarihinde gerçekleştirdi. Toplantıda 105.000.000 TL toplam sermayeden 27.037.914 TL pay temsil edildi ve finansal tablolar okunarak müzakere edildi. Bu bildirim rutin bir kurumsal yönetim prosedürü olup, şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-04T15:01:02.061216+03:00"
+    },
+    "1706810": {
+      "analysis_points": [
+        "İhraç tutarı ve vade bilgisi verilmedi → fonlama yapısına etkisi net olarak hesaplanamıyor, detaylı ihraç belgesi beklenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "83d8cd6d1617ee4a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "NUROL YATIRIM BANKASI A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alındığını bildirmiştir. Alınan bu karar bankanın alternatif finansman kaynaklarına erişimini ve likidite yapısını doğrudan etkiler. İhraca ilişkin tutar ve ihraç tavanı detayları metinde yer almamaktadır.",
+      "ts": "2026-12-04T17:00:58.259619+03:00"
+    },
+    "1706834": {
+      "analysis_points": [
+        "İhraç tutarı ve vadesi açıklanmadı → fonlama maliyeti ve piyasa koşulları izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "7e2c13de5f49dd98",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İŞ FİNANSAL KİRALAMA A.Ş. borçlanma aracı ihracı için genel müdürlüğe yetki verilmesine ilişkin ihraç tavanı bildiriminde bulunmuştur. Bu karar, şirketin ilerleyen dönemdeki fonlama maliyetleri ve likidite yönetimi açısından borçlanma imkanlarını genişletmektedir. Tutar ve vade bilgisi bu aşamada açıklanmamıştır.",
+      "ts": "2026-12-04T17:00:58.259619+03:00"
+    },
+    "1706837": {
+      "analysis_points": [
+        "Bağımsız denetçi Birleşik Uzmanlar YMM A.Ş. olarak belirlendi → 2026 mali tabloları denetim süreci bu kurum tarafından yürütülecek"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "568f9853703fe017",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "K2 FAKTORİNG A.Ş., 04.12.2026 tarihinde gerçekleştirilen olağanüstü genel kurul toplantısında alınan kararları açıklamıştır. Toplantı kapsamında yönetim kurulu başkan vekili İbrahim Yentür toplantı başkanlığına seçilmiş ve 2026 yılı için bağımsız denetçi olarak Birleşik Uzmanlar Yeminli Mali Müşavirlik ve Bağımsız Denetim A.Ş. 1 yıl süreyle seçilmiştir. Bu bildirim rutin bir kurumsal yönetim işlemidir.",
+      "ts": "2026-12-04T17:00:58.259619+03:00"
     }
   },
-  "updated_at": "2026-12-04T15:01:02.061216+03:00",
+  "updated_at": "2026-12-04T17:00:58.259619+03:00",
   "version": 1
 }
