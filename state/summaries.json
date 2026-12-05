@@ -6558,8 +6558,21 @@
       "red_flags": [],
       "summary": "Işıklar Enerji ve Yapı Holding A.Ş., 4 Aralık 2026 tarihinde çoğunluk sağlanamadığı için ertelenen 2025 yılı Olağan Genel Kurul 2. Toplantısının 30 Aralık 2026 Çarşamba günü saat 11.00'de yapılacağını bildirdi. Şirketin çıkarılmış sermayesi 543.595.733,23 TL olup, toplantı ve gündem maddelerine ilişkin bilgilendirme dokümanları yatırımcıların bilgisine sunuldu. Bu bildirim rutin bir idari ve genel kurul süreç duyurusu niteliğindedir.",
       "ts": "2026-12-05T14:00:58.381435+03:00"
+    },
+    "1707055": {
+      "analysis_points": [
+        "Hakim ortak Mehmet Aldıkaçtı'nın vefatı → paylar yasal mirasçılara intikal etti ve pay sahipliği kayıtları güncellendi, yönetim kontrolünün kimde kalacağı izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "fb6e291d61482131",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Berkosan Yalıtım ve Tecrit Maddeleri Üretim ve Ticaret A.Ş. hakim ortağı Mehmet Aldıkaçtı'nın vefatı sonrasında payların yasal mirasçılara intikali ve paylaştırılması tamamlanmıştır. Gerçekleşen işlemler sonucunda şirketin pay sahipliği yapısına ilişkin kayıtlar güncellenmiştir. Bu durum, olağan bir miras intikal süreci olup şirketin operasyonel veya finansal yapısını doğrudan etkileyen bir unsur içermemektedir.",
+      "ts": "2026-12-05T23:00:59.190091+03:00"
     }
   },
-  "updated_at": "2026-12-05T14:00:58.381435+03:00",
+  "updated_at": "2026-12-05T23:00:59.190091+03:00",
   "version": 1
 }
