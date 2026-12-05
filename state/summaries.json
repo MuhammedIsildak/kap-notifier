@@ -6544,8 +6544,22 @@
       "red_flags": [],
       "summary": "Ulusoy Un Sanayi ve Ticaret A.Ş., 2025 faaliyet yılına ait Olağan Genel Kurul Toplantısı'nı 04 Aralık 2026 tarihinde şirket merkezinde ve elektronik ortamda gerçekleştirmiştir. Toplantıda, şirketin 750.000.000 TL toplam sermayesinin 460.313.898,20 TL'lik kısmının temsil edildiği ve asgari toplantı nisabının sağlandığı tespit edilmiştir. Açıklanan metin rutin genel kurul açılış ve usul işlemlerini içermekte olup şirketin kredi profilini veya finansal yapısını doğrudan değiştiren kritik bir karar unsuru barındırmamaktadır.",
       "ts": "2026-12-04T23:00:56.816179+03:00"
+    },
+    "1707050": {
+      "analysis_points": [
+        "İlk toplantıda çoğunluk sağlanamadı → 30 Aralık 2026 tarihindeki 2. toplantıda nisap aranmaksızın karar alınacak",
+        "Çıkarılmış sermaye 543.595.733,23 TL, A grubu imtiyazlı paylar 2.561.724,90 TL → Genel kurulda imtiyazlı pay sahiplerinin oy dağılımı ve yönetim seçimi izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "8c904a160f8f6188",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Işıklar Enerji ve Yapı Holding A.Ş., 4 Aralık 2026 tarihinde çoğunluk sağlanamadığı için ertelenen 2025 yılı Olağan Genel Kurul 2. Toplantısının 30 Aralık 2026 Çarşamba günü saat 11.00'de yapılacağını bildirdi. Şirketin çıkarılmış sermayesi 543.595.733,23 TL olup, toplantı ve gündem maddelerine ilişkin bilgilendirme dokümanları yatırımcıların bilgisine sunuldu. Bu bildirim rutin bir idari ve genel kurul süreç duyurusu niteliğindedir.",
+      "ts": "2026-12-05T14:00:58.381435+03:00"
     }
   },
-  "updated_at": "2026-12-04T23:00:56.816179+03:00",
+  "updated_at": "2026-12-05T14:00:58.381435+03:00",
   "version": 1
 }
