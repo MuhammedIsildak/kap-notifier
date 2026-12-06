@@ -1,5 +1,5 @@
 from src.models import Summary
-from src.summarize import Summarizer
+from src.summarize import PROMPT, Summarizer
 
 
 def test_parse_fenced_json():
@@ -37,3 +37,12 @@ def test_parse_normalizes_invalid_materiality():
     text = '{"items":[{"id":"1","summary":"A","materiality":"acil"}]}'
     result = Summarizer._parse_response(text, {"1"})
     assert result["1"].materiality == "normal"
+
+def test_prompt_keeps_schema_separate_from_payload():
+    """JSON şeması ile "Bildirimler:" başlığı ayrı bloklar olmalı.
+
+    İkisi birleşirse model başlığı şemanın parçası sanıp JSON'dan sapıyor.
+    """
+    assert "{payload}" in PROMPT
+    assert '"..."]}]}Bildirimler:' not in PROMPT
+    assert '"]}]}\n\nBildirimler:' in PROMPT
