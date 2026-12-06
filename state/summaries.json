@@ -6588,8 +6588,26 @@
       ],
       "summary": "Sümer Faktoring A.Ş., TRFSUMFA2614 ISIN kodlu finansman bonosunun vadesini ve ödeme koşullarını yeniden yapılandırmıştır. Değişken faizli bononun yeni itfa tarihi 04.12.2028 olarak belirlenmiş olup, kupon ödemeleri 3 ayda bir BIST TLREF Endeks Değişimi + 10 baz puan olarak güncellenmiştir. Bu yapılandırma, şirketin yakın vadeli likidite sıkışıklığını hafifletirken borcun vadesini uzatmaktadır.",
       "ts": "2026-12-06T16:00:55.025705+03:00"
+    },
+    "1707062": {
+      "analysis_points": [
+        "Mutabakat zaptı bağlayıcı finansal taahhüt içermiyor → somut finansal etki için bağlayıcı sözleşmeler ve capex bütçesi beklenmeli",
+        "Orta Koridor BTK hattındaki sefer sıklığı ve kapasite artışı hedefleri → gerçekleştiği takdirde orta vadeli lojistik segment gelirlerini artırır",
+        "Ortak altyapı yatırımları planı → şirket bilançosunda nakit çıkışı yaratacak yatırım harcaması (capex) kalemlerini tetikleyebilir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "de99a1ca7441ce86",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırımların finansman maliyeti ve özkaynak/borç dağılımı belirtilmedi",
+        "Ortak yatırım planlarına ilişkin bütçe veya tutar açıklanmadı"
+      ],
+      "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., 13 Kasım 2026 tarihli açıklamasını güncelleyerek Çin'in Xi'an şehrinde faaliyet gösteren Xi'an Free Trade Port Construction and Operation Co., Ltd. ile imzalanan stratejik iş birliği Mutabakat Zaptı'nın (MoU) kapsamını yineledi. İş birliği; Orta Koridor BTK Hattı üzerindeki tren sefer sıklığı ve taşıma kapasitelerinin artırılması, yeni blok tren hatlarının oluşturulması ve ortak altyapı yatırımlarının geliştirilmesini hedefliyor. Bu mutabakat, şirketin uluslararası demiryolu taşımacılığı hacmini ve operasyonel kapasitesini doğrudan etkileyecek potansiyel yatırım kararları barındırması nedeniyle önem arz etmektedir.",
+      "ts": "2026-12-06T16:36:27.482459+03:00"
     }
   },
-  "updated_at": "2026-12-06T16:00:55.025705+03:00",
+  "updated_at": "2026-12-06T16:36:27.482459+03:00",
   "version": 1
 }
