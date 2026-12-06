@@ -6571,8 +6571,25 @@
       "red_flags": [],
       "summary": "Berkosan Yalıtım ve Tecrit Maddeleri Üretim ve Ticaret A.Ş. hakim ortağı Mehmet Aldıkaçtı'nın vefatı sonrasında payların yasal mirasçılara intikali ve paylaştırılması tamamlanmıştır. Gerçekleşen işlemler sonucunda şirketin pay sahipliği yapısına ilişkin kayıtlar güncellenmiştir. Bu durum, olağan bir miras intikal süreci olup şirketin operasyonel veya finansal yapısını doğrudan etkileyen bir unsur içermemektedir.",
       "ts": "2026-12-05T23:00:59.190091+03:00"
+    },
+    "1707060": {
+      "analysis_points": [
+        "TRFSUMFA2614 ISIN kodlu bononun yeni itfa tarihi 04.12.2028 olarak uzatıldı → Yakın vadeli anapara çıkışı ertelendi, nakit akışı baskısı azaldı",
+        "Kupon ödemeleri BIST TLREF + 10 baz puan ve 3 ayda bir olarak belirlendi → Faiz oranlarındaki artış finansman giderlerini doğrudan yükseltir",
+        "Yeniden yapılandırma kararı alındı → Şirketin kısa vadeli borç ödeme kapasitesi ve aktif kalitesi detaylı incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "2e280058bc7badb2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Finansman bonosunun yeniden yapılandırılması likidite baskısına işaret eder"
+      ],
+      "summary": "Sümer Faktoring A.Ş., TRFSUMFA2614 ISIN kodlu finansman bonosunun vadesini ve ödeme koşullarını yeniden yapılandırmıştır. Değişken faizli bononun yeni itfa tarihi 04.12.2028 olarak belirlenmiş olup, kupon ödemeleri 3 ayda bir BIST TLREF Endeks Değişimi + 10 baz puan olarak güncellenmiştir. Bu yapılandırma, şirketin yakın vadeli likidite sıkışıklığını hafifletirken borcun vadesini uzatmaktadır.",
+      "ts": "2026-12-06T16:00:55.025705+03:00"
     }
   },
-  "updated_at": "2026-12-05T23:00:59.190091+03:00",
+  "updated_at": "2026-12-06T16:00:55.025705+03:00",
   "version": 1
 }
