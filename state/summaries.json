@@ -1,39 +1,5 @@
 {
   "items": {
-    "1701587": {
-      "analysis_points": [
-        "Özkaynak 9.100 mn TL aşırtılmış → BDDK raporlanan CAR oranından gerçek CAR hesaplanmalı; eşik altına düşerse (örn. %12 altı) düzenleyici müdahale/ek sermaye riski doğar",
-        "Serbest karşılık 13.000 mn TL (geçmiş yıllar 9.850 + cari 3.150) → NPL oranı ve KHK tahminleri revize edilmeli; 9 aylık cari dönem 3.150 mn TL yeni ayrılma hızı yıllık ~4.200 mn TL → varlık kalitesi bozuluyor",
-        "Ertelenmiş vergi varlığı 3.900 mn TL (geçmiş 2.955 + cari 945) → gerçekleştirme olasılığı düşükse özkaynaktan tamamen düşürülmeli; nakit vergisi avantajı yok, sadece muhasebe etkisi"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "7234d9aa972f91c3",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Şartlı denetim sonucu (qualified conclusion) → finansal tabloların güvenilirliği kısıtlı",
-        "Özkaynak 9.100 mn TL aşırtılmış → CAR oranı raporlandığından belirgin düşük",
-        "Net kar 2.205 mn TL aşırtılmış → karlılık metrikleri (ROE, ROA) gerçeğinden yukarıda"
-      ],
-      "summary": "TÜRKİYE EMLAK KATILIM BANKASI A.Ş., 30 Eylül 2026 tarihi 9 aylık konsolide finansal tablolarında PwC'den 'şartlı sonuç' (qualified conclusion) aldı. Denetçi, BDDK mevzuatı dışında ayrılan 13.000 mn TL serbest karşılık ve buna bağlı 3.900 mn TL ertelenmiş vergi varlığı muhasebeleştirilmesinin, özkaynakları 9.100 mn TL ve net dönem karını 2.205 mn TL aşırtarak yansıtmadığını tespit etti. Bu düzeltme bankanın sermaye yeterliliği oranlarını ve kredi risk profili ciddi oranda zayıflatır.",
-      "ts": "2026-11-23T23:00:57.995696+03:00"
-    },
-    "1701590": {
-      "analysis_points": [
-        "Yönetim kurulu başkanlığı aile içi atama → yönetim yapısında kontrol değişimi yok, stratejik yönelimde ani kırılma beklenmez",
-        "Finansal metrik (ciro, borç, nakit akışı) üzerinde doğrudan etki yok → model/görünüm güncellemesi gerekmez",
-        "Sıradan idari bildirim → portföy/pozisyon kararı için aksiyon gerektirmez"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "7dd5bf7cb5eee474",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "ATAKEY PATATES GIDA A.Ş., 23.11.2026 tarihli Olağanüstü Genel Kurul sonrası yapılan Yönetim Kurulu toplantısında görev dağılımını gerçekleştirdi. Erhan KURDOĞLU Yönetim Kurulu Başkanı, Korhan KURDOĞLU ise Başkan Yardımcısı olarak atandı. Bu, rutin bir idari düzenleme olup finansal tablo veya kredi profili üzerinde doğrudan etkisi yoktur.",
-      "ts": "2026-11-23T23:00:57.995696+03:00"
-    },
     "1701624": {
       "analysis_points": [
         "Geçici mühlet süresi 10.11.2026 tarihinden itibaren 3 ay → Mahkeme kararının uzatılıp uzatılmayacağı ve kesin mühlet verilip verilmeyeceği takip edilmeli",
@@ -6433,8 +6399,36 @@
       "red_flags": [],
       "summary": "Yeşil Yapı Endüstrisi A.Ş., 21.09.2026 tarihinde gerçekleştirilen 2025 yılı hesap dönemine ilişkin Olağan Genel Kurul Toplantı sonuçlarını tescil ve ilan etmiştir. Toplantıda 2025 yılı finansal tabloları onaylanmış, yönetim kurulu üyeleri ibra edilmiş ve kâr dağıtımı yapılmaması kararlaştırılmıştır. Ayrıca 2026 yılı için bağımsız denetim kuruluşu olarak PKF Aday Bağımsız Denetim A.Ş. seçilmiş ve bağış üst sınırı 25 milyon TL olarak belirlenmiştir.",
       "ts": "2026-12-07T22:00:58.017777+03:00"
+    },
+    "1708096": {
+      "analysis_points": [
+        "Kasım 2026 mağaza sayısı belgede belirtilmemiştir → operasyonel büyüme hızı ve ciro etkisi hesaplanamamaktadır, tam metin veya ekler incelenmelidir",
+        "Operasyonel verilerde rakamsal detay bulunmuyor → dönemsel satış hacmi ve karlılık üzerindeki yansıması doğrudan izlenememektedir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "21f36dd75c999633",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "EBEBEK MAĞAZACILIK A.Ş., Kasım 2026 dönemi operasyonel verilerine ve mağaza sayısındaki değişimlere ilişkin açıklama yapmıştır. Belge metninde mağaza sayısına ilişkin sayısal veri veya detay yer almamıştır.",
+      "ts": "2026-12-07T23:01:09.140126+03:00"
+    },
+    "1708097": {
+      "analysis_points": [
+        "İhraç tutarı, faiz oranı veya vade belirsizdir → borçlanma maliyeti ve nakit akışı üzerindeki net yükü hesaplanamamaktadır, ihraç tavanı ve koşulları beklenmelidir",
+        "Nitelikli yatırımcılara bono ihracı planlanıyor → vadesi gelen borçların refinansmanı veya kısa vadeli işletme sermayesi ihtiyacı için kullanılacak tutar izlenmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "9300ec8839143238",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "MARKA MAĞAZACILIK A.Ş., yurt içinde halka arz edilmeksizin nitelikli yatırımcılara ve/veya tahsisli satılmak üzere bono ihracına yönelik başvurunun 25.11.2026 tarihli ve 88/2078 sayılı SPK kararıyla onaylandığını bildirdi. Bu onay, şirkete borçlanma aracı ihraç etme yetkisi verirken kısa vadeli likidite yönetimi açısından finansman alternatiflerini genişletmektedir.",
+      "ts": "2026-12-07T23:01:09.140126+03:00"
     }
   },
-  "updated_at": "2026-12-07T22:00:58.017777+03:00",
+  "updated_at": "2026-12-07T23:01:09.140126+03:00",
   "version": 1
 }
