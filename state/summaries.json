@@ -1,150 +1,5 @@
 {
   "items": {
-    "1701353": {
-      "analysis_points": [
-        "Uzun vadeli ulusal not A- (tr)'den BBB- (tr)'ye düştü → yatırım yapılabilir seviyenin sınırına geriledi, yeni borçlanma maliyetleri yükselir",
-        "Kaldıraç göstergeleri bozuldu ve banka kredileri artıyor → 2026 9 aylık finansallarda net borç/FAVÖK ve faiz karşılama oranları kritik eşiklere ulaştı, finansal sözleşmeler (covenant) ihlal riski taşır"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "541e49257a07d710",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Uzun vadeli ulusal kredi notunun A- (tr)'den BBB- (tr)'ye iki kademe düşürülmesi",
-        "FAVÖK kapasitesinde düşüş ve banka kredilerindeki artış nedeniyle kaldıraç göstergelerinde bozulma"
-      ],
-      "summary": "JCR Avrasya, ÇAMSAN ENTEGRE AĞAÇ SANAYİ VE TİCARET ANONİM ŞİRKETİ'nin ulusal uzun vadeli kredi notunu A- (tr)'den BBB- (tr)'ye indirmiştir; görünüm Stabil olarak belirlenmiştir. Not indiriminin gerekçesi olarak FAVÖK kapasitesindeki düşüş, banka kredilerindeki artış ve 2026/9 aylık dönemi itibarıyla kaldıraç göstergelerindeki bozulma gösterilmiştir. Bu durum şirketin borç servis kalitesinde belirgin bir zayıflamaya işaret etmektedir.",
-      "ts": "2026-11-23T17:01:04.264333+03:00"
-    },
-    "1701365": {
-      "analysis_points": [
-        "Ödenemeyen tahvil tutarı 134.000.000 TL → yatırımcılar açısından anapara ve kupon tahsilatı geçici mühlet ve komiser heyeti kararlarına bağlandı",
-        "Geçici mühlet 10.11.2026 tarihinde başladı (3 ay) → Şubat 2027 başındaki mahkeme kararında kesin mühlet veya iflas riski netleşecek"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "ec4f7e2705054d3a",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "134.000.000 TL tutarındaki tahvil ödemesinin vade tarihinde temerrüde düşmesi",
-        "Ankara Batı 1. Asliye Ticaret Mahkemesi'nce verilen üç aylık geçici mühlet kararı"
-      ],
-      "summary": "KAYATUR FİLO KİRALAMA A.Ş., 134.000.000 TL nominal tutarlı TRFKYTRK2631 ISIN kodlu borçlanma aracının 23.11.2026 tarihli itfa ve kupon ödemesini gerçekleştirememiştir. Şirket hakkında Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2026/1015 E. sayılı dosyası ile 10.11.2026 tarihinde üç aylık geçici mühlet verilmiş ve komiser heyeti görevlendirilmiştir. Bu durum, borç servis kapasitesinin tamamen tıkandığını ve yasal konkordato sürecinin fiilen işlediğini gösterir.",
-      "ts": "2026-11-23T17:01:04.264333+03:00"
-    },
-    "1701376": {
-      "analysis_points": [
-        "İhraç tavanı tutarı açıklanmadı → fonlama kapasitesi ve maliyeti belirsiz, sonraki ihraç duyuruları izlenmeli",
-        "İhraç edilecek borçlanma araçlarının vade ve faiz yapısı netleşmedi → bilanço üzerindeki vade uyumu henüz hesaplanamıyor"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "7d59e42034a4fe00",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "HALK YATIRIM MENKUL DEĞERLER A.Ş., borçlanma araçları ihracına ilişkin SPK onayını duyurmuştur. Bu bildirim, şirketin sermaye piyasası araçları yoluyla fonlama kapasitesini ve limitlerini güncellemektedir. Rutin bir ihraç tavanı onayı olup, tek başına doğrudan bir finansal risk veya nakit akışı etkisi içermez.",
-      "ts": "2026-11-23T17:01:04.264333+03:00"
-    },
-    "1701400": {
-      "analysis_points": [
-        "Genel kurul tarihi 22 Aralık 2026 olarak belirlendi → toplantı gününe kadar gündemdeki kar dağıtımı ve yönetim kurulu seçimleri takip edilmelidir",
-        "Gündem maddelerinde 2025 yılı finansal tabloları ve kâr dağıtım önerisi bulunuyor → ilgili tarihte açıklanacak kâr payı politikası nakit akışı projeksiyonları için incelenmelidir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "d3d970c5013e341a",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş., 2025 yılına ait olağan genel kurul toplantısının 22 Aralık 2026 tarihinde şirket merkezinde yapılacağını duyurdu. Bildirimde finansal tabloların onayı, yönetim kurulu ibraları, kâr dağıtım teklifi ve denetçi seçimi gibi standart gündem maddeleri yer almaktadır. Bu gelişme rutin bir kurumsal süreç olup şirketin operasyonel veya finansal yapısında doğrudan ani bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-23T18:01:00.649809+03:00"
-    },
-    "1701407": {
-      "analysis_points": [
-        "İhraç tavanı 50.000.000 EUR → TL cinsinden etkisi ihraç anındaki kurdan bağımsız olarak DÖS'a eklenecek, mevcut DÖS/Özkaynak oranına göre leverage etkisi KAP onay bildiriminde netleşecek",
-        "Yurt dışı finansman maliyeti (EUR bazlı kupon/spread) ve vade profili açıklanmamış → marj ve likidite planlaması için nihai şartların açıklanması beklenmeli",
-        "BRSA/SPK onay süreci ve yurt dışı piyasa koşulları → ihracın gerçekleşme zamanı ve boyutu regülatör onayına ve global likiditeye bağlı"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "938bc8e66d04a431",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Belge metni sağlanmamış → vade, kupon, garanti ve ihraç takvimi bilgisi yok, nakit akışı ve maliyet etkisi hesaplanamıyor"
-      ],
-      "summary": "Deniz Finansal Kiralama A.Ş., 50.000.000 EUR nominal tutarına kadar yurt dışı borçlanma aracı ihracı tavanı bildirmiştir. Belge metni sağlanmadığı için vade, kupon, garanti ve ihraç zamanı gibi finansman şartları bilinmemektedir.",
-      "ts": "2026-11-23T18:01:00.649809+03:00"
-    },
-    "1701408": {
-      "analysis_points": [
-        "İhraç tavanı 3.000.000.000 TL → şirketin TL cinsinden borçlanma limiti ve faiz maliyeti bu çerçevede şekillenecek, gerçekleşen ihraç tutarı ve vade yapısı nakit akışını belirleyecek",
-        "Nitelikli yatırımcıya özel satış → halka arz maliyetleri ve süreçleri ortadan kalkar, ancak talep yoğunluğu ve kupon oranı piyasa koşullarına bağlı olarak belirsiz kalır",
-        "Vade, kupon ve garanti yapısı açıklanmamış → borç hizmeti yükümlülüklerinin zamanlaması ve özkaynak etki analizi için KAP'te yayımlanacak nihai ihraç bildirimi beklenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "390bbb912b174c3d",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "BNP Paribas Finansal Kiralama A.Ş., 18.11.2026 tarihli Yönetim Kurulu kararıyla 3.000.000.000 TL tutarına kadar, bir veya birden fazla trançta, nitelikli yatırımcılara özel olarak satılacak Türk Lirası cinsinden borçlanma aracı ihracına karar vermiştir. İhraç tavanı şirketin borçlanma kapasitesini ve likidite yönetimini doğrudan etkileyen bir finansman kararıdır.",
-      "ts": "2026-11-23T18:01:00.649809+03:00"
-    },
-    "1701443": {
-      "analysis_points": [
-        "Gündem maddeleri ve kararlar açıklanmamış → sermaye artırımı, yönetim değişikliği, borçlanma yetkisi gibi maddi kararlar için tutanak metni incelenmeli",
-        "Önceki bildirim tarihi 21.10.2026 → gündem maddeleri o tarihteki bildirimde yer alıyor olabilir, ilişki kontrol edilmeli",
-        "Varlık kiralama şirketi (SPV) yapısı → alınan kararlar genelde sukuk ihraç tavanı, program güncellemesi veya vekil değişikliği ile ilgilidir, tutanakta netleşecek"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "032b1078530f1bb2",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Gündem ve karar içerikleri bildirim metninde yok → tutanak incelenmeden etki değerlendirilemez"
-      ],
-      "summary": "KT Sukuk Varlık Kiralama A.Ş., 23.11.2026 tarihinde Olağanüstü Genel Kurul Toplantısı yapmış ve tutanak ile hazır bulunanlar listesi KAP'a sunulmuştur. Bildirimde gündem maddeleri ve alınan kararların içeriği yer almamaktadır; detaylar ekteki tutanakta beklenmektedir.",
-      "ts": "2026-11-23T18:01:00.649809+03:00"
-    },
-    "1701445": {
-      "analysis_points": [
-        "İhraç tavanı ve yeşil/sosyal çerçeve standardı belirtilmemiş → ikinci taraf görüş (SPO) raporu ve kullanım alanı (yenilenebilir enerji, sosyal altyapı vb.) KAP'te yayımlanacak belgelerde netleşecek",
-        "Yurt dışı sürdürülebilir finansman maliyeti (greenium/spread) ve vade profili açıklanmamış → marj avantajı ve likidite planlaması için nihai şartların açıklanması beklenmeli",
-        "Regülatör onayı (BRSA/SPK) ve yatırımcı talep toplayıcı süreci → ihracın boyutu ve zamanlaması piyasa koşullarına ve onay süreçlerine bağlı"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "b4593a3de2c5dc33",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Belge metni sağlanmamış → ihraç tavanı, yeşil/sosyal çerçeve detayları, vade ve maliyet bilgisi yok, etki hesaplanamıyor"
-      ],
-      "summary": "T.C. Ziraat Bankası A.Ş., yurt dışı yeşil/sürdürülebilir/sosyal borçlanma aracı ihracı için başvuru yaptığını bildirmiştir. Belge metni sağlanmadığı için ihraç tavanı, çerçeve standartları (ICMA Green/Social Bond Principles vb.), vade, para birimi ve kullanım alanı detayları bilinmemektedir.",
-      "ts": "2026-11-23T18:01:00.649809+03:00"
-    },
-    "1701446": {
-      "analysis_points": [
-        "İhraç tavanı ve para birimi belirtilmemiş → borç stokuna ve DÖS/Özkaynak oranına etkisi KAP'te yayımlanacak onay/ihraç bildiriminde netleşecek",
-        "Yurt dışı finansman maliyeti (kupon/spread) ve vade profili açıklanmamış → marj ve likidite planlaması için nihai şartların açıklanması beklenmeli",
-        "BRSA/SPK onay süreci ve piyasa koşulları → ihracın gerçekleşme olasılığı ve zamanlaması regülatör onayına ve global likiditeye bağlı"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "f93207fae2c75d0a",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Belge metni sağlanmamış → ihraç tavanı, vade, para birimi ve maliyet bilgisi yok, etki hesaplanamıyor"
-      ],
-      "summary": "T.C. Ziraat Bankası A.Ş., yurt dışı borçlanma aracı ihracı için başvuru yaptığını bildirmiştir. Belge metni sağlanmadığı için ihraç tavanı, vade, para birimi, kupon oranı ve garanti yapısı gibi kritik finansman detayları bilinmemektedir.",
-      "ts": "2026-11-23T18:01:00.649809+03:00"
-    },
     "1701451": {
       "analysis_points": [
         "Portföy aracılığı faaliyeti için 6 kalemde (paylar, diğer menkul kıymetler, kaldıraçlı alım satım, paya dayalı türev, pay endeksine dayalı türev, diğer türev) yeni izin verildi → şirketin ürün gamı genişler, ancak sermaye ve risk limitleri açıklanmadığı için ölçeklenebilirliği öl",
@@ -6796,8 +6651,58 @@
       "red_flags": [],
       "summary": "FİBABANKA A.Ş., yurt dışında borçlanma aracı ihracı için ihraç tavanına ilişkin yönetim kurulu kararı almıştır. Belge metni bulunmayan bu bildirim rutin finansman planlaması kapsamında değerlendirilmektedir. İhraç tutarı ve koşulları ilerleyen dönemde netleşecektir.",
       "ts": "2026-12-07T17:01:01.699654+03:00"
+    },
+    "1707811": {
+      "analysis_points": [
+        "İhraç tavanı tutarı ve faiz oranları belirsizdir → İhraç aşamasındaki nihai koşullar ve maliyetler finansal giderler üzerinden izlenmelidir",
+        "Şirketin kısa vadeli borç stoğu ve nakit pozisyonu → Borçlanmanın refinansman amaçlı mı yoksa işletme sermayesi için mi kullanıldığı netleştirilmelidir",
+        "Tahsisli veya nitelikli yatırımcıya satış koşulları → Şirketin bilanço üzerindeki kaldıraç oranlarına etkisi takip edilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "9c6bbd8309ef8213",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı ve vadesi belirsizdir",
+        "Mevcut borç yapısı ve faiz maliyeti hakkında detay verilmemiştir"
+      ],
+      "summary": "Selçuk Ecza Deposu Ticaret ve Sanayi A.Ş., yurt içinde halka arz edilmeksizin nitelikli yatırımcılara ve/veya tahsisli olarak borçlanma aracı satışına ilişkin ihraç tavanı için Yönetim Kurulu kararı almıştır. Bu karar, şirketin operasyonel sermaye ihtiyacını finanse etmek veya vadesi gelen borçlarını çevirmek amacıyla borçlanma piyasalarından fon temin etme esnekliği sağlamaktadır. İşlemin net tutarı ve faiz koşulları henüz açıklanmamıştır.",
+      "ts": "2026-12-07T18:01:03.649888+03:00"
+    },
+    "1707856": {
+      "analysis_points": [
+        "Hastalık/Sağlık branşı prim üretimi 24.500.508.812 TL ile toplam portföyde ağırlık kazanmaktadır → Sağlık enflasyonu ve tazminat oranları (hasar/prim) yakından izlenmelidir",
+        "Toplam brüt prim üretimi 99.412.319.095 TL'ye ulaştı → Enflasyon oranının altında kalan %19,7'lik nominal artış reel bazda daralmaya işaret edebilir, teknik kârlılık marjları incelenmelidir",
+        "Kara Araçları Sorumluluk prim üretimi 17.105.951.555 TL'ye gerileyerek %4,20 azaldı → Trafik sigortasındaki rekabet baskısı ve tavan fiyat uygulamalarının portföy büyümesine etkisi takip edilmelidir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "19c1f461772720f3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Hukuksal Koruma branşında prim üretiminde %56,55'lik belirgin daralma"
+      ],
+      "summary": "Anadolu Anonim Türk Sigorta Şirketi, 01.01.2026 - 30.11.2026 dönemi brüt prim üretimini 99.412.319.095 TL olarak açıklamıştır. Bu tutar, bir önceki yılın aynı dönemindeki 83.036.905.116 TL'ye göre %19,7 oranında nominal bir artışa işaret etmektedir. Sağlık branşındaki %46,45'lik güçlü artış dikkat çekerken, Kara Araçları Sorumluluk branşında %4,20 ve Hukuksal Koruma branşında %56,55'lik düşüşler kaydedilmiştir.",
+      "ts": "2026-12-07T18:01:03.649888+03:00"
+    },
+    "1707983": {
+      "analysis_points": [
+        "10 Aralık 2026'daki olağanüstü genel kurul gündemi → Temettü ve temettü avansı dağıtım tutarları ile ödeme tarihleri kesinleştirilmelidir",
+        "Geçmiş yıl karlarından yapılacak olası nakit çıkışı → Şirketin net nakit pozisyonuna ve likidite oranlarına etkisi incelenmelidir",
+        "Yönetim Kurulu'na verilecek yetki → Yıl içindeki olası temettü avansı ödemelerinin zamanlaması takip edilmelidir"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "f160bfeec2d58f9b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Yapı Kredi Yatırım Menkul Değerler A.Ş., 10 Aralık 2026 tarihinde olağanüstü genel kurul toplayacağını duyurmuştur. Gündemde şirketin geçmiş yıl karlarından 2026 yılı içerisinde temettü dağıtması ve 2026 yılı içinde temettü avansı dağıtılması hususunda Yönetim Kurulu'na yetki verilmesi maddeleri yer almaktadır. Bu karar, şirketin nakit fazlasını ortaklara dağıtma niyetini ve serbest nakit akışı üretim kapasitesini göstermektedir.",
+      "ts": "2026-12-07T18:01:03.649888+03:00"
     }
   },
-  "updated_at": "2026-12-07T17:01:01.699654+03:00",
+  "updated_at": "2026-12-07T18:01:03.649888+03:00",
   "version": 1
 }
