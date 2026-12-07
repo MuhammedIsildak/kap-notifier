@@ -1,119 +1,5 @@
 {
   "items": {
-    "1701574": {
-      "analysis_points": [
-        "Sermaye 138.768.000 TL, toplantı nisabı 110.544.028 TL → karar yeter sayısı sağlanmıştır",
-        "TFI Tab Gıda Yatırımları A.Ş. temsil oranı → hâkim ortak kontrolü ve oy hakkı dağılımı teyit edilmiştir",
-        "Genel kurulda maddi gündem maddesi açıklanmadı → operasyonel veya finansal yapıya doğrudan etki bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "ec5ce9e396a22620",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Atakey Patates Gıda Sanayi ve Ticaret A.Ş., 23 Kasım 2026 tarihinde gerçekleştirilen olağanüstü genel kurul toplantı sonucunu açıklamıştır. Toplantıda asaleten ve temsilen hazır bulunan pay miktarları ile toplantı nisabına ilişkin idari bilgiler paylaşılmıştır. Şirketin ana faaliyetlerini veya finansal yapısını doğrudan değiştirecek maddi bir karar bildirilmemiştir.",
-      "ts": "2026-11-23T21:01:00.632173+03:00"
-    },
-    "1701575": {
-      "analysis_points": [
-        "S&P kredi notu BB / Görünüm Negatif → olası bir kademe indirimde şirketin tahvil ihraç maliyetleri artar",
-        "Yabancı para cinsinden borç servisi → Negatif görünüm nedeniyle refinansman riskleri yakından izlenmeli",
-        "Mevcut borçlanma faiz oranları → not indirimi baskısıyla banka kredi sözleşmelerindeki covenants (finansal kısıtlar) açısından kontrol edilmeli"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "97f411e6bf95e2ba",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kredi görünümünün Negatif olması olası not indirimi riskini canlı tutmaktadır",
-        "BB seviyesi spekülatif (yatırım yapılabilir altı) bölgededir"
-      ],
-      "summary": "S&P, Ülker Bisküvi Sanayi A.Ş.'nin kredi derecelendirme notunu BB seviyesinde teyit ederken görünümünü Negatif olarak belirlemiştir. Notun teyit edilmesine karşın görünümün negatif kalması, şirketin likidite ve borç servisi kapasitesine yönelik risklerin devam ettiğini göstermektedir. Bu durum şirketin ilerleyen dönemde olası borçlanma maliyetlerini olumsuz etkileyebilir.",
-      "ts": "2026-11-23T21:01:00.632173+03:00"
-    },
-    "1701577": {
-      "analysis_points": [
-        "Arabuluculuk süreci başlama tarihi 23.11.2026 → anlaşma sağlanamazsa grev oylaması ve kanuni grev süreçleri takip edilmeli",
-        "Mali etki tutarı açıklanmadı → olası zammın brüt kâr marjına etkisi KAP ekindeki sendika talepleri üzerinden modellenmeli",
-        "Personel giderlerinin toplam operasyonel giderler içindeki payı → mali tablolardan tespiti yapılarak simüle edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "66ce293542e6d987",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Resmi arabuluculuk aşamasına geçilmesi iş gücü maliyetlerinde artış veya grev riskini artırır",
-        "Toplu iş sözleşmesi maliyet etkisine dair tutar açıklanmadı"
-      ],
-      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş., Selüloz İş Sendikası ile yürütülen toplu iş sözleşmesi görüşmelerinde anlaşma sağlanamaması üzerine resmi arabuluculuk safhasına geçildiğini bildirdi. Sürecin uyuşmazlıkla sonuçlanması durumunda şirketin işçilik maliyetlerinde ve operasyonel devamlılığında olası grev riski gündeme gelebilecektir. Bildirimde mali etki veya ek maliyet tutarına ilişkin bilgi verilmemiştir.",
-      "ts": "2026-11-23T21:01:00.632173+03:00"
-    },
-    "1701578": {
-      "analysis_points": [
-        "Serbest karşılık tutarı 2.100 milyon TL → bu tutar silindiğinde özkaynaklar bu miktar kadar artar, sermaye yeterlilik rasyoları yeniden hesaplanmalı",
-        "30 Eylül 2026 tarihli bilançoda diğer karşılıklar 2.100 milyon TL daha düşük olabilirdi → olası iptal durumunda net kâr etkisi izlenmeli",
-        "Dokuz aylık konsolide aktif büyüklüğü ve net kâr rakamları → önceki dönemlerle kıyaslanarak ana ortaklık kârlılık trendi incelenmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "dd93cca8f43cac12",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Finansal tablolarda 2.100 milyon TL tutarında serbest karşılık bulunmaktadır",
-        "Serbest karşılıklar özkaynakları ve diğer karşılık kalemlerini doğrudan etkilemektedir"
-      ],
-      "summary": "Vakıf Katılım Bankası A.Ş.'nin 30 Eylül 2026 sona eren 9 aylık konsolide finansal raporu sınırlı denetimden geçmiştir. Bağımsız denetçi raporunda, geçmiş dönemlerde ayrılan ve tamamı gider yazılan 2.100 milyon TL tutarındaki serbest karşılığın finansal tablolarda yer aldığı, bu karşılık olmasaydı özkaynakların 2.100 milyon TL daha fazla olacağı belirtilmiştir. Şartlı sonuç dışında BDDK mevzuatına aykırı bir hususa rastlanmamıştır.",
-      "ts": "2026-11-23T21:01:00.632173+03:00"
-    },
-    "1701583": {
-      "analysis_points": [
-        "Sermaye artırımı 489.521.363,22 TL ve 489.521.363 adet yeni pay → ihraç sonrası pay sayısı ve seyreltme oranı netleşir; 30.06.2026 özkaynağına eklendiğinde hisse başına özkaynak etkisi hesaplanmalı",
-        "Ayrılma hakkı fiyatı 17,52 TL ve 100 mn TL üst sınır → maksimum ~5,7 mn pay iadesi (100.000.000/17,52) ve nakit çıkışı ihtimali; genel kurul onayı şart",
-        "Kantur - Akdaş 30.06.2026 konsolide aktif/pasif ve FAVÖK verisi henüz açıklanmadı → birleşme sonrası konsolide borç/FAVÖK, nakit akışı ve senaryo analizi için hedef şirket finansalları beklenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "9affbe67745732ff",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Ayrılma hakkı üst sınırı 100 mn TL aşıldığında birleşmeden vazgeçilebileceği kararlaştırıldı → işlem kapanma riski doğurur",
-        "Değişim oranı 157,91 → mevcut pay sahiplerinde ~%38,8 lik seyreltme (1/(1+1,5791)) etkisi oluşur",
-        "İşlem 30.06.2026 tabloları esas alındığı için 2026Y sonu finansal etkisi henüz belli değil; SPK/Genel Kurul onay süresi belirsiz"
-      ],
-      "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş., Kantur - Akdaş İnşaat Gıda Pazarlama Sanayi ve Ticaret A.Ş.'yi (\"Kantur - Akdaş\") tam devralma suretiyle birleşme kararı aldı. Birleşme oranı %49,47, değişim oranı 157,910117 olarak BDO Denet tarafından tespit edildi; her 1 TL nominal değerli Biotrent payı karşılığında 15,7910117 adet yeni pay ihraç edilerek 489.521.363,22 TL sermaye artırımı yapılacak. İşlem SPK onayı ve genel kurul kararı şartıyla 30.06.2026 konsolide tabloları esas alınarak gerçekleştirilecek; ayrılma hakkı fiyatı 17,52 TL (16.04.2026 öncesi 1 aylık ağırlıklı ortalama) ve toplam üst sınır 100.000.000 TL olarak belirlendi.",
-      "ts": "2026-11-23T22:00:56.580801+03:00"
-    },
-    "1701584": {
-      "analysis_points": [
-        "Genel kurul katılım listesi rutin açıklama → finansal tablo, borç yapısı veya nakit akışı üzerinde doğrudan etkisi yok"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "6efa16e03d742c36",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "TAB GIDA A.Ş., 23.11.2026 tarihli olağanüstü genel kurul toplantısının hazır bulunanlar listesi (katılımcı pay sahipleri ve temsilciler) KAP'ta yayımlandı. Liste 125 kayıt içeriyor; kurum yatırımcıların (Vanguard, BlackRock, Amundi, vb.) yanı sıra bireysel pay sahiplerinin de katıldığını gösteriyor. Bu, toplantı quorum ve oy kullanım sürecinin rutin belgelendirilmesidir.",
-      "ts": "2026-11-23T22:00:56.580801+03:00"
-    },
-    "1701585": {
-      "analysis_points": [
-        "Yönetim kurulu başkan/yardımcı ataması rutin idari işlem → operasyonel/finansal etki yok, takip gerekmez"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "7601835b95bc5184",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "TAB GIDA A.Ş., 23.11.2026 tarihli olağanüstü genel kurulda seçilen yeni yönetim kurulu üyeleri arasında görev dağılımı yaptı; Erhan KURDOĞLU başkan, Korhan KURDOĞLU başkan yardımcılığına getirildi. Bu, rutin bir idari atama kararıdır.",
-      "ts": "2026-11-23T22:00:56.580801+03:00"
-    },
     "1701587": {
       "analysis_points": [
         "Özkaynak 9.100 mn TL aşırtılmış → BDDK raporlanan CAR oranından gerçek CAR hesaplanmalı; eşik altına düşerse (örn. %12 altı) düzenleyici müdahale/ek sermaye riski doğar",
@@ -6533,8 +6419,22 @@
       "red_flags": [],
       "summary": "Ulusoy Un Sanayi ve Ticaret A.Ş.'nin 04.12.2026 tarihinde gerçekleştirilen 2025 yılı Olağan Genel Kurul Toplantı tutanağı tescil edilmiştir. Toplantıda 750.000.000,00 TL nominal sermayenin 460.313.898,20 TL'lik kısmı temsil edilmiş ve gündem maddeleri müzakere edilmiştir. Bu bildirim rutin bir genel kurul tescil süreci olup şirketin finansal yapısını veya operasyonlarını doğrudan değiştiren kritik bir unsur içermemektedir.",
       "ts": "2026-12-07T21:00:58.365739+03:00"
+    },
+    "1708093": {
+      "analysis_points": [
+        "2025 yılı kâr dağıtımı yapılmaması kararlaştırıldı → şirketin nakit temettü yaratma veya dağıtma politikası mevcut dönemde uygulanmıyor",
+        "Yönetim kurulu üyelerine aylık net 15.000 TL ücret belirlendi → genel idari giderler üzerinde sınırlı ve öngörülebilir bir etkisi bulunur"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "9e4463bb95f8e106",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Yeşil Yapı Endüstrisi A.Ş., 21.09.2026 tarihinde gerçekleştirilen 2025 yılı hesap dönemine ilişkin Olağan Genel Kurul Toplantı sonuçlarını tescil ve ilan etmiştir. Toplantıda 2025 yılı finansal tabloları onaylanmış, yönetim kurulu üyeleri ibra edilmiş ve kâr dağıtımı yapılmaması kararlaştırılmıştır. Ayrıca 2026 yılı için bağımsız denetim kuruluşu olarak PKF Aday Bağımsız Denetim A.Ş. seçilmiş ve bağış üst sınırı 25 milyon TL olarak belirlenmiştir.",
+      "ts": "2026-12-07T22:00:58.017777+03:00"
     }
   },
-  "updated_at": "2026-12-07T21:00:58.365739+03:00",
+  "updated_at": "2026-12-07T22:00:58.017777+03:00",
   "version": 1
 }

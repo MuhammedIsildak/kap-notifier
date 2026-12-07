@@ -1,21 +1,5 @@
 {
   "items": {
-    "1701575": {
-      "hash": "97f411e6bf95e2ba",
-      "info": {
-        "action": "Teyit",
-        "agency": "S&P",
-        "attachments": [],
-        "current": "BB",
-        "details": [],
-        "entity": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
-        "outlook": "Negatif",
-        "previous": "",
-        "red_flags": [],
-        "source": ""
-      },
-      "ts": "2026-11-23T21:01:00.632173+03:00"
-    },
     "1701624": {
       "hash": "bcd9a24897d947d8",
       "info": {
@@ -1136,6 +1120,6 @@
       "ts": "2026-12-04T19:01:02.809813+03:00"
     }
   },
-  "updated_at": "2026-12-07T21:00:58.365739+03:00",
+  "updated_at": "2026-12-07T22:00:58.017777+03:00",
   "version": 1
 }
