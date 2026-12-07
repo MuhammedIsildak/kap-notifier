@@ -6612,8 +6612,40 @@
       ],
       "summary": "Armada Gıda Ticaret Sanayi A.Ş., %100 bağlı ortaklığı Mergen Kazakhstan LLP aracılığıyla Kazakistan'ın Kuzey Kazakistan Eyaleti'nde 100.000 m2 arazi satın almıştır. Bu alanda 2027 yılında bakliyat, hububat ve yağlı tohumların depolanması, elleçlenmesi ve işlenmesine yönelik tesis yatırımı yapılması hedeflenmektedir. Bu yatırım, şirketin uluslararası tedarik zincirini güçlendirmesi ve ürünleri doğrudan kaynağından tedarik etmesi açısından önem taşımaktadır.",
       "ts": "2026-12-07T13:01:00.995483+03:00"
+    },
+    "1707382": {
+      "analysis_points": [
+        "Kira bedeli ve toplam yatırım tutarı belgede açıklanmadı → etki hesaplanamıyor, KAP ekine veya mali tablolara bakılmalı",
+        "195.000 m² güneş enerjisi yatırımı → enerji maliyetlerinde uzun vadede düşüş yaratır, capex takvimi izlenmeli",
+        "115.378 m² turistik tesis yatırımı → otel operasyonlarına entegrasyon süresi ve finansman kaynağı netleştirilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "778d5be1c92d6ab2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kira bedeli ve yatırım maliyeti açıklanmadı",
+        "30 yıllık uzun vadeli taahhüt nakit çıkışı yaratacak"
+      ],
+      "summary": "Net Holding A.Ş.'nin bağlı ortaklığı Merit Kıbrıs Turizm Limited ile KKTC Vakıflar İdaresi arasında Girne bölgesinde 30 yıl süreli uzun vadeli kira mukavelesi imzalanmıştır. Anlaşma kapsamında Merit Royal otellerinin yanında 115.378 m² arazi turistik tesis yatırımı, 195.000 m² arazi ise güneş enerjisi (solar panel) yatırımı için kiralanmıştır. Bu uzun vadeli sözleşme, grubun hem turizm kapasitesini artırma hem de enerji maliyetlerini düşürme ve sürdürülebilirlik hedefleri açısından sermaye harcamalarını (capex) doğrudan etkileyecektir.",
+      "ts": "2026-12-07T14:00:58.423701+03:00"
+    },
+    "1707385": {
+      "analysis_points": [
+        "Sermaye artırımının tutarı ve rüçhan haklarının kullanımı belgede belirtilmemiş → finansal tablolardaki özkaynak kalemi kontrol edilmeli",
+        "Esas sözleşme tescili tamamlandı → tescil sonrası çıkarılmış sermaye rakamı KAP'tan teyit edilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "a16eec5b4ae676d9",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türker Proje Gayrimenkul ve Yatırım Geliştirme A.Ş., sermaye artırımı/azaltımı işlemlerine ilişkin esas sözleşme tescilini duyurmuştur. Bu gelişme şirketin sermaye yapısındaki resmi bir idari adımı temsil etmektedir. İşlemin şirketin net borç pozisyonuna veya operasyonel nakit akışına doğrudan etkisi belirsizdir.",
+      "ts": "2026-12-07T14:00:58.423701+03:00"
     }
   },
-  "updated_at": "2026-12-07T13:01:00.995483+03:00",
+  "updated_at": "2026-12-07T14:00:58.423701+03:00",
   "version": 1
 }
