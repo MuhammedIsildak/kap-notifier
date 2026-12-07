@@ -1,22 +1,5 @@
 {
   "items": {
-    "1700901": {
-      "analysis_points": [
-        "Adli tedbir kararı yok → mevcut aşamada şirketin operasyonel faaliyetlerinde kısıtlayıcı bir etki bulunmuyor",
-        "İsim benzerliği açıklaması yapıldı → soruşturmanın resmi mercilerce genişletilmesi durumunda kurumsal risk profili tekrar değerlendirilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "1382366ad70faffe",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yönetim kurulu başkan vekili hakkında fon soruşturması ve mal varlığı tedbiri iddialarının ortaya çıkması",
-        "Sosyal medya haberleri nedeniyle pay piyasasında oluşabilecek volatilite"
-      ],
-      "summary": "Makim Makine Teknolojileri Sanayi ve Ticaret A.Ş. Yönetim Kurulu Başkan Vekili Ahmet Gönüllü hakkında sosyal medyada yer alan fon soruşturması ve mal varlığı tedbiri iddialarına yönelik kamuoyu açıklaması yapmıştır. Şirket, Ahmet Gönüllü hakkında alınmış herhangi bir adli tedbir olmadığını ve haberlerin isim benzerliğinden ibaret bulunduğunu belirtmiştir. Üst düzey yönetim hakkındaki hukuki belirsizlik algısı ve itibar riski, şirketin kurumsal risk profili ve pay piyasasındaki likidite açısından yakından izlenmelidir.",
-      "ts": "2026-11-22T23:00:56.993786+03:00"
-    },
     "1700928": {
       "analysis_points": [
         "Belgede finansal tutar veya oran belirtilmemiş → etki hesaplanamıyor, KAP ekindeki detaylar incelenmeli"
@@ -6606,8 +6589,24 @@
       ],
       "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., 13 Kasım 2026 tarihli açıklamasını güncelleyerek Çin'in Xi'an şehrinde faaliyet gösteren Xi'an Free Trade Port Construction and Operation Co., Ltd. ile imzalanan stratejik iş birliği Mutabakat Zaptı'nın (MoU) kapsamını yineledi. İş birliği; Orta Koridor BTK Hattı üzerindeki tren sefer sıklığı ve taşıma kapasitelerinin artırılması, yeni blok tren hatlarının oluşturulması ve ortak altyapı yatırımlarının geliştirilmesini hedefliyor. Bu mutabakat, şirketin uluslararası demiryolu taşımacılığı hacmini ve operasyonel kapasitesini doğrudan etkileyecek potansiyel yatırım kararları barındırması nedeniyle önem arz etmektedir.",
       "ts": "2026-12-06T16:36:27.482459+03:00"
+    },
+    "1707068": {
+      "analysis_points": [
+        "Brüt prim üretimi 39.746.261.003,84 TL, yıllık artış %3,6 → Enflasyon oranının altında kalan bu artış reel bazda daralma anlamına gelir, teknik kârlılığa etkisi izlenmeli",
+        "11 aylık veri açıklandı → Yıl sonu toplam prim üretimi ~43-44 milyar TL bandında kapanacak, bu seviye pazar payı değişimi ile birlikte 2026 finansal tablolarında değerlendirilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "1e0b938acee912e4",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Ocak-Kasım döneminde prim üretimindeki yıllık artış oranının %3,6 ile sınırlı kalması büyüme hızında yavaşlamaya işaret ediyor"
+      ],
+      "summary": "Ray Sigorta A.Ş., 2026 yılı Ocak-Kasım dönemine ait denetlenmemiş brüt prim üretimini 39.746.261.003,84 TL olarak açıklamıştır. Prim üretimi bir önceki yılın aynı dönemine göre %3,6 oranında artış göstermiştir. Bu veri, şirketin faaliyet hacminin gelişimini ve prim büyüme hızını izlemek açısından önem taşımaktadır.",
+      "ts": "2026-12-07T09:00:56.946093+03:00"
     }
   },
-  "updated_at": "2026-12-06T16:36:27.482459+03:00",
+  "updated_at": "2026-12-07T09:00:56.946093+03:00",
   "version": 1
 }
