@@ -6696,8 +6696,108 @@
       "red_flags": [],
       "summary": "Atılım Faktoring A.Ş., İzmir'de Çınar Mahallesi, 5003 Sokak, Gümüş Metro Plaza adresinde bulunan şubesini 11.12.2026 tarihi itibarıyla kapatmaya karar vermiştir. Bu, operasyonel bir iyileştirme/yeniden yapılandırma kararı niteliğindedir.",
       "ts": "2026-12-07T16:01:09.290860+03:00"
+    },
+    "1707644": {
+      "analysis_points": [
+        "Personel değişikliği 07.12.2026 tarihinde gerçekleşti → Şirketin operasyonel veya finansal yapısına doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "0ef287863259a8e7",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Goodyear Lastikleri T.A.Ş.'de yatırımcı ilişkileri personeli pozisyonunda görev değişikliği gerçekleşmiştir. 07.12.2026 tarihi itibarıyla Büşra Erdem Oktay'ın görevi sona ermiş olup, aynı tarih itibarıyla Ali Elgin Yatırımcı İlişkileri Personeli olarak atanmıştır. Bu bildirim rutin bir idari personel ataması olup şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-07T17:01:01.699654+03:00"
+    },
+    "1707680": {
+      "analysis_points": [
+        "Yönetim Kurulu Başkanı Üsame Erdoğan istifa etti → İlk toplantıda yapılacak yeni atama ve olası strateji değişiklikleri takip edilmeli",
+        "Yeni başkan ataması henüz yapılmadı → Olası yönetim içi güç dengeleri ve yönetim kurulu yapısındaki olası kaymalar izlenmeli",
+        "İstifa gerekçesi metinde belirtilmedi → Şirketin operasyonel ve stratejik devamlılığına olası etkileri belirsiz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "7d30f8a23810421a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim Kurulu Başkanının ani istifası"
+      ],
+      "summary": "BİN ULAŞIM VE AKILLI ŞEHİR TEKNOLOJİLERİ A.Ş. Yönetim Kurulu Başkanı Üsame Erdoğan görevinden istifa etmiştir. Şirket, yapılacak ilk yönetim kurulu toplantısında yeni başkan ataması yapmayı planlamaktadır. Bu üst düzey ayrılış, yönetim dinamiklerinde değişime yol açabileceği için kurumsal yönetim ve karar alma süreçleri açısından yakından izlenmelidir.",
+      "ts": "2026-12-07T17:01:01.699654+03:00"
+    },
+    "1707685": {
+      "analysis_points": [
+        "07.12.2026 tarihli yönetim kurulu kararı ile atama yapıldı → SPK VII-128.10 sayılı tebliğ gereklilikleri yerine getirilmiştir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "6a34576267a51861",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ahes Gayrimenkul Yatırım Ortaklığı A.Ş., Bilgi Sistemleri Yönetimi Politikası'nın kabul edildiğini ve 07.12.2026 tarihli yönetim kurulu kararıyla Elif Topaloğlu Özçelik'in Bilgi Güvenliği Sorumlusu olarak atandığını bildirmiştir. Söz konusu atama SPK'nın ilgili tebliğleri gereği zorunlu bir uyum faaliyeti olup rutin niteliktedir.",
+      "ts": "2026-12-07T17:01:01.699654+03:00"
+    },
+    "1707721": {
+      "analysis_points": [
+        "TMSF Kurulu'nun 26.11.2026 tarihli ve 2026/827 sayılı kararı → Şirkette yönetim kontrolünün kamu otoritesine geçtiğini veya özel bir hukuki süreç yürütüldüğünü gösterir",
+        "CEO, Genel Müdür ve CFO pozisyonlarına atama yapıldı → Şirketin borç yapısı, likidite durumu ve operasyonel devamlılığı acilen denetlenmelidir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "934cdd72a7006970",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirket yönetiminin TMSF kararıyla şekillenmesi",
+        "Üst düzey yönetimde köklü değişiklik yapılması"
+      ],
+      "summary": "Tasarruf Mevduatı Sigorta Fonu (TMSF) Kurulu'nun 26.11.2026 tarihli ve 2026/827 sayılı kararı ile Ak Faktoring A.Ş.'ye üst düzey atamalar gerçekleştirilmiştir. Şirketin CEO'luk görevine Arif Kürşad Orhun, Genel Müdürlük görevine İsmail Hatunoğlu ve CFO'luk görevine Hasan Tahsin Maden atanmıştır. Bu atamalar, şirketin yönetim kontrolünün TMSF'ye geçmesine veya fon denetiminde yeniden yapılandırılmasına işaret eden kritik bir gelişmedir.",
+      "ts": "2026-12-07T17:01:01.699654+03:00"
+    },
+    "1707726": {
+      "analysis_points": [
+        "Ücretlendirme politikası genel kurul onayına sunulacak → Bağımsız yönetim kurulu üyelerine performansa dayalı ödeme yapılmayacağı kuralı bağlayıcıdır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "fccf41053a0a929f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş., Kurumsal Yönetim Tebliği (II-17.1) uyarınca Ücretlendirme Politikası'nı kamuya açıklamıştır. Politika, yönetim kurulu üyeleri ve üst düzey yöneticilerin ücretlendirme esaslarını, huzur haklarını ve performans değerlendirme kriterlerini düzenlemektedir. Açıklama, standart bir kurumsal yönetim uyumluluk bildirimi niteliğindedir.",
+      "ts": "2026-12-07T17:01:01.699654+03:00"
+    },
+    "1707728": {
+      "analysis_points": [
+        "Aktif toplamının %1'i eşiği belirlendi → Bu tutarı aşan bağışlar gelecekte özel durum açıklaması ile takip edilecek"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c98b3f62b16695d3",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş. tarafından SPK düzenlemelerine uyumlu olarak Bağış ve Yardım Politikası kabul edilmiştir. Politika kapsamında bağışların üst sınırının genel kurul tarafından belirleneceği ve kamuya açıklanan son bilanço aktif toplamının en az %1'ini aşan bağışların KAP'ta duyurulacağı hükme bağlanmıştır. Bu açıklama rutin bir kurumsal yönetim uyum prosedürüdür.",
+      "ts": "2026-12-07T17:01:01.699654+03:00"
+    },
+    "1707741": {
+      "analysis_points": [
+        "Yurt dışı ihraç tavanı için yönetim kurulu kararı alındı → İhraç tutarı ve vade yapısı henüz açıklanmadı, detaylar için sonraki KAP açıklamaları beklenmeli",
+        "Belge metni sağlanmadı → İhraç limiti ve maliyetler bilinmiyor, fonlama maliyetine etkisi hesaplanamıyor"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "477dc96c167ca48f",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "FİBABANKA A.Ş., yurt dışında borçlanma aracı ihracı için ihraç tavanına ilişkin yönetim kurulu kararı almıştır. Belge metni bulunmayan bu bildirim rutin finansman planlaması kapsamında değerlendirilmektedir. İhraç tutarı ve koşulları ilerleyen dönemde netleşecektir.",
+      "ts": "2026-12-07T17:01:01.699654+03:00"
     }
   },
-  "updated_at": "2026-12-07T16:01:09.290860+03:00",
+  "updated_at": "2026-12-07T17:01:01.699654+03:00",
   "version": 1
 }
