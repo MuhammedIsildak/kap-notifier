@@ -6644,8 +6644,53 @@
       "red_flags": [],
       "summary": "Türker Proje Gayrimenkul ve Yatırım Geliştirme A.Ş., sermaye artırımı/azaltımı işlemlerine ilişkin esas sözleşme tescilini duyurmuştur. Bu gelişme şirketin sermaye yapısındaki resmi bir idari adımı temsil etmektedir. İşlemin şirketin net borç pozisyonuna veya operasyonel nakit akışına doğrudan etkisi belirsizdir.",
       "ts": "2026-12-07T14:00:58.423701+03:00"
+    },
+    "1707437": {
+      "analysis_points": [
+        "100 mn Avro uzun vadeli kredi → bankanın likidite tamponu ve kaynak çeşitliliği artar, maliyet avantajı olasıdır",
+        "CTF donör katkısı içeren yeşil finansman → ESG uyumluluk ve yeşil portföy büyümesi için kredi kapasitesi genişler",
+        "Vade, faiz ve ödeme planı belgede belirtilmemiş → nakit akışı etkisi ve maliyet hesaplanamıyor, KAP ekine bakılmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "e642aac25400390c",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Türkiye Sınai Kalkınma Bankası (TSKB), Avrupa İmar ve Kalkınma Bankası (EBRD) ile 100 milyon Avro tutarında \"GEFF-Green Economy Financing Facility\" kredi sözleşmesini imzaladı. Kaynak, Clean Technology Fund (CTF) katkısı da içerecek şekilde yeşil ekonomiyi destekleyen teknoloji/hizmetlerin finansmanı ve deprem bölgesi işletmelerine yönelik kullanılacak. Banka için uzun vadeli, düşük maliyetli ve yeşil finansman etiketi taşıyan bir kaynak çeşitlendirmesi sağlamış oldu.",
+      "ts": "2026-12-07T15:01:00.349389+03:00"
+    },
+    "1707453": {
+      "analysis_points": [
+        "Kontrol payı üç mevcut ortak arasında yeniden dağıldı → yönetim kontrolünde yapısal değişiklik yok, mevcut blok güçlendi",
+        "Fiili dolaşım oranı değişmedi → hisse likiditesi ve fiyat keşfi üzerindeki etki sınırlı kalır",
+        "Devir bedeli ve ödeme koşulları belgede belirtilmemiş → ilişkili taraf işlemi boyutu ve nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "69f2839e656502ce",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "1000 Yatırımlar Holding A.Ş.'de Sn. Üsame Erdoğan'ın sahip olduğu 237.013.594 adet nominal değerli tüm payları (A ve B grubu), mevcut ortaklar Sn. Mustafa Saim Birpınar, Sn. Hüseyin Ardan Küçük ve Sn. Haris Pojata'ya devredildi. İşlem sonucu nihai ortaklık yapısında Birpınar %24,50, Küçük %14,32, Pojata %14,32 paya sahip oldu. Borsada işlem gören pay oranında (fiili dolaşım) değişiklik olmadığı bildirildi.",
+      "ts": "2026-12-07T15:01:00.349389+03:00"
+    },
+    "1707462": {
+      "analysis_points": [
+        "Bedelsiz sermaye artırımı tescil edildi → hisse sayısı artar, hisse başı kâr/nakit akışı düşer, fiyat düzeltmesi beklenir",
+        "Artırım tutarı, kaynak kalemi (kâr/rezerv) ve yeni sermaye tutarı belgede belirtilmemiş → etki hesaplanamıyor, KAP ekine bakılmalı",
+        "Nakit girişi yok → borçlanma kapasitesi veya likidite pozisyonu doğrudan değişmez"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "8168d74246a90092",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Pergamon Status Dış Ticaret A.Ş.'de bedelsiz sermaye artırımı işlemi için şirket esas sözleşmesinin tescil ve ilanı gerçekleşmiştir. Bedelsiz artırım mevcut hissedarlık oranlarını koruyarak sermayeyi iç kaynaklardan (kâr/emeklilik fonu vb.) artırır; nakit girişi sağlamaz ama hisse başı değerleri ve likidite oranlarını etkiler.",
+      "ts": "2026-12-07T15:01:00.349389+03:00"
     }
   },
-  "updated_at": "2026-12-07T14:00:58.423701+03:00",
+  "updated_at": "2026-12-07T15:01:00.349389+03:00",
   "version": 1
 }
