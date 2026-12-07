@@ -6701,8 +6701,67 @@
       "red_flags": [],
       "summary": "Yapı Kredi Yatırım Menkul Değerler A.Ş., 10 Aralık 2026 tarihinde olağanüstü genel kurul toplayacağını duyurmuştur. Gündemde şirketin geçmiş yıl karlarından 2026 yılı içerisinde temettü dağıtması ve 2026 yılı içinde temettü avansı dağıtılması hususunda Yönetim Kurulu'na yetki verilmesi maddeleri yer almaktadır. Bu karar, şirketin nakit fazlasını ortaklara dağıtma niyetini ve serbest nakit akışı üretim kapasitesini göstermektedir.",
       "ts": "2026-12-07T18:01:03.649888+03:00"
+    },
+    "1708015": {
+      "analysis_points": [
+        "4 üye istifa + 1 yeni atama → yönetimde anlamlı kompozisyon değişimi, strateji/denetim yapısı etkilenebilir",
+        "Yeni kurul tam listesi ve görev süreleri belgede eksik → yönetişim riski değerlendirmesi için tam kayıt beklenmeli, KAP ekine bakılmalı",
+        "Genel kurul quorum %74.1 (357.049.030 / 481.612.950) → karar meşruiyeti güçlü"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "99b938594c03bd9e",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "QUİCK SİGORTA A.Ş., 02.12.2026 tarihli olağanüstü genel kurulda Levent Uluçeçen'in ayrılığına bağlı olarak Mustafa Necat Özdemir'i yönetim kurulu üyesine atadı (357.049.005 oy lehine). Mevcut üyelerden Mustafa Necat Özdemir, Nurettin Karaca, Ali Emrah Çalık ve Şenol Küni istifa etmiş; yeni kurul kompozisyonu ve görev süreleri belge metninin devamında yer alıyor ancak sağlanan kısımda tam listelenmemiş.",
+      "ts": "2026-12-07T19:00:57.877717+03:00"
+    },
+    "1708032": {
+      "analysis_points": [
+        "50 mn EUR Hazine garantili kaynak → gider maliyeti piyasa altı olabilir, marj katkısı pozitif",
+        "Vade/faiz/çekme takvimi belirtilmemiş → nakit akışı planlaması ve borç maturité profili etkisi hesaplanamıyor, KAP ekine bakılmalı",
+        "Döviz cinsinden uzun vadeli kaynak → TL kur riski ve likidite tamponu üzerindeki etkisi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "e24bec4b072e45cc",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "TÜRKİYE HALK BANKASI A.Ş., Karadeniz Ticaret ve Kalkınma Bankası (BSTDB) ile Hazine ve Maliye Bakanlığı garantisi altında 50 milyon Avro tutarında kredi anlaşması imzaladı. Vade, faiz, kullanım takvimi ve garanti kapsamı belge metninde yer almıyor.",
+      "ts": "2026-12-07T19:00:57.877717+03:00"
+    },
+    "1708033": {
+      "analysis_points": [
+        "Atanan isim/sayı ve görevler belirtilmemiş → organizasyonel etki ve maliyet etkisi ölçülemez, KAP ekine bakılmalı",
+        "Rutin idari düzenleme → bilanço/nakit akışı üzerinde doğrudan etkisi yok"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "7c9a81d914242084",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "TÜRKİYE HALK BANKASI A.Ş., teşkilat şemasında değişiklik yapmış ve genel müdür yardımcısı atamaları gerçekleştirmiş. Belge metninde atanan isimler, sayıları ve görev dağılımı yer almıyor.",
+      "ts": "2026-12-07T19:00:57.877717+03:00"
+    },
+    "1708049": {
+      "analysis_points": [
+        "Şirket payı 7.2 mn TL → nakit çıkışı bu tutarla sınırlı kalır, likidite baskısı düşük",
+        "Diğer 4 ortaklıkta iştirak tutarı ve ödeme tarihi belirtilmemiş → tam nakit etki hesaplanamıyor, KAP ekine bakılmalı",
+        "GGY1 sermayesi 38.5→91.5 mn TL (%138 artış) → gayrimenkul portföy büyümesi sinyali, konsolide etki izlenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "6f9f98d8d8e3aa6c",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "GLOBAL YATIRIM HOLDİNG A.Ş., 5 bağlı ortaklığın (GGY1, GGY3, Global Sigorta Aracılık, Global Gemicilik, Naturelgaz) planlanan sermaye artırımlarına iştirak etmeye karar verdi. Şirketin payına düşen toplam ek ödeme 7.200.000 TL olarak belirtildi; diğer iştirak tutarları ve ödeme takvimi açıklanmadı.",
+      "ts": "2026-12-07T19:00:57.877717+03:00"
     }
   },
-  "updated_at": "2026-12-07T18:01:03.649888+03:00",
+  "updated_at": "2026-12-07T19:00:57.877717+03:00",
   "version": 1
 }
