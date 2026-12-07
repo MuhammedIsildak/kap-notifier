@@ -1,31 +1,5 @@
 {
   "items": {
-    "1700928": {
-      "analysis_points": [
-        "Belgede finansal tutar veya oran belirtilmemiş → etki hesaplanamıyor, KAP ekindeki detaylar incelenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "e3c234d732e3213c",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ENDA ENERJİ HOLDİNG A.Ş., 23.11.2026 tarihinde işbirliği ve ortaklık konusunda daha önce 20.02.2026 ve 24.08.2026 tarihlerinde yapılan açıklamalara ilişkin güncelleme bildirmiştir. Belge metninde herhangi bir finansal tutar, oran veya somut ortaklık şartı yer almamaktadır.",
-      "ts": "2026-11-23T10:00:59.473495+03:00"
-    },
-    "1700939": {
-      "analysis_points": [
-        "İşlem borsa dışında gerçekleşti → fonun tasfiye sürecindeki pay devri, şirket ana hissedarlık yapısında değişiklik yaratabilir"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "86ce5f5b127a4b1e",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "METROPAL KURUMSAL HİZMETLER A.Ş., 23.11.2026 tarihinde tasfiye kapsamındaki yatırım fonlarından şirket paylarının borsa dışında geri alındığını bildirmiştir. Bu işlem olağan pay geri alım veya tasfiye süreçlerinin bir parçası olup şirketin operasyonel ve finansal yapısında doğrudan kritik bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-23T10:00:59.473495+03:00"
-    },
     "1701018": {
       "analysis_points": [
         "Mağaza satış alanı yaklaşık 3.500 m2 → 2027 ilk çeyrekte faaliyete geçmesiyle ciroya katkı sağlar ancak tadilat/dekorasyon maliyeti capex'i artırır",
@@ -6648,8 +6622,43 @@
       "red_flags": [],
       "summary": "Alarko Carrier Sanayi ve Ticaret A.Ş. payları ile ilgili olarak, Carrier HVACR Investments B.V.'nin sahip olduğu şirketin çıkarılmış sermayesinin %42,03'üne tekabül eden 4.539.130,25 TL nominal değerli payların borsa dışında satılması amacıyla hazırlanan Pay Satış Bilgi Formu Sermaye Piyasası Kurulu'nun 03.12.2026 tarihli toplantısında onaylanmıştır. Bu gelişme, şirketin ortaklık yapısında ve hakim ortak dağılımında büyük bir değişim potansiyeli taşımaktadır. İşlem borsa dışında gerçekleştirilecektir.",
       "ts": "2026-12-07T10:00:53.980587+03:00"
+    },
+    "1707143": {
+      "analysis_points": [
+        "Sözleşme bedeli ~35 milyon ABD Doları (16 milyar Kazak Tengesi) → 30 Kasım 2027 tarihine kadar şirketin taahhüt segmenti cirosuna kademeli katkı sağlar",
+        "Tamamlama tarihi 30 Kasım 2027 → Nakit akışı ve hak ediş süreçleri 2026-2027 yıllarına yayılarak izlenmelidir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "01c27a53ecc293f3",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Proje bedelinin döviz cinsi yerine Kazak Tengesi cinsinden belirlenmesi kur riskine yol açabilir"
+      ],
+      "summary": "Tekfen Holding A.Ş.'nin bağlı ortaklığı Tekfen İnşaat ve Tesisat A.Ş., Kazakistan'daki Tekfen Gate Şubesi aracılığıyla CCIC S.A.L. idaresi ile Atyrau bölgesi Tengiz sahasındaki Gaz Ayırma Kompleksi Projesi'nin boru imalat ve boyama işleri için sözleşme imzaladı. Proje bedeli 16 milyar Kazak Tengesi (yaklaşık 35 milyon ABD Doları) olup, tamamlama tarihi 30 Kasım 2027 olarak belirlendi. Bu büyük ölçekli taahhüt sözleşmesi, şirketin bakiye sipariş miktarını ve uluslararası proje gelirlerini desteklemesi açısından önem taşımaktadır.",
+      "ts": "2026-12-07T11:00:55.515412+03:00"
+    },
+    "1707170": {
+      "analysis_points": [
+        "Kapasite kullanım oranı %10 (1.378 adet üretim / 15.000 kapasite) → Esas faaliyet kârlılığında baskı yaratmaya devam eder, operasyonel verimlilik planları incelenmelidir",
+        "Yatırım amaçlı gayrimenkuller 11,1 milyar TL (önceki 141 milyon TL) → Değerleme yöntemleri ve bu varlıkların nakde çevrilebilirlik koşulları denetlenmelidir",
+        "Personel sayısı 635'ten 529'a geriledi → Küçülmenin hangi birimlerde olduğu ve işten çıkarma/doğrul devir kırılımı takip edilmelidir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "3c25d319751ebc46",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Tek vardiyada 15.000 adetlik kapasiteye karşın 2025'te sadece 1.378 adet traktör üretilmesi kapasite kullanımının %10'a düşmesi ve esas faaliyet zararının artması",
+        "Yatırım amaçlı gayrimenkullerin bir yılda 141 milyon TL'den 11,1 milyar TL'ye sıçraması ve net kârın esas faaliyetlerden ziyade değerleme gelirlerine dayanması",
+        "Çalışan sayısının 635'ten 529'a gerilemesi ve hasılatta önemli düşüş yaşanması"
+      ],
+      "summary": "Tümosan Motor ve Traktör Sanayi A.Ş.'nin 26.11.2026 tarihli olağan genel kurulunda pay sahipleri tarafından şirketin operasyonel ve finansal yapısına ilişkin ciddi soru işaretleri dile getirildi. Çalışan sayısının 635'ten 529'a gerilemesi, kapasite kullanım oranının %10 seviyesine düşerek traktör üretiminin 1.378 adete gerilemesi ve esas faaliyet zararındaki artış dikkat çekmektedir. Ayrıca, yatırım amaçlı gayrimenkullerin 141 milyon TL'den 11,1 milyar TL'ye çıkması ve net kârın esas faaliyetler dışındaki değerleme gelirlerinden kaynaklanması sürdürülebilirlik risklerini artırmaktadır.",
+      "ts": "2026-12-07T11:00:55.515412+03:00"
     }
   },
-  "updated_at": "2026-12-07T10:00:53.980587+03:00",
+  "updated_at": "2026-12-07T11:00:55.515412+03:00",
   "version": 1
 }
