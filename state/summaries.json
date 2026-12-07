@@ -6605,8 +6605,51 @@
       ],
       "summary": "Ray Sigorta A.Ş., 2026 yılı Ocak-Kasım dönemine ait denetlenmemiş brüt prim üretimini 39.746.261.003,84 TL olarak açıklamıştır. Prim üretimi bir önceki yılın aynı dönemine göre %3,6 oranında artış göstermiştir. Bu veri, şirketin faaliyet hacminin gelişimini ve prim büyüme hızını izlemek açısından önem taşımaktadır.",
       "ts": "2026-12-07T09:00:56.946093+03:00"
+    },
+    "1707085": {
+      "analysis_points": [
+        "Rekabet Kurulu'na başvuru yapıldı → Onay süreci takip edilerek birleşmenin yasal takvimi netleştirilmeli",
+        "ITC'nin devralınması süreci başlatıldı → Şirketin konsolide finansallarına ve borç/aktif büyüklüğüne olası etkileri finansal raporlarda izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": false,
+      "hash": "238e4589f6b635eb",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş., Kantur ? Akdaş İnşaat Gıda Pazarlama Sanayi ve Ticaret A.Ş.'nin (ITC) devralınması suretiyle gerçekleştirilecek birleşme işlemleri için Rekabet Kurulu'na başvurdu. Bu birleşme, şirketin operasyonel ölçeğini ve konsolide borç/aktif yapısını doğrudan etkileyecek stratejik bir satın alma hamlesidir. İşlemin tamamlanması regülasyon onaylarına bağlı olarak ilerlemektedir.",
+      "ts": "2026-12-07T10:00:53.980587+03:00"
+    },
+    "1707097": {
+      "analysis_points": [
+        "Çıkarılmış sermaye 23.850.000 TL'den 310.050.000 TL'ye çıktı → Hisse başına nominal değer ve likidite yapısı tamamen yenilendi",
+        "Kayıtlı sermaye tavanı 99.000.000 TL sabit kaldı → Şirket mevcut tavan sınırına ulaştığı için ilerleyen dönemde yeni tavan artırımı zorunlu hale gelecek",
+        "A Grubu paylar 51.740.000 adet, B Grubu paylar 258.310.000 adet oldu → İmtiyazlı payların yönetim kurulu ve oy haklarındaki oranı korunarak dağılım yansıdı"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "96ac4f81d6b68593",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Oncosem Onkolojik Sistemler Sanayi ve Ticaret A.Ş., çıkarılmış sermayesini 23.850.000 TL'den 310.050.000 TL'ye artırarak esas sözleşmesinin 6. maddesini güncellemiştir. Bu işlem kapsamında A Grubu nama yazılı paylar 3.980.000 adetten 51.740.000 adete, B Grubu hamiline yazılı paylar ise 19.870.000 adetten 258.310.000 adete çıkarılmıştır. Şirketin kayıtlı sermaye tavanı 99.000.000 TL olarak korunurken, bu devasa bedelsiz sermaye artırımı özkaynak kalemlerinin yapı taşlarını ve hisse başına nominal değeri doğrudan değiştirmektedir.",
+      "ts": "2026-12-07T10:00:53.980587+03:00"
+    },
+    "1707098": {
+      "analysis_points": [
+        "Sermayenin %42,03'üne denk gelen 4.539.130,25 TL nominal pay borsa dışında satılacak → Hakim ortaklık yapısı ve yönetim kontrolü değişebilir",
+        "SPK onayı 03.12.2026 tarihinde çıktı → Satış işleminin fiilen gerçekleşme tarihi ve nihai alıcı yapısı izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "c9637d992da1cc21",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Alarko Carrier Sanayi ve Ticaret A.Ş. payları ile ilgili olarak, Carrier HVACR Investments B.V.'nin sahip olduğu şirketin çıkarılmış sermayesinin %42,03'üne tekabül eden 4.539.130,25 TL nominal değerli payların borsa dışında satılması amacıyla hazırlanan Pay Satış Bilgi Formu Sermaye Piyasası Kurulu'nun 03.12.2026 tarihli toplantısında onaylanmıştır. Bu gelişme, şirketin ortaklık yapısında ve hakim ortak dağılımında büyük bir değişim potansiyeli taşımaktadır. İşlem borsa dışında gerçekleştirilecektir.",
+      "ts": "2026-12-07T10:00:53.980587+03:00"
     }
   },
-  "updated_at": "2026-12-07T09:00:56.946093+03:00",
+  "updated_at": "2026-12-07T10:00:53.980587+03:00",
   "version": 1
 }
