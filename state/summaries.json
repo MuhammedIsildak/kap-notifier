@@ -1,34 +1,5 @@
 {
   "items": {
-    "1701018": {
-      "analysis_points": [
-        "Mağaza satış alanı yaklaşık 3.500 m2 → 2027 ilk çeyrekte faaliyete geçmesiyle ciroya katkı sağlar ancak tadilat/dekorasyon maliyeti capex'i artırır",
-        "Kira sözleşmesi imzalandı ve yasal işlemler başlatıldı → sabit kira yükümlülüğü artacak, kira giderlerinin FAVÖK'e etkisi izlenmeli",
-        "Yatırım tutarı belirsiyor → tadilat maliyeti ve başlangıç işletme sermayesi ihtiyacı açıklanmadı"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "a4ed7ead3b51f0d7",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "GİMAT Mağazacılık Sanayi ve Ticaret A.Ş., Ankara Keçiören'de Ovacık Mahallesi 673. Cadde N13 A-B Blok adresinde yaklaşık 3.500 m2 satış alanına sahip yeni bir mağaza açılmasına karar vermiş ve kira sözleşmesi imzalamıştır. 2027 yılının ilk çeyreğinde açılması planlanan bu mağaza, şirketin Ankara'daki mağaza sayısını artırma ve büyüme stratejisi doğrultusunda capex harcaması yaratacaktır.",
-      "ts": "2026-11-23T11:00:59.658129+03:00"
-    },
-    "1701029": {
-      "analysis_points": [
-        "İhraç tutarı ve vadesi açıklanmadı → fonlama maliyeti ve vadesi belirsiz, ihraç belgesi beklenmeli",
-        "Borçlanma tavanı limiti belirtilmedi → şirketin mevcut kaldıraç oranına etkisi hesaplanamıyor"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "a921d68ceeeaded0",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TEB Faktoring A.Ş. tarafından borçlanma aracı ihracına ilişkin yönetim kurulu kararı alınmıştır. Bu bildirim rutin borçlanma tavanı işlemlerinden olup, şirketin likidite ve fonlama çeşitliliğini yönetmek amacıyla yaptığı olağan bir finansman hazırlığıdır. Tutar ve vade detayları bu aşamada açıklanmamıştır.",
-      "ts": "2026-11-23T11:00:59.658129+03:00"
-    },
     "1701110": {
       "analysis_points": [
         "Toplam kredi tutarı 151,5 milyon Euro → 5 yıl 1 aya kadar vadeli dış kaynak girişi sağlanır",
@@ -6657,8 +6628,22 @@
       ],
       "summary": "Tümosan Motor ve Traktör Sanayi A.Ş.'nin 26.11.2026 tarihli olağan genel kurulunda pay sahipleri tarafından şirketin operasyonel ve finansal yapısına ilişkin ciddi soru işaretleri dile getirildi. Çalışan sayısının 635'ten 529'a gerilemesi, kapasite kullanım oranının %10 seviyesine düşerek traktör üretiminin 1.378 adete gerilemesi ve esas faaliyet zararındaki artış dikkat çekmektedir. Ayrıca, yatırım amaçlı gayrimenkullerin 141 milyon TL'den 11,1 milyar TL'ye çıkması ve net kârın esas faaliyetler dışındaki değerleme gelirlerinden kaynaklanması sürdürülebilirlik risklerini artırmaktadır.",
       "ts": "2026-12-07T11:00:55.515412+03:00"
+    },
+    "1707278": {
+      "analysis_points": [
+        "Mali - İdari Genel Müdür Yardımcılığı pozisyonuna atama yapılmadı → boşluğun kimin tarafından doldurulacağı ve olası görev dağılımı izlenmeli",
+        "Ayrılış nedeni KAP bildiriminde belirtilmedi → operasyonel bir aksama olup olmadığı sonraki açıklamalardan teyit edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "a8f039d62d202903",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bursa Çimento Fabrikası A.Ş. Mali - İdari Genel Müdür Yardımcısı Ferruh Şentepe 04.12.2026 tarihi mesai bitimi itibarıyla görevinden ayrılmıştır. Söz konusu ayrılış rutindir ve doğrudan bir finansal ya da operasyonel risk sinyali içermemektedir.",
+      "ts": "2026-12-07T12:00:58.603938+03:00"
     }
   },
-  "updated_at": "2026-12-07T11:00:55.515412+03:00",
+  "updated_at": "2026-12-07T12:00:58.603938+03:00",
   "version": 1
 }
