@@ -1,32 +1,5 @@
 {
   "items": {
-    "1701313": {
-      "analysis_points": [
-        "Çıkarılmış sermaye 347.500.000 TL, kayıtlı sermaye tavanı 207.750.000 TL → Kayıtlı sermaye tavanı aşılmış durumda, genel kurulda tavan artırımı gündemi izlenmeli",
-        "A grubu payların yönetim kurulu seçiminde aday gösterme imtiyazı var → Yönetim kontrol yapısında değişiklik beklenmiyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "92b166e082a02f32",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş., 2025 yılı Olağan Genel Kurul Toplantısı'nı 13.12.2026 tarihinde İzmir'de gerçekleştireceğini duyurmuştur. Bilgilendirme dokümanına göre şirket sermayesi 347.500.000 TL olup, 11.250.000 TL tutarındaki A grubu payların yönetim kurulu seçiminde aday gösterme imtiyazı bulunmaktadır. Toplantı gündeminde 2025 yılı finansal tabloları ve faaliyet raporları görüşülecektir.",
-      "ts": "2026-11-23T16:01:00.982457+03:00"
-    },
-    "1701339": {
-      "analysis_points": [
-        "Yatırımcı İlişkileri Yöneticiliği boşaldı → II-17.1 sayılı Kurumsal Yönetim Tebliği uyarınca yeni atamanın süresi içinde yapılması izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "534d4c919574a602",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Ekos Teknoloji ve Elektrik A.Ş.'de Yatırımcı İlişkileri Bölümü Yöneticisi Huriye Çömez 23.11.2026 itibarıyla görevinden ayrılmıştır. Ayrılışla birlikte Kurumsal Yönetim Komitesi ve Sürdürülebilirlik Komitesi üyeliği de sona ermiştir. Bu gelişme rutin bir yönetsel değişim olup şirketin finansal veya operasyonel yapısını doğrudan etkilememektedir.",
-      "ts": "2026-11-23T16:01:00.982457+03:00"
-    },
     "1701353": {
       "analysis_points": [
         "Uzun vadeli ulusal not A- (tr)'den BBB- (tr)'ye düştü → yatırım yapılabilir seviyenin sınırına geriledi, yeni borçlanma maliyetleri yükselir",
@@ -6689,8 +6662,42 @@
       "red_flags": [],
       "summary": "Pergamon Status Dış Ticaret A.Ş.'de bedelsiz sermaye artırımı işlemi için şirket esas sözleşmesinin tescil ve ilanı gerçekleşmiştir. Bedelsiz artırım mevcut hissedarlık oranlarını koruyarak sermayeyi iç kaynaklardan (kâr/emeklilik fonu vb.) artırır; nakit girişi sağlamaz ama hisse başı değerleri ve likidite oranlarını etkiler.",
       "ts": "2026-12-07T15:01:00.349389+03:00"
+    },
+    "1707611": {
+      "analysis_points": [
+        "İhraç tavanı 80 mn TL → şirketin brüt borç stokuna ve net borç/FAVÖK oranına doğrudan etki edecek, ihraç edilen tutar ve vade dağılımı belli olunca yeniden hesaplanmalı",
+        "Kredi notu AA (tr) Durağan (JCR, 26.06.2026) → not ve görünüm ihraç fiyatlandırmasını ve talep gücünü belirleyecek, not indirimi riski varsa maliyet artar",
+        "Fon kullanımı 'yatırım ve işletme sermayesi' olarak geniş tanımlandı → capex planları ve serbest nakit akışı (FCF) profiline bakılarak borç ödeme kapasitesi test edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "ff04861e7ed70f64",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [
+        "İhraççının taahhütleri (finansal oranlar, kontrol değişikliği, M&A, ESG) henüz tanımlanmamış, KAP'ta ayrı duyurulacak → sözleşme koşulları belirsiz",
+        "Vade yapısı 7 yıla kadar esnek, faiz yapısı (iskontolu/kuponlu, sabit/değişken, referans endeksler) piyasa koşullarına bırakılmış → maliyet ve nakit akışı etkisi ihraç anına kadar netleşmeyecek",
+        "Borçlanma araçları sahipleri kurulu toplama yetkileri ve tetikleyiciler belge metninde kesinleşmemiş → yönetim esnekliği ve borçlunun elindeki seçenekler (erken itfa vb.) izlenmeli"
+      ],
+      "summary": "Enerjisa Enerji A.Ş., 15.10.2026 tarihli ve 184 sayılı Yönetim Kurulu kararı ile 80.000.000.000 TL (seksen milyar TL) tutarında, yurtiçinde halka arz edilmeksizin nitelikli yatırımcılara satılmak üzere tahvil/finansman bonosu ihraç tavanı (İhraç Belgesi) SPK onayına sunulmuştur. Belge geçerlilik süresi onay tarihinden itibaren bir yıldır. Fon kullanım amacı yatırım ve işletme sermayesi ihtiyacı ile finansman kaynaklarının çeşitlendirilmesi belirtilmiştir. JCR Eurasia Rating tarafından 26.06.2026 tarihinde AA (tr) Durağan uzun vadeli ulusal kredi notu atanmıştır. Garanti ve garantör yoktur.",
+      "ts": "2026-12-07T16:01:09.290860+03:00"
+    },
+    "1707615": {
+      "analysis_points": [
+        "Şube kapanışı 11.12.2026 → kapanış maliyeti (tazminat, kira cezası, varlık devri) ve yıllık operasyonel tasarruf tutarı açıklanmamış → kâr/zarar ve nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı",
+        "İzmir şubesinin portföy büyüklüğü ve hasılat payı bildirilmemiş → gelir kaybı riski ve varlık kalitesi üzerindeki net etki ölçülemiyor",
+        "Genel yönetim giderleri (OPEX) üzerindeki etkisi ve personel sayısı verilmedi → marj iyileşme hızı ve ROE katkısı netleştirilemiyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "950308885abd9266",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Atılım Faktoring A.Ş., İzmir'de Çınar Mahallesi, 5003 Sokak, Gümüş Metro Plaza adresinde bulunan şubesini 11.12.2026 tarihi itibarıyla kapatmaya karar vermiştir. Bu, operasyonel bir iyileştirme/yeniden yapılandırma kararı niteliğindedir.",
+      "ts": "2026-12-07T16:01:09.290860+03:00"
     }
   },
-  "updated_at": "2026-12-07T15:01:00.349389+03:00",
+  "updated_at": "2026-12-07T16:01:09.290860+03:00",
   "version": 1
 }
