@@ -6410,8 +6410,25 @@
       ],
       "summary": "Yeni Gimat Gayrimenkul Yatırım Ortaklığı A.Ş., %100 oranında pay sahibi olduğu bağlı ortaklığı Sinerji AVM ve Otel Yönetimi A.Ş.'nin sermayesini 150.000.000 TL'den nakden 200.000.000 TL artırarak 350.000.000 TL'ye yükseltme kararı almıştır. Bu işlem, grup içi fon aktarımı gerektirmesi nedeniyle ana ortaklığın kısa vadeli likidite ve nakit akışı yapısını doğrudan etkilemektedir. Bağlı ortaklığın sermaye ihtiyacının karşılanması finansal yapı güçlendirmesi olarak izlenmelidir.",
       "ts": "2026-12-08T10:00:56.386496+03:00"
+    },
+    "1708259": {
+      "analysis_points": [
+        "367 gün vadeli dilim maliyeti USD için SOFR+%1.25, EUR için Euribor+%1.00 → Kısa vadeli dış borçlanma maliyeti bilançodaki faiz giderlerini doğrudan etkiler",
+        "734 gün vadeli dilim maliyeti USD SOFR+%1.75 ve EUR Euribor+%1.45, 1101 gün vadeli dilim maliyeti ise USD SOFR+%2.00 ve EUR Euribor+%1.70 → Vade yapısı uzatılarak refinansman riski 3 yıla kadar yayılmıştır",
+        "Toplam tutar USD ve EUR bazında parçalıdır → Sürdürülebilirlik kriterleri sağlanamazsa olası maliyet veya uyum koşulları taranmalıdır"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "28f94b4ac2d3a290",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Farklı vadeler ve döviz cinsleri (USD/EUR) nedeniyle kur ve faiz risk yönetimi kritik önem taşır"
+      ],
+      "summary": "DenizBank A.Ş., 7 Aralık 2026 tarihinde toplam 20 ülkeden 40 bankanın katılımıyla sürdürülebilirlik temalı yeni bir sendikasyon kredisi sözleşmesi imzalamıştır. Kredi; 367 gün, 734 gün ve 1101 gün vadeli olmak üzere farklı dilimler halinde ABD Doları ve Avro cinsinden sağlanmıştır. Bu işlem, bankanın dış kaynak temin kabiliyetini ve döviz likiditesini doğrudan desteklerken, vade yapısının uzatılmasına imkan tanımaktadır.",
+      "ts": "2026-12-08T11:00:57.969474+03:00"
     }
   },
-  "updated_at": "2026-12-08T10:00:56.386496+03:00",
+  "updated_at": "2026-12-08T11:00:57.969474+03:00",
   "version": 1
 }
