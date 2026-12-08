@@ -1,70 +1,5 @@
 {
   "items": {
-    "1701624": {
-      "analysis_points": [
-        "Geçici mühlet süresi 10.11.2026 tarihinden itibaren 3 ay → Mahkeme kararının uzatılıp uzatılmayacağı ve kesin mühlet verilip verilmeyeceği takip edilmeli",
-        "Haziran 2027'ye kadar olan finansman bonoları anapara ve faiz yükümlülükleri → Borç servisinin durması veya yeniden yapılandırılması nakit akışını doğrudan etkiler",
-        "JCR Avrasya notu CCC (tr) ve Negatif görünüm → Temerrüt riskinin yüksek olduğunu gösterir, kredi risk maliyetleri artar"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "bcd9a24897d947d8",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Ankara Batı 1. Asliye Mahkemesi’nden 10.11.2026 tarihinden itibaren 3 ay süreyle geçici mühlet kararı alındı",
-        "Haziran 2027 tarihine kadar devam eden finansman bonolarının ana para ve faiz yükümlülüklerinin yerine getirilmesinde risk oluştu",
-        "Uzun vadeli ulusal kredi notu CCC (tr) ve görünüm Negatif seviyesinde"
-      ],
-      "summary": "JCR Avrasya, Kayatur Filo Kiralama Anonim Şirketi'nin kredi derecelendirme notunu güncellemiş olup uzun vadeli ulusal notu CCC (tr), görünümü Negatif olarak belirlemiştir. Ankara Batı 1. Asliye Mahkemesi'nden 10.11.2026 tarihinden itibaren 3 ay süreyle geçici mühlet kararı alınmıştır. Bu durum, Haziran 2027'ye kadar devam eden finansman bonolarının anapara ve faiz yükümlülüklerinin yerine getirilmesinde risk oluşturmaktadır.",
-      "ts": "2026-11-24T09:00:54.764669+03:00"
-    },
-    "1701636": {
-      "analysis_points": [
-        "İhraç tavanı limiti ve türü belirtilmedi → SPK başvuru belgesi beklenmeli",
-        "Mevcut borç yapısı içindeki vadsiz/kısa vadeli borçların refinansmanı olup olmadığı finansal raporlardan takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "60a0dee27594f22b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç edilecek borçlanma aracının tutarı, limiti ve vadesi açıklanmadı"
-      ],
-      "summary": "Akfen İnşaat Turizm ve Ticaret A.Ş., borçlanma aracı ihracına ilişkin yönetim kurulu kararı alarak ihraç tavanı başvuru sürecini başlatmıştır. Bu karar, şirket için yeni borçlanma fonlaması ve likidite yönetimi açısından önem arz etmektedir. Belge metni bulunmadığından ihraç tutarı, vade ve faiz koşulları net değildir.",
-      "ts": "2026-11-24T10:00:55.405234+03:00"
-    },
-    "1701642": {
-      "analysis_points": [
-        "Yatırım tutarı ve finansman yöntemi açıklanmadı → bilançodaki nakit çıkışı veya borçlanma etkisi KAP ekinden incelenmeli",
-        "5 MWe kurulu güç ve enerji maliyeti azaltımı hedefi → elektrik maliyetlerinin toplam operasyonel giderler içindeki payına göre FAVÖK marjına olumlu katkısı hesaplanmalı"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "b574f8fdd1c3ed7a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırımın toplam maliyeti ve geri dönüş süresi (payback period) belgede belirtilmemiştir"
-      ],
-      "summary": "Kaleseramik Çanakkale Kalebodur Seramik Sanayi A.Ş., 60.628 m² alan üzerinde 5 MWe kurulu güce sahip arazi tipi Güneş Enerjisi Santrali (GES) yatırımını tamamlayarak TEDAŞ kabulü sonrası devreye almıştır. Bu yatırım ile şirketin elektrik enerjisi ihtiyacının bir kısmının yenilenebilir kaynaktan karşılanması, enerji maliyetlerinin azaltılması ve operasyonel karbon ayak izinin düşürülmesi hedeflenmektedir. Yatırım tutarı açıklanmamış olup, operasyonel giderler üzerinde maliyet optimizasyonu sağlaması beklenmektedir.",
-      "ts": "2026-11-24T10:00:55.405234+03:00"
-    },
-    "1701674": {
-      "analysis_points": [
-        "Network Genel Müdür Yardımcılığı pozisyonu boş kaldı → yeni atama yapılana kadar operasyonel süreçlerin sürekliliği takip edilmeli",
-        "Ayrılışın gerekçesi açıklanmadı → stratejik projelerde olası bir aksama riski için yönetim açıklamaları izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "ecc539d9a40eac6d",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türk Telekomünikasyon A.Ş.'de Network Genel Müdür Yardımcısı olarak görev yapan Zafer Orhan görevinden ayrılmıştır. Kritik bir operasyonel birimde gerçekleşen bu ayrılış, şirketin teknik operasyonları ve stratejik altyapı projeleri açısından izlenmesi gereken bir yönetim değişikliğidir. Yeni atamanın ne zaman yapılacağı henüz duyurulmamıştır.",
-      "ts": "2026-11-24T10:00:55.405234+03:00"
-    },
     "1701743": {
       "analysis_points": [
         "Sözleşme tutarı 1.421.200 USD → Döviz ciroya ve operasyonel kârlılığa katkı sağlar, tahsilat vadeleri izlenmeli",
@@ -6427,8 +6362,56 @@
       "red_flags": [],
       "summary": "MARKA MAĞAZACILIK A.Ş., yurt içinde halka arz edilmeksizin nitelikli yatırımcılara ve/veya tahsisli satılmak üzere bono ihracına yönelik başvurunun 25.11.2026 tarihli ve 88/2078 sayılı SPK kararıyla onaylandığını bildirdi. Bu onay, şirkete borçlanma aracı ihraç etme yetkisi verirken kısa vadeli likidite yönetimi açısından finansman alternatiflerini genişletmektedir.",
       "ts": "2026-12-07T23:01:09.140126+03:00"
+    },
+    "1708129": {
+      "analysis_points": [
+        "Çıkarılmış sermaye 23.850.000 TL'den 310.050.000 TL'ye ulaştı → Hisse başına kâr ve özkaynak kârlılığı oranları (EPS/ROE) seyrelecektir",
+        "A Grubu 3.980.000 adetten 51.740.000 adete, B Grubu 19.870.000 adetten 258.310.000 adete çıktı → Oy imtiyaz oranları korunmuştur ancak piyasadaki hisse adedi ve likidite yapısı yenilenmiştir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "fe31a4e13932962a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Çıkarılmış sermayenin 23.850.000 TL'den 310.050.000 TL'ye ani ve yüksek oranda artırılması özkaynak kalemlerini değiştirir"
+      ],
+      "summary": "Oncosem Onkolojik Sistemler Sanayi ve Ticaret A.Ş., çıkarılmış sermayesini 23.850.000 TL'den 310.050.000 TL'ye yükseltmek suretiyle esas sözleşmesinin ilgili maddesini güncellemiştir. Bu işlem, çıkarılmış sermayenin 13 katından fazla artırıldığını göstermekte olup şirket sermaye yapısında köklü bir değişiklik yaratmaktadır. Pay gruplarındaki (A Grubu nama, B Grubu hamiline) adet ve imtiyaz yapısı Esas Sözleşme metninde korunmuştur.",
+      "ts": "2026-12-08T10:00:56.386496+03:00"
+    },
+    "1708130": {
+      "analysis_points": [
+        "Tahkim süreci ertelenmiş açıklama ile duyuruldu → Finansal tablolarda olası karşılık ihtimali denetlenmelidir",
+        "Tutar belirtilmedi → Etki hesaplanamıyor, KAP ekindeki hukuki raporlar incelenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "8ae90ca10027328b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Uluslararası yatırım tahkim sürecine ilişkin mali tutar veya tazminat riski belgede açıklanmamıştır"
+      ],
+      "summary": "Çelebi Hava Servisi A.Ş., Hindistan yatırımlarına ilişkin Uluslararası Yatırım Tahkimi Süreci hakkında ertelenmiş bir açıklama yapmıştır. Belge metninde dava tutarı, tazminat talebi veya finansal etkiye dair sayısal bir detay yer almamaktadır. Sürecin ilerleyişi şirketin uluslararası operasyonları ve olası mali yükümlülükleri açısından belirsizlik taşımaktadır.",
+      "ts": "2026-12-08T10:00:56.386496+03:00"
+    },
+    "1708159": {
+      "analysis_points": [
+        "Bağlı ortaklık sermaye artışı nakit 200.000.000 TL → Ana ortaklığın serbest nakit akışından ve kısa vadeli likiditesinden düşülür",
+        "Sinerji AVM ve Otel Yönetimi sermayesi 150 mn TL'den 350 mn TL'ye çıkıyor → Bağlı ortaklığın borç ödeme kapasitesi veya yatırım finansmanı taranmalıdır"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "fefa9a9f05bb1eae",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Nakit sermaye artırımı ana ortaklığın likiditesinden 200.000.000 TL çıkış gerektirir"
+      ],
+      "summary": "Yeni Gimat Gayrimenkul Yatırım Ortaklığı A.Ş., %100 oranında pay sahibi olduğu bağlı ortaklığı Sinerji AVM ve Otel Yönetimi A.Ş.'nin sermayesini 150.000.000 TL'den nakden 200.000.000 TL artırarak 350.000.000 TL'ye yükseltme kararı almıştır. Bu işlem, grup içi fon aktarımı gerektirmesi nedeniyle ana ortaklığın kısa vadeli likidite ve nakit akışı yapısını doğrudan etkilemektedir. Bağlı ortaklığın sermaye ihtiyacının karşılanması finansal yapı güçlendirmesi olarak izlenmelidir.",
+      "ts": "2026-12-08T10:00:56.386496+03:00"
     }
   },
-  "updated_at": "2026-12-07T23:01:09.140126+03:00",
+  "updated_at": "2026-12-08T10:00:56.386496+03:00",
   "version": 1
 }

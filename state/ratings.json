@@ -1,29 +1,5 @@
 {
   "items": {
-    "1701624": {
-      "hash": "bcd9a24897d947d8",
-      "info": {
-        "action": "Güncelleme",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328ca1fcb99501a20c20059a2944"
-        ],
-        "current": "CCC (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: prD / (Durağan)",
-          "Kısa vadeli ulusal: prD (tr) / (Durağan)"
-        ],
-        "entity": "KAYATUR FİLO KİRALAMA ANONİM ŞİRKETİ",
-        "outlook": "Negatif",
-        "previous": "",
-        "red_flags": [
-          "Asliye Mahkemesi’nden 10.11.2026 tarihinden itibaren 3 ay süreyle alınmış geçici mühlet kararına istinaden, Haziran 2027 tarihine kadar devam eden finansman bonolarının ana para ve faiz yükümlülüklerinin yerine getirilmesine ilişkin oluşan ",
-          "Konkordato başvurusu sonrasında, Ankara Batı 1."
-        ],
-        "source": "KAYATUR FİLO KİRALAMA ANONİM ŞİRKETİ.pdf"
-      },
-      "ts": "2026-11-24T09:00:54.764669+03:00"
-    },
     "1702043": {
       "hash": "58070ba13ffafa70",
       "info": {
@@ -1120,6 +1096,6 @@
       "ts": "2026-12-04T19:01:02.809813+03:00"
     }
   },
-  "updated_at": "2026-12-07T23:01:09.140126+03:00",
+  "updated_at": "2026-12-08T10:00:56.386496+03:00",
   "version": 1
 }
