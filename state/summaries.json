@@ -1,79 +1,5 @@
 {
   "items": {
-    "1702058": {
-      "analysis_points": [
-        "Finansal tablolara, nakit akışına veya borç yapısına etki yok → analizde dikkate alınacak madde yok"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "84dbb566971ff628",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş. yatırımcı ilişkileri birimi telefon numarasını değiştirdi. Bu, finansal/operasyonel performansı etkilemeyen rutin bir idari bildirimdir.",
-      "ts": "2026-11-24T19:00:56.504934+03:00"
-    },
-    "1702072": {
-      "analysis_points": [
-        "Yönetim kurulu bileşiminde tek üye değişimi → stratejik karar süreçlerinde belirgin etki beklenmez, yeni üyenin geçmişi/bağlantıları incelenirse değerlendirme yapılabilir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "daa7b42aba0cddd4",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "NİĞBAŞ NİĞDE BETON SANAYİ VE TİCARET A.Ş.'de Yönetim Kurulu üyesi Metin EVREN 24.11.2026 tarihinde istifa etti, yerine Merter ABAT geçici olarak atandı (ilk genel kurul onayına kadar). Rutin bir üye değişikliği, stratejik yön veya finansal profilde aniden değişiklik sinyali vermiyor.",
-      "ts": "2026-11-24T19:00:56.504934+03:00"
-    },
-    "1702077": {
-      "analysis_points": [
-        "İş artışı tutarı 197.66 mn TL (KDV hariç) → bağlı ortaklık ciro/nakit akışına 2026-2027 arası pozitif katkı, konsolide etki pay oranına bağlı",
-        "Sözleşme bitişi 31.07.2027'ye uzatıldı → gelir görünürlüğü 6 ay uzadı, proje marjı biliniyorsa FAVÖK etkisi hesaplanabilir",
-        "Bağlı ortaklık pay oranı ve proje marjı açıklanmadı → konsolide etki net hesaplanamıyor, KAP ekine/bağlı ortaklık raporlarına bakılmalı"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "ad90f3ba7c1a5a6c",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "İNTETRA TEKNOLOJİ VE BİLİŞİM HİZMETLERİ A.Ş.'nin bağlı ortaklığı Tetra HGS Elektronik Sistemleri A.Ş.'nin 08.10.2025 tarihli proje sözleşmesinde, KDV hariç 197.658.428,63 TL tutarında iş artışı ve sözleşme süresinin 31.01.2027'den itibaren 6 ay uzatılması kararlaştırıldı. Bu gelişme bağlı ortaklığın gelir akışını uzatır ve ek iş hacmi getirir; konsolide cirowa etkisi bağlı ortaklığın payına oranla yansıyacak. Tutarı ve süre net belirlendiği için takip edilebilir bir gelişmedir.",
-      "ts": "2026-11-24T19:00:56.504934+03:00"
-    },
-    "1702087": {
-      "analysis_points": [
-        "SPK onayı alınırsa artırım gerçekleşir → 1702099'daki fon kullanım planı devreye girer, takip edilecek sonraki adım SPK onay tarihi ve ihraç belgesi onayı",
-        "Satış fiyatı ve net fon SPK onayı sonrası kesinleşecek → 630 mn TL net fon hedefi gerçekleşmezse katılım edinim planı revize edilebilir"
-      ],
-      "category": "Sermaye Artırımı",
-      "has_document": true,
-      "hash": "988071c620693951",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "DİRİTEKS DİRİLİŞ TEKSTİL SANAYİ VE TİCARET A.Ş. tahsisli sermaye artırımı için SPK'ya başvuru yaptığını bildirdi (doğrulama kodu: c29887b9-1472-41d9-821c-ce8395210d4c). Bu, 1702099 numaralı bildirimde detaylandırılan 10.65 mn TL'den 50 mn TL'ye artırım sürecinin resmi başvuru aşamasına girdiğini gösterir.",
-      "ts": "2026-11-24T19:00:56.504934+03:00"
-    },
-    "1702099": {
-      "analysis_points": [
-        "Net fon 630 mn TL (belgeye göre) → borç ödemesi 50 mn TL ile borçlanma ciddi oranda azalır, borç/özkaynak ve likidite oranları iyileşir",
-        "Katılım edinimleri 580 mn TL (%92) → yeni sektörlerde (polyester tekstil, sağlık) varlık edinimi beklenir, 2027'de konsolide cifte/FAVÖK etkisi hedef şirketlerin performansına bağlı",
-        "Sermaye 10.65 mn TL'den 50 mn TL'ye çıkıyor → özkaynak bazı genişler, ancak kontrol Okalin Yatırım Holding A.Ş.'ye kayar (tahsisli artırım), azınlık pay sahipleri sulanır"
-      ],
-      "category": "Sermaye Artırımı",
-      "has_document": true,
-      "hash": "32bda1aa7c1b7743",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Brüt hasılat 39.35 mn TL, net hasılat 630 mn TL olarak yazılmış → metinde ciddi tutarsızlık, hangi rakam doğru belirsiz",
-        "Şirket mevcut faaliyetini kapatmış, yeni sektörlerde deneyimsiz giriş planlıyor → yürütme riski yüksek",
-        "Satış fiyatı SPK onayı sonrası belirlenecek → net fon tutarı henüz kesin değil"
-      ],
-      "summary": "DİRİTEKS DİRİLİŞ TEKSTİL SANAYİ VE TİCARET A.Ş. 10.650.000 TL sermayeyi 50.000.000 TL'ye çıkaran tahsisli (bedelli) sermaye artırımında, paylar Okalin Yatırım Holding A.Ş.'ye tahsis edilecek. Beklenen net satış hasılatı 630.000.000 TL (brüt 39.350.000 TL — metinde tutarsızlık var, net rakam esas alındı). Fonun %92'si (580 mn TL) tekstil ve sağlık sektöründe iştirak edinimine, %8'i (50 mn TL) kamü ve ticari borçların ödenmesine ayrılacak. Şirket akrilik bazlı üretimi kapatmış, polyester bazlı üretim ve sağlık sektörüne girişi planlıyor; bu stratejik yön değiştirme ve borç temizleme hamlesidir.",
-      "ts": "2026-11-24T19:00:56.504934+03:00"
-    },
     "1702113": {
       "analysis_points": [
         "Ulusal not AA+(Tr)/J1+(Tr) (Durağan) → Türk Lirası cinsinden borçlanma maliyeti düşük seyirde kalabilir, yerel yatırımcı tabanı geniş",
@@ -6609,8 +6535,147 @@
       "red_flags": [],
       "summary": "Tam Finans Faktoring A.Ş. 27 Kasım 2026 tarihli yönetim kurulu kararıyla esas sermayesini 2.875.000.000 TL'den 3.875.000.000 TL'ye çıkarma kararı almıştır. Bu kapsamda Esas Sözleşme'nin 6. maddesinin tadili için BDDK ve Ticaret Bakanlığı'na başvurulacaktır. Bu sermaye artırımı, şirketin kredi limitlerini ve faktoring hacmini büyütebilmesi için özkaynak tabanını güçlendirmesi açısından önem arz etmektedir.",
       "ts": "2026-12-08T18:01:05.869322+03:00"
+    },
+    "1708860": {
+      "analysis_points": [
+        "Toplam 135 mn USD ve 160 mn EUR uzun vadeli finansman sağlandı → bankanın yabancı para likiditesi ve vade yapısı güçlenir",
+        "Vadeler 1858 ve 2497 gün olarak belirlendi → uzun vadeli borçlanma maliyeti ve faiz gideri P&L üzerinden izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "9711d8e6a8210e76",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Garanti Bankası A.Ş., yurt dışı borçlanma programı kapsamında havale akımlarına dayalı (Diversified Payment Rights – DPR) 1858 ve 2497 gün vadelerde toplam 135.000.000 USD ve 160.000.000 EUR tutarında finansman sağlamıştır. Bu işlem bankanın uzun vadeli dış kaynak erişimini ve likidite yapısını desteklemektedir.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708862": {
+      "analysis_points": [
+        "Portföy anapara büyüklüğü 1.268 milyon TL → Ödenen ihale bedeli ve fonlama maliyeti (özkaynak vs. borçlanma) bilançodaki kaldıraç oranlarını etkiler",
+        "Portföyün ticari segment içermesi (3 bireysel, 1 ticari) → Ticari alacakların tahsil süreci bireysellere göre daha uzun ve karmaşık olabilir, tahsilat performans eğrisi izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "0e75a2f4ec1757c9",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Gelecek Varlık Yönetimi A.Ş., QNB Bank A.Ş.'nin 08.12.2026 tarihli tahsili gecikmiş alacak ihalesinde 1.268 milyon TL anapara büyüklüğündeki 3 bireysel ve 1 ticari portföyün ihalesini kazandı. 13 varlık yönetim şirketinin katıldığı ihalede kazanılan portföyler şirketin varlık tabanını önemli ölçüde büyütüyor. Yüksek anapara büyüklüğü, şirket için ciddi bir nakit çıkışı ve buna karşılık uzun vadeli tahsilat potansiyeli yaratıyor.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708863": {
+      "analysis_points": [
+        "Portföy anapara büyüklüğü 346,5 milyon TL → Alış bedeli ve iskonto oranı açıklanmadıysa, nakit çıkışı ve özkaynak kârlılığına etkisi mali tablolardan izlenmeli",
+        "İhaleye 13 şirket katıldı → Sektörel rekabetin yoğunluğu portföy maliyetlerini yukarı çekebilir"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "14ae335b4c4e252d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Gelecek Varlık Yönetimi A.Ş., Enpara Bank A.Ş.'nin 08.12.2026 tarihinde düzenlediği tahsili gecikmiş alacak ihalesinde 346,5 milyon TL anapara büyüklüğündeki 1 bireysel portföyün ihalesini kazandı. Toplam 13 varlık yönetim şirketinin katıldığı ihalede portföyün alış bedeli açıklanmadı. Bu portföy alımı şirketin aktif büyümesini ve orta vadeli tahsilat performansını doğrudan etkileyecek.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708868": {
+      "analysis_points": [
+        "Ruhsat süresi 25.11.2034'e uzatıldı → 2034'e kadar ilgili sahada üretim ve satış gelirleri güvence altında",
+        "Mevcut rezerv ve günlük üretim miktarı metinde açıklanmadı → Şirketin operasyonel raporlarından sahanın kârlılık katkısı teyit edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "0dbbb98bf32a4477",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "TR Doğal Enerji Kaynakları Araştırma ve Üretim A.Ş.'nin Batman ilindeki petrol işletme ruhsatının süresi Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG) tarafından 25.11.2034 tarihine kadar uzatıldı. Bu karar, şirketin ana faaliyet konusunu oluşturan arama ve üretim operasyonlarının uzun vadeli devamlılığı açısından kritik önem taşıyor. Üretim varlığının ömrünün uzatılması gelecek dönem nakit akışları için teminat teşkil ediyor.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708869": {
+      "analysis_points": [
+        "Net temettü tutarı 250.000.000 TL → Şirketin son bilançosundaki nakit ve benzerleri kalemi oranlanarak likidite yeterliliği kontrol edilmeli",
+        "Ödeme sonrası net nakit/borç pozisyonu → Şirketin operasyonel sermaye ihtiyacı için ilave borçlanmaya gidip gitmeyeceği takip edilmeli"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "a553ea32d1abe95f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Çelik Motor Ticaret A.Ş., 08.12.2026 tarihinde gerçekleşen olağanüstü genel kurul toplantısında nakden net 250.000.000 TL kâr payı dağıtılmasına karar verdi. Bu nakit çıkışı şirketin likidite pozisyonunu ve serbest nakit akımını doğrudan etkileyecek. Yüksek tutarlı temettü ödemesi ana ortaklığın nakit ihtiyacına işaret ederken şirketin net nakit pozisyonunu daraltabilir.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708884": {
+      "analysis_points": [
+        "Bağımsız denetçi olarak Birleşik Uzmanlar YMM ve Bağımsız Denetim A.Ş. 1 yıl süreyle seçildi → Rutin denetim süreci işleyecektir",
+        "Maddi finansal etki bulunmuyor → Operasyonel veya finansal yapıya doğrudan bir yansıması yoktur"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "1a427ff11cff1ac8",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "K2 Faktoring A.Ş.'nin 04.12.2026 tarihinde gerçekleştirilen olağanüstü genel kurul toplantısında alınan kararlar 08.12.2026 tarihinde tescil edildi. Toplantıda 2026 yılı için bağımsız denetçi seçimi gerçekleştirildi. Bu bildirim rutin idari ve kurumsal yönetim işlemlerini kapsamaktadır.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708912": {
+      "analysis_points": [
+        "Somut yatırım tutarı veya finansman yöntemi açıklanmadı → etki hesaplanamıyor, gelecek dönem açıklamaları izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "e20f4a049fdb84d3",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Çelik Halat ve Tel Sanayii A.Ş., uluslararası büyüme stratejisi ve stratejik yatırım fırsatları hakkında genel nitelikli bir açıklama yapmıştır. Bildirimde somut bir yatırım kararı, tutar veya takvim yer almamaktadır.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708914": {
+      "analysis_points": [
+        "Portföy anapara büyüklüğü 346,5 milyon TL → alım bedeli ve iskonto oranı açıklandığında GSD Varlık'ın nakit çıkışı ve portföy karlılığı hesaplanmalı",
+        "13 varlık yönetim şirketinin katıldığı ihalede en yüksek teklif verildi → portföy maliyetinin tahsilat performansına oranı izlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "4799e460d15cf779",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "GSD Holding A.Ş.'nin bağlı ortaklığı GSD Varlık Yönetim A.Ş., Enpara Bank A.Ş.'nin satışa çıkardığı 346,5 milyon TL anaparaya sahip perakende alacak portföyü ihalesinde en yüksek teklifi vererek alım hakkı kazanmıştır. Satış işlemi Enpara Bank A.Ş. Yönetim Kurulu'nun onayının ardından sözleşme aşamasına geçecektir.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708920": {
+      "analysis_points": [
+        "Sermaye 3.840 mn TL'den 6.000 mn TL'ye çıktı (%56,25 bedelsiz) → pay başına defter değeri ve borsa fiyatı teorik olarak bölünür",
+        "Artışın tamamı geçmiş yıl karlarından karşılandı → şirketin özkaynak yapısında nakit çıkışı yaratmayan içsel büyüme gerçekleşti"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "86b769b95fd085a3",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Halk Gayrimenkul Yatırım Ortaklığı A.Ş., çıkarılmış sermayesini 3.840.000.000 TL'den 6.000.000.000 TL'ye artırmıştır. Artırılan 2.160.000.000 TL'nin tamamı geçmiş yıl karlarından (iç kaynaklardan) karşılanmış olup, ortaklar %56,25 oranında bedelsiz pay alma hakkına sahiptir.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708926": {
+      "analysis_points": [
+        "Laska Teknoloji A.Ş. pay devri için yetkilendirme yapıldı → olası satış fiyatı ve değerleme raporu netleştiğinde şirket kârlılığına etkisi incelenmeli",
+        "Steinberger Sanayi ve Regency Private Equity ile müzakereler başladı → bağlayıcı sözleşme imzalanana kadar işlem risk barındırır"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "7b46a35991090253",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş., iştiraki Laska Teknoloji A.Ş. sermayesindeki payların devri için Steinberger Sanayi Yatırımları Geliştirme A.Ş. ve Regency Private Equity Partners LP ile müzakerelere başlamak üzere Genel Müdür'ü yetkilendirmiştir. Süreç kapsamında bağımsız değerleme yapılması ve potansiyel pay devir sözleşmelerinin imzalanması planlanmaktadır.",
+      "ts": "2026-12-08T19:01:01.451341+03:00"
     }
   },
-  "updated_at": "2026-12-08T18:01:05.869322+03:00",
+  "updated_at": "2026-12-08T19:01:01.451341+03:00",
   "version": 1
 }
