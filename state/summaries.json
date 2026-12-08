@@ -1,23 +1,5 @@
 {
   "items": {
-    "1702113": {
-      "analysis_points": [
-        "Ulusal not AA+(Tr)/J1+(Tr) (Durağan) → Türk Lirası cinsinden borçlanma maliyeti düşük seyirde kalabilir, yerel yatırımcı tabanı geniş",
-        "Uluslararası not BB (Durağan) → Döviz cinsinden borçlanma/finansman maliyeti yatırım derecesi (BBB-) altı kalır, döviz nakit akışını izlemek gerekir",
-        "Önceki derecelendirme 24.11.2025 → 1 yıldır not ve görünüm sabit, bir sonraki gözden geçirmede (2027 sonbaharı muhtemel) FAVÖK marjı, döviz kuru etkisi ve net borç/FAVÖK seviyesi belirleyici olacak"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "c382d436a4efeb29",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Uluslararası not BB seviyesinde spekülatif kategoride kalıyor → uluslararası finansman maliyeti yüksek kalabilir",
-        "Not görünümü \"Durağan\" → yükselme beklentisi zayıf, aşağı yönlü risk varsa uyarı gelme ihtimali var"
-      ],
-      "summary": "Marmaris Altınyunus Turistik Tesisler A.Ş., JCR Avrasya Derecelendirme A.Ş. tarafından yapılan kredi derecelendirmesinde Uzun Vadeli Ulusal Notu \"AA+(Tr)\" (Durağan), Kısa Vadeli Ulusal Notu \"J1+(Tr)\" (Durağan), Uzun Vadeli Uluslararası Yabancı Para ve Yerel Para Notları \"BB\" (Durağan) seviyelerinde teyit edildi. Önceki derecelendirme tarihi 24.11.2025 olup notlarda ve görünümde değişiklik yok. Bu seviye, şirketin ulusal ölçekte çok güçlü, uluslararası ölçekte spekülatif derecede (BB) bir kredi profiline sahip olduğunu gösterir.",
-      "ts": "2026-11-24T20:01:07.771397+03:00"
-    },
     "1702154": {
       "analysis_points": [
         "Tutar açıklanmadı → İhraç tavanı büyüklüğü ve şirketin toplam borçluluk oranına etkisi hesaplanamıyor",
@@ -6764,8 +6746,69 @@
       ],
       "summary": "İZMİR DEMİR ÇELİK SANAYİ A.Ş. İcra Kurulu Üyesi Selim ŞAHİN'in görevinden ayrıldığını açıklamıştır. Bildirimde ayrılma nedeni, tarihi ve yerine atanan üye ile ilgili bilgi verilmemiştir. İcra kurulundan bir üyenin ayrılması, özellikle icra kararlarının alınabilmesi için gerekli üye sayısının korunup korunmadığı açısından izlenmelidir.",
       "ts": "2026-12-08T20:01:02.373805+03:00"
+    },
+    "1708967": {
+      "analysis_points": [
+        "Belge metni sağlanmadı → genel kurul tutanağında sermaye veya esas sözleşme değişikliği olup olmadığı KAP tutanağından kontrol edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "00be7bb0112ced25",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ATLANTİS YATIRIM HOLDİNG A.Ş., 2025 yılı II. Olağan Genel Kurul toplantı sonuçlarının açıklandığını bildirmiştir. Bildirim metninde genel kurulda alınan kararlara veya kâr dağıtımına ilişkin detaylar yer almamaktadır. İşlem rutin idari niteliktedir.",
+      "ts": "2026-12-08T21:00:58.347273+03:00"
+    },
+    "1708969": {
+      "analysis_points": [
+        "25.000 m² alan riskli yapı olarak ilan edildi → bina yıkım süreci ve yeniden inşa capex harcamaları nakit çıkışı yaratır",
+        "Dönüşüm projesi hastane kapasite artışı sağlayacak → 2027/2028 dönemi faaliyet gelirlerine katkısı projenin tamamlama süresine bağlı"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "72b7c55b12485942",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yıkım ve yeniden inşa maliyetine ilişkin bütçe verilmemiş"
+      ],
+      "summary": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş., İzmir Balçova'daki yaklaşık 25.000 m² büyüklüğündeki AVM ve otel kompleksinin tam teşekküllü hastaneye dönüştürülmesi amacıyla 6306 sayılı Kanun kapsamında yaptığı başvuru sonucunda taşınmazın riskli yapı olarak tespiti ilan edilmiştir. Bu durum, şirketin gayrimenkul varlık yapısını ve hastane dönüşüm projesi takvimini doğrudan etkilemektedir.",
+      "ts": "2026-12-08T21:00:58.347273+03:00"
+    },
+    "1708970": {
+      "analysis_points": [
+        "Yatırım teşvik belgesi onaylandı → vergi avantajları ve hibe/destek unsurları mali tabloların efektif vergi oranını düşürür",
+        "Yatırım tutarı metinde geçmiyor → halka arz gelirlerinden ayrılacak pay ve özkaynak kullanım oranı KAP ekindeki teşvik belgesinden teyit edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "8c0f845f4e8d77c4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırımın toplam bütçesi ve teşvik unsurları metinde yer almıyor"
+      ],
+      "summary": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş., İzmir Urla'da planlanan Yaşlı ve Engelli Bakım, Rehabilitasyon Hizmetleri Merkezi yatırımı için T.C. Sanayi ve Teknoloji Bakanlığı'ndan yatırım teşvik belgesi almıştır. Bu yatırım, şirketin faaliyet çeşitliliğini artırma ve halka arz gelirlerini kullanım hedefleri doğrultusunda planlanmıştır. Projenin finansman modeli ve capex tutarı şirket bilançosu için önem arz etmektedir.",
+      "ts": "2026-12-08T21:00:58.347273+03:00"
+    },
+    "1708973": {
+      "analysis_points": [
+        "İhraç tutarı ve vade yapısı açıklanmadı → borç servis maliyeti ve nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı",
+        "Yönetim kurulu kararının onaylanması durumunda kısa vadeli borç/özkaynak oranı yeniden hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "f788488e6897aa84",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tutarı ve koşulları belgede belirtilmemiş"
+      ],
+      "summary": "METGÜN ENERJİ YATIRIMLARI A.Ş., 08.12.2026 tarihinde borçlanma aracı ihracına ilişkin yönetim kurulu kararı alındığını açıklamıştır. Belge metninde ihraç tutarı, vade veya faiz oranına ilişkin detaylar yer almamaktadır. Bu karar, şirketin yakın dönemdeki borçlanma maliyetlerini ve likidite yönetimini doğrudan etkileyecektir.",
+      "ts": "2026-12-08T21:00:58.347273+03:00"
     }
   },
-  "updated_at": "2026-12-08T20:01:02.373805+03:00",
+  "updated_at": "2026-12-08T21:00:58.347273+03:00",
   "version": 1
 }
