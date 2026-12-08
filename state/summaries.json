@@ -1,35 +1,5 @@
 {
   "items": {
-    "1701829": {
-      "analysis_points": [
-        "Sadece katılımcı listesi verilmiş → gündem/karar metni KAP'tan ayrı takip edilmeli, yönetim/statü değişikliği yoksa etki sıfır",
-        "Ana ortak yapısı (Koç Holding + Ford Deutschland) değişmemiş → kontrol yapısında değişiklik sinyali yok",
-        "Serbest dolaşımdaki pay oranı bu listeden hesaplanamaz → likidite/piyasa etkisi için ayrı bildirim beklenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "466dbdea16121e6b",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Ford Otomotiv Sanayi A.Ş. 24.11.2026 tarihli Olağanüstü Genel Kurul toplantısı için hazır bulunan pay sahiplerinin (120+ kurumsal/bireysel) listesi bildirilmiştir. Listede Koç Holding, Ford Deutschland, Vehbi Koç Vakfı ve çok sayıda yabancı portföy fonu (Vanguard, BlackRock, iShares, vb.) yer almaktadır. Bildirimde gündem maddeleri, alınan kararlar veya yönetim değişikliği gibi materyal bir içerik bulunmamaktadır.",
-      "ts": "2026-11-24T16:01:06.210474+03:00"
-    },
-    "1701878": {
-      "analysis_points": [
-        "Yıllık kapasite 19.97 mn litreye çıkarıldı → 2024 cirosu ~12.5 mrd TL bazında %10-15'lik potansiyel artış, fiyat/marj netleşince 2027 FAVÖK etkisi ölçülebilir",
-        "Melas entegre kullanımı → hammadde maliyeti dışa bağımlılığı azaltır, brüt marj %2-3 puan iyileşebilir, 2027 Q1 mali tablolarda görülecek",
-        "İhracat lisansı/dağıtım belgesi alındı → yurt dışı satışlar 2027 H1'de devreye girerse TL bazlı ciro hedji doğal olarak oluşur"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "8037179dc50333cc",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "BOR ŞEKER A.Ş., Etil Alkol Üretim Tesisi yatırımında yasal izin süreçlerini tamamlayarak 24.11.2026 tarihinde üretim ve ticari satışa başlamıştır. Tesis yıllık üretim kapasitesi 5.524.050 litreden 19.972.050 litreye (yaklaşık 3,6 kat) yükseltilmiştir. Yatırım, şeker üretimi yan ürünü melasın değerlendirilmesiyle entegre üretim yapısını güçlendirmeyi ve yeni gelir kaynakları oluşturmayı hedeflemektedir.",
-      "ts": "2026-11-24T16:01:06.210474+03:00"
-    },
     "1701933": {
       "analysis_points": [
         "Atama tarihi 24.11.2026 ve görev unvanı Yatırımcı İlişkileri Yöneticisi/Komite Üyesi → Kurumsal yönetim uyumunu sağlar, operasyonel veya finansal yapıya doğrudan etkisi yoktur"
@@ -6549,8 +6519,44 @@
       ],
       "summary": "Saat ve Saat Sanayi, lüks saat sektöründe faaliyet gösteren Tektaş Saatçilik'in sermayesinin %100'üne yönelik olası satın alım görüşmelerini yürütmektedir. İçsel bilginin açıklanması 06.11.2026 tarihli yönetim kurulu kararıyla ertelenmiş olup, görüşmeler olumlu devam etmekle birlikte henüz Pay Alım Sözleşmesi imzalanmamıştır. Bu olası birleşme ve satın alma işlemi şirketin pazar payını ve konsolide finansal yapısını doğrudan etkileyebilir.",
       "ts": "2026-12-08T15:01:04.466294+03:00"
+    },
+    "1708598": {
+      "analysis_points": [
+        "Genel zararlar branşındaki %47'lik artış → Şirketin teknik kârlılığı üzerindeki hasar/prim dengesi (loss ratio) 2026 yıl sonu bilançosunda incelenmeli",
+        "Kefalet ve hukuksal koruma branşlarındaki daralma → Şirketin risk iştahındaki değişim veya pazar payı kaybı olarak değerlendirilmeli",
+        "Toplam prim üretimindeki %27'lik artış → Şirketin yıl sonu net kâr beklentisi ve özkaynak kârlılığı (ROE) projeksiyonları ile kıyaslanmalı"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "02dfb4451e32b556",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Su araçları branşında %25, hukuksal korumada %46 ve kefalet branşında %66 oranında sert daralma",
+        "Enflasyonist ortamda prim üretim artışının (%27) reel büyüme üzerindeki etkisi"
+      ],
+      "summary": "Türkiye Sigorta A.Ş., 2026 yılının ilk 11 ayında toplam brüt prim üretimini geçen yılın aynı dönemine göre %27 artırarak 163,7 milyar TL seviyesine ulaştırdı. En yüksek büyüme %68 ile kredi ve %64 ile nakliyat branşlarında kaydedilirken, genel zararlar branşı 53,8 milyar TL ile toplam üretimin en büyük kalemini oluşturmaya devam etti. Bu veriler, şirketin pazar payı ve prim büyüme stratejisinin operasyonel seyrini yansıtmaktadır.",
+      "ts": "2026-12-08T16:01:13.151601+03:00"
+    },
+    "1708642": {
+      "analysis_points": [
+        "264,8 milyon TL anapara tutarı → Şirketin mevcut toplam yönetilen alacak portföyüne oranı ve operasyonel kapasite üzerindeki yükü hesaplanmalı",
+        "İhale bedeli açıklanmadı → Satın alma maliyeti ve beklenen tahsilat oranı (IRR) netleştiğinde şirketin nakit akış projeksiyonları güncellenmeli",
+        "Sözleşme imza süreci → Devir işleminin tamamlanması ile şirketin 2027 yılı tahsilat gelirlerine katkısı izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "b2c3bfc3a98f82b6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhale sonucunun kaynak kuruluşun yönetim kurulu onayına bağlı olması (belirsizlik)",
+        "Portföyün tahsilat kalitesi ve yaşlanma süresi hakkında detaylı bilgi verilmemesi"
+      ],
+      "summary": "Doğru Varlık Yönetim A.Ş., QNB Bank A.Ş.'nin satışa çıkardığı 264,8 milyon TL anapara büyüklüğündeki bireysel alacak portföyünün ihalesini kazandı. İşlem, kaynak kuruluşun yönetim kurulu onayına tabi olup, onay sonrası devir süreci başlayacaktır. Şirketin portföy büyüklüğünü ve nakit akışını doğrudan etkileyecek bir satın almadır.",
+      "ts": "2026-12-08T16:01:13.151601+03:00"
     }
   },
-  "updated_at": "2026-12-08T15:01:04.466294+03:00",
+  "updated_at": "2026-12-08T16:01:13.151601+03:00",
   "version": 1
 }
