@@ -1,19 +1,5 @@
 {
   "items": {
-    "1701786": {
-      "analysis_points": [
-        "İhraç tavanı tutarı açıklanmadı → onaylanan limit belli olduğunda bilançodaki borçlanma tavanı ile karşılaştırılmalı",
-        "İhracın vade ve maliyet detayları verilmedi → gerçekleşme durumunda şirketin ortalama fonlama maliyetine etkisi KAP ekinden incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "6636ede5fd19a72e",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "KT Kira Sertifikaları Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alarak ihraç tavanı başvurusunda bulunmuştur. Bildirimde ihraç tutarı, vadesi veya tavan limiti gibi finansal büyüklüklere yer verilmemiştir. Rutin bir sermaye piyasası aracı ihraç hazırlığı niteliğinde olduğundan şirketin mevcut borç yapısında anlık bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-24T14:01:00.189932+03:00"
-    },
     "1701829": {
       "analysis_points": [
         "Sadece katılımcı listesi verilmiş → gündem/karar metni KAP'tan ayrı takip edilmeli, yönetim/statü değişikliği yoksa etki sıfır",
@@ -6485,8 +6471,26 @@
       ],
       "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş. Yönetim Kurulu Başkanı Nazım Torbaoğlu ve Başkan Yardımcısı Burak Kızak hakkında İstanbul 3. Asliye Ceza Mahkemesi'nin 2026/1901 Esas sayılı davasında 04.12.2026 tarihinde adli kontrol şartıyla tahliye kararı verilmiştir. Bir sonraki duruşma 29.04.2027 tarihine ertelenmiştir. Şirket faaliyetleri ve ihracatın olağan şekilde devam ettiği belirtilse de üst yönetim üzerindeki hukuki riskler kurumsal yönetim ve karar alma süreçleri açısından yakından izlenmelidir.",
       "ts": "2026-12-08T13:00:59.459131+03:00"
+    },
+    "1708408": {
+      "analysis_points": [
+        "Ocak-Kasım 2026 toplam yolcu sayısı 108,1 milyon (%+2) → Havacılık gelirlerinde yıllık bazda sınırlı miktar artışı destekler",
+        "Antalya dış hat yolcularında kasım ayında %22 daralma → Dış hat gelirlerinde ivme kaybı yaratabilir, operasyonel kârlılık izlenmelidir",
+        "Almatı dış hat yolcu trafiği %12 artış kaydetti → Yurtdışı operasyonların portföy içindeki dengeleyici ağırlığı artmaktadır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "e63386b0ae88df43",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Antalya dış hat yolcu sayısında ocak-kasım döneminde %6, kasım ayında ise %22 düşüş gerçekleşti",
+        "Jeopolitik gelişmeler ve artan jet yakıtı fiyatları hava yolculuğunu olumsuz etkiliyor"
+      ],
+      "summary": "TAV Havalimanları Holding A.Ş., Kasım 2026 yatırımcı bültenini ve trafik verilerini yayımladı. Ocak-Kasım 2026 döneminde hizmet verilen toplam yolcu sayısı 2025'in aynı dönemine göre %2 artışla 108,1 milyona ulaştı. Bu operasyonel veri, şirketin havacılık gelirlerinin seyri ve nakit akışı potansiyelinin izlenmesi açısından önem taşımaktadır.",
+      "ts": "2026-12-08T14:01:02.086664+03:00"
     }
   },
-  "updated_at": "2026-12-08T13:00:59.459131+03:00",
+  "updated_at": "2026-12-08T14:01:02.086664+03:00",
   "version": 1
 }
