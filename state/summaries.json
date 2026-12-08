@@ -1,81 +1,5 @@
 {
   "items": {
-    "1701933": {
-      "analysis_points": [
-        "Atama tarihi 24.11.2026 ve görev unvanı Yatırımcı İlişkileri Yöneticisi/Komite Üyesi → Kurumsal yönetim uyumunu sağlar, operasyonel veya finansal yapıya doğrudan etkisi yoktur"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "24dc64e5df739af3",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Balsu Gıda Sanayi ve Ticaret A.Ş. Yönetim Kurulu'nun 24.11.2026 tarihli kararıyla, II-17.1 sayılı Kurumsal Yönetim Tebliği hükümleri çerçevesinde Huriye Çömez Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komitesi üyesi olarak atanmıştır. Bu bildirim rutin bir idari ve kurumsal yönetim atamasıdır.",
-      "ts": "2026-11-24T17:01:04.407333+03:00"
-    },
-    "1701954": {
-      "analysis_points": [
-        "İhraç tutarı 2.000.000.000 TL (ek satışla 3.000.000.000 TL) ve vade 118 gün → 27 Mart 2027 vadesinde ana para ve getiri ödemesi nakit akışında likidite çıkışı yaratır",
-        "Yıllık basit getiri oranı %34 → Fon kullanıcısının kısa vadeli fonlama maliyetini belirler, bilanço faiz giderlerine doğrudan yansır"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "b58e19f90cbd62ea",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Vakıf Varlık Kiralama A.Ş., Vakıf Katılım Bankası A.Ş. fon kullanıcılığında ek satışla 3.000.000.000 TL'ye kadar artırılabilecek 2.000.000.000 TL tutarında 118 gün vadeli kira sertifikası ihracı gerçekleştirmiştir. İhracın yıllık basit getiri oranı %34, dönemsel getiri oranı ise %10.9918 olarak belirlenmiştir. Talep toplama tarihleri 25-26 Kasım 2026, vade başlangıcı ise 27 Kasım 2026 olarak açıklanmıştır.",
-      "ts": "2026-11-24T17:01:04.407333+03:00"
-    },
-    "1701987": {
-      "analysis_points": [
-        "9. ihraçta 93 mn TL, 10. ihraçta 89.2 mn TL, 12. ihraçta 19.1 mn TL anapara ödenmemiş kaldı → kalan ödemeler vade tarihine (26.10.2026) kadar tamamlanmazsa tam temerrüt riski artar",
-        "FD notu, fonun mevcut ve gelecek ihraçları için yatırımcı tabanını daraltır ve finansman maliyetini artırır → yeni ihraç talep ve fiyatlandırma izlenmeli",
-        "Kısmi ödeme yapıldığı halde FD notu verilmiş → yapısal ödeme sorunu veya nakit akışı zamanlaması sorunu olabilir, fon yöneticisinin nakit durumu takip edilmeli"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "77de7c900a4216a4",
-      "materiality": "critical",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Kısmi temerrüt (FD) notuna indirim",
-        "9. ihraç anaparasının %27'si ödenmemiş",
-        "10. ihraç anaparasının %52'si ödenmemiş"
-      ],
-      "summary": "Saha Kurumsal Yönetim ve Kredi Derecelendirme Hizmetleri A.Ş., TMKŞ Tarfin Birinci Varlık Finansmanı Fonu'nun 9., 10. ve 12. ihraçlarına ait anapara ödemelerinin kısmi olarak gerçekleştiğini bildirdi. 9. ihraçta 336 mn TL anaparadan 243 mn TL, 10. ihraçta 172 mn TL anaparadan 82.8 mn TL, 12. ihraçta 135 mn TL anaparadan 115.9 mn TL ödenmiş; bu nedenle ilgili ihraçların kredi derecelendirme notları \"kısmi temerrüt (FD)\" seviyesine indirilmiştir.",
-      "ts": "2026-11-24T18:01:03.712361+03:00"
-    },
-    "1702004": {
-      "analysis_points": [
-        "İhraç tutarı, vade, kupon ve garanti detayları belirtilmemiş → borçlanma maliyeti, nakit girişi tarihi ve borç profili üzerindeki etkisi hesaplanamıyor, KAP'te yayımlanacak ihraç belgesi beklenmeli",
-        "Varlık kiralama şirketi ihracı → kaynak sağlayacak fonun (muhtemelen Ziraat Katılım Bankası) likidite ihtiyacını karşılaması amaçlı olabilir, bankanın finansman planı bağlamında değerlendirilmeli",
-        "İhraç tavanı kararı ihracın yapıldığı anlamına gelmez → ihracın gerçekleşme tarihi ve koşulları ayrı bildirimle takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "0eb56b7142464d41",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "ZKB Varlık Kiralama A.Ş., kira sertifikası ihracı için ihraç tavanına ilişkin Yönetim Kurulu kararı alındığını bildirdi. Bildirimde ihraç tutarı, vade, kupon oranı, garanti yapısı ve kullanım amacı gibi kritik finansman detayları yer almamaktadır.",
-      "ts": "2026-11-24T18:01:03.712361+03:00"
-    },
-    "1702027": {
-      "analysis_points": [
-        "Yeni şube açılışı operasyonel büyüme sinyali → 2027 cirosuna katkı miktarı mağaza büyüklüğüne ve lokasyona bağlı, raporlarda izlenmeli",
-        "Tescil tamamlanması yasal sürecin bitişi → operasyonel başlangıç tarihi ve ilk ay satışları takip edilmeli",
-        "Maddi etkisi (ciro/kar marjı) bildirimde belirtilmemiş → etkisi hesaplanamıyor, finansal raporlarda mağaza bazlı performans izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "bd01cb7123a7d0b5",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "GİMAT Mağazacılık Sanayi ve Ticaret A.Ş., Yönetim Kurulu'nun 23.11.2026 tarihli kararıyla Ankara Keçiören Ovacık Mahallesi'nde açılmasına karar verilen yeni şubenin tescil işlemlerinin 24.11.2026 tarihinde tamamlandığını ve Türkiye Ticaret Sicili Gazetesi'nde yayımlandığını bildirdi.",
-      "ts": "2026-11-24T18:01:03.712361+03:00"
-    },
     "1702058": {
       "analysis_points": [
         "Finansal tablolara, nakit akışına veya borç yapısına etki yok → analizde dikkate alınacak madde yok"
@@ -6625,8 +6549,68 @@
       "red_flags": [],
       "summary": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.'nin Adana ili Yüreğir ilçesindeki Çelemli Fabrikası bünyesindeki mikronize kireç öğütme hattı 08.12.2026 tarihi itibarıyla devreye alınmış ve mikronize kireç üretimine başlanmıştır. Bu yatırım, şirketin üretim kapasitesini ve ürün çeşitliliğini artırarak operasyonel sonuçlarına doğrudan katkı sağlayacaktır.",
       "ts": "2026-12-08T17:00:58.766764+03:00"
+    },
+    "1708751": {
+      "analysis_points": [
+        "Kasım 2026'da yolcu sayısı 7,4 milyondan 7,2 milyona geriledi (%-3,1) → aylık birim gelirlerde baskı yaratabilir",
+        "Ocak-Kasım 2026 kümülatif yolcu sayısı 85,3 milyondan 88,7 milyona çıktı (%+3,9) → yıllık bazda ana faaliyet gelirlerindeki büyüme trendi korunuyor",
+        "Kasım ayında filo büyüklüğü 513'ten 576'ya yükseldi (%+12,3) → artan kapasiteye rağmen yolcu sayısının düşmesi birim maliyetleri (CASK) olumsuz etkileyebilir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "363d05969812ab3d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kasım ayında toplam yolcu sayısının %3,1 oranında yıllık bazda gerilemesi",
+        "Orta Doğu hattındaki yolcu sayısında yaşanan %24,9'luk sert düşüş"
+      ],
+      "summary": "Türk Hava Yolları A.O.'nun Kasım 2026 trafik sonuçlarına göre, toplam yolcu sayısı geçen yılın aynı ayına göre %3,1 azalarak 7,2 milyon olarak gerçekleşirken, yolcu doluluk oranı 1,3 puan artışla %85,9 olmuştur. Ocak-Kasım 2026 kümülatif döneminde ise toplam yolcu sayısı %3,9 artışla 88,7 milyon kişiye ulaşmıştır. Aylık bazda yolcu sayısındaki daralma dikkat çekse de kümülatif büyüme ve yüksek doluluk oranları operasyonel kârlılığı desteklemeye devam etmektedir.",
+      "ts": "2026-12-08T18:01:05.869322+03:00"
+    },
+    "1708776": {
+      "analysis_points": [
+        "Yönetim kurulu başkanı Sn. Mustafa Saim Birpınar oldu → holding yönetim kademesindeki bu değişiklik olağan idari süreçler kapsamındadır",
+        "Doğrudan finansal tablo etkisi yok → bilanço veya borç yapısında bir değişiklik yaratmaz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "55fc5729c4a2502e",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "1000 Yatırımlar Holding A.Ş. yönetim kurulu kararıyla yönetim kurulu başkanlığına Sn. Mustafa Saim Birpınar'ın, başkan vekilliğine ise Sn. Haris Pojata'nın atanmasına karar vermiştir. Gerçekleşen bu atama idari nitelikte bir yönetim değişikliği olup şirketin finansal verilerini doğrudan etkilememektedir.",
+      "ts": "2026-12-08T18:01:05.869322+03:00"
+    },
+    "1708782": {
+      "analysis_points": [
+        "Yönetim kurulu başkanı ve vekili değişti → şirket operasyonlarında stratejik bir yön değişikliği olup olmadığı izlenecek",
+        "Rutin bir atama → doğrudan finansal tablo ve nakit akışı etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "73975c95858f1d82",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bin Ulaşım ve Akıllı Şehir Teknolojileri A.Ş. yönetim kurulu başkanlığına Sn. Mustafa Saim Birpınar'ın, başkan vekilliğine ise Sn. Haris Pojata'nın atanmasına karar vermiştir. Bu atama rutin bir kurumsal yönetim gelişmesi olup, şirketin operasyonel ve finansal yapısı üzerinde doğrudan bir etki yaratmamaktadır.",
+      "ts": "2026-12-08T18:01:05.869322+03:00"
+    },
+    "1708840": {
+      "analysis_points": [
+        "Sermaye 2.875.000.000 TL'den 3.875.000.000 TL'ye çıkıyor → 1.000.000.000 TL'lik nominal artış özkaynak tabanını güçlendirir, kaldıraç oranını (borç/özkaynak) aşağı çeker",
+        "İşlem için BDDK ve Ticaret Bakanlığı izni gerekiyor → onay süreçleri tamamlanmadan tescil gerçekleşmez, yasal süreçler takip edilmelidir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "41f22e404254b7d4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Tam Finans Faktoring A.Ş. 27 Kasım 2026 tarihli yönetim kurulu kararıyla esas sermayesini 2.875.000.000 TL'den 3.875.000.000 TL'ye çıkarma kararı almıştır. Bu kapsamda Esas Sözleşme'nin 6. maddesinin tadili için BDDK ve Ticaret Bakanlığı'na başvurulacaktır. Bu sermaye artırımı, şirketin kredi limitlerini ve faktoring hacmini büyütebilmesi için özkaynak tabanını güçlendirmesi açısından önem arz etmektedir.",
+      "ts": "2026-12-08T18:01:05.869322+03:00"
     }
   },
-  "updated_at": "2026-12-08T17:00:58.766764+03:00",
+  "updated_at": "2026-12-08T18:01:05.869322+03:00",
   "version": 1
 }
