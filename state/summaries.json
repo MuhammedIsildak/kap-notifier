@@ -6555,8 +6555,78 @@
       ],
       "summary": "Doğru Varlık Yönetim A.Ş., QNB Bank A.Ş.'nin satışa çıkardığı 264,8 milyon TL anapara büyüklüğündeki bireysel alacak portföyünün ihalesini kazandı. İşlem, kaynak kuruluşun yönetim kurulu onayına tabi olup, onay sonrası devir süreci başlayacaktır. Şirketin portföy büyüklüğünü ve nakit akışını doğrudan etkileyecek bir satın almadır.",
       "ts": "2026-12-08T16:01:13.151601+03:00"
+    },
+    "1708648": {
+      "analysis_points": [
+        "Bildirim metninde fon büyüklüğü veya finansal etki yer almıyor → Doğrudan finansal analiz yapılması mümkün değil",
+        "İşlem rutin fon tüzük güncellemesidir → Şirketin ana bilançosuna etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "39efa349327e7063",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Pasha Yatırım Bankası A.Ş. tarafından Varlık Finansman Fonları iç tüzük değişiklikleri hakkında bildirim yapılmıştır. İlgili bildirim teknik ve idari nitelikte olup SPK doküman doğrulama kodlarını içermektedir.",
+      "ts": "2026-12-08T17:00:58.766764+03:00"
+    },
+    "1708687": {
+      "analysis_points": [
+        "Kredi tutarı 77 milyon Dolar, vade 12 yıl ve ilk 2 yıl geri ödemesiz → Proje finansmanı nakit akışı 2028'e kadar anapara yükü getirmeden desteklenecek",
+        "88 MW kurulu güç için 77 milyon Dolar finansman sağlandı → MW başına maliyet ve projenin 2030 yenilenebilir enerji hedeflerine etkisi yatırım bütçesinden izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "d7dcc69a0e76f14e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Aksa Enerji Üretim A.Ş., Manisa ilindeki 88 MW kurulu güce sahip Manisa Depolamalı RES projesinde kullanılmak üzere Türkiye Kalkınma ve Yatırım Bankası A.Ş. (TKYB) ile toplam 77 milyon Dolar tutarında kredi sözleşmesi imzalamıştır. Kredi, ilk 2 yılı geri ödemesiz olmak üzere toplam 12 yıl vadelidir.",
+      "ts": "2026-12-08T17:00:58.766764+03:00"
+    },
+    "1708700": {
+      "analysis_points": [
+        "Tutar 1.936.080,07 TL ve 07.02.2020'den itibaren avans faizi söz konusu → Temyiz süreci tamamlandığında şirketin nakit akışına tahsilat girişi gerçekleşecek",
+        "Karar henüz kesinleşmedi → Temyiz aşamasındaki gelişmeler hukuki risk olarak takip edilmeli"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "30eba278d81c1587",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Tatlıpınar Enerji Üretim A.Ş.'nin bağlı ortaklığı Bakır Enerji Elektrik Üretim A.Ş. tarafından açılan 2019 yılı RES katkı payı davasında, Bölge Adliye Mahkemesi TEİAŞ'ın istinaf başvurusunu şirket lehine reddetmiştir. Karar neticesinde 1.936.080,07 TL'nin 07.02.2020 tarihinden itibaren işleyecek avans faiziyle tahsili yönündeki yerel mahkeme kararı şirket lehine korunmuş olup temyiz yolu açıktır.",
+      "ts": "2026-12-08T17:00:58.766764+03:00"
+    },
+    "1708731": {
+      "analysis_points": [
+        "Atanan yönetici Sermaye Piyasası Faaliyetleri Düzey 3 ve Kurumsal Yönetim Derecelendirme lisanslarına sahip → Mevzuata tam uyum sağlandığı teyit edildi",
+        "Rutin bir yönetim ataması → Şirketin operasyonel veya finansal yapısı üzerinde doğrudan bir etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "afc5f94facd55981",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Teknosa İç ve Dış Ticaret A.Ş. Yönetim Kurulu'nun 08.12.2026 tarihli kararı ile Sayın Burcu Hilal Kaplan Yıldırım, Yatırımcı İlişkileri Bölüm Yöneticisi ve Kurumsal Yönetim Komitesi üyesi olarak atanmıştır. İlgili atama SPK düzenlemeleri uyumlu olarak gerçekleştirilmiş olup rutin bir kurumsal yönetim işlemidir.",
+      "ts": "2026-12-08T17:00:58.766764+03:00"
+    },
+    "1708732": {
+      "analysis_points": [
+        "Hat 08.12.2026 tarihinde devreye alındı → 2026 son çeyrek ve 2027 finansallarına üretim ve satış hacmi katkısı izlenmeli",
+        "Yatırımın toplam maliyeti ve finansman kaynağı belgede belirtilmemiş → KAP ekindeki finansal raporlardan nakit çıkışı kontrol edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "3b403adc86c694ef",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.'nin Adana ili Yüreğir ilçesindeki Çelemli Fabrikası bünyesindeki mikronize kireç öğütme hattı 08.12.2026 tarihi itibarıyla devreye alınmış ve mikronize kireç üretimine başlanmıştır. Bu yatırım, şirketin üretim kapasitesini ve ürün çeşitliliğini artırarak operasyonel sonuçlarına doğrudan katkı sağlayacaktır.",
+      "ts": "2026-12-08T17:00:58.766764+03:00"
     }
   },
-  "updated_at": "2026-12-08T16:01:13.151601+03:00",
+  "updated_at": "2026-12-08T17:00:58.766764+03:00",
   "version": 1
 }
