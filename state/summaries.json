@@ -6427,8 +6427,50 @@
       ],
       "summary": "DenizBank A.Ş., 7 Aralık 2026 tarihinde toplam 20 ülkeden 40 bankanın katılımıyla sürdürülebilirlik temalı yeni bir sendikasyon kredisi sözleşmesi imzalamıştır. Kredi; 367 gün, 734 gün ve 1101 gün vadeli olmak üzere farklı dilimler halinde ABD Doları ve Avro cinsinden sağlanmıştır. Bu işlem, bankanın dış kaynak temin kabiliyetini ve döviz likiditesini doğrudan desteklerken, vade yapısının uzatılmasına imkan tanımaktadır.",
       "ts": "2026-12-08T11:00:57.969474+03:00"
+    },
+    "1708291": {
+      "analysis_points": [
+        "Vadeler 367 gün, 734 gün ve 1.101 gün olarak çeşitlendirildi → orta vadeli dış kaynak maliyeti yıllık SOFR+%1,25-%2,00 ve Euribor+%1,00-%1,70 aralığında fonlanıyor",
+        "Sürdürülebilirlik bağlantılı toplam sendikasyon temin edildi → bankanın dış borç çevirme oranı ve döviz likiditesi destekleniyor"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "130c4636e8f6eb8c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "QNB BANK A.Ş., 7 Aralık 2026 tarihinde uluslararası finansal kurumlarla toplam 6 dilimden oluşan sürdürülebilirlik bağlantılı sendikasyon kredisi anlaşması imzalamıştır. Kredi; 367 gün, 734 gün ve 1.101 gün vadelerle toplamda yaklaşık 350+ milyon ABD Doları ve Avro karşılığı döviz likiditesi sağlamaktadır.",
+      "ts": "2026-12-08T12:00:58.187090+03:00"
+    },
+    "1708308": {
+      "analysis_points": [
+        "Fon tutarı açıklanmadı → fonun bilanço üzerindeki somut etkisi hesaplanamıyor, raporun tam metni incelenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "93d3ee66d40dc8b8",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Belgede fon kullanım tutarlarına ve detaylarına yer verilmemiştir"
+      ],
+      "summary": "TÜRKER PROJE GAYRİMENKUL VE YATIRIM GELİŞTİRME A.Ş., bedelli sermaye artırımından elde edilen fonun kullanımının tamamlandığına dair raporu açıklamıştır. Bildirim metninde fon tutarına veya kullanım kalemlerine ilişkin finansal detay yer almamaktadır.",
+      "ts": "2026-12-08T12:00:58.187090+03:00"
+    },
+    "1708357": {
+      "analysis_points": [
+        "İşlem adres değişikliğinden ibaret → finansal tablolar veya kredi profili üzerinde doğrudan bir etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c900aaabb88161ce",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "HUZUR FAKTORİNG A.Ş., İzmit Şubesi'nin adres değişikliğinin 03/12/2026 tarihli yönetim kurulu kararıyla yapıldığını ve 04/12/2026 tarihli TTSG'de tescil edildiğini bildirmiştir. Bu işlem rutin idari bir operasyondur.",
+      "ts": "2026-12-08T12:00:58.187090+03:00"
     }
   },
-  "updated_at": "2026-12-08T11:00:57.969474+03:00",
+  "updated_at": "2026-12-08T12:00:58.187090+03:00",
   "version": 1
 }
