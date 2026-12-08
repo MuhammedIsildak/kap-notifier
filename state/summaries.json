@@ -6674,8 +6674,98 @@
       "red_flags": [],
       "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş., iştiraki Laska Teknoloji A.Ş. sermayesindeki payların devri için Steinberger Sanayi Yatırımları Geliştirme A.Ş. ve Regency Private Equity Partners LP ile müzakerelere başlamak üzere Genel Müdür'ü yetkilendirmiştir. Süreç kapsamında bağımsız değerleme yapılması ve potansiyel pay devir sözleşmelerinin imzalanması planlanmaktadır.",
       "ts": "2026-12-08T19:01:01.451341+03:00"
+    },
+    "1708931": {
+      "analysis_points": [
+        "Belgede brüt prim tutarı belirtilmemiş → prim üretimindeki değişim yönü ve büyüklüğü hesaplanamıyor, KAP ekindeki tabloya bakılmalı",
+        "01.01.2026-30.11.2026 dönemi denetimden geçmemiş → sonraki denetimli finansal raporda düzeltme riski mevcut",
+        "Ana branş bazlı kırılım açıklamada sunulmamış → segment bazında prim kayması analiz edilemiyor"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "e205c42cbbe92c78",
+      "materiality": "normal",
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
+      "red_flags": [
+        "Denetimden geçmemiş veri paylaşılmış olması",
+        "Brüt prim tutarı ve branş kırılımının açıklamada yer almaması"
+      ],
+      "summary": "QUİCK SİGORTA A.Ş. 01.01.2026-30.11.2026 dönemine ait ana branşlar bazında, denetimden geçmemiş brüt yazılan prim üretim bilgilerini açıklamıştır. Bildirimde brüt prim tutarı, ana branş kırılımı ve önceki dönem karşılaştırması yer almadığı için prim üretimindeki yön ve büyüklük bu açıklamadan ölçülememektedir. Veriler denetimden geçmediği için nihai finansal tablo sonuçlarıyla sapma riski taşımaktadır.",
+      "ts": "2026-12-08T20:01:02.373805+03:00"
+    },
+    "1708937": {
+      "analysis_points": [
+        "Nihai bedel 1.550.000,00 USD (yaklaşık 78.939.485,00 TL) → proje tamamlandığı için nakde dönüşmüş gelir kalemi oluşur, ancak şirket cirosundaki payı belgede verilmediği için ölçülemiyor",
+        "İlave talepler dâhil nihai bedel belirtilmiş → ilave talep tutarı ayrıştırılmadığı için sözleşme kârlılığına katkısı netleştirilemiyor",
+        "08.12.2026 tarihinde teslim → yeni sipariş alımı ve işletme geliri sürekliliği için KAP ekine ve sonraki açıklamalara bakılmalı"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "bb693008e5a3f323",
+      "materiality": "high",
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
+      "red_flags": [
+        "Sözleşmenin toplam büyüklüğü, ilave taleplerin tutarı ve proje kâr marjının açıklanmamış olması",
+        "Tek bir yurt dışı müşteriye bağlı projenin tamamlanması sonrası sipariş boşluğu riski"
+      ],
+      "summary": "HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş., yurt dışında yerleşik bir firma ile yaptığı Gemi Tamir, Bakım ve Onarım Sözleşmesi kapsamındaki işleri 08.12.2026 tarihi itibarıyle teslim etmiştir. Projenin nihai bedeli, gelen ilave taleplerle birlikte 1.550.000,00 USD (07.12.2026 TCMB döviz alış kuruyla yaklaşık 78.939.485,00 TL) olarak gerçekleşmiştir. Sözleşmenin tamamlanması ilave talepler dâhil nakit girişi ve ihracat geliri anlamına gelir; ancak sözleşmenin toplam büyüklüğü ve kâr marjı açıklanmadığı için şirket cirosundaki payı ölçülememektedir.",
+      "ts": "2026-12-08T20:01:02.373805+03:00"
+    },
+    "1708955": {
+      "analysis_points": [
+        "60.000.000 TL sermaye avansı → nakit akışında doğrudan çıkış oluşur, kalan nakit ve borçluluk seviyesi üzerindeki etkisi izlenmeli",
+        "Bedelli sermaye artırımına iştirak → Alkim Kağıt Sanayi ve Ticaret A.Ş.'deki pay oranı artar, ancak yeni oran belgede belirtilmemiş",
+        "Ödeme takvimi ve ödemenin tamamı bilinmiyor → 2026 nakit akışına etkisi kesinleştirilemiyor, KAP ekine bakılmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "f33894d89a50faf5",
+      "materiality": "high",
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
+      "red_flags": [
+        "60.000.000 TL tutarındaki sermaye avansının nakit çıkışı olarak kaynak yapısını doğrudan etkilemesi",
+        "İştirak oranı, ödeme takvimi ve avansın mahiyetine ilişkin bilgi verilmemesi"
+      ],
+      "summary": "ALKİM ALKALİ KİMYA A.Ş., Alkim Kağıt Sanayi ve Ticaret A.Ş.'nin bedelli sermaye artırımına iştirak kapsamında toplam 60.000.000 TL sermaye avansı ödemesine karar vermiştir. Karar, 28.09.2026 tarihli ve 25 sayılı Yönetim Kurulu kararı doğrultusunda 01.12.2026 tarihli toplantıda alınmıştır. 60 mn TL tutarındaki ödeme doğrudan nakit çıkışı yaratacak ve iştirak oranını artıracaktır; belgede ödemenin tamamının yapılıp yapılmayacağına ilişkin ödeme takvimi verilmemiştir.",
+      "ts": "2026-12-08T20:01:02.373805+03:00"
+    },
+    "1708956": {
+      "analysis_points": [
+        "Belgede sermaye artırım tutarı ve nominal değer belirtilmemiş → mevcut ortakların rüçhan yükümlülüğü ve sulandırma etkisi hesaplanamıyor, KAP ekine bakılmalı",
+        "Tahsisli yapı → rüçhan hakkı kullanan pay sahipleri ile katılmayan pay sahipleri arasında pay oranı kayması oluşabilir",
+        "SPK onayı alınmış olması → onay koşulları ve süreç takviminin yerine getirilip getirilmediği izlenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "ab961ce05bfaf1b5",
+      "materiality": "high",
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
+      "red_flags": [
+        "Artırım tutarı, rüçhan bedeli ve pay oranı açıklanmamış",
+        "SPK onayı sonrası uygulama koşullarının pay sahipleri önünde belirsiz olması"
+      ],
+      "summary": "HEKTAŞ TİCARET T.A.Ş. tahsisli sermaye artırımına ilişkin esas sözleşme tadil tasarısının SPK onayını aldığını bildirmiştir. Tahsisli sermaye artırımı, mevcut pay sahiplerinin rüçhan haklarını korumak amacıyla gerçekleştirilen ve sermaye yapısını değiştiren bir işlemdir. Belge metni sağlanmadığı için artırım tutarı, nominal değer, rüçhan tutarı, pay oranı ve kullanım amacı bilinmemektedir.",
+      "ts": "2026-12-08T20:01:02.373805+03:00"
+    },
+    "1708961": {
+      "analysis_points": [
+        "Selim ŞAHİN'in ayrılma nedeni belirtilmemiş → olağan emeklilik mi, görevden çekilme mi olduğu ayırt edilemiyor",
+        "Yerine yeni üye atanıp atanmadığı açıklanmamış → icra kurulunun karar alma kapasitesi teyit edilemiyor",
+        "Ayrılma sonrası icra kurulu üye sayısı verilmedi → toplantı ve karar yeterliliği için KAP ekine bakılmalı"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "bb5a73c5e11fb93a",
+      "materiality": "normal",
+      "model": "nvidia/minimaxai/minimax-m3.1-flash",
+      "red_flags": [
+        "Ayrılma nedeni ve yerine atama bilgisinin açıklanmamış olması",
+        "İcra kurulunun toplantı yeterliliğine ilişkin bilgi verilmemesi"
+      ],
+      "summary": "İZMİR DEMİR ÇELİK SANAYİ A.Ş. İcra Kurulu Üyesi Selim ŞAHİN'in görevinden ayrıldığını açıklamıştır. Bildirimde ayrılma nedeni, tarihi ve yerine atanan üye ile ilgili bilgi verilmemiştir. İcra kurulundan bir üyenin ayrılması, özellikle icra kararlarının alınabilmesi için gerekli üye sayısının korunup korunmadığı açısından izlenmelidir.",
+      "ts": "2026-12-08T20:01:02.373805+03:00"
     }
   },
-  "updated_at": "2026-12-08T19:01:01.451341+03:00",
+  "updated_at": "2026-12-08T20:01:02.373805+03:00",
   "version": 1
 }
