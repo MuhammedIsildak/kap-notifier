@@ -1,21 +1,5 @@
 {
   "items": {
-    "1701743": {
-      "analysis_points": [
-        "Sözleşme tutarı 1.421.200 USD → Döviz ciroya ve operasyonel kârlılığa katkı sağlar, tahsilat vadeleri izlenmeli",
-        "New York borsası vadeli kontrat fiyatlarına endeksli yapı → Fiyat riskinin nasıl hedge edildiği finansal rapordan kontrol edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "52ecdf19227863e4",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Alıcı opsiyonlu (buyer's call) yapı piyasa fiyat dalgalanmalarına karşı marj baskısı yaratabilir"
-      ],
-      "summary": "DCT Trading Dış Ticaret A.Ş., Brezilya menşeli pamuklar için bir yurt içi alıcı ile 1.421.200 USD tutarında satış sözleşmesi imzalamıştır. İşlemde New York borsasındaki pamuk vadeli kontrat fiyatları ve alıcı opsiyonlu (buyer's call) yapı baz alınmıştır. Bu büyüklükteki bir sözleşme, şirketin döviz cinsinden ticari faaliyet hacmini ve kısa vadeli nakit akışını doğrudan etkileyecektir.",
-      "ts": "2026-11-24T12:00:59.107129+03:00"
-    },
     "1701786": {
       "analysis_points": [
         "İhraç tavanı tutarı açıklanmadı → onaylanan limit belli olduğunda bilançodaki borçlanma tavanı ile karşılaştırılmalı",
@@ -6469,8 +6453,40 @@
       "red_flags": [],
       "summary": "HUZUR FAKTORİNG A.Ş., İzmit Şubesi'nin adres değişikliğinin 03/12/2026 tarihli yönetim kurulu kararıyla yapıldığını ve 04/12/2026 tarihli TTSG'de tescil edildiğini bildirmiştir. Bu işlem rutin idari bir operasyondur.",
       "ts": "2026-12-08T12:00:58.187090+03:00"
+    },
+    "1708372": {
+      "analysis_points": [
+        "Toplam sipariş tutarı 783.000.000 TL seviyesinde → sevkiyat takvimi ve tahsilat vade yapısına bağlı olarak işletme sermayesi ihtiyacını ve dönemsel ciroyu doğrudan destekler",
+        "Siparişlerin 675.000.000 TL'lik ana kısmı üst yapı boru ürünlerinden oluşuyor → ürün kırılımında üst yapı segmentinin ciro içindeki ağırlığı geçici olarak artar",
+        "Bayi bağlantı sözleşmeleri kapsamında sipariş alındı → teslimatların gerçekleşme hızı ve tahsilat riskleri cari oranlar üzerinden izlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "9fae39c35e27d0e1",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Sanıca Isı Sanayi A.Ş., Türkiye'deki mevcut bayileriyle yapılan bağlantı sözleşmeleri kapsamında toplam 783.000.000 TL tutarında ürün siparişi almıştır. Alınan siparişlerin 675.000.000 TL'si üst yapı boru, 57.000.000 TL'si alt yapı boru, 31.000.000 TL'si radyatör, 12.000.000 TL'si kombi ve 8.000.000 TL'si tarımsal boru ürünlerinden oluşmaktadır. Bu büyüklükteki sipariş akışı, şirketin üretim hacmi ve dönemsel cirosuna doğrudan katkı sağlayacaktır.",
+      "ts": "2026-12-08T13:00:59.459131+03:00"
+    },
+    "1708401": {
+      "analysis_points": [
+        "Yönetim Kurulu Başkanı ve Başkan Yardımcısının yargı süreci devam ediyor → 29.04.2027 tarihindeki duruşma sonucuna kadar üst yönetimde hukuki belirsizlik sürer",
+        "Şirket faaliyetleri ve ihracatın olağan devam ettiği belirtildi → operasyonel nakit akışında anlık kesinti görünmüyor ancak adli kontrol tedbirleri yönetimin iş seyahatleri ve karar süreçlerini kısıtlayabilir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "a2705461f13b8f31",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim Kurulu Başkanı ve Başkan Yardımcısının yargılandığı devam eden bir ceza davası bulunmaktadır",
+        "Sanıklar hakkında adli kontrol şartı uygulanmaktadır"
+      ],
+      "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş. Yönetim Kurulu Başkanı Nazım Torbaoğlu ve Başkan Yardımcısı Burak Kızak hakkında İstanbul 3. Asliye Ceza Mahkemesi'nin 2026/1901 Esas sayılı davasında 04.12.2026 tarihinde adli kontrol şartıyla tahliye kararı verilmiştir. Bir sonraki duruşma 29.04.2027 tarihine ertelenmiştir. Şirket faaliyetleri ve ihracatın olağan şekilde devam ettiği belirtilse de üst yönetim üzerindeki hukuki riskler kurumsal yönetim ve karar alma süreçleri açısından yakından izlenmelidir.",
+      "ts": "2026-12-08T13:00:59.459131+03:00"
     }
   },
-  "updated_at": "2026-12-08T12:00:58.187090+03:00",
+  "updated_at": "2026-12-08T13:00:59.459131+03:00",
   "version": 1
 }
