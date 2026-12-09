@@ -1,39 +1,5 @@
 {
   "items": {
-    "1702154": {
-      "analysis_points": [
-        "Tutar açıklanmadı → İhraç tavanı büyüklüğü ve şirketin toplam borçluluk oranına etkisi hesaplanamıyor",
-        "Kira sertifikası ihracı → Şirketin faiz/kâr payı gider yapısı ve vade yapısı, ihraç belgesi yayınlandığında güncellenmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "bca12ac20ac7c21f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "İhraç tavanı tutarının açıklanmaması"
-      ],
-      "summary": "TF Varlık Kiralama A.Ş., kira sertifikası ihraç tavanı alınmasına ilişkin Yönetim Kurulu kararı aldığını duyurdu. İhraç tavanı tutarı ve vadesi gibi temel finansal detaylar KAP özetinde belirtilmemiştir. Şirketin borçlanma stratejisi ve likidite yönetimi açısından yeni bir finansman kaynağı oluşturulmaktadır.",
-      "ts": "2026-11-25T10:00:54.102326+03:00"
-    },
-    "1702159": {
-      "analysis_points": [
-        "Bağlayıcı olmayan MoU → Nihai sözleşme imzalanana kadar finansal projeksiyonlara dahil edilemez",
-        "500 MW kapasite hedefi → Şirketin mevcut üretim kapasitesine oranı ve ABD pazarındaki marj yapısı netleştiğinde ciro etkisi hesaplanabilir",
-        "Ticari koşullar belirlenmedi → Nakit akışı ve kârlılık üzerindeki etkisi belirsiz, nihai sözleşme KAP bildirimi beklenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "988835ba84f00f40",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Anlaşmanın bağlayıcı olmaması",
-        "Fiyatlama ve ticari koşulların belirsizliği"
-      ],
-      "summary": "Kalyon Güneş Teknolojileri Üretim A.Ş., ABD merkezli Talon PV ile 500 MW ölçeğinde bir iş birliği için bağlayıcı olmayan iyi niyet anlaşması (MoU) imzaladı. Anlaşma, ABD pazarına yönelik güneş teknolojileri tedarikini hedeflese de fiyatlama, miktar ve ticari koşullar henüz belirlenmemiştir. Nihai tedarik sözleşmesi müzakere aşamasında olup, somut bir finansal etki henüz oluşmamıştır.",
-      "ts": "2026-11-25T10:00:54.102326+03:00"
-    },
     "1702187": {
       "analysis_points": [
         "Toplam 1.140.000.000 lot hissenin 396.140.025 lotu toplantıda temsil edildi → nisap sağlandı ancak ortaklık yapısındaki blok oylar izlenmeli",
@@ -6835,8 +6801,39 @@
       "red_flags": [],
       "summary": "Gedik Yatırım Menkul Değerler A.Ş., borçlanma aracı ihracı için SPK onayını duyurdu. Şirket bu ihraç tavanı ile sermaye piyasalarından borçlanma yoluyla likidite temin etme esnekliği kazandı. İhraç tutarı, faiz oranı ve vade bilgileri bildirimde yer almadı.",
       "ts": "2026-12-09T09:00:56.270029+03:00"
+    },
+    "1709020": {
+      "analysis_points": [
+        "İşlem bedeli ve devir oranı açıklanmadı → nakit çıkışı ve sermaye maliyeti hesaplanamıyor, KAP ek açıklamaları takip edilmeli",
+        "Karçimsa'daki sahiplik yapısının artması → konsolide finansallarda kasıtlı pay artışı veya operasyonel sinerji yaratıp yaratmayacağı netleşmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "5b880ede4e67bc70",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İşlem tutarı ve devralınacak pay oranı açıklanmadı",
+        "Görüşme aşamasında olup bağlayıcı bir sözleşme bulunmuyor"
+      ],
+      "summary": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., iştiraki Karçimsa Çimento Sanayi ve Ticaret A.Ş.'de Beyçim Beton Sanayi ve Ticaret Ltd. Şti.'nin sahip olduğu payların devralınması için görüşmelere başlamıştır. Bildirimde pay oranına veya işlem tutarına ilişkin herhangi bir bilgi verilmemiştir. Bu hamle, şirketin iştirak yapısını konsolide etme potansiyeli taşırken, nakit çıkışı ve finansal etkileri açısından detayların açıklanması gerekmektedir.",
+      "ts": "2026-12-09T10:00:54.278827+03:00"
+    },
+    "1709021": {
+      "analysis_points": [
+        "İhraç tavanı ve tutarı belirtilmedi → fonlama maliyeti ve vade yapısı bilinmiyor, ihraç belgesi onayı beklenmeli",
+        "Kira sertifikası ihraç kararı → ZKB'nin borçlanma limitlerinin güncellenmesi ve piyasa koşullarına göre borç çevirme oranları izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "be00fe75287ecc61",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ZKB Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı almıştır. Bildirimde ihraç tavanı, tutar veya vade gibi detaylar yer almamaktadır. Rutin bir borçlanma aracı ihracı hazırlığı olup, şirketin likidite ve fonlama yapısını doğrudan etkileyecek bir kesinleşme içermez.",
+      "ts": "2026-12-09T10:00:54.278827+03:00"
     }
   },
-  "updated_at": "2026-12-09T09:00:56.270029+03:00",
+  "updated_at": "2026-12-09T10:00:54.278827+03:00",
   "version": 1
 }
