@@ -1,50 +1,5 @@
 {
   "items": {
-    "1702290": {
-      "analysis_points": [
-        "İhraç tavanı tutarı ve vadesi açıklanmadı → etki hesaplanamıyor, KAP ekindeki SPK onay belgesi incelenmeli",
-        "Borçlanma maliyeti belirtilmedi → mevcut piyasa faizleriyle kıyaslanarak net faiz marjına etkisi ölçülmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "ee68a82bfd012f42",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Halk Finansal Kiralama A.Ş., bono ve/veya tahvil ihracına ilişkin Sermaye Piyasası Kurulu (SPK) onayını 25.11.2026 tarihinde duyurmuştur. Bu ihraç tavanı, şirketin borçlanma araçları yoluyla likidite temin etmesine ve bilançosundaki fonlama yapısını çeşitlendirmesine olanak tanır. İşlemin maliyet ve vadesi henüz netleşmemiş olup, şirketin finansman giderleri ve vade uyumu açısından izlenmesi gerekmektedir.",
-      "ts": "2026-11-25T13:01:00.159120+03:00"
-    },
-    "1702327": {
-      "analysis_points": [
-        "Yer teslimi yapıldı, sözleşme bedeli açıklanmadı → proje maliyeti ve taahhüt tutarı bilinmiyor, KAP ekine veya ihale ilanına bakılmalı",
-        "İnşaat işi başladı → nakit çıkış takvimi 2026 sonu ve 2027 bütçe nakit akışına işlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "24f6528fac3d9aa4",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., İstanbul Esenler Kuzey Rezerv Yapı Alanı 2. Etap Genel Altyapı ve Yol İnşaatı İşi için yüklenici ATEŞ İnş. San. ve Tic. A.Ş.'ye 23.11.2026 tarihinde yer teslimi yapmıştır. Bu bildirim proje faaliyetlerinin takvime uygun ilerlediğini göstermekle birlikte, sözleşme bedeli veya toplam maliyet bilgisi belgede yer almamaktadır. Operasyonel akış açısından rutin bir aşama olup, doğrudan finansal tablo etkisi yer teslim tutarı açıklanmadığı için hesaplanamamaktadır.",
-      "ts": "2026-11-25T14:00:55.124224+03:00"
-    },
-    "1702365": {
-      "analysis_points": [
-        "Toplam sözleşme tutarı 28.779.000 TL → Şirketin yıllık cirosuna ve işletme sermayesine olan katkısı son finansal rapordaki ciro büyüklüğü ile karşılaştırılarak hesaplanmalıdır",
-        "Tahsilat şartları ve vade bilgisi verilmedi → Nakit akışı projeksiyonlarında vade yapısının netleştirilmesi gerekir",
-        "Stok kalemi azalışı gerçekleşti → Stok maliyeti ile satış fiyatı arasındaki brüt kâr marjı finansal tablolardan takip edilmelidir"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "4859b933fcf2f236",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Alıcıların kimliği ve tahsilat vadeleri açıklanmadı"
-      ],
-      "summary": "DCT Trading Dış Ticaret A.Ş., 25.11.2026 tarihinde stoklarındaki Türk pamukları için iki ayrı yurt içi alıcı ile toplam 28.779.000 TL tutarında satış sözleşmesi imzalamıştır. Bu gelişme, şirketin stok eritme kapasitesini ve kısa vadeli operasyonel nakit girişini doğrudan etkileyecektir. İşlemin büyüklüğü ve alıcıların niteliği şirketin finansal tablolarında izlenmelidir.",
-      "ts": "2026-11-25T15:00:55.960063+03:00"
-    },
     "1702417": {
       "analysis_points": [
         "Genel kurul gündemi ve alınan kararların içeriği belirtilmedi → Şirketin operasyonel veya finansal yapısında bir değişiklik olup olmadığı belirsiz"
@@ -6838,8 +6793,21 @@
       ],
       "summary": "Onur Yüksek Teknoloji A.Ş., Trakya bölgesinde kurulacak 51.6 MWe kapasiteli enerji depolamalı RES tesisinin bağlı ortaklığı Infiniwind Yenilenebilir Enerji Üretim Yatırım A.Ş.'ye pay devir süreçlerinin yürütüldüğünü açıkladı. 2027 yılının 2. çeyreğinde EPDK lisans süreçlerinin tamamlanması ve inşaata başlanması planlanan tesisin, tamamlandığında yıllık ortalama 150 milyon kWs elektrik üretmesi öngörülüyor. Bu yatırım, şirketin yenilenebilir enerji alanındaki portföy genişlemesi ve orta vadeli nakit akışı çeşitlendirmesi açısından önem taşıyor.",
       "ts": "2026-12-09T12:00:58.129992+03:00"
+    },
+    "1709233": {
+      "analysis_points": [
+        "İhraç tavanı ve vadesi açıklanmadı → fonlama maliyeti ve vade yapısı netleşmediği için borç servisine etkisi hesaplanamıyor, KAP ekindeki yönetim kurulu kararı incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "16acdf8e43b983e6",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Nurol Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alındığını 09.12.2026 tarihinde bildirmiştir. İlgili bildirimde ihraç tavanı veya tutarına ilişkin detaylı bir rakam yer almamıştır. Bu durum şirketin borçlanma araçları yoluyla likidite temin etme sürecinde rutin bir ihraç hazırlığında olduğunu göstermektedir.",
+      "ts": "2026-12-09T15:01:01.078125+03:00"
     }
   },
-  "updated_at": "2026-12-09T12:00:58.129992+03:00",
+  "updated_at": "2026-12-09T15:01:01.078125+03:00",
   "version": 1
 }
