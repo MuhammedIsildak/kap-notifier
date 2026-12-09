@@ -6799,8 +6799,56 @@
       "red_flags": [],
       "summary": "Saat ve Saat Sanayi ve Ticaret A.Ş.'nin bağlı ortaklığı Saat ve Saat Mağazacılık A.Ş.'nin esas sözleşme amacı genişletilmiştir. 03.12.2026 tarihli genel kurul kararı 09.12.2026'da tescil edilmiş olup, mücevherat, kıymetli madenler ve laboratuvar elmasları ticareti faaliyet konularına eklenmiştir. Bu değişiklik şirketin perakende portföyünü çeşitlendirme hamlesi olarak izlenmektedir.",
       "ts": "2026-12-09T21:01:00.916399+03:00"
+    },
+    "1709596": {
+      "analysis_points": [
+        "Tahsisli sermaye artırımında katılımcı değişti → Yeni yatırımcının finansal gücü ve şirkete taahhüt ettiği fon tutarı KAP'taki detaylı belgeden teyit edilmelidir",
+        "Sermaye artırımının tamamlanma süresi ve ihraç fiyatı → Şirketin özkaynak yapısındaki seyreltici etki ve sermaye tabanına katkısı izlenmelidir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "1eeb8f90c82988a6",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Tahsisli sermaye artırımına katılacak yatırımcının değişmesi fonlama kesinliğine dair soru işareti yaratabilir"
+      ],
+      "summary": "Denge Yatırım Holding A.Ş., tahsisli sermaye artırımına katılacak olan kişide değişiklik yapıldığını bildirmiştir. Sermaye artırımı süreçlerindeki bu tip ortak/yatırımcı değişiklikleri fonlama yapısını ve ortaklık paylarını etkileyebilir. İşlem rutinden farklı olarak yapısal bir ortaklık veya fonlama değişikliğine işaret etmektedir.",
+      "ts": "2026-12-09T22:00:58.571474+03:00"
+    },
+    "1709598": {
+      "analysis_points": [
+        "Toplam 500 milyon Avro ödeme, 30 Haziran 2027'den itibaren 4 yılda yıllık taksitler halinde ödenecek → Yıllık ortalama 125 milyon Avro nakit çıkışı yaratır, şirketin döviz cinsi serbest nakit akışı ve borç servisi kapasitesi bu orana göre modellenmelidir",
+        "2028 vergi öncesi kâr marjı beklentisi %5-%7'den %6-%8'e revize edildi → Operasyonel kârlılıkta iyileşme öngörülse de, 500 milyon Avro'nun amortisman giderleri net kâr marjı üzerindeki net etkiyi sınırlayabilir",
+        "Ödeme tutarı maddi olmayan duran varlık olarak muhasebeleştirilecek ve 6 yıl amortismana tabi olacak → Yıllık yaklaşık 83.3 milyon Avro amortisman gideri, dönemsel net kârı ve vergi matrahını etkileyecektir"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "ec26b121bbbb50e1",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "30 Haziran 2027'den itibaren 4 yılda ödenecek toplam 500 milyon Avro tutarındaki nakit yükümlülüğü döviz likiditesini ve serbest nakit akışını baskılayabilir",
+        "Ödeme tutarının maddi olmayan duran varlık olarak muhasebeleştirilip 6 yıllık amortismana tabi tutulacak olması ilerleyen yıllarda net kâr üzerinde amortisman gideri yaratacaktır"
+      ],
+      "summary": "Tofaş Türk Otomobil Fabrikası A.Ş., Stellantis Grubu ile 1 Mart 2023 tarihli Çerçeve Sözleşme'yi tadil ederek ticari ilişkilerini ve ekonomik risk/getiri paylaşımını yeniden yapılandırmıştır. Bu kapsamda Tofaş, Stellantis Grubu'na 30 Haziran 2027'den başlayarak dört yıl içinde yıllık taksitlerle toplam 500 milyon Avro ödeme yapacaktır; ayrıca 2028 vergi öncesi kâr marjı beklentisi %5-%7 aralığından %6-%8 aralığına revize edilmiştir. Yapılan bu yüksek tutarlı nakit çıkışı ve sözleşme tadili, şirketin orta vadeli nakit akışı ile finansal yapısını doğrudan etkileyecektir.",
+      "ts": "2026-12-09T22:00:58.571474+03:00"
+    },
+    "1709601": {
+      "analysis_points": [
+        "SPK'ya borçlanma aracı ihraç tavanı başvurusu yapıldı → Onaylanan ihraç tavanı tutarı ve faiz/maliyet koşulları netleştiğinde şirketin finansman maliyeti yeniden hesaplanmalıdır",
+        "Nitelikli yatırımcılara ve/veya tahsisi satış planlanıyor → Şirketin kısa vadeli borç vadesini uzatıp uzatmadığı veya işletme sermayesi ihtiyacını bu yolla finanse edip etmediği ihraç anında izlenmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "8830d7f340f692dd",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Selçuk Ecza Deposu Ticaret ve Sanayi A.Ş., yurt içinde halka arz edilmeksizin nitelikli yatırımcılara ve/veya tahsisli borçlanma aracı satışına ilişkin Sermaye Piyasası Kurulu'na (SPK) ihraç tavanı başvurusunda bulunmuştur. Bu başvuru, şirketin ilerleyen dönemde borçlanma araçları yoluyla likidite sağlama esnekliğini artırmayı hedeflemektedir. İhraç tavanı tutarı ve vadesi henüz netleşmemiş olup onay sürecine bağlıdır.",
+      "ts": "2026-12-09T22:00:58.571474+03:00"
     }
   },
-  "updated_at": "2026-12-09T21:01:00.916399+03:00",
+  "updated_at": "2026-12-09T22:00:58.571474+03:00",
   "version": 1
 }
