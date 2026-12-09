@@ -6807,8 +6807,22 @@
       ],
       "summary": "METGÜN ENERJİ YATIRIMLARI A.Ş., 08.12.2026 tarihinde borçlanma aracı ihracına ilişkin yönetim kurulu kararı alındığını açıklamıştır. Belge metninde ihraç tutarı, vade veya faiz oranına ilişkin detaylar yer almamaktadır. Bu karar, şirketin yakın dönemdeki borçlanma maliyetlerini ve likidite yönetimini doğrudan etkileyecektir.",
       "ts": "2026-12-08T21:00:58.347273+03:00"
+    },
+    "1708981": {
+      "analysis_points": [
+        "Brüt 9.400.000 TL kar payı dağıtımı 16.02.2027'de başlayacak → Şirketin bu tarihteki likidite ve serbest nakit akışı pozisyonu ödeme için yeterli seviyede incelenmeli",
+        "Geçmiş yıllar karlarından zararlar mahsup edildikten sonra dağıtım yapılıyor → Özkaynak yapısı ve dağıtılabilir kar rezervlerinin gerçek büyüklüğü 2025/2026 finansal tabloları üzerinden teyit edilmeli"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "a358c17d1bbe0da9",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Net Global Endüstriyel Yatırımlar A.Ş., 08.12.2026 tarihli yönetim kurulu kararıyla 20 Ocak 2027 tarihinde olağanüstü genel kurul toplantısı çağrısı yapmıştır. Gündemde, 2025 yılı bilançosunda bulunan geçmiş yıllar karlarından, geçmiş yıl zararları mahsup edildikten sonra kalan tutardan brüt 9.400.000 TL kar payının 16.02.2027 tarihinden itibaren ödenmesi teklifi yer almaktadır. Bu karar, şirketin nakit çıkışı yaratacak kar dağıtım sürecini ve ortaklara nakit iadesini başlatması açısından önem taşımaktadır.",
+      "ts": "2026-12-09T08:00:54.375859+03:00"
     }
   },
-  "updated_at": "2026-12-08T21:00:58.347273+03:00",
+  "updated_at": "2026-12-09T08:00:54.375859+03:00",
   "version": 1
 }
