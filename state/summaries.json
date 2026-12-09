@@ -1,172 +1,5 @@
 {
   "items": {
-    "1702474": {
-      "analysis_points": [
-        "Seçilen denetim kuruluşu ANY PARTNERS BAĞIMSIZ DENETİM A.Ş. → 2026 faaliyet yılı sürdürülebilirlik raporu denetiminde görev alacak ve ilk Genel Kurul'da onaylanacak"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "8ccf3aa4131af109",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "DARDANEL ÖNENTAŞ GIDA SANAYİ A.Ş., 25.11.2026 tarihli Yönetim Kurulu toplantısında 2026 faaliyet yılı sürdürülebilirlik raporunun zorunlu güvence denetimi için ANY PARTNERS BAĞIMSIZ DENETİM A.Ş.'nin seçilmesine karar vermiştir. Bu seçim yapılacak ilk Genel Kurul'un onayına sunulacaktır. Bu gelişme rutin bir denetçi seçimi olup şirketin finansal yapısına veya borç servisine doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-25T17:01:06.342294+03:00"
-    },
-    "1702478": {
-      "analysis_points": [
-        "İstinaf süresi (6-18 ay) → ilgili gayrimenkulden beklenen kira/gelir girişi bu süre zarfında gecikebilir",
-        "Tutar/ceza bedeli bildirilmemiş → nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı",
-        "Karar kalıcılaşırsa → proje maliyeti artışı (hukuki masraflar, gecikme cezaları) FAVÖK'e yansıtılmalı"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "0119490f2c83344c",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Yapı tatil tutanağı inşaat faaliyetlerini durdurabilir, kira gelirlerini geciktirebilir"
-      ],
-      "summary": "Akmerkez GYO, Yapı Tatil Tutanağı'nın iptali davasında mahkeme davayı reddetmiştir. Şirket istinaf başvurusu yapacağını bildirmiştir.",
-      "ts": "2026-11-25T17:01:06.342294+03:00"
-    },
-    "1702480": {
-      "analysis_points": [
-        "3,519 Mrd TL ceza tutarı → şirketin 2025 sonu nakit/nakit benzeşeni ve serbest nakit akışı ile karşılaştırılmalı; ödeme gücü test edilmeli",
-        "İstinaf sonucu (6-18 ay) → ceza ödemesi ertelendi mi? (İcra takibi/icra muhafazası durumu KAP'ta izlenmeli)",
-        "Cezanın KDV/stopaj/vergi mahsup edilebilirliği varsa → net nakit etkisi hesaplanmalı"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "a88f8fcf86405336",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "3,519 Mrd TL idari para cezası ödenirse nakit pozisyonu ciddi oranda zarar görür",
-        "Cezanın büyük kısmı (99,998%) onaylanmış → istinaf riski yüksek"
-      ],
-      "summary": "Akmerkez GYO, 3,52 Mrd TL tutarındaki idari para cezasına ilişkin iptal davasında mahkeme sadece 42,97 bin TL'lik kısmı iptal etmiş, 3,519 Mrd TL'lik ana tutarı reddetmiştir. Şirket istinaf başvurusu yapacağını bildirmiştir.",
-      "ts": "2026-11-25T17:01:06.342294+03:00"
-    },
-    "1702481": {
-      "analysis_points": [
-        "İstinaf süresi (6-18 ay) → proje zaman çizelgesi ve capex planlaması bu süre zarfında belirsiz kalır",
-        "Karar kalıcılaşırsa → ilgili parselle proje geliştirme maliyeti/geri dönüş hesaplanmalı",
-        "Tutar/ceza bedeli bildirilmemiş → nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "23daa7f3a26aa3d0",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Yıkım kararı proje geliştirme planlarını/izin sürecini geciktirebilir"
-      ],
-      "summary": "Akmerkez GYO, yıkım/proje uyumlaştırma konulu 2025/1108 sayılı Encümen Kararı'nın iptali davasında mahkeme davayı reddetmiştir. Şirket istinaf başvurusu yapacağını bildirmiştir.",
-      "ts": "2026-11-25T17:01:06.342294+03:00"
-    },
-    "1702482": {
-      "analysis_points": [
-        "İptal edilen 3,44 Mrd TL → nakit akışı/gider kaleminde tersine kayıt (gelir) sağlanabilir, 2026 Q4 veya 2027 Q1 finansal tablolarında izlenmeli",
-        "Reddedilen 75,80 Mn TL → istinaf sonucu (6-18 ay) netleşene kadar kontenjan/karşılık ayrılması gerekebilir",
-        "Dava tutarı (3,52 Mrd TL) şirketin 2025 yılı toplam varlık/özkaynak büyüklüğü ile oranlanmalı; oran %10'u geçerse ifşa standardı gerektirir"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "cad53f85f27c59ab",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "3,52 Mrd TL ödeme emri tutarı şirketin bilanço büyüklüğü açısından materyal olabilir",
-        "İstinaf sonucu tersine dönerse 75,80 Mn TL ödeme yükümlülüğü kalıcı hale gelebilir"
-      ],
-      "summary": "Akmerkez GYO, 3,52 Mrd TL tutarındaki ödeme emrine ilişkin iptal davasında 3,44 Mrd TL'lik kısım iptal edilmiştir; 75,80 Mn TL'lik kısım reddedilmiştir. Şirket reddedilen kısım için istinaf başvurusu yapacağını bildirmiştir.",
-      "ts": "2026-11-25T17:01:06.342294+03:00"
-    },
-    "1702506": {
-      "analysis_points": [
-        "Sermaye 735 Mn TL → 1.010,625 Mn TL (+275,625 Mn TL nakden) → borç/özkaynak oranı düşer, kredi notu/borçlanma maliyeti olumlu etkilenebilir",
-        "Bedelsiz artırım 551,250 Mn TL (iç kaynak) → hisse başına değer (NAV) dilüte edilmez, brüt özkaynak artar",
-        "Yeni ödenmiş sermaye 1.010,625 Mn TL → 2026 YE ve 2027 Q1 finansal tablolarında özkaynak bazında ROE/ROA hesaplamalarında yeni baz kullanılmalı"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "2d8ea8b0d5a2faea",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "Nakden artırım (275,625 Mn TL) → nakit girişi sağlanmış; kaynak (ortaklar/Alkim Alkali Kimya) ve kullanım alanı (capex/borç ödeme/çalışma sermayesi) izlenmeli"
-      ],
-      "summary": "Alkım Kağıt, sermayeyi 735,00 Mn TL'den 1.010,625 Mn TL'ye (+%37,5) artırmıştır. Artışın 275,625 Mn TL'lik kısmı nakden ve muvazaadan arı ödenmiş; 551,250 Mn TL'lik kısmı Sermaye Düzeltmesi Olumlu Farklarından karşılanarak bedelsiz pay dağıtımı yapılmıştır. Yeni sermaye tamamen ödenmiştir.",
-      "ts": "2026-11-25T17:01:06.342294+03:00"
-    },
-    "1702555": {
-      "analysis_points": [
-        "Sermaye 313.000.000 TL'ye çıktı → Özkaynak tabanı güçlenirken, ortakların nakit taahhütleri şirketin likiditesine doğrudan katkı sağladı",
-        "Ata Holding A.Ş. 99.938.966,43 TL nakit taahhüt etti → Hakim ortağın sermaye desteğinin sürekliliği izlenmelidir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "5f48462c05afbec8",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ATA YATIRIM MENKUL KIYMETLER A.Ş., sermayesini 244.421.460 TL artırarak 313.000.000 TL'ye yükseltmiştir. Artırılan tutarın 99.938.966,43 TL'lik kısmı Ata Holding A.Ş., 61.033.57 TL'lik kısmı ise Seniha Ece Kurdoğlu tarafından nakden taahhüt edilip ödenmiştir; bu işlem şirketin özkaynak tabanını güçlendirmektedir.",
-      "ts": "2026-11-25T18:01:01.630934+03:00"
-    },
-    "1702559": {
-      "analysis_points": [
-        "Geçmiş yıl karlarından kar dağıtımı 31.12.2026'ya kadar tamamlanacak → Şirketin serbest nakit akışı ve likidite pozisyonu bu çıkıştan etkilenecektir",
-        "TFRS karı 3.960.449.896 TL, Yasal kayıt karı 1.472.966.521 TL → Dağıtılacak net nakit tutarı ve ödeme takvimi takip edilmelidir"
-      ],
-      "category": "Temettü",
-      "has_document": true,
-      "hash": "d91e663c707ed1b6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "BOR ŞEKER A.Ş. 25.11.2026 tarihli Olağanüstü Genel Kurulunda, TFRS'ye uygun finansal tablolarında 3.960.449.896 TL, yasal kayıtlarında ise 1.472.966.521 TL olan geçmiş yıl karlarından karşılanmak üzere kar dağıtımı yapılmasını onaylamıştır. Kar dağıtımının Yönetim Kurulu tarafından belirlenecek bir tarihte 31.12.2026 tarihine kadar tamamlanması kararlaştırılmıştır.",
-      "ts": "2026-11-25T18:01:01.630934+03:00"
-    },
-    "1702568": {
-      "analysis_points": [
-        "Pay alım tutarı 1.250.002 TL ve oran %11,0780 oldu → Hakim ortağın şirkete desteğini gösterir ancak operasyonel etki yaratmaz"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "4d2ff6e384ef0544",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "GÜRİŞ İnşaat ve Mühendislik A.Ş., 25.11.2026 tarihinde Borsa İstanbul'da 7,93 TL ortalama fiyattan toplam 1.250.002 TL tutarında 157.540 adet MOGAN Enerji Yatırım Holding A.Ş. payı almıştır. Bu işlemle birlikte GÜRİŞ'in MOGAN sermayesindeki payı %11,0780'e ulaşmıştır.",
-      "ts": "2026-11-25T18:01:01.630934+03:00"
-    },
-    "1702620": {
-      "analysis_points": [
-        "Rutin idari bildirim → Şirketin finansal yapısına veya nakit akışına doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "c5e38b706a737fc0",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "NET GLOBAL ENDÜSTRİYEL YATIRIMLAR A.Ş. tarafından Yatırımcı İlişkileri Yöneticisi atamasına ilişkin güncelleme veya düzeltme yapılmadığı bildirilmiştir. Bu bildirim rutin bir idari işlem niteliğinde olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-25T18:01:01.630934+03:00"
-    },
-    "1702640": {
-      "analysis_points": [
-        "Genel kurul yapıldı → Karar metninde detay bulunmadığı için KAP ekleri incelenmelidir"
-      ],
-      "category": "Genel kurul",
-      "has_document": true,
-      "hash": "6c6a5c34a5dad0f5",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TRABZON LİMAN İŞLETMECİLİĞİ A.Ş., 2025 yılı Olağan Genel Kurul Toplantı Sonucunu açıklamıştır. Belge içeriğinde detaylı finansal veya karara ilişkin metin bulunmamakla birlikte genel kurul süreci tamamlanmıştır.",
-      "ts": "2026-11-25T18:01:01.630934+03:00"
-    },
     "1702677": {
       "analysis_points": [
         "Nakit çıkışı ~10.1-10.5 mld TL (2026 içinde) → şirket solo nakit pozisyonu ve serbest nakit akışı (FCF) bu tutar kadar düşer, 2026 sonu likidite tamponu izlenmeli",
@@ -6765,8 +6598,54 @@
       "red_flags": [],
       "summary": "Hareket Proje Taşımacılığı ve Yük Mühendisliği A.Ş., %100 pay sahibi olduğu bağlı ortaklığı Gürmaksan Makina San. Tic. Ltd. Şti.'nin sermayesini 10.000 TL'den 100.000 TL'ye yükseltmiştir. 90.000 TL tutarındaki bedelli sermaye artırımı nakden ödenmiş ve tescil edilmiştir. Bu işlem ana ortaklığın nakit çıkışı yaratırken, bağlı ortaklığın sermaye yapısını güçlendirmektedir.",
       "ts": "2026-12-09T17:01:06.302887+03:00"
+    },
+    "1709449": {
+      "analysis_points": [
+        "Lisans genişletme başvurusu → EPDK onay süreci ve yatırım maliyeti takip edilmeli",
+        "Yeni bölgelerin hane halkı sayısı ve potansiyel abone sayısı → Şirketin uzun vadeli nakit akış projeksiyonlarına etkisi değerlendirilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9a1ea1cea36f219c",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Enerya Enerji A.Ş., bağlı ortaklığı Enerya Kapadokya Gaz Dağıtım A.Ş. aracılığıyla Niğde'nin dört beldesinde doğal gaz dağıtım lisansını genişletmek için EPDK'ya başvurduğunu duyurmuştur. Söz konusu genişleme, şirketin bölgesel pazar payını artırma hedefiyle uyumludur.",
+      "ts": "2026-12-09T18:01:02.474169+03:00"
+    },
+    "1709450": {
+      "analysis_points": [
+        "Lisans genişletme başvurusu → EPDK onay süreci ve yatırım maliyeti takip edilmeli",
+        "Yeni bölgelerin hane halkı sayısı ve potansiyel abone sayısı → Şirketin uzun vadeli nakit akış projeksiyonlarına etkisi değerlendirilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "4b33be4e9239ad97",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş.'nin bağlı ortaklığı Enerya Kapadokya Gaz Dağıtım A.Ş., Niğde ilindeki dört beldeyi kapsayacak şekilde lisans genişletme başvurusu yapmıştır. Bu adım, şirketin operasyonel faaliyet alanını genişletmeye yönelik rutin bir büyüme stratejisi niteliğindedir.",
+      "ts": "2026-12-09T18:01:02.474169+03:00"
+    },
+    "1709462": {
+      "analysis_points": [
+        "1 milyar TL ihraç tavanı → Şeker Finansal Kiralama'nın borçlanma maliyeti ve likidite yönetimi açısından izlenmeli",
+        "Tahsisli/nitelikli yatırımcı satışı → Halka arz edilmemesi nedeniyle ikincil piyasa likiditesi sınırlı kalacaktır",
+        "Dayanak varlıkların inançlı mülkiyet devri → Temerrüt durumunda varlıkların geri devir taahhüdü ve hukuki süreçler takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "b04becfc85c63818",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Kira sertifikası sahiplerinin varlık portföyü dışındaki malvarlıkları üzerinde doğrudan talep hakkı bulunmaması",
+        "Borçların ifasında temerrüt durumunda icra sürecinin zaman alıcı ve maliyetli olması"
+      ],
+      "summary": "Emlak Varlık Kiralama A.Ş., Şeker Finansal Kiralama A.Ş.'nin kaynak kuruluş olduğu 1.000.000.000 TL tutarına kadar kira sertifikası ihracı için hukuki değerlendirme raporunu yayımlamıştır. İhraç, tahsisli ve/veya nitelikli yatırımcılara satış yöntemiyle tertipler halinde gerçekleştirilecektir.",
+      "ts": "2026-12-09T18:01:02.474169+03:00"
     }
   },
-  "updated_at": "2026-12-09T17:01:06.302887+03:00",
+  "updated_at": "2026-12-09T18:01:02.474169+03:00",
   "version": 1
 }
