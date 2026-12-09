@@ -1,89 +1,5 @@
 {
   "items": {
-    "1702417": {
-      "analysis_points": [
-        "Genel kurul gündemi ve alınan kararların içeriği belirtilmedi → Şirketin operasyonel veya finansal yapısında bir değişiklik olup olmadığı belirsiz"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "1a344447f218f0c4",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "KT Sukuk Varlık Kiralama A.Ş.'nin 23.11.2026 tarihli Olağanüstü Genel Kurul kararları tescil edilerek Türkiye Ticaret Sicil Gazetesi'nde ilan edildi. Söz konusu işlem rutin bir kurumsal tescil sürecidir.",
-      "ts": "2026-11-25T16:00:59.000875+03:00"
-    },
-    "1702432": {
-      "analysis_points": [
-        "Yatırımın geri dönüş süresi (ROI) belirtilmedi → Nakit akışına katkısı izlenmeli",
-        "Lisans genişletme ile ilgili altyapı kurulum takvimi verilmedi → 2027 yılı operasyonel hedefleri üzerindeki etkisi belirsiz"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "aedaba46502348e9",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Enerya Enerji A.Ş.'nin bağlı ortaklığı Enerya Kapadokya Gaz Dağıtım A.Ş.'nin Niğde ili Çukurkuyu beldesine yönelik lisans genişletme başvurusu EPDK tarafından onaylandı. Şirketin faaliyet alanının genişlemesi, uzun vadeli doğal gaz dağıtım hacmini destekleyici bir unsurdur.",
-      "ts": "2026-11-25T16:00:59.000875+03:00"
-    },
-    "1702433": {
-      "analysis_points": [
-        "Lisans genişletme tutarı ve yatırım maliyeti açıklanmadı → CAPEX bütçesine etkisi belirsiz",
-        "Çukurkuyu beldesindeki potansiyel abone sayısı belirtilmedi → 2027-2028 dönemindeki gelir artış projeksiyonu hesaplanamıyor"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "4709a8b2f0b25a8f",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Ahlatcı Doğal Gaz'ın dolaylı bağlı ortaklığı Enerya Kapadokya Gaz Dağıtım A.Ş.'nin Niğde ili Çukurkuyu beldesini kapsayacak şekilde lisans genişletme başvurusu EPDK tarafından onaylandı. Bu gelişme, şirketin operasyonel dağıtım ağının genişlemesi ve yeni abone potansiyeli anlamına gelmektedir.",
-      "ts": "2026-11-25T16:00:59.000875+03:00"
-    },
-    "1702448": {
-      "analysis_points": [
-        "Genel kurul toplantı tutanağında finansal veri veya taahhüt yer almıyor → bilanço ve nakit akışına doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "63144215fdb71890",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Alkim Kağıt Sanayi ve Ticaret A.Ş., 25 Kasım 2026 tarihinde Olağanüstü Genel Kurul toplantısını gerçekleştirmiştir. Toplantıda hazır bulunanlar listesi ve temsilci bilgileri açıklanmıştır. Şirketin finansal yapısını veya operasyonlarını doğrudan etkileyen sermaye, temettü veya borçlanma kararı bildirilmemiştir.",
-      "ts": "2026-11-25T16:00:59.000875+03:00"
-    },
-    "1702465": {
-      "analysis_points": [
-        "İçerik bulunmuyor → Analiz yapılamaz"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "afca385168ddeef9",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Kamuyu Aydınlatma Platformu üzerinden yapılan bu bildirim herhangi bir içerik veya somut bilgi içermemektedir.",
-      "ts": "2026-11-25T16:00:59.000875+03:00"
-    },
-    "1702472": {
-      "analysis_points": [
-        "İhraç tutarı ve faiz oranı açıklanmadı → Finansman maliyeti ve borç çevirme rasyosu üzerindeki etkisi belirsiz",
-        "İhraç edilecek borçlanma aracının vadesi 12 ayın altındaysa → Kısa vadeli yükümlülükler artacak, likidite rasyoları yeniden hesaplanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "4686211fafcf0c24",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "İhraç tutarı ve vadesi açıklanmadı",
-        "Mevcut borçluluk rasyoları üzerindeki etkisi belirsiz"
-      ],
-      "summary": "Dardanel Önentaş Gıda Sanayi A.Ş., yurtiçinde borçlanma aracı ihraç edilmesine yönelik karar aldığını duyurdu. Şirketin finansman ihtiyacını karşılamak amacıyla sermaye piyasası araçlarına yönelmesi, borç yapısı ve vade yönetimi açısından önem taşımaktadır.",
-      "ts": "2026-11-25T16:00:59.000875+03:00"
-    },
     "1702474": {
       "analysis_points": [
         "Seçilen denetim kuruluşu ANY PARTNERS BAĞIMSIZ DENETİM A.Ş. → 2026 faaliyet yılı sürdürülebilirlik raporu denetiminde görev alacak ve ilk Genel Kurul'da onaylanacak"
@@ -6806,8 +6722,38 @@
       "red_flags": [],
       "summary": "Nurol Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alındığını 09.12.2026 tarihinde bildirmiştir. İlgili bildirimde ihraç tavanı veya tutarına ilişkin detaylı bir rakam yer almamıştır. Bu durum şirketin borçlanma araçları yoluyla likidite temin etme sürecinde rutin bir ihraç hazırlığında olduğunu göstermektedir.",
       "ts": "2026-12-09T15:01:01.078125+03:00"
+    },
+    "1709323": {
+      "analysis_points": [
+        "Ödül finansal metrikleri (ciro, marj, nakit akışı) doğrudan etkilemez → model/görünüm değişikliği yok",
+        "Marka gücü perakende satışlarını destekleyebilir ancak nicel etki (ör. AVM kira pazarlık gücü, trafik artışı) bildirimde sayısallaştırılmamış → takip için somut veri yok",
+        "Rutin marka iletişim bildirimi → analist takip listesi dışında kalabilir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "fe0f41c74940554c",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Koton Mağazacılık, AYD ve Akademetre Research iş birliğiyle yapılan araştırmada 13. kez \"En Beğenilen Kadın Giyim Markası\" ödülünü almıştır. Bildirim marka algısı ve pazarlama iletişimi kapsamında bir duyurudur; finansal tablolara, nakit akışına, borç yapısına veya operasyonel performansa doğrudan etkisi yoktur.",
+      "ts": "2026-12-09T16:01:03.063018+03:00"
+    },
+    "1709328": {
+      "analysis_points": [
+        "YTAK maliyeti: politika faizi %70 + max 30 bp → mevcut politika faizi bilindiğinde etkin maliyet hesaplanabilir, ticari kredilere göre ~200-400 bp avantaj beklenir",
+        "Yatırım tutarı ve vade belirtilmemiş → nakit akışı etkisi ve borçlanma hacmi KAP ek bildirimlerinde (yönetim kurulu kararı/finansman anlaşması) izlenmeli",
+        "Avantajlı finansman erişimi → 2026-2027 capex planındaki borçlanma maliyeti düşerse Net Borç/FAVÖK ve faiz kapsama oranları iyileşebilir, gerçekleşen çekim tutarlarıyla doğrulanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "03bc86fa98c82790",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Kiraç Galvaniz, Sanayi ve Teknoloji Bakanlığı'ndan Öncelikli Finansman Belgesi alarak TCMB YTAK programı kapsamında politika faizinin %70'i oranında (her halükarda 30 baz puanı geçmeyecek) avantajlı finansman erişimi sağlamıştır. Belge, devam eden ve planlanan yatırımların finansmanında alternatif kaynak kullanımını, maliyet yönetimini ve kaynak çeşitlendirmesini destekleyecek stratejik bir avantaj olarak tanımlanmıştır. Yatırım tutarı, vade ve başvuru yapılacak banka henüz açıklanmamıştır.",
+      "ts": "2026-12-09T16:01:03.063018+03:00"
     }
   },
-  "updated_at": "2026-12-09T15:01:01.078125+03:00",
+  "updated_at": "2026-12-09T16:01:03.063018+03:00",
   "version": 1
 }
