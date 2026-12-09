@@ -6752,8 +6752,55 @@
       ],
       "summary": "TUREKS TURUNÇ MADENCİLİK İÇ VE DIŞ TİCARET A.Ş., yurt dışında yerleşik uluslararası bir bankadan 9.000.000 ABD Doları tutarında, 5 yıl vadeli ve SOFR + %3,75 faiz oranlı uzun vadeli kredi temin etmiştir. Geri ödemelerin vadenin son iki yılında gerçekleşecek olması, şirketin kısa vadeli borç yükünü azaltarak nakit akışını ve borç vadesini optimize etmeyi hedeflemektedir. Sağlanan bu finansman kaynağı şirketin finansal yapısının güçlendirilmesi ve kaynak çeşitliliği açısından önem arz etmektedir.",
       "ts": "2026-12-09T20:01:15.924536+03:00"
+    },
+    "1709584": {
+      "analysis_points": [
+        "SPK onayı reddedildi → borsa dışında pay devri gerçekleştirilemiyor, mevcut kontrol yapısı devam ediyor",
+        "Hakim ortak değişimi iptal oldu → stratejik ortaklık veya operasyonel dönüşüm beklentileri erteleniyor"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "20178ade026d690f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "SPK'dan pay devri başvurusunun onaylanmaması",
+        "Hakim ortaklık yapısında belirsizlik ve kilitlenme"
+      ],
+      "summary": "Kervansaray Yatırım Holding A.Ş. hakim hissedarı Zeynep Tümer'in paylarının borsa dışında devrine ilişkin SPK'ya yaptığı başvuru Kurul'un 08.12.2026 tarihli bülteninde onaylanmamıştır. Bu karar, hakim ortak değişimi ve ortaklık yapısındaki yeniden yapılandırma süreçlerini durdurmuştur. Şirketin mülkiyet ve yönetim kontrolü mevcut statüsünde kalmıştır.",
+      "ts": "2026-12-09T21:01:00.916399+03:00"
+    },
+    "1709587": {
+      "analysis_points": [
+        "Nakit 69.525.059 TL seviyesine geriledi → kısa vadeli yükümlülüklerin ödenmesinde likidite baskısı oluşabilir",
+        "Ticari alacaklar 1.167.421.221 TL → tahsilat hızı ve alacak yaşlandırma raporları yakından izlenmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "775794fa74c090a3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Nakit ve nakit benzerlerinde dönemsel %76 düşüş (293,3 mn TL'den 69,5 mn TL'ye)",
+        "Yüksek ticari alacak büyüklüğü (1.167 mn TL)"
+      ],
+      "summary": "Alves Kablo Sanayi ve Ticaret A.Ş., 01.01.2026 - 30.09.2026 ara dönem konsolide finansal raporunu açıklamıştır. 30.09.2026 itibarıyla nakit ve nakit benzerleri 69.525.059 TL'ye gerilerken (31.12.2025: 293.290.853 TL), ticari alacaklar 1.167.421.221 TL olarak kaydedilmiştir. Bu durum likidite pozisyonunda daralma ve nakit dönüşüm süresinde sıkılaşmaya işaret etmektedir.",
+      "ts": "2026-12-09T21:01:00.916399+03:00"
+    },
+    "1709591": {
+      "analysis_points": [
+        "Faaliyet alanı genişlemesi (kuyumculuk ve kıymetli madenler) → yeni yatırımlar ve ek işletme sermayesi gereksinimi doğurabilir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "d5c645e4f2abb5e5",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Saat ve Saat Sanayi ve Ticaret A.Ş.'nin bağlı ortaklığı Saat ve Saat Mağazacılık A.Ş.'nin esas sözleşme amacı genişletilmiştir. 03.12.2026 tarihli genel kurul kararı 09.12.2026'da tescil edilmiş olup, mücevherat, kıymetli madenler ve laboratuvar elmasları ticareti faaliyet konularına eklenmiştir. Bu değişiklik şirketin perakende portföyünü çeşitlendirme hamlesi olarak izlenmektedir.",
+      "ts": "2026-12-09T21:01:00.916399+03:00"
     }
   },
-  "updated_at": "2026-12-09T20:01:15.924536+03:00",
+  "updated_at": "2026-12-09T21:01:00.916399+03:00",
   "version": 1
 }
