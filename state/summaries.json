@@ -1,62 +1,5 @@
 {
   "items": {
-    "1702187": {
-      "analysis_points": [
-        "Toplam 1.140.000.000 lot hissenin 396.140.025 lotu toplantıda temsil edildi → nisap sağlandı ancak ortaklık yapısındaki blok oylar izlenmeli",
-        "Bağımsız üyeler %74.89 - %74.92 kabul oranıyla seçildi → yönetim stratejisinde grup uzlaşıları takip edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "6edcb3ccf6fb522b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yönetim kurulu seçimlerinde %25'e varan ret oyları mevcuttur",
-        "Gruplar arası oy dağılımında paydaşlar arasında farklı görüşler bulunmaktadır"
-      ],
-      "summary": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş.'nin 22 Ekim 2026 tarihli Olağanüstü Genel Kurul toplantısında yönetim kurulu üyeleri 3 yıl süreyle yeniden seçilmiştir. Toplantıda toplam 1.140.000.000 TL sermayeyi temsilen 396.140.025 lot hisse katılım sağlamıştır. Yapılan oylamalar sonucunda A, B ve D grupları ile bağımsız üyeler oy çokluğuyla belirlenmiştir.",
-      "ts": "2026-11-25T11:01:04.096428+03:00"
-    },
-    "1702217": {
-      "analysis_points": [
-        "Belgede tutar belirtilmemiş → mali etki hesaplanamıyor, KAP ekine bakılmalı"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "235adf1e4ef0cbbf",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "QNB Yatırım Menkul Değerler A.Ş. tarafından şube kapatılmasına ilişkin bildirim yapılmıştır. Belge metninde herhangi bir mali veri veya tutar yer almamaktadır. Şirketin operasyonel ağı ve mali tablolarına etkisi belgede belirtilmemiştir.",
-      "ts": "2026-11-25T11:01:04.096428+03:00"
-    },
-    "1702265": {
-      "analysis_points": [
-        "Romanya proje devralma süreci 23.11.2026 tarihli plana göre devam ediyor → İşlem tamamlandığında konsolide borç ve varlık yapısına etkileri izlenmeli",
-        "Margün Enerji'nin yönetimde temsilcisi yok ve hâkim ortak değil → Ortaklık yapısındaki pay hareketlerinin operasyonel kararlara doğrudan yönetimsel etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "2e99321b317bc4d3",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Enda Enerji Holding A.Ş., pay fiyatı hareketleri ve ortaklık yapısına yönelik yatırımcı soruları üzerine açıklama yapmıştır. Şirket, finansal durumunda ve faaliyetlerinde olumsuz bir gelişme olmadığını, Romanya'daki proje devir süreçlerinin 23.11.2026 tarihli açıklama doğrultusunda sürdüğünü ve Margün Enerji Üretim Sanayi ve Ticaret A.Ş.'nin hakim ortak olmadığını belirtmiştir.",
-      "ts": "2026-11-25T12:00:57.015316+03:00"
-    },
-    "1702277": {
-      "analysis_points": [
-        "Rutin idari atama → Şirketin finansal yapısına veya borç servis kapasitesine doğrudan bir etkisi yoktur"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "2630982c81ce88f8",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Servet Gayrimenkul Yatırım Ortaklığı A.Ş., 25.11.2026 tarihi itibarıyla Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komitesi üyeliğine Sayın Mert Parıltı'nın atandığını bildirmiştir. İlgili atama rutin bir idari ve kurumsal yönetim uyum sürecidir ve şirketin finansal veya operasyonel yapısı üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-25T12:00:57.015316+03:00"
-    },
     "1702290": {
       "analysis_points": [
         "İhraç tavanı tutarı ve vadesi açıklanmadı → etki hesaplanamıyor, KAP ekindeki SPK onay belgesi incelenmeli",
@@ -6846,8 +6789,57 @@
       "red_flags": [],
       "summary": "Bursa Çimento Fabrikası A.Ş., bağlı ortaklığı Çemtaş Çelik Makina Sanayi ve Ticaret A.Ş.'de Mali Genel Müdür Yardımcısı olan Mehmet Fikret Pamuk'un 09.12.2026 tarihi itibarıyla mevcut görevi saklı kalmak kaydıyla Grup Finans ve Mali İşler Müdürü olarak atandığını bildirmiştir. Bu atama operasyonel veya finansal yapıyı doğrudan değiştirmeyen idari bir maddedir. Şirketin kredi veya sermaye yapısına herhangi bir etkisi bulunmamaktadır.",
       "ts": "2026-12-09T11:00:59.739995+03:00"
+    },
+    "1709111": {
+      "analysis_points": [
+        "Sermayenin %10'una denk gelen 100.000.000 TL nominal pay satışı SPK tarafından reddedildi → Ortak düzeyindeki hisse el değiştirme planı askıya alındı",
+        "Toptan Alış Satış İşlemleri talebi olumsuz sonuçlandı → Hisselerin borsada serbest dolaşım oranında kısa vadede değişim beklenmiyor"
+      ],
+      "category": "Sermaye artırımı/Pay satışı",
+      "has_document": true,
+      "hash": "12df04bc362f462b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "SPK'nın 100.000.000 TL nominal değerli pay satış başvurusunu olumsuz karşılaması ortağın likidite planlarını sınırladı",
+        "Şirket paylarında büyük ortak kaynaklı arz baskısı beklentisi bu aşamada ortadan kalktı"
+      ],
+      "summary": "Hun Yenilenebilir Enerji Üretim A.Ş. payları ile ilgili olarak Orhun Kartal'ın sermayenin %10'una karşılık gelen 100.000.000 TL nominal değerli B Grubu payının Borsa İstanbul Toptan Alış Satış İşlemleri kapsamında satışı için hazırladığı Pay Satış Bilgi Formu başvurusu SPK tarafından olumsuz karşılandı. 08.12.2026 tarihli 2026/89 sayılı SPK bülteninde duyurulan bu karar neticesinde, büyük ortak düzeyindeki hisse satışı ve bu yolla sağlanması planlanan likidite gerçekleşmedi.",
+      "ts": "2026-12-09T12:00:58.129992+03:00"
+    },
+    "1709154": {
+      "analysis_points": [
+        "Genel Müdür Yardımcısı mali unvanına ek olarak Grup Finans ve Mali İşler Müdürlüğü görevi eklendi → Görev ve sorumluluk alanı genişledi",
+        "Rutin yönetsel atama → Şirketin borç yapısı veya nakit akışı üzerinde doğrudan bir etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "29a1c0a44c7a5701",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Çemtaş Çelik Makina Sanayi ve Ticaret A.Ş., Genel Müdür Yardımcısı (Mali) Mehmet Fikret Pamuk'un mevcut görevi uhdesinde kalmak üzere 09.12.2026 tarihi itibarıyla Grup Finans ve Mali İşler Müdürü olarak atandığını duyurdu. Bu atama rutin bir kurumsal unvan ve görev birleştirme işlemi olup şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-09T12:00:58.129992+03:00"
+    },
+    "1709177": {
+      "analysis_points": [
+        "Kapasite 51.6 MWe ve yıllık üretim 150 milyon kWs → Tesisin yatırım maliyeti açıklanmadı, özkaynak veya borçlanma oranı netleştirilmeli",
+        "Lisans süreçleri 2027 2. çeyrekte tamamlanacak → Bu tarihe kadar capex nakit çıkışlarının hızı izlenmeli",
+        "Pay devri Infiniwind Yenilenebilir Enerji Üretim Yatırım A.Ş.'ye yapılıyor → Bağlı ortaklıktaki sahiplik oranı ve konsolidasyon etkisi takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "90e9a522d709d7e6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırımın toplam maliyeti ve finansman modeli belirsiz",
+        "EPDK lisans süreçlerinin 2027 2. çeyrekte tamamlanma şartı var"
+      ],
+      "summary": "Onur Yüksek Teknoloji A.Ş., Trakya bölgesinde kurulacak 51.6 MWe kapasiteli enerji depolamalı RES tesisinin bağlı ortaklığı Infiniwind Yenilenebilir Enerji Üretim Yatırım A.Ş.'ye pay devir süreçlerinin yürütüldüğünü açıkladı. 2027 yılının 2. çeyreğinde EPDK lisans süreçlerinin tamamlanması ve inşaata başlanması planlanan tesisin, tamamlandığında yıllık ortalama 150 milyon kWs elektrik üretmesi öngörülüyor. Bu yatırım, şirketin yenilenebilir enerji alanındaki portföy genişlemesi ve orta vadeli nakit akışı çeşitlendirmesi açısından önem taşıyor.",
+      "ts": "2026-12-09T12:00:58.129992+03:00"
     }
   },
-  "updated_at": "2026-12-09T11:00:59.739995+03:00",
+  "updated_at": "2026-12-09T12:00:58.129992+03:00",
   "version": 1
 }
