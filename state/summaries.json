@@ -6847,8 +6847,21 @@
       "red_flags": [],
       "summary": "Selçuk Ecza Deposu Ticaret ve Sanayi A.Ş., yurt içinde halka arz edilmeksizin nitelikli yatırımcılara ve/veya tahsisli borçlanma aracı satışına ilişkin Sermaye Piyasası Kurulu'na (SPK) ihraç tavanı başvurusunda bulunmuştur. Bu başvuru, şirketin ilerleyen dönemde borçlanma araçları yoluyla likidite sağlama esnekliğini artırmayı hedeflemektedir. İhraç tavanı tutarı ve vadesi henüz netleşmemiş olup onay sürecine bağlıdır.",
       "ts": "2026-12-09T22:00:58.571474+03:00"
+    },
+    "1709602": {
+      "analysis_points": [
+        "Sermaye 138.768.000 TL, toplantı nisabı 110.544.028 pay → karar yeter sayısı sağlandı, ek finansal işlem bildirilmedi"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "440e5b6b99b9fb02",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Atakey Patates Gıda Sanayi ve Ticaret A.Ş., 23.11.2026 tarihinde gerçekleştirilen Olağanüstü Genel Kurul toplantısına ilişkin hazır bulunanlar listesi ve tescil bilgilerini bildirdi. Şirketin mevcut sermayesi 138.768.000 TL olup toplantıda 110.544.028 pay temsil edildi. Bu bildirim rutin bir genel kurul prosedürü olup şirketin kredi profili veya finansal yapısı üzerinde doğrudan maddi bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-09T23:00:58.561876+03:00"
     }
   },
-  "updated_at": "2026-12-09T22:00:58.571474+03:00",
+  "updated_at": "2026-12-09T23:00:58.561876+03:00",
   "version": 1
 }
