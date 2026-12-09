@@ -6752,8 +6752,21 @@
       "red_flags": [],
       "summary": "Kiraç Galvaniz, Sanayi ve Teknoloji Bakanlığı'ndan Öncelikli Finansman Belgesi alarak TCMB YTAK programı kapsamında politika faizinin %70'i oranında (her halükarda 30 baz puanı geçmeyecek) avantajlı finansman erişimi sağlamıştır. Belge, devam eden ve planlanan yatırımların finansmanında alternatif kaynak kullanımını, maliyet yönetimini ve kaynak çeşitlendirmesini destekleyecek stratejik bir avantaj olarak tanımlanmıştır. Yatırım tutarı, vade ve başvuru yapılacak banka henüz açıklanmamıştır.",
       "ts": "2026-12-09T16:01:03.063018+03:00"
+    },
+    "1709342": {
+      "analysis_points": [
+        "Sermaye artırım tutarı 90.000 TL → Ana ortaklık için nakit çıkışı yarattı ancak tutar ana faaliyet büyüklüğüne göre yansımayacak kadar küçük"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "92a08bc997348fea",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Hareket Proje Taşımacılığı ve Yük Mühendisliği A.Ş., %100 pay sahibi olduğu bağlı ortaklığı Gürmaksan Makina San. Tic. Ltd. Şti.'nin sermayesini 10.000 TL'den 100.000 TL'ye yükseltmiştir. 90.000 TL tutarındaki bedelli sermaye artırımı nakden ödenmiş ve tescil edilmiştir. Bu işlem ana ortaklığın nakit çıkışı yaratırken, bağlı ortaklığın sermaye yapısını güçlendirmektedir.",
+      "ts": "2026-12-09T17:01:06.302887+03:00"
     }
   },
-  "updated_at": "2026-12-09T16:01:03.063018+03:00",
+  "updated_at": "2026-12-09T17:01:06.302887+03:00",
   "version": 1
 }
