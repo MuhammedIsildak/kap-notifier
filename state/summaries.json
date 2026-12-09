@@ -6644,8 +6644,246 @@
       ],
       "summary": "Emlak Varlık Kiralama A.Ş., Şeker Finansal Kiralama A.Ş.'nin kaynak kuruluş olduğu 1.000.000.000 TL tutarına kadar kira sertifikası ihracı için hukuki değerlendirme raporunu yayımlamıştır. İhraç, tahsisli ve/veya nitelikli yatırımcılara satış yöntemiyle tertipler halinde gerçekleştirilecektir.",
       "ts": "2026-12-09T18:01:02.474169+03:00"
+    },
+    "1709489": {
+      "analysis_points": [
+        "Ek süre talebinin onaylanıp onaylanmadığı metinde açıklanmadı → SPK bülteni veya şirketin ilgili döneme ait finansal rapor açıklama tarihi takip edilmeli",
+        "Raporlama takvimindeki olası sarkmalar → Kısa vadeli borç ödeme veya kupon ödeme tarihlerine denk gelip gelmediği kontrol edilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": false,
+      "hash": "5622f86ce22d0f85",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "KAMUYU AYDINLATMA PLATFORMU tarafından finansal rapor ek süre taleplerine ilişkin SPK değerlendirmesi duyurulmuştur. Bildirim metninde detaylı bir finansal veri veya ek süre verilip verilmediğine dair bilgi yer almamaktadır. Bu durum, şirketlerin finansal raporlama takvimindeki olası gecikmelerin izlenmesi açısından rutin bir idari süreci temsil eder.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709497": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → şirketin finansman ihtiyacının büyüklüğü ve maliyeti için ihraç belgesi incelenmelidir",
+        "İhraç edilecek araçların vadesi ve faiz yapısı → şirketin nakit akış projeksiyonu ile uyumu kontrol edilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "ed297ae8d4dbd52b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş., ihraç tavanına ilişkin bildirimde bulunmuştur. Şirketin borçlanma aracı ihracı yoluyla finansman sağlama süreci başlatılmıştır.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709498": {
+      "analysis_points": [
+        "2.660 m² mağaza alanı → Şirketin operasyonel giderlerinde (kira, personel, enerji) artışa neden olur, ciro katkısı takip edilmelidir",
+        "Toplam mağaza sayısının 44'e ulaşması → Ölçek ekonomisi ve pazar payı artışı hedefleri doğrultusunda büyüme stratejisinin sürdüğünü gösterir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "5a97ac578a6f3a7e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Çitlekçi Mağazacılık, Sakarya Serdivan'da 2.660 m² büyüklüğünde yeni bir şube açarak toplam mağaza sayısını 44'e çıkarmıştır. 29 personelin istihdam edildiği mağaza 09.12.2026 itibarıyla faaliyete geçmiştir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709499": {
+      "analysis_points": [
+        "Belge metni sağlanmadı → net kâr, FAVÖK ve borçluluk oranları için KAP'taki finansal tablolar incelenmelidir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": false,
+      "hash": "c012efd432e43d7e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Mavi Giyim Sanayi ve Ticaret A.Ş., 1 Şubat 2026 - 31 Ekim 2026 özel hesap dönemi finansal sonuçlarını açıklamıştır. Şirketin bu dönemdeki kârlılık ve borçluluk yapısı yatırımcılar için temel gösterge niteliğindedir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709502": {
+      "analysis_points": [
+        "367 gün vadeli maliyet Sofr+%1.25 ve Euribor+%1.00 → Bankanın dış borçlanma maliyetinin piyasa spreadleri ile uyumu izlenmelidir",
+        "2 yıl 2 iş günü vadeli kısım → Bankanın uzun vadeli fonlama imkanına erişiminin devam ettiğini ve likidite yönetiminde vade uyumu sağladığını gösterir",
+        "Sürdürülebilirlik temalı olması → Bankanın ESG kriterlerine uyumunun finansman maliyetine etkisini ve regülasyon uyumunu destekler"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "6af6d4f1be4d9479",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Garanti Bankası, 367 gün ve 2 yıl 2 iş günü vadeli sürdürülebilirlik temalı sendikasyon kredisi sağlamıştır. Toplamda 178 milyon ABD Doları ve 110,5 milyon Avro tutarında kaynak temin edilmiştir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709503": {
+      "analysis_points": [
+        "Belge metni sağlanmadı → finansal detaylar ve operasyonel riskler için KAP'taki tam rapor incelenmelidir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": false,
+      "hash": "563b204c26a1552b",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Mavi Giyim Sanayi ve Ticaret A.Ş., 1 Şubat - 31 Ekim 2026 özel hesap dönemine ait ara dönem faaliyet raporunu yayınlamıştır. Şirketin operasyonel ve finansal performansı bu rapor üzerinden değerlendirilebilir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709513": {
+      "analysis_points": [
+        "Kredi notunun B-'ye düşmesi → borçlanma maliyetlerinde artış ve yeni finansman erişiminde zorluk yaratabilir",
+        "Görünümün 'Durağan'a revize edilmesi → kısa vadede ilave not indirimi riskinin azaldığını ancak operasyonel baskının sürdüğünü gösterir",
+        "Yatırım harcamalarındaki azalma ve işletme sermayesi yönetimi → nakit akışını korumak için alınan önlemlerin yeterliliği izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "60dcd3163653c738",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Kredi notunun 'B-' seviyesine (yüksek riskli) düşürülmesi",
+        "Kârlılık ve serbest nakit akışında zayıflama"
+      ],
+      "summary": "Fitch Ratings, Türkiye Şişe ve Cam Fabrikaları A.Ş.'nin uzun vadeli yabancı ve yerel para cinsinden kredi notunu 'B'den 'B-'ye indirmiş, görünümü ise 'Negatif'ten 'Durağan'a revize etmiştir. Not indirimi, zorlu piyasa koşullarının kârlılık ve serbest nakit akışı üzerindeki baskısına dayandırılmıştır.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709523": {
+      "analysis_points": [
+        "7 milyon USD nominal değerinde geri alım → Şirketin serbest nakit akışının borç azaltımında kullanıldığını gösterir",
+        "100,80 fiyatla geri alım → Piyasa değerinin nominal değerin üzerinde olması, borçlanma maliyetinin piyasa koşullarına göre optimize edildiğini veya borç yükünün erken tasfiye edildiğini gösterir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "76b5436da6d40c44",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Telekom, 2029 vadeli Eurobond'undan 7 milyon ABD Doları nominal değerindeki kısmı 100,80 fiyatla geri almıştır. İşlem için kupon tahakkuku dahil toplam 7.086.114,58 ABD Doları nakit çıkışı gerçekleşmiştir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709524": {
+      "analysis_points": [
+        "Toplam kredi tutarının 1,22 milyar USD seviyesine çıkması → Şirketin döviz cinsi borç yükünü ve kur riskini artırır, nakit akış projeksiyonları güncellenmelidir",
+        "Ortalama vadenin 4,53 yıl olması → Kısa vadeli borç çevirme baskısını azaltır, likidite profilini iyileştirir",
+        "Uluslararası banka sayısının 16'ya çıkması → Şirketin uluslararası sermaye piyasalarındaki borçlanma kapasitesinin ve kredibilitesinin korunduğunu gösterir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "89b658e70c611eff",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Telekom, 26 Ekim 2026 tarihli kulüp kredisini iki yeni bankanın katılımıyla genişleterek toplam tutarı 1,22 milyar ABD Dolarına yükseltti. Kredinin ortalama vadesi 4,53 yıl olarak güncellenmiş olup, uluslararası banka katılımcı sayısı 16'ya ulaşmıştır.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709528": {
+      "analysis_points": [
+        "Kayıtlı sermaye tavanı 1,5 milyar TL'ye yükseltildi → Şirketin gelecekteki sermaye artırımı kapasitesi genişledi",
+        "Yetki süresi 2031 sonuna uzatıldı → Uzun vadeli finansal esneklik sağlandı, yatırımcılar bedelsiz potansiyelini izlemeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "cc2c4da0e021a3af",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Jantsa Jant Sanayi ve Ticaret A.Ş., kayıtlı sermaye tavanını 900.000.000 TL'den 1.500.000.000 TL'ye çıkarma ve yetki süresini 2031 yılı sonuna kadar uzatma kararı almıştır. Bu adım, şirketin gelecekteki bedelli veya bedelsiz sermaye artırımı potansiyelini artırmaktadır. Değişiklik için SPK ve Ticaret Bakanlığı onayları ile ilk Genel Kurul onayı beklenmektedir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709534": {
+      "analysis_points": [
+        "Esas faaliyet kârının 138,4 milyon TL'den 49,2 milyon TL'ye düşmesi → operasyonel marjların daraldığını gösteriyor, maliyet yönetimi incelenmeli",
+        "Kısa vadeli borçlanmaların 10,4 milyon TL'den 120,7 milyon TL'ye çıkması → likidite baskısı yaratabilir, borç çevirme oranları takip edilmeli",
+        "Maddi olmayan duran varlıkların 1,04 milyar TL seviyesine ulaşması → amortisman giderlerinin gelecek dönem kârlılığı üzerindeki etkisi izlenmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "921fab611e273b4f",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Esas faaliyet kârında geçen yılın aynı dönemine göre belirgin düşüş",
+        "Kısa vadeli borçlanmalarda hızlı artış"
+      ],
+      "summary": "Matriks Finansal Teknolojiler A.Ş.'nin 30 Eylül 2026 tarihli konsolide finansal tablolarına göre, 9 aylık dönemde hasılat 1,26 milyar TL seviyesinde gerçekleşirken, esas faaliyet kârı 49,2 milyon TL'ye gerilemiştir. Şirketin kısa vadeli borçlanmaları 120,7 milyon TL'ye yükselmiş olup, bunun 100,1 milyon TL'si ihraç edilmiş borçlanma araçlarından kaynaklanmaktadır.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709536": {
+      "analysis_points": [
+        "FPGA tabanlı HFT projesi Faz 2 hedefi (350 nanosaniye) → Başarılı olması durumunda teknolojik rekabet avantajı sağlar, Ar-Ge harcamalarının verimliliği izlenmelidir",
+        "Bağlı ortaklık statü değişiklikleri (Base İnteraktif %50,0001) → Konsolidasyon kapsamındaki şirketlerin finansal performansa etkisi incelenmelidir",
+        "Yapay zeka asistanı QODİ'nin ticari kullanıma açılması → Şirketin yeni gelir kalemleri oluşturma kapasitesini ve yazılım ürünlerinin ticarileşme hızını gösterir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "f955619a40a9254b",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Matriks Finansal Teknolojiler'in 01.01.2026-30.09.2026 dönemini kapsayan revize faaliyet raporu yayımlanmıştır. Raporda şirketin Ar-Ge projeleri, iştirak yapıları ve operasyonel kilometre taşları güncellenmiştir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709537": {
+      "analysis_points": [
+        "Özkaynak hesaplamasına dahil edilecek borçlanma aracı → Bankanın sermaye yeterlilik rasyosuna (SYR) katkısı hesaplanmalı",
+        "İhraç tutarı açıklanmadı → İhraç sonrası bankanın çekirdek sermaye rasyosundaki değişim izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "c5d177754e4f9ba2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Yapı ve Kredi Bankası A.Ş., yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanına ilişkin yönetim kurulu kararı almıştır. Bu tür ihraçlar genellikle sermaye yeterlilik rasyolarını (SYR) desteklemek amacıyla yapılmaktadır. İhraç tutarı ve koşulları bankanın sermaye yapısı için belirleyicidir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709540": {
+      "analysis_points": [
+        "Yurtdışı ihraç limiti → Bankanın döviz cinsi fonlama maliyeti ve vade yapısı izlenmeli",
+        "Sürdürülebilir/Yeşil/Mavi/Sosyal tema → Bankanın ESG skoruna ve fonlama maliyet avantajına etkisi takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "b4da9d0cd03a920c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Yapı ve Kredi Bankası A.Ş., yurtdışında sürdürülebilir/yeşil/mavi/sosyal borçlanma aracı ihraç limitine ilişkin yönetim kurulu kararı almıştır. İhraç detayları henüz açıklanmamıştır. Bankanın ESG (Çevresel, Sosyal, Yönetişim) temalı finansman kaynaklarına erişimi, fonlama maliyeti ve çeşitliliği açısından önemlidir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709542": {
+      "analysis_points": [
+        "Tutar açıklanmadı → İhraç belgesi ve SPK onaylı ihraç belgesi incelenerek borçlanma maliyeti ve vadesi takip edilmeli",
+        "Borçlanma aracı ihracı → Şirketin net borç/FAVÖK rasyosu üzerindeki etkisi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "ecf9f927d275ab68",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç detaylarının açıklanmaması nedeniyle belirsizlik"
+      ],
+      "summary": "Metgün Enerji Yatırımları A.Ş., borçlanma aracı ihracına ilişkin yönetim kurulu kararı almıştır. İhraç tavanı ve detaylarına ilişkin belge metni paylaşılmamıştır. Şirketin borçluluk yapısı ve finansman maliyetleri açısından ihraç tutarı ve vadesi kritik önem taşımaktadır.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
+    },
+    "1709548": {
+      "analysis_points": [
+        "İşlem iptali → Şirketin nakit girişi beklentisi ortadan kalktı, bilanço likidite projeksiyonlarını revize et",
+        "Ortaklık yapısı değişmedi → Yönetim kontrolü ve stratejik yönelimde mevcut durumun devamı beklenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "b68ad19cf01c5ea5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Stratejik ortaklık sürecinin başarısızlıkla sonuçlanması",
+        "Kapanış şartlarının sağlanamaması nedeniyle işlem iptali"
+      ],
+      "summary": "Platform Turizm Taşımacılık Gıda İnşaat Temizlik Hizmetleri Sanayi ve Ticaret A.Ş., 29.06.2026 tarihinde duyurulan %10,01 oranındaki pay devrinin, kapanış şartlarının yerine getirilmemesi nedeniyle iptal edildiğini açıkladı. Şirketin ortaklık yapısında herhangi bir değişiklik gerçekleşmemiştir. Stratejik bir ortaklık veya sermaye girişi beklentisinin sona ermesi, şirketin uzun vadeli finansal planlaması açısından önem arz etmektedir.",
+      "ts": "2026-12-09T19:01:05.539686+03:00"
     }
   },
-  "updated_at": "2026-12-09T18:01:02.474169+03:00",
+  "updated_at": "2026-12-09T19:01:05.539686+03:00",
   "version": 1
 }
