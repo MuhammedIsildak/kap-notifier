@@ -6760,8 +6760,143 @@
       "red_flags": [],
       "summary": "Dünya Holding A.Ş., Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komite Üyesi pozisyonuna atama yapıldığını 10.12.2026 tarihinde bildirmiştir. Yapılan bu açıklama güncelleme veya düzeltme niteliğinde olmayıp ertelenmiş bir açıklama da içermemektedir. Bu işlem rutin idari süreçler kapsamında yer almakta olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-10T16:01:05.548996+03:00"
+    },
+    "1709936": {
+      "analysis_points": [
+        "İhraç limiti ve öngörülen kupon oranı belirtilmedi → İhraç anındaki piyasa koşulları ve spreadler izlenmeli",
+        "Yurtdışı borçlanma → Bankanın döviz likiditesini ve dış borç servisi kapasitesini doğrudan etkiler"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "ffa48ba6dc4c890a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye İş Bankası A.Ş., yurt dışında tahvil veya bono ihracı gerçekleştirmek üzere Sermaye Piyasası Kurulu'na (SPK) başvuru yapmıştır. İşlem, bankanın dış borçlanma çevirme oranını ve döviz cinsinden likidite yönetimini desteklemektedir. Piyasa koşullarına bağlı olarak ihraç maliyeti bankanın net faiz marjını etkileyecektir.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709937": {
+      "analysis_points": [
+        "SPK başvurusu yapıldı, ihraç parametreleri belli değil → fiyatlandırma ve nakit girişi tarihi belirsiz, prospektüs/ilan takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "6534ced51b86f6bd",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Türkiye İş Bankası A.Ş. yurt dışında yeşil/sürdürülebilir/sosyal tahvil ve/veya finansman bonosu ihracı için SPK'ya başvuru yapacağını bildirdi. İhraç tavanı, vade, kupon ve zamanlama açıklanmamıştır.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709938": {
+      "analysis_points": [
+        "İhraç tutarı ve vade yapısı açıklanmadı → SPK başvuru onay süreci takip edilmeli",
+        "İpotek teminatlı menkul kıymet → Bankanın bilanço içi varlıklarının bir kısmının teminat olarak bloke edilmesine yol açar"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "08df43fcae3554e7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye İş Bankası A.Ş., yurt dışında ipotek teminatlı menkul kıymet (covered bond) ihracı amacıyla SPK'ya başvurduğunu bildirmiştir. Bu işlem bankanın yurtdışı borçlanma imkanlarını çeşitlendirmesi ve uzun vadeli likidite sağlaması açısından önem taşır. Aktif kalitesi ve teminat havuzu yapısını etkiler.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709944": {
+      "analysis_points": [
+        "Aday bağımsızlık kriterlerini sağlıyor → Kurumsal yönetim tebliğine uyum açısından engel yok",
+        "Rutin yönetim kurulu ataması → Finansal tablolar veya borç servisi üzerinde etkisi yok"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "9218a14f6f69c0af",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Galatasaray Sportif Sınai ve Ticari Yatırımlar A.Ş., yönetim kurulunda bağımsız üye olarak görev yapacak Hasan Murat Atay'ın bağımsızlık beyanını ve SPK onay sürecini duyurmuştur. Bu bildirim rutin bir kurumsal yönetim ve üye atama prosedürü niteliğindedir. Şirketin operasyonel veya finansal yapısı üzerinde doğrudan maddi bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709988": {
+      "analysis_points": [
+        "İhraç tavanı tutarı ve para birimi bildirimde yer almıyor → SPK onay belgesi beklenmeli",
+        "Katılım bankası fonlama yapısı → Likidite oranları ve fon toplama maliyetleri açısından izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "adc8ff8eeef95642",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Albaraka Türk Katılım Bankası A.Ş., kira sertifikası ihraç tavanına ilişkin yönetim kurulu kararı almıştır. Alınan karar bankanın katılım bankacılığı prensiplerine uygun fon toplama ve likidite yönetimi faaliyetlerinin devamını sağlamaktadır. Sermaye piyasalarından fon sağlama kapasitesini yansıtır.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709990": {
+      "analysis_points": [
+        "Portföy 2.93 mrd TL, YK onayı bekliyor → onay sonrası gerçekleşen satış tutarı ve hasar/kar etkisi bilançoya yansıyacak, oranlar (NPL, coverage) yeniden hesaplanmalı"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "5c44174dec984898",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "QNB Bank A.Ş. 2.931.774.981 TL tutarında kredi kartı, bireysel ve tüzel kredi alacaklarını 8 Aralık 2026 açık artırmasıyla varlık yönetim şirketlerine ihale etti. Satış Yönetim Kurulu onayına bağlıdır ve nihai tutar henüz kesinleşmemiştir.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709991": {
+      "analysis_points": [
+        "İhraç tavanı tutarı KAP özetinde belirtilmedi → İhraç limiti ve vadesi SPK başvuru detaylarından incelenmeli",
+        "Kira sertifikası ihracı → Şirketin fonlama maliyetini ve vade yapısını doğrudan etkiler"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "50ea0055c8ab5d4e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bereket Varlık Kiralama A.Ş., kira sertifikası ihraç tavanına ilişkin yönetim kurulu kararı almıştır. Bu işlem şirketin borçlanma tavanının yenilenmesine veya artırılmasına yönelik finansman hazırlığıdır. Likidite yönetimi ve borçlanma maliyetleri açısından takip edilmelidir.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709995": {
+      "analysis_points": [
+        "Portföy 1.39 mrd TL, YK onayı bekliyor → onay sonrası gerçekleşen satış tutarı ve hasar/kar etkisi bilançoya yansıyacak, oranlar (NPL, coverage) yeniden hesaplanmalı"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "1cc138c7becd4430",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Enpara Bank A.Ş. 1.385.840.130 TL tutarında kredi kartı ve bireysel kredi alacaklarını 8 Aralık 2026 açık artırmasıyla varlık yönetim şirketlerine ihale etti. Satış Yönetim Kurulu onayına bağlıdır ve nihai tutar henüz kesinleşmemiştir.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1709996": {
+      "analysis_points": [
+        "Belgede tutar, vade ve maliyet belirtilmemiş → etki hesaplanamıyor, KAP ekine bakılmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "04ac8c68e609a158",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Koç Finansman A.Ş. borçlanma aracı ihracı için Yönetim Kurulu kararı aldı. Belge metninde ihraç tavanı, araç türü, vade, faiz veya tutar bilgisi yer almamaktadır.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1710008": {
+      "analysis_points": [
+        "Tek üye istifa, neden ve yerine geçen belli değil → yönetim sürekliliği ve strateji üzerindeki etkisi izlenmeli, yeni atama KAP'tan takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "77f036a574b4c03c",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Galatasaray Sportif Sınai ve Ticari Yatırımlar A.Ş. Yönetim Kurulu üyesi Niyazi Yelkencioğlu istifa etmiştir. İstifa nedeni, yerine gelecek kişi veya yönetimdeki diğer değişiklikler bildirilmemiştir.",
+      "ts": "2026-12-10T17:00:58.636769+03:00"
     }
   },
-  "updated_at": "2026-12-10T16:01:05.548996+03:00",
+  "updated_at": "2026-12-10T17:00:58.636769+03:00",
   "version": 1
 }
