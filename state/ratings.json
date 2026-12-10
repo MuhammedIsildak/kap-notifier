@@ -1,25 +1,5 @@
 {
   "items": {
-    "1702946": {
-      "hash": "990c9cb673122a37",
-      "info": {
-        "action": "—",
-        "agency": "Turkrating",
-        "attachments": [
-          "4028328da1fcbb9e01a217a0a7bd0bc9"
-        ],
-        "current": "TR A-",
-        "details": [
-          "Kısa vadeli ulusal: TR A2"
-        ],
-        "entity": "Global Menkul Değerler A.Ş.",
-        "outlook": "Stabil",
-        "previous": "",
-        "red_flags": [],
-        "source": "Derecelendirme Sözleşmesinin Sona Ermesi Duyuru 26112026.pdf"
-      },
-      "ts": "2026-11-26T15:00:59.411367+03:00"
-    },
     "1702960": {
       "hash": "76dcf38281cdd7fb",
       "info": {
@@ -831,6 +811,6 @@
       "ts": "2026-12-04T19:01:02.809813+03:00"
     }
   },
-  "updated_at": "2026-12-10T12:01:00.403095+03:00",
+  "updated_at": "2026-12-10T15:01:02.988165+03:00",
   "version": 1
 }
