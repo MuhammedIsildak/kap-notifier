@@ -1,66 +1,5 @@
 {
   "items": {
-    "1702814": {
-      "analysis_points": [
-        "SPK onay süreci ve birleşme şartları açıklandı → Konsolide borç ve varlık dağılımındaki değişim netleşir",
-        "Birleşmeye konu olan şirketin büyüklüğü ve mali verileri belgede yok → Özkaynaklara ve net kâra etkisi SPK başvuru dokümanından incelenmeli"
-      ],
-      "category": "M&A",
-      "has_document": false,
-      "hash": "544e24c5835da6e0",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kolaylaştırılmış usulün gerekçeleri ve birleşilecek şirketin finansal durumu KAP özetinde belirtilmedi"
-      ],
-      "summary": "ANEL Elektrik Proje Taahhüt ve Ticaret A.Ş., kolaylaştırılmış usulde birleşme işlemleri için Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını 25.11.2026 tarihinde bildirdi. Bu kurumsal yapı değişikliği, grubun operasyonel ve konsolide finansal yapısını doğrudan etkileme potansiyeli taşıyor. İşlemin maliyet ve bilanço etkileri SPK onay süreci sonrasında netleşecek.",
-      "ts": "2026-11-25T23:01:01.553819+03:00"
-    },
-    "1702823": {
-      "analysis_points": [
-        "Pay devir bedeli açıklanmadı → işlem büyüklüğü ve özkaynak kârlılığına (ROE) katkısı netleştirilmeli",
-        "15 yıl münhasır dağıtım sözleşmesi → portföy yönetim ücreti gelirlerinin komisyon yapısındaki payı izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "697a3108a9308945",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Pay devir tutarı belirsiz → nakit girişinin bilançoya etkisi hesaplanamıyor",
-        "Kapanış koşullarının tamamlanması için ek süre gereksinimi var"
-      ],
-      "summary": "Yapı ve Kredi Bankası A.Ş., bağlı ortaklığı Yapı Kredi Portföy Yönetimi A.Ş. paylarının AZ International Holdings S.A.'ya devrine ilişkin Sermaye Piyasası Kurulu'nun izin verdiğini duyurmuştur. İşlem kapsamında Rekabet Kurulu izni ve bireysel muafiyet kararları daha önce alınmış olup, Dağıtım Sözleşmesi'nin imzalanması ve kapanış koşullarının tamamlanması beklenmektedir. Bu gelişme, bankanın iştirak portföyünü yeniden şekillendirirken 15 yıllık münhasır dağıtım anlaşmasıyla uzun vadeli komisyon gelir yapısını doğrudan etkileyecektir.",
-      "ts": "2026-11-26T09:01:00.173651+03:00"
-    },
-    "1702845": {
-      "analysis_points": [
-        "Yönetim kurulu üye sayısı 8 olarak belirlendi ve yeni üyeler atandı → Bankanın stratejik karar alma süreçlerindeki olası yön değişiklikleri takip edilmeli",
-        "QNB (Q.P.S.C.) 12.459.992.866,72 TL nominal pay ile sermayenin ezici çoğunluğunu temsil ediyor → Ana hissedarın stratejik kararları ve banka üzerindeki kontrol yapısı izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "b11fc299e261afe2",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Enpara Bank A.Ş.'nin 25 Kasım 2026 tarihli olağanüstü genel kurul toplantısında yönetim kurulu üye sayısı 8 olarak belirlenmiş ve Temel Güzeloglu, Ali Rashid A A Al-Mohannadi, Yzeed Sultan H.A. Al-Thani, Saleh Nofal, Dylan Cunningham, Cumhur Türkmen, Ahmet Alkan Altınsu ve Ahu Serter 3 yıl süreyle görev yapmak üzere seçilmiştir. Toplantıda ayrıca 2025 hesap dönemi Sürdürülebilirlik Raporu onaylanmış ve 2026 yılı için Güney Bağımsız Denetim denetçi olarak seçilmiştir. Bu yapısal ve idari kararlar bankanın kurumsal yönetim yapısını ve denetim süreçlerini şekillendirmektedir.",
-      "ts": "2026-11-26T10:00:58.031249+03:00"
-    },
-    "1702849": {
-      "analysis_points": [
-        "Sözleşme bedeli KDV dahil 2.214.000 USD → Proje tamamlama takvimine göre faturalandırma dönemi ve nakit giriş akışı takip edilmeli",
-        "İşin tarafları Gelişim Yapı Sanayi ve Ticaret A.Ş. – Ardalya İnşaat A.Ş. Adi Ortaklığı → Hakediş ödemelerinin tahsilat süreci ve karşı tarafın mali riskleri izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "8837f83b396535e8",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Link Bilgisayar Sistemleri Yazılımı ve Donanımı A.Ş., Gelişim Yapı ve Ardalya İnşaat Adi Ortaklığı ile İstanbul Havalimanı OC Otopark ve Ofis Binası Projesi kapsamında KDV dahil 2.214.000 USD bedelli sözleşme imzalamıştır. Proje, otopark otomasyonu, akıllı sensörler ve plaka tanıma teknolojileri gibi teknoloji altyapısı çözümlerini içermektedir. Bu büyüklükteki teknoloji sözleşmesi şirketin yüksek katma değerli büyüme stratejisi ve gelecekteki operasyonel performansı açısından önem taşımaktadır.",
-      "ts": "2026-11-26T10:00:58.031249+03:00"
-    },
     "1702871": {
       "analysis_points": [
         "2027 sonu hedefi ~25 milyon ABD Doları ciro → Şirketin konsolide gelir büyümesine ve coğrafi çeşitliliğine katkı sağlar",
@@ -6860,8 +6799,56 @@
       "red_flags": [],
       "summary": "Atakey Patates Gıda Sanayi ve Ticaret A.Ş., 23.11.2026 tarihinde gerçekleştirilen Olağanüstü Genel Kurul toplantısına ilişkin hazır bulunanlar listesi ve tescil bilgilerini bildirdi. Şirketin mevcut sermayesi 138.768.000 TL olup toplantıda 110.544.028 pay temsil edildi. Bu bildirim rutin bir genel kurul prosedürü olup şirketin kredi profili veya finansal yapısı üzerinde doğrudan maddi bir etkisi bulunmamaktadır.",
       "ts": "2026-12-09T23:00:58.561876+03:00"
+    },
+    "1709633": {
+      "analysis_points": [
+        "Sözleşme bedeli açıklanmadı → konsolide cirosuna ve FAVÖK'e katkısı belirsiz, KAP ekleri veya bilanço dönemi incelenmeli",
+        "2027 sezonu için yenilendi → nakit akışı ve tahsilat vade yapısı 2027 faaliyet sonuçlarında izlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "3125501dc803a2b3",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarı ve finansal büyüklüğü açıklanmadı"
+      ],
+      "summary": "DCT Trading Dış Ticaret A.Ş.'nin bağlı ortaklığı YAKA IKE, OGL Food Trade ile 2027 sezonu için taze meyve-sebze tedarik anlaşmasını yeniledi. Anlaşma kapsamında LIDL ve KAUFLAND gibi uluslararası süpermarket zincirlerine kiraz ve yaban mersini başta olmak üzere ürün tedariki sağlanacak. Sözleşme tutarı açıklanmadı; ancak büyük ölçekli küresel perakendecilere tedarik zinciri sürekliliği sağlaması açısından operasyonel görünüm için önemlidir.",
+      "ts": "2026-12-10T10:01:05.596297+03:00"
+    },
+    "1709635": {
+      "analysis_points": [
+        "Ek süre tarihi 09.01.2027 olarak belirlendi → finansal tablolar bu tarihe kadar açıklanmazsa regülasyon yaptırımları gündeme gelebilir",
+        "Raporlama gecikmesi yaşandı → bilançodaki borçluluk ve likidite metrikleri piyasa tarafından daha geç görülecek"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "2b1be6657c1a43d3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "30.09.2026 tarihli finansal raporlar için ek süre talep edildi"
+      ],
+      "summary": "Sermaye Piyasası Kurulu (SPK), Tera Yatırım Teknoloji Holding A.Ş.'nin 30.09.2026 tarihli finansal raporlarının KAP'a bildirim süresini 09.01.2027 tarihine kadar (dahil) uzattı. Ek süre verilmesi, şirketin finansal raporlama sürecinde olağan dışı bir durum veya gecikme yaşandığına işaret eder. Finansal tabloların zamanında açıklanamaması piyasa şeffaflığını etkiler.",
+      "ts": "2026-12-10T10:01:05.596297+03:00"
+    },
+    "1709639": {
+      "analysis_points": [
+        "Tedarik anlaşmasının finansal büyüklüğü açıklanmadı → şirketin gelir tablosuna ve yenilenebilir enerji segmenti kârlılığına etkisi hesaplanamıyor",
+        "Uzun vadeli iş birliği kararı alındı → kapasite kullanım oranı ve yatırım harcaması (capex) gereksinimi takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "ce6cd655ebfae089",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarı, süresi ve hacmi belirsiz"
+      ],
+      "summary": "Pasifik Holding A.Ş.'nin bağlı ortaklığı ADEN Pellet Yenilenebilir Enerji Sanayi ve Ticaret A.Ş., İtalyan bir şirket ile uzun dönemli pellet tedarik anlaşması imzaladı. 2026 yılında başlayan iş birliği uzun vadeli olarak sürdürülecek. Sözleşme kapsamında herhangi bir finansal tutar veya miktar bilgisi paylaşılmadı.",
+      "ts": "2026-12-10T10:01:05.596297+03:00"
     }
   },
-  "updated_at": "2026-12-09T23:00:58.561876+03:00",
+  "updated_at": "2026-12-10T10:01:05.596297+03:00",
   "version": 1
 }
