@@ -1,250 +1,5 @@
 {
   "items": {
-    "1702980": {
-      "analysis_points": [
-        "Tasfiye memurlarına net 200.000 TL huzur hakkı belirlendi → Tasfiye süresince nakit çıkışı yaratacak idari giderler izlenmeli",
-        "Personel yasal haklarının erken ödenmesi kararlaştırıldı → Kıdem ve ihbar tazminatları için gereken nakit çıkışı tasfiye fonlarından karşılanacak"
-      ],
-      "category": "TMSF/devir",
-      "has_document": true,
-      "hash": "a85514b4eee356b1",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Faaliyet izninin iptali nedeniyle tasfiye kararının resmen tescili",
-        "Yönetim kurulu üyelerinin istifaları ve yönetim yapısının tasfiye odaklı değişmesi"
-      ],
-      "summary": "Tasfiye Halinde Golden Global Yatırım Bankası A.Ş.'nin 16.11.2026 tarihli Olağanüstü Genel Kurulunda, bankanın faaliyet izninin kaldırılması nedeniyle tasfiye kararı alınmış ve tasfiye memurları atanmıştır. Ayrıca görevde kalan personelin kıdem, ihbar ve yasal haklarının erken ödenmesine ve tasfiye memurlarına net 200.000 TL huzur hakkı ödenmesine karar verilmiştir.",
-      "ts": "2026-11-26T18:01:05.590361+03:00"
-    },
-    "1702988": {
-      "analysis_points": [
-        "Faaliyet izni kaldırıldı → Bankacılık operasyonları tamamen durdu, tasfiye süreci yürütülüyor",
-        "1.650.000.000 TL ödenmiş sermaye → Tasfiye masraf ve borçları düşüldükten sonra ortaklara kalacak tasfiye payı takip edilmeli"
-      ],
-      "category": "TMSF/devir",
-      "has_document": true,
-      "hash": "0f58ecd827d4c11d",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Bankacılık Kanunu 71/1-c kapsamında faaliyet izninin kaldırılması",
-        "Şirketin tasfiye sürecine girmesi ve faaliyetlerin durması"
-      ],
-      "summary": "Tasfiye Halinde Golden Global Yatırım Bankası A.Ş., BDDK'nın 04.11.2026 tarihli ve 11593 sayılı kararı ile 5411 sayılı Bankacılık Kanunu'nun 71'inci maddesinin birinci fıkrasının (c) bendi kapsamında faaliyet izninin kaldırılması sonrasında 16.11.2026 tarihli Olağanüstü Genel Kurul kararıyla tasfiye sürecine girmiştir. Bu gelişme şirketin bankacılık faaliyetlerinin tamamen sonlandığını ve tasfiye işlemlerine başlandığını göstermektedir.",
-      "ts": "2026-11-26T18:01:05.590361+03:00"
-    },
-    "1703001": {
-      "analysis_points": [
-        "SPK ihraç tavanı onaylandı → Şirket piyasa koşullarına göre borçlanma aracı ihraç edebilir",
-        "Belgede net ihraç tutarı belirtilmemiş → İhraç limiti ve vadesi için SPK onaylı ihraç belgesi incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "c153aa84dd1213c0",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Deniz Faktoring A.Ş., ihraç tavanına ilişkin SPK onay süreçlerini tamamlamış olup, sisteme yüklenen belgelerle ihraç tavanı onayına dair doğrulama kodları paylaşılmıştır. Bu gelişme şirketin borçlanma araçları ihracı yoluyla likidite temin etme kapasitesini yasal olarak desteklemektedir.",
-      "ts": "2026-11-26T18:01:05.590361+03:00"
-    },
-    "1703005": {
-      "analysis_points": [
-        "80.000.000 TL sermaye üzerinden toplantı nisabı sağlandı → Kurumsal yönetim ve genel kurul onay süreçleri rutin şekilde tamamlandı",
-        "Bağımsız denetim raporu onaylandı → Mali tablolar ve sürdürülebilirlik raporu genel kurulca kabul edildi"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "cf1e2d4595728b39",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Ulusoy Elektrik İmalat Taahhüt ve Ticaret A.Ş., 26.10.2026 tarihinde gerçekleştirilen 2025 faaliyet yılına ilişkin olağan genel kurul toplantısı tutanağını ve kararlarını açıklamıştır. Toplantıda yönetim kurulu faaliyet raporu, finansal tablolar ve sürdürülebilirlik raporuna ilişkin sınırlı güvence denetimi raporu ortakların bilgisine sunularak onaylanmıştır.",
-      "ts": "2026-11-26T18:01:05.590361+03:00"
-    },
-    "1703041": {
-      "analysis_points": [
-        "Ödenmiş sermaye 1.700.000.000 TL artışla 4.750.000.000 TL'ye ulaşıyor → Sermaye yeterlilik rasyoları güçlenir",
-        "BDDK izni alındı → Sermaye artırım sürecinin tamamlanması için yasal süreçler takip edilmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "67240b2675aaa76e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Burgan Bank A.Ş., kayıtlı sermaye tavanı içerisinde ödenmiş sermayesini 1.700.000.000 TL artırarak 3.050.000.000 TL'den 4.750.000.000 TL'ye yükseltmek amacıyla BDDK'dan gerekli izni almış ve 25.11.2026 tarihli yönetim kurulu kararıyla süreci yenilemiştir. Bu sermaye artırımı bankanın özkaynak tabanını güçlendirme ve yasal sermaye yeterlilik rasyolarını destekleme amacını taşımaktadır.",
-      "ts": "2026-11-26T18:01:05.590361+03:00"
-    },
-    "1703053": {
-      "analysis_points": [
-        "Poliçe teminatı 10.000.000 ABD doları → şirket sermayesinin %25'lik yasal eşik sınırı ile uyumu korunuyor",
-        "12.11.2027 geçerlilik bitiş tarihi → gelecek yıl aynı dönemde poliçe yenileme maliyeti takip edilecek"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "db244911150d0fb3",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türker Vangölü Enerji Yatırım A.Ş., SPK Kurumsal Yönetim Tebliği gereğince 12.11.2026-12.11.2027 dönemi için Yönetici Sorumluluk Sigortası yaptırmıştır. Söz konusu sigorta poliçesi 10.000.000 ABD dolarına kadar teminat sağlamaktadır. İşlem, mevzuata uyum niteliğinde rutin bir idari uygulamadır.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703055": {
-      "analysis_points": [
-        "İhraç tavanı tutarı ve vadesi açıklanmadı → fonlama maliyeti ve vade yapısı belirsiz, SPK onaylı ihraç belgesi beklenmeli",
-        "İhraç edilecek kira sertifikalarının toplam büyüklüğü → ana ortak Halkbank'ın fonlama maliyeti ve bilanço dışı yükümlülükleri üzerinden takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "077fa78e6bc8a2fa",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "HALK VARLIK KİRALAMA A.Ş., 26.11.2026 tarihinde kira sertifikası ihracına ilişkin yönetim kurulu kararı alarak ihraç tavanı için başvuru sürecini başlatmıştır. Bu işlem, şirketin borçlanma araçları yoluyla likidite temin etme faaliyetinin rutin bir parçasıdır. Bildirimde ihraç tutarı, vadesi veya faiz/getiri oranına ilişkin herhangi bir sayısal veri yer almamaktadır.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703056": {
-      "analysis_points": [
-        "Sözleşme bedeli KDV hariç 3.925.000 Avro → iştirakin döviz bazlı ciro büyümesine ve proje portföyüne katkı sağlar",
-        "İşin kapsamı sinyalizasyon ve haberleşme altyapısı → taahhüt edilen teknik işlerin takvimi ve nakit akışı projeksiyona dahil edilmelidir",
-        "İştirak üzerinden yürütülen proje → konsolide finansallara yansıma büyüklüğü pay oranı çerçevesinde izlenmelidir"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "b92ffc73fbc37557",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Pasifik Eurasia Lojistik iştiraki Metrosis İnşaat Mühendislik A.Ş., Altunizade–Bosna Bulvarı Raylı Sistem Hattı'nın sinyalizasyon, haberleşme altyapısı ve elektronik kontrol sistemleri işleri için alt yüklenici sözleşmesi imzalamıştır. Söz konusu sözleşmenin bedeli KDV hariç 3.925.000 Avro olarak belirlenmiştir. Bu gelişme iştirak bazında yeni iş ilişkisi ve döviz bazlı gelir yaratılması açısından önem arz etmektedir.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703059": {
-      "analysis_points": [
-        "2.000.000.000 TL tutarında tahsisli sermaye artırımı → şirketin bilanço üzerindeki kısa/uzun vadeli borç yükünü ve finansman giderlerini azaltır",
-        "Yaşar Holding A.Ş.'nin muaccel alacakları sermayeye dönüştürülüyor → şirketin kısa vadeli yükümlülükleri özkaynağa dönüşerek kaldıraç oranlarını doğrudan iyileştirir",
-        "Ziraat Yatırım ile aracılık sözleşmesi imzalandı → SPK onay süreci ve toptan satış fiyatının baz fiyat/nominal değer üzerindeki oluşumu takip edilmelidir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "b830f5c93e395514",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Mevcut ortakların rüçhan haklarının kısıtlanması suretiyle sermaye artırımı yapılması",
-        "Ana ortağın muaccel alacaklarının sermayeye dönüştürülmesi suretiyle borç tasfiyesi"
-      ],
-      "summary": "Viking Kağıt ve Selüloz A.Ş. yönetimi, özkaynak yapısını güçlendirmek amacıyla 42.000.000 TL olan çıkarılmış sermayesini, rüçhan haklarını kısıtlayarak ana ortak Yaşar Holding A.Ş.'nin nakden aktardığı ve muaccel olan alacaklarına istinaden artırma kararı almıştır. Toplam satış hasılatı 2.000.000.000 TL olacak şekilde, Ziraat Yatırım aracılığıyla tahsisli satış yöntemiyle gerçekleştirilecek işlem için SPK onayına başvurulacaktır. İhraç edilecek paylar Borsa'da işlem görebilir nitelikte olacaktır.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703060": {
-      "analysis_points": [
-        "Şirket sermaye ödemesi yapmadı ve taşınmaz bedeli yükümlülüğü yok → şirketin nakit akışı veya borç yapısı üzerinde doğrudan bir nakit çıkışı yaratmaz",
-        "Pay devir görüşmeleri devam ediyor → devrin tamamlanması halinde şirketin varlık portföyü ve stratejik odak dağılımı değişecektir",
-        "Eteleme kararı SPK yazısıyla sonlandırıldı → ilerleyen dönemde olası idari veya regülasyon denetimleri açısından izlenmelidir"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "2b52d11117a634ab",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Özel durum açıklamasının 12.08.2025 tarihinden 26.11.2026'ya kadar ertelenmiş olması ve SPK yazısıyla açıklanması",
-        "Ortaklık yapısındaki pay devir süreçlerinin tapu devrine bağlı olarak bekletilmesi"
-      ],
-      "summary": "Vera Konsept GYO, Özelleştirme İdaresi Başkanlığı'nın ihalesini kazanan ortak girişim grubu kapsamında Alves Yatırım ve İnşaat A.Ş.'de 24.08.2025 tarihinde %48 oranında pay sahibi olmuştur. Şirket, Kartal arazisine odaklanma stratejisi çerçevesinde bu şirketteki payların devrine yönelik görüşmeler yürüttüğünü ve bilginin SPK'nın 28.10.2026 tarihli yazısı üzerine açıklandığını bildirmiştir. İşleme ilişkin olarak Vera Konsept GYO'nun herhangi bir sermaye ödemesi veya taşınmaz bedeli yükümlülüğü bulunmamaktadır.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703061": {
-      "analysis_points": [
-        "APK Gıda sermayesi 40.250.000 TL'ye ulaştı → bağlı ortaklığın fon ihtiyacı ana ortaklık kaynaklarıyla fonlandı",
-        "25.11.2026 tescil tarihi → bilançoda özkaynak kalemlerindeki değişim 2026/12 döneminde görülecek"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "5e819480fb5ba585",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Baydöner Restoranları A.Ş.'nin %100 bağlı ortaklığı APK Gıda Sanayi ve Ticaret A.Ş., ödenmiş sermayesini 250.000 TL'den 40.250.000 TL'ye yükseltmiştir. 40.000.000 TL tutarındaki nakdi artırım süreci tamamlanarak 25.11.2026 tarihli Türkiye Ticaret Sicili Gazetesi'nde tescil edilmiştir. Bu sermaye artırımı bağlı ortaklığın finansal yapısının güçlendirilmesi açısından önem arz etmektedir.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703063": {
-      "analysis_points": [
-        "Ana ortaklığın nakdi katılım tutarı 3.373.500 TL → Karel Elektronik'in kısa vadeli nakit çıkışı yaratır",
-        "Bağlı ortaklık sermayesi 10.000.000 TL'ye çıktı → bağlı ortaklığın finansal yapısı ve borçluluk durumu konsolide raporda izlenmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "3e2fd1c498e88111",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Karel Elektronik Sanayi ve Ticaret A.Ş., %52,60 oranında iştirak ettiği bağlı ortaklığı Karel İletişim Hizmetleri A.Ş.'nin sermaye artırımına katılmıştır. Bağlı ortaklığın 3.586.500 TL olan sermayesi nakden 6.413.500 TL artırılarak 10.000.000 TL'ye çıkarılmış olup, ana ortaklık bu artırıma payı oranında 3.373.500 TL nakit katılım sağlamıştır. Bu işlem ana şirketin nakit pozisyonunda sınırlı da olsa bir nakit çıkışına neden olmuştur.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703074": {
-      "analysis_points": [
-        "İhraç tavanı tutarı metinde geçmiyor → SPK belgesi detayları incelenmeli",
-        "Borçlanma aracı ihracı yapılacaksa piyasa faiz oranları ve vadesi holdingin finansman maliyetini doğrudan etkiler"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "24ca5ddd63996e4d",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhracın tutarı, vadesi ve faiz oranı metinde belirtilmedi"
-      ],
-      "summary": "Global Yatırım Holding A.Ş. tarafından ihraç tavanına ilişkin SPK onayı ve ihraç belgesi alınmıştır. İlgili bildirim metninde doğrulama kodları yer almakta olup, borçlanma aracı ihracı için yasal zemin oluşturulmuştur. Bu bildirim yeni bir ihraç kararından ziyade operasyonel bir ihraç tavanı onay aşamasını göstermektedir.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703077": {
-      "analysis_points": [
-        "Yatırım tutarı açıklanmadı → başlangıç sermayesi ve nakit çıkışı bilinmiyor, KAP ekine veya bilançoya bakılmalı",
-        "Madrid'de %100 ortaklık ile yeni şirket kuruluşu → 2027/2028 döneminde operasyonel giderlerin konsolide finansallara yansıması beklenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "0fa402c8bacb3bc2",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kuruluş sermayesi veya yatırım tutarı açıklanmadı"
-      ],
-      "summary": "Koleksiyon Mobilya Sanayi A.Ş., uluslararası büyüme stratejisi kapsamında İspanya'nın Madrid şehrinde %100 bağlı ortaklık statüsünde yeni bir limited şirket kurulmasına karar vermiştir. 26.11.2026 tarihli yönetim kurulu kararıyla hayata geçirilen bu yatırım, şirketin Avrupa pazarındaki varlığını güçlendirmeyi ve ihracat büyümesini desteklemeyi amaçlamaktadır. Yatırımın sermaye veya kuruluş maliyetine ilişkin bir tutar metinde yer almamaktadır.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703085": {
-      "analysis_points": [
-        "SPK olumsuz görüş bildirmedi → genel kurul onayına sunulması için süreç tamamlanmıştır",
-        "Bağımsız üye adaylığı onaylandı → kurumsal yönetim komitelerinin yapısını etkileyecektir",
-        "Doğrudan finansal etki yok → rutin idari işlemdir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "2e0a13afa2c59d95",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Batıçim Batı Anadolu Sanayi ve Ticaret A.Ş.'nin bağımsız yönetim kurulu üye adayı Rengin Akıllıoğlu hakkında, Sermaye Piyasası Kurulu tarafından kurumsal yönetim ilkesindeki şartları taşıdığı dikkate alınarak herhangi bir olumsuz görüş bildirilmemesine karar verilmiştir. Bu bildirim idari ve rutin bir yönetim kurulu adaylık onay sürecidir. Şirketin mali yapısına veya borç servis kapasitesine doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
-    "1703086": {
-      "analysis_points": [
-        "SPK olumsuz görüş bildirmedi → genel kurulda bağımsız üye seçimi için yasal engel kalmamıştır",
-        "Adaylık süreci tamamlandı → olağan genel kurul gündem maddesi olarak oylanacaktır",
-        "Finansal tabloya etkisi bulunmuyor → rutin kurumsal yönetim prosedürüdür"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "fffd5da8c90ee0d8",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Batıçim Çimento Sanayi A.Ş.'nin bağımsız yönetim kurulu üye adayı Rengin Akıllıoğlu hakkında, Sermaye Piyasası Kurulu tarafından Kurumsal Yönetim İlkeleri kapsamında herhangi bir olumsuz görüş bildirilmemesine karar verilmiştir. Açıklama sıradan bir kurumsal yönetim ve adaylık onay sürecini içermektedir. Şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-26T19:00:58.321494+03:00"
-    },
     "1703101": {
       "analysis_points": [
         "Yatırım amaçlı gayrimenkuller 141 milyon TL'den 11,1 milyar TL'ye yükseldi → Değerleme yöntemi ve bağımsız ikinci değerleme raporu incelenmeli, operasyonel nakit yaratma kapasitesi ile varlık tabanı ayrıştırılmalıdır",
@@ -6894,8 +6649,226 @@
       "red_flags": [],
       "summary": "Aktif Bank Sukuk Varlık Kiralama A.Ş. tarafından ihraç tavanına ilişkin başvuru yapılmış ve onaylanmıştır. Bu gelişme, şirketin ilerleyen dönemde sukuk ihraç ederek fonlama yaratma kapasitesini ve likidite yönetim esnekliğini belirler. Şirketin borçlanma araçları piyasasındaki operasyonel altyapısını güncel tutmasını sağlar.",
       "ts": "2026-12-10T18:01:03.041906+03:00"
+    },
+    "1710094": {
+      "analysis_points": [
+        "İşlem tutarı açıklanmadı → etki hesaplanamıyor, KAP ekine veya ihraç belgesine bakılmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "07452962ca73027d",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İnfo Yatırım Menkul Değerler A.Ş., 10.12.2026 tarihinde finansman bonosu geri alımı ile ilgili yönetim kurulu kararı almıştır. Bildirim metninde işlem tutarı, vadesi veya nominal değeri gibi sayısal detaylar yer almamaktadır. Rutin bir sermaye piyasası aracı operasyonu olup şirketin kredi profilinde doğrudan ani bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710095": {
+      "analysis_points": [
+        "Belge metni yok → atananların deneyimi, lisans durumu ve hiyerarşik değişiklik incelenemiyor",
+        "Genel Müdür değişimi varsa → strateji/operasyon sürekliliği riski izlenmeli",
+        "SPK onayı gerekirse → görev başlangıcı gecikebilir, geçiş yönetimi takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": false,
+      "hash": "e4c6036bd1e849b5",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "A1 Capital Yatırım Menkul Değerler A.Ş., Genel Müdür ve Genel Müdür Yardımcısı atamaları yaptığını bildirdi. Belge metni sağlanmadığı için atanan isimler, önceki görevlilerin ayrılma nedenleri ve SPK/BDDK onay süreçleri hakkında bilgi yok. Menkul kıymet şirketlerinde rutin yönetim kadrosu değişikliği olarak değerlendirilir.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710100": {
+      "analysis_points": [
+        "Tutar ve yöntem belirtilmedi → konsolide özkaynak ve nakit pozisyonuna etkisi hesaplanamıyor",
+        "Bedelli ise Turkcell nakit çıkışı → serbest nakit akışına etki ölçülmeli",
+        "Bedelsiz ise reel kaynak kullanımı yok → borç/özkaynak oranına etkisi sınırlı"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "b41d2ccbea532ee8",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Turkcell İletişim Hizmetleri A.Ş., bağlı ortaklığı Turktell Bilişim Servisleri A.Ş.'de sermaye artırımı gerçekleştirdi. KAP özeti ve belge metni tutar, yöntem (bedelli/bedelsiz), fon kaynağı ve Turkcell'in ödenek payı gibi kritik finansal detayları içermemektedir. Etki, artırım büyüklüğüne ve finansman yapısına bağlı olarak değişecektir.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710105": {
+      "analysis_points": [
+        "Belge metni yok → aday profili, bağımsızlık raporu ve komite dağılımı incelenemiyor",
+        "SPK onayı alındı → resmi atama Genel Kurul onayına kalıyor, tarih belirsiz",
+        "Bağımsız üye sayısı/oranı değişimi yoksa → kurumsal yönetim skoruna etkisi sıfır"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": false,
+      "hash": "1530e9a8d5cf50d2",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Koç Holding A.Ş., bağımsız yönetim kurulu üye adayıyla ilgili SPK başvurusunun sonuçlandığını duyurdu. Belge metni sağlanmadığı için aday kimliği, bağımsızlık kriterleri veya kurul kompozisyonundaki değişiklik detayları değerlendirilemedi. Bu, kurumsal yönetim rutinine giren standart bir prosedür bildirimidir.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710109": {
+      "analysis_points": [
+        "Görüşmeler devam ediyor → nihai sözleşme imzalanana kadar cirowa katkı sıfır",
+        "Tutar ve marj bilgisi yok → FAVÖK ve nakit akışı etkisi modellenemez",
+        "10.04.2025'ten beri 8+ ay geçti → görüşme süresi uzuyor, sonuçlanma olasılığı/zeitini KAP takibiyle doğrula"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "b4544101dd6b9811",
+      "materiality": "normal",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "MobilTel İletişim Hizmetleri A.Ş., 10.04.2025 tarihinde başladığı Çin merkezli üreticilerle tedarik zinciri ve dağıtım görüşmelerinin devam ettiğini bildirdi. Narwal markalı ürünlerin Türkiye distribütörlüğü kapsamında yapılan görüşmeler henüz nihai anlaşma veya sözleşme imzalama aşamasına gelmemiştir. Tutar, süre ve mali koşullar açıklanmamış olup, bu aşamada gelir veya nakit akışı etkisi ölçülemez.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710119": {
+      "analysis_points": [
+        "BDDK onayı bekleniyor → atama resmileşene kadar görev başlangıç tarihi belirsiz",
+        "Hazine ve uluslararası bankacılık sorumluluğu → likidite ve karşılıklı ilişki yönetiminde süreklilik izlenmeli",
+        "Önceki görevli hakkında bilgi verilmedi → devir sürecindeki operasyonel risk düşük, takip yeterli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "31cd67dabc80fe9c",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Albaraka Türk Katılım Bankası A.Ş., 10.12.2026 tarihinde Yalkın Vanlı'yı Hazine ve Uluslararası Bankacılık İş Ailesinden sorumlu Genel Müdür Yardımcısı olarak atadı. Atama, BDDK onayı koşuludur ve olumsuz görüş bildirilmemesi kaydıyla yürürlüğe girecektir. Bu, rutin bir yönetim kadrosu değişikliğidir ve bankanın finansal profilini veya kredi riskini doğrudan etkilemez.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710132": {
+      "analysis_points": [
+        "Mevcut sermaye 2.875.000.000 TL, artış 1.000.000.000 TL → sermaye tabanı %34.78 oranında büyüyor",
+        "BDDK ve Ticaret Bakanlığı onayı bekleniyor → onay süreci tamamlanana kadar tescil gerçekleşemez"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "3614f10620a06085",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Tam Finans Faktoring A.Ş., 27.11.2026 tarihli yönetim kurulu kararıyla esas sermayesini 2.875.000.000 TL'den 3.875.000.000 TL'ye çıkarma kararı almıştır. 1.000.000.000 TL tutarındaki bu artırım BDDK ve Ticaret Bakanlığı onay süreçlerine tabiidir. Şirketin özkaynak tabanını güçlendirerek kaldıraç oranlarını ve fonlama kapasitesini doğrudan destekler.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710135": {
+      "analysis_points": [
+        "Kurulu güç 6.000 kW → Yatırım maliyeti ve öz tüketim oranı finansal tablolardaki enerji giderleri kalemi üzerinden izlenmeli",
+        "Süreç ilgili kurumların değerlendirmesine bağlı → İzin ve onay süreçlerinin tamamlama takvimi takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "104a32a8915133f3",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Lila Kağıt Sanayi ve Ticaret A.Ş., üretim tesislerindeki enerji tüketiminin bir kısmını yenilenebilir kaynaklardan karşılamak amacıyla Manisa ili Köprübaşı ilçesinde 6.000 kW kurulu güce sahip arazi tipi güneş enerjisi santrali (GES) yatırımı yapılmasına karar vermiştir. Gerçekleştirilecek bu capex yatırımı, şirketin enerji maliyetlerini optimize etme stratejisi açısından önem taşımaktadır.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710136": {
+      "analysis_points": [
+        "Taşınmaz yüzölçümü 26.958,33 m² → Proje portföyünden çıkması beklenen gayrimenkul varlığı portföy değerlemesini etkileyecek",
+        "Ödenen tutarlar için yasal iade süresi doldu ve dava açıldı → Şirket bilançosunda alacak olarak takip edilecek tutarın tahsilat süreci izlenmeli"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "d6aa82e26899a1a3",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Ödeme yükümlülüklerinin yerine getirilememesi ve sözleşmenin feshi",
+        "Ödenen tutarların iadesi için ihtarnamenin karşılıksız kalması ve hukuki sürece geçilmesi"
+      ],
+      "summary": "Vera Gayrimenkul Yatırım Ortaklığı A.Ş., Özelleştirme İdaresi Başkanlığı (ÖİB) ile 02.09.2024 tarihinde imzalanan 26.958,33 m² büyüklüğündeki Kartal Çavuşoğlu Mahallesi taşınmaz satış sözleşmesinin ödeme yükümlülüklerinin yerine getirilememesi nedeniyle feshedildiğini bildirmiştir. Şirket bugüne kadar ödenen tutarların yasal faiziyle iadesi için ihtarnamede tanınan sürenin dolmasının ardından yasal yollara başvurmuş olup, bu durum şirketin nakit akışı ve varlık yapısı üzerinde olumsuz etki yaratmaktadır.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710145": {
+      "analysis_points": [
+        "Portföy anapara büyüklüğü 130 milyon TL → İptal nedeniyle bu portföyden beklenen tahsilat akışı gerçekleşmeyecek",
+        "Burgan Bank satıştan vazgeçti → GSD Varlık Yönetim'in faaliyet hacmi ve alternatif ihale fırsatlarına odaklanması gerekecek"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "967b99d889f0dd1f",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "GSD Holding A.Ş.'nin bağlı ortaklığı GSD Varlık Yönetim A.Ş.'nin Burgan Bank A.Ş. tarafından 04.12.2026 tarihinde düzenlenen ihalesini kazandığı 130 milyon TL anaparaya sahip tahsili gecikmiş alacak portföyü alımından bankanın kararıyla vazgeçilmiştir. Bu gelişme, varlık yönetim şirketinin kısa vadeli portföy büyüme beklentisini ve öngörülen nakit tahsilat projeksiyonlarını sınırlamaktadır.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710146": {
+      "analysis_points": [
+        "Nominal değer 13.000.000 ABD Doları, toplam ödeme 13.158.166,67 ABD Doları → 2029 vadeli borç stoku bu tutarda azaltıldı",
+        "Nakit çıkışı 13.158.166,67 ABD Doları → kısa vadeli likidite ve döviz pozisyonu buna göre güncellenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "6ff581ba9cb82d4b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Telekomünikasyon A.Ş., 10.12.2026 tarihinde 13.000.000 ABD Doları nominal değerindeki 2029 vadeli Eurobond'unu 100,725 fiyattan geri satın almıştır. Kupon tahakkuku dahil ödenecek toplam tutar 13.158.166,67 ABD Doları'dır. Bu işlem şirketin döviz cinsi borç stokunu ve gelecekteki faiz yükünü azaltırken nakit pozisyonunda karşılık bulur.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710149": {
+      "analysis_points": [
+        "Alkim Kağıt sermayesi 735 mn TL'den 1.010,625 mn TL'ye çıkıyor → 275,625 mn TL'lik toplam artırım içinde rüçhan hakkı kullanımı izlenmeli",
+        "Halka arz sonrası satılamayan paylar 3 iş günü içinde ana ortak tarafından ödenecek → Ana ortak bilançosunda likidite ve nakit akışı projeksiyonları güncellenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "597ee80ce8a3ff56",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bağlı ortaklık sermaye artırımında ana ortak için potansiyel nakit çıkışı riski",
+        "Halka arzda satılamayan payların tamamının satın alınma taahhüdü"
+      ],
+      "summary": "Alkim Alkali Kimya A.Ş., bağlı ortaklığı Alkim Kağıt Sanayi ve Ticaret A.Ş.'nin 735.000.000 TL olan esas sermayesinin 275.625.000 TL artırılarak 1.010.625.000 TL'ye çıkarılması sürecinde, rüçhan hakları sonrasında satılamayan payların tamamını halka arz fiyatı ortalamasından aşağı olmamak üzere nakden satın alacağını taahhüt etmiştir. Bu durum, ana ortak Alkim Alkali Kimya'nın bağlı ortaklığına yönelik nakit çıkışı yaratabilecek ek bir finansal taahhüt altına girdiğini göstermektedir.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710155": {
+      "analysis_points": [
+        "İhraç tutarı ve vadesi belgede belirtilmemiş → dış borç maliyeti ve refinansman riski hesaplanamıyor"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "53430eb8a223fb0c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Qua Granite Hayal Yapı ve Ürünleri Sanayi Ticaret A.Ş., yurt dışı borçlanma aracı ihracına ilişkin ihraç tavanı başvurusunda bulunmuştur. Belge metni bulunmadığından ihraç tutarı ve koşulları net değildir. Yurt dışı borçlanma planı şirketin döviz cinsi borç yapısını ve vade profilini etkileyebilecek niteliktedir.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710156": {
+      "analysis_points": [
+        "Tutar ve vade bilgisi açıklanmadı → ihraç limiti ve maliyeti net değil, ilerleyen açıklamalara bakılmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "73e2d90db2a3f46b",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "QUA GRANITE HAYAL YAPI VE ÜRÜNLERİ SANAYİ TİCARET A.Ş., ihraç tavanına ilişkin bildirimde bulunmuştur. Söz konusu bildirim sermaye piyasası araçları ihracı için resmi bir başvuru veya tavan onay sürecini ifade etmektedir. Şirketin borçlanma aracı çeşitliliği ve finansman imkanları açısından izlenmesi gereken idari bir adımdır.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710157": {
+      "analysis_points": [
+        "Görüşmeler 10.12.2026'da başladı → Toplu iş sözleşmesinin maliyet artış etkisi gelecek çeyrek raporlarında izlenmeli",
+        "Tutar ve oran belirtilmedi → İşçilik maliyetlerinin FAVÖK marjına etkisi nihai anlaşma ile netleşecek"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "46faf7878a89066b",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Şişe ve Cam Fabrikaları A.Ş.'nin Soda ve Kromsan fabrikaları ile Tuz işletmesinde çalışanları kapsayan 22. Dönem Toplu İş Sözleşmesi görüşmeleri 10.12.2026 tarihi itibarıyla başlamıştır. Bu süreç, şirketin işçilik maliyetlerini ve gelecekteki operasyonel kârlılığını doğrudan etkileyecek olup toplu iş sözleşmesinin sonuçları yakından izlenecektir.",
+      "ts": "2026-12-10T19:01:04.519953+03:00"
     }
   },
-  "updated_at": "2026-12-10T18:01:03.041906+03:00",
+  "updated_at": "2026-12-10T19:01:04.519953+03:00",
   "version": 1
 }
