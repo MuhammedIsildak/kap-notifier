@@ -6847,8 +6847,23 @@
       ],
       "summary": "Pasifik Holding A.Ş.'nin bağlı ortaklığı ADEN Pellet Yenilenebilir Enerji Sanayi ve Ticaret A.Ş., İtalyan bir şirket ile uzun dönemli pellet tedarik anlaşması imzaladı. 2026 yılında başlayan iş birliği uzun vadeli olarak sürdürülecek. Sözleşme kapsamında herhangi bir finansal tutar veya miktar bilgisi paylaşılmadı.",
       "ts": "2026-12-10T10:01:05.596297+03:00"
+    },
+    "1709711": {
+      "analysis_points": [
+        "İhraç tavanı 3.910.000.000 TL → Şirketin kısa vadeli borçlanma maliyetleri ve likidite yönetimi bu tavanın kullanım hızına göre şekillenir",
+        "Fonun kullanım yeri faktoring işlemleri → Sağlanan likidite doğrudan kredi portföyünün büyümesine ve faiz gelirlerine yansır",
+        "Uzun Vadeli Ulusal Notu AA (SAHA Rating, 10.07.2026) → Borçlanma araçlarının ikincil piyasa getirileri ve nitelikli yatırımcı talebi bu yüksek kredi kalitesinden olumlu etkilenir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "ab13b7ac7cb86219",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "TEB Faktoring A.Ş., 23.11.2026 tarihli yönetim kurulu kararı uyarınca yurtiçinde halka arz edilmeksizin nitelikli yatırımcılara veya tahsisli satış yoluyla 3.910.000.000 TL tutarında borçlanma aracı ihracı için ihraç belgesi onaylanmıştır. İhracattan elde edilecek fon faktoring işlemlerinin gerçekleştirilmesi için finansman sağlanmasında kullanılacaktır. Şirketin SAHA Rating tarafından 10.07.2026 tarihinde belirlenen Uzun Vadeli Ulusal Notu AA'dır.",
+      "ts": "2026-12-10T11:00:54.580070+03:00"
     }
   },
-  "updated_at": "2026-12-10T10:01:05.596297+03:00",
+  "updated_at": "2026-12-10T11:00:54.580070+03:00",
   "version": 1
 }
