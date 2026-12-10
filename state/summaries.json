@@ -1,20 +1,5 @@
 {
   "items": {
-    "1702973": {
-      "analysis_points": [
-        "Sözleşme bedeli 2025 hasılatının %23,6'sı seviyesinde → Şirketin orta vadeli ciro büyümesine doğrudan katkı sağlar",
-        "Ön sözleşme 17.07.2026'da imzalanmıştı, asıl sözleşme 25.11.2026'da tebliğ edildi → Proje execution takvimi ve nakit akışı başlangıcı izlenmeli",
-        "Tutar EUR bazlı hesaplandı → Döviz kurlarındaki dalgalanmalar ciro büyüklüğünü doğrudan etkiler"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "8d33246e5c782e04",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "İNTETRA TEKNOLOJİ VE BİLİŞİM HİZMETLERİ A.Ş., Ankara-Kırıkkale-Delice Otoyolu Projesi kapsamındaki Akıllı Ulaşım Sistemleri işlerine ilişkin asıl sözleşmenin imza sürecini tamamlamıştır. 25.11.2026 tarihinde tebliğ edilen sözleşme bedeli, şirketin 2025 yılı konsolide hasılatının yaklaşık %23,6'sına karşılık gelmektedir.",
-      "ts": "2026-11-26T17:00:58.793378+03:00"
-    },
     "1702980": {
       "analysis_points": [
         "Tasfiye memurlarına net 200.000 TL huzur hakkı belirlendi → Tasfiye süresince nakit çıkışı yaratacak idari giderler izlenmeli",
@@ -6895,8 +6880,22 @@
       "red_flags": [],
       "summary": "Galatasaray Sportif Sınai ve Ticari Yatırımlar A.Ş. Yönetim Kurulu üyesi Niyazi Yelkencioğlu istifa etmiştir. İstifa nedeni, yerine gelecek kişi veya yönetimdeki diğer değişiklikler bildirilmemiştir.",
       "ts": "2026-12-10T17:00:58.636769+03:00"
+    },
+    "1710060": {
+      "analysis_points": [
+        "İhraç tavanı tutarı ve vadesi KAP'ta belirtilmedi → onay belgesi incelenerek toplam limit öğrenilmeli",
+        "Fonlama maliyeti ve piyasa koşulları net değil → ihraç gerçekleştiğinde faiz/getiri oranları takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "069189271f0f92b4",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Aktif Bank Sukuk Varlık Kiralama A.Ş. tarafından ihraç tavanına ilişkin başvuru yapılmış ve onaylanmıştır. Bu gelişme, şirketin ilerleyen dönemde sukuk ihraç ederek fonlama yaratma kapasitesini ve likidite yönetim esnekliğini belirler. Şirketin borçlanma araçları piyasasındaki operasyonel altyapısını güncel tutmasını sağlar.",
+      "ts": "2026-12-10T18:01:03.041906+03:00"
     }
   },
-  "updated_at": "2026-12-10T17:00:58.636769+03:00",
+  "updated_at": "2026-12-10T18:01:03.041906+03:00",
   "version": 1
 }
