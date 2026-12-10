@@ -1,23 +1,5 @@
 {
   "items": {
-    "1702960": {
-      "hash": "76dcf38281cdd7fb",
-      "info": {
-        "action": "Not artırımı",
-        "agency": "Turkrating",
-        "attachments": [
-          "4028328da1fcbb9e01a217cf96e20ec8"
-        ],
-        "current": "TR AAA",
-        "details": [],
-        "entity": "Mercedes Benz Kamyon Finansman A.Ş. Basın Özeti_2026_Nihai",
-        "outlook": "Stabil",
-        "previous": "",
-        "red_flags": [],
-        "source": "Mercedes Benz Kamyon Finansman A.Ş. Basın Özeti_2026_Nihai.pdf"
-      },
-      "ts": "2026-11-26T16:01:02.257961+03:00"
-    },
     "1703386": {
       "hash": "268d7a1a640fa872",
       "info": {
@@ -811,6 +793,6 @@
       "ts": "2026-12-04T19:01:02.809813+03:00"
     }
   },
-  "updated_at": "2026-12-10T15:01:02.988165+03:00",
+  "updated_at": "2026-12-10T16:01:05.548996+03:00",
   "version": 1
 }

@@ -1,46 +1,5 @@
 {
   "items": {
-    "1702957": {
-      "analysis_points": [
-        "Uyuşmazlık tutarı ve sözleşme bedeli açıklanmadı → potansiyel dava riski ve bilançoya olası etkisi hesaplanamıyor, 28.09.2026 tarihli ilk açıklama incelenmeli"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "4c145a13a804e305",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Hukuki uyuşmazlığın mali boyutu ve potansiyel yükümlülük tutarı belirsiz"
-      ],
-      "summary": "REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş., 28.09.2026 tarihinde duyurulan Reeder Robotik pay alım sözleşmesinden kaynaklanan uyuşmazlığa ilişkin yargı sürecinin devam ettiğini bildirmiştir. Belgede dava tutarı veya finansal etkiye dair bir rakam yer almamaktadır. Şirket için olası nakit çıkışı veya yükümlülük riski belirsizliğini korumaktadır.",
-      "ts": "2026-11-26T16:01:02.257961+03:00"
-    },
-    "1702960": {
-      "analysis_points": [
-        "Kredi notu Turkrating tarafından TR AAA seviyesine çıkarıldı, görünüm Stabil → tahvil ihraçlarında ve banka kredilerinde maliyet avantajı sağlar"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "76dcf38281cdd7fb",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Turkrating ajansı, Mercedes Benz Kamyon Finansman A.Ş. için kredi derecelendirmesini 'TR AAA' seviyesine yükseltmiştir. Not artırımı aksiyonu ile görünüm 'Stabil' olarak belirlenmiştir. Bu gelişme, şirketin borçlanma maliyetlerini olumlu yönde etkileyebilecek güçlü bir kredi profiline işaret etmektedir.",
-      "ts": "2026-11-26T16:01:02.257961+03:00"
-    },
-    "1702964": {
-      "analysis_points": [
-        "İşlem rutin genel kurul tescilidir → şirketin nakit akışı veya borç yapısına doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "343ba529c0c09591",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "KT Sukuk Varlık Kiralama A.Ş.'nin 23.11.2026 tarihinde gerçekleştirilen Olağanüstü Genel Kurul Toplantısı kararları tescil edilerek 25.11.2026 tarih ve 11716 sayılı Türkiye Ticaret Sicil Gazetesi'nde ilan edilmiştir. Bu bildirim rutin bir idari tescil işlemidir ve şirketin finansal yapısında doğrudan bir değişikliğe yol açmamaktadır.",
-      "ts": "2026-11-26T16:01:02.257961+03:00"
-    },
     "1702973": {
       "analysis_points": [
         "Sözleşme bedeli 2025 hasılatının %23,6'sı seviyesinde → Şirketin orta vadeli ciro büyümesine doğrudan katkı sağlar",
@@ -6788,8 +6747,21 @@
       ],
       "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., phablet segmentinde yer alan reeder W1 Unfold ürün ailesinin geliştirilmesine karar verildiğini ve ilave tesis yatırımı gerektirmeden yeni bir satış geliri alanı oluşturulmasının hedeflendiğini açıkladı. Proje kapsamında başlangıç avansı ödenmeksizin 30 Aralık 2026'da ilk numunenin hazırlanması, 5 Mart 2027'de ise ilk 5.000 adetlik partinin sevk edilmesi öngörülmektedir. Üç yıllık toplam net satış hedefi 1.958,1 M TL, brüt kar hedefi ise 851,0 M TL olarak belirlenmiştir.",
       "ts": "2026-12-10T15:01:02.988165+03:00"
+    },
+    "1709922": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisi ataması → operasyonel veya finansal tablo üzerinde doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "c5dadc8e5fedd097",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Dünya Holding A.Ş., Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komite Üyesi pozisyonuna atama yapıldığını 10.12.2026 tarihinde bildirmiştir. Yapılan bu açıklama güncelleme veya düzeltme niteliğinde olmayıp ertelenmiş bir açıklama da içermemektedir. Bu işlem rutin idari süreçler kapsamında yer almakta olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-10T16:01:05.548996+03:00"
     }
   },
-  "updated_at": "2026-12-10T15:01:02.988165+03:00",
+  "updated_at": "2026-12-10T16:01:05.548996+03:00",
   "version": 1
 }
