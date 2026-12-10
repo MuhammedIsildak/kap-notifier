@@ -7018,8 +7018,39 @@
       "red_flags": [],
       "summary": "Borusan Birleşik Boru Fabrikaları Sanayi ve Ticaret A.Ş., Ahmet Cemal Dördüncü'nün Bağımsız Yönetim Kurulu Üye Adaylığı için SPK'ya başvurduğunu ve atama süreçlerini açıkladı. Açıklanan özgeçmişe göre Dördüncü, Sabancı Holding, Akkök Holding ve çeşitli kuruluşlarda üst düzey icra kurulu ve yönetim kurulu görevlerinde bulunmuştur. Bu atama rutin bir kurumsal yönetim ve bağımsız üye yenileme sürecidir.",
       "ts": "2026-12-10T21:00:59.726044+03:00"
+    },
+    "1710193": {
+      "analysis_points": [
+        "İşlem esas sözleşme değişikliklerinin tescilidir → Doğrudan finansal veya operasyonel bir etki yaratmaz"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "a20875d1a0f75617",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Hektaş Ticaret T.A.Ş.'nin %100 bağlı ortaklığı Ferbis Tarım Ticaret ve Sanayi A.Ş.'nin esas sözleşme değişiklikleri Sermaye Piyasası Kurulu ve Ticaret Bakanlığı onaylarının ardından tescil edilmiştir. Bu işlem idari ve rutin bir kurumsal güncelleme niteliğindedir. Şirketin finansal yapısı veya nakit akışı üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-10T22:01:03.363701+03:00"
+    },
+    "1710196": {
+      "analysis_points": [
+        "Tahsisli sermaye artırımı tutarı 4.500.000.000 TL ve fonun %100'ü finansal borç ödemelerine gidecek → Net borç pozisyonunda ve faiz giderlerinde doğrudan azalış sağlar",
+        "Hacı Ömer Sabancı Holding A.Ş. tarafından 27.11.2026 tarihli karar çerçevesinde 4.500.000.000 TL nakdi sermaye avansı ödenmiştir → Likidite girişi fiilen gerçekleşmiştir",
+        "Fonlar borç ödeme tarihine kadar kısa vadeli yatırım araçlarında veya vadeli mevduatta nemalandırılacaktır → Finansal gelir yaratarak net finansman giderini kısa vadede olumlu etkiler"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "fbe428f7a971c830",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Mevcut pay sahiplerinin yeni pay alma haklarının tamamen kısıtlanması",
+        "Yüksek finansal borç yükü"
+      ],
+      "summary": "Teknosa İç ve Dış Ticaret A.Ş., özkaynak yapısının güçlendirilmesi amacıyla mevcut pay sahiplerinin yeni pay alma haklarını kısıtlayarak 4.500.000.000 TL fon sağlanacak şekilde tahsisli sermaye artırımına gitmiş ve Hacı Ömer Sabancı Holding A.Ş. tarafından bu tutarda nakdi sermaye avansı ödenmiştir. Elde edilen fonun tamamı özel sektör borçlanma araçları dâhil olmak üzere finansal borçların anapara ve faiz ödemelerinde kullanılacaktır. Bu işlem şirketin finansal kaldıraç oranını düşürerek borç servis yükünü hafifletecektir.",
+      "ts": "2026-12-10T22:01:03.363701+03:00"
     }
   },
-  "updated_at": "2026-12-10T21:00:59.726044+03:00",
+  "updated_at": "2026-12-10T22:01:03.363701+03:00",
   "version": 1
 }
