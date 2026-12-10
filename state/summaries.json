@@ -7004,8 +7004,22 @@
       ],
       "summary": "Verusaturk Girişim Sermayesi Yatırım Ortaklığı A.Ş. hakkında uygulanan yönetim kayyımı tedbiri, Tasarruf Mevduatı Sigorta Fonu'nun 10.12.2026 tarihli kararı ve İstanbul 3. Asliye Ceza Mahkemesi'nin kararlarıyla denetim kayyımına dönüştürülmüştür. Fon Kurulunca atanan eski yönetim organının görevine son verilmiş ve kararları onaya bağlı yeni yönetim kurulu üyeleri atanmıştır. Bu değişiklik şirket yönetiminde TMSF kontrolünün gevşediğini ancak denetimli yapının sürdüğünü göstermektedir.",
       "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710188": {
+      "analysis_points": [
+        "Ahmet Cemal Dördüncü'nün bağımsız üye olarak atanması → Kurumsal yönetim komitelerinin yapısı ve bağımsızlık kriterleri güncellenir",
+        "Adayın geçmişteki holding ve icra kurulu deneyimleri → Stratejik karar süreçlerinde yönetim kurulu etkinliğine olumlu katkı sağlayabilir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "99c704240e1c0704",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Borusan Birleşik Boru Fabrikaları Sanayi ve Ticaret A.Ş., Ahmet Cemal Dördüncü'nün Bağımsız Yönetim Kurulu Üye Adaylığı için SPK'ya başvurduğunu ve atama süreçlerini açıkladı. Açıklanan özgeçmişe göre Dördüncü, Sabancı Holding, Akkök Holding ve çeşitli kuruluşlarda üst düzey icra kurulu ve yönetim kurulu görevlerinde bulunmuştur. Bu atama rutin bir kurumsal yönetim ve bağımsız üye yenileme sürecidir.",
+      "ts": "2026-12-10T21:00:59.726044+03:00"
     }
   },
-  "updated_at": "2026-12-10T20:01:07.484862+03:00",
+  "updated_at": "2026-12-10T21:00:59.726044+03:00",
   "version": 1
 }
