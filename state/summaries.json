@@ -6867,8 +6867,145 @@
       "red_flags": [],
       "summary": "Türkiye Şişe ve Cam Fabrikaları A.Ş.'nin Soda ve Kromsan fabrikaları ile Tuz işletmesinde çalışanları kapsayan 22. Dönem Toplu İş Sözleşmesi görüşmeleri 10.12.2026 tarihi itibarıyla başlamıştır. Bu süreç, şirketin işçilik maliyetlerini ve gelecekteki operasyonel kârlılığını doğrudan etkileyecek olup toplu iş sözleşmesinin sonuçları yakından izlenecektir.",
       "ts": "2026-12-10T19:01:04.519953+03:00"
+    },
+    "1710161": {
+      "analysis_points": [
+        "Bağımsız üye değişimi 28.12.2026 GK onayına bağlı → GK onayı gelmezse 16.06.2028'e kadar geçici görev devam eder; quorum/bağımsızlık sayısı korunur",
+        "SPK olumsuz görüş bildirmemiş → 4.3.6 maddesi şartları sağlanmış; bağımsızlık beyanı ve özgeçmiş kabul edilmiş",
+        "İşlem rutin kurumsal yönetim uyumu → finansal tablo, nakit akışı veya kredi profili üzerinde doğrudan etkisi yok"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "4d6df73e45ab64bd",
+      "materiality": "low",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [],
+      "summary": "Borlease Otomotiv A.Ş.'de istifa eden bağımsız YK üyesi Sarper Volkan Özten'in yerine Şükrü Tuncer'in, SPK onayı (08.12.2026 tarihli 93/2169 sayılı toplantı) ile 16.06.2028'e kadar geçici bağımsız üye olarak atandığı ve 28.12.2026 Olağan Genel Kurulunda onayına sunulacağı bildirildi. Rutin bir kurumsal yönetim uyumu sürecidir.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710165": {
+      "analysis_points": [
+        "Alyat Teknoloji'ye aktarılan 1.293.000.000 TL nakdi sermaye avansı zaten ödenmişti → Özkaynak yapısında net nakit çıkışı yaratmaz ancak avansın kalıcı sermayeye dönüşmesini sağlar",
+        "Alarko Tarım'a ödenecek 2.550.000.000 TL nakit sermaye → Holdingin solo nakit pozisyonundan doğrudan çıkış yaratır, tarım yatırımlarının capex planını finanse eder"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "be4a41fd2b271a3b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Toplam 3.843.000.000 TL'lik nakit çıkışı holdingin kısa vadeli likiditesini ve serbest nakit akışını baskılayabilir"
+      ],
+      "summary": "Alarko Holding A.Ş., bağlı ortaklığı Alyat Teknoloji Yatırımları Holding A.Ş.'nin sermayesini nakdi sermaye avansının aktarılmasıyla 2.007.000.000 TL'den 3.300.000.000 TL'ye artırarak 1.293.000.000 TL ile iştirak etmiştir. Ayrıca hissedarı olduğu Alarko Tarım Sanayi ve Ticaret A.Ş.'nin esas sermayesini 2.850.000.000 TL'den 5.400.000.000 TL'ye çıkararak nakden artırılan 2.550.000.000 TL'lik kısma iştirak etme kararı almıştır. Bu sermaye artırımları teknoloji ve tarım alanlarındaki iştiraklere toplamda 3.843.000.000 TL'lik nakit çıkışı ve kaynak tahsisi anlamına gelmektedir.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710167": {
+      "analysis_points": [
+        "Yönetim kayyımı → denetim kayyımı değişikliği → şirket TMSF denetiminde, özerklik kısıtlı; stratejik kararlar (yatırım, borçlanma, varlık satışı) onay bekler",
+        "11 yeni YK üyesi atandı (herhangi 2 müştereken yetkili) → imza yetkileri ve banka/borç ilişkileri yeniden düzenlenecek; kontratlar/taahhütler gözden geçirilmeli",
+        "Faaliyetler kesintisiz devam ediyor deniliyor → operasyonlar durmadı ama finansal serbestlik (nakit kullanımı, yeni finansman) TMSF onayına bağlı olabilir; nakit akışı takibi kritik"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "dae9e8202a51a241",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [
+        "Yönetim kayyımından denetim kayyımı geçişi — TMSF kontrolü devam ediyor",
+        "Mevcut YK tamamen değiştirildi — stratejik kararlar yeni YK/denetim kayyımı onayına bağlı",
+        "Önceki açıklama 02.10.2026 — süreçte ileri bir aşamada"
+      ],
+      "summary": "TMSF ve İstanbul 3. Asliye Ceza Mahkemesi kararlarıyla Aciselsan Acipayam Selüloz A.Ş. hakkında uygulanan yönetim kayyımı tedbirinin denetim kayyımı olarak değiştirildiği, mevcut YK başkanı ve üyelerinin görevlerinin sonlandırıldığı ve 11 yeni YK üyesinin (herhangi ikisi müştereken yetkili) atandığı bildirildi. Faaliyetlerin aksama olmadan devam ettiği belirtiliyor. Bu, şirketin TMSF kontrolünde olduğunu ve yönetimin tamamen değiştiğini gösteren kritik bir hukuki/yönetişim olayıdır.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710169": {
+      "analysis_points": [
+        "Yönetim kayyımı → denetim kayyımı değişikliği → şirket TMSF denetiminde, özerklik kısıtlı; stratejik kararlar (yatırım, borçlanma, varlık satışı) onay bekler",
+        "11 yeni YK üyesi atandı (herhangi 2 müştereken yetkili) → imza yetkileri ve banka/borç ilişkileri yeniden düzenlenecek; kontratlar/taahhütler gözden geçirilmeli",
+        "Faaliyetler kesintisiz devam ediyor deniliyor → operasyonlar durmadı ama finansal serbestlik (nakit kullanımı, yeni finansman) TMSF onayına bağlı olabilir; nakit akışı takibi kritik"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "9afe64e862683d8b",
+      "materiality": "high",
+      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "red_flags": [
+        "Yönetim kayyımından denetim kayyımına geçiş — TMSF kontrolü devam ediyor",
+        "Mevcut YK tamamen değiştirildi — stratejik kararlar yeni YK/denetim kayyımı onayına bağlı",
+        "Önceki açıklama 02.10.2026 — süreçte ileri bir aşamada"
+      ],
+      "summary": "TMSF ve İstanbul 3. Asliye Ceza Mahkemesi kararlarıyla İnnosa Teknoloji A.Ş. hakkında uygulanan yönetim kayyımı tedbirinin denetim kayyımı olarak değiştirildiği, mevcut YK başkanı ve üyelerinin görevlerinin sonlandırıldığı ve 11 yeni YK üyesinin (herhangi ikisi müştereken yetkili) atandığı bildirildi. Faaliyetlerin aksama olmadan devam ettiği belirtiliyor. Bu, şirketin TMSF kontrolünde olduğunu ve yönetimin tamamen değiştiğini gösteren kritik bir hukuki/yönetişim olayıdır.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710171": {
+      "analysis_points": [
+        "Genel Müdür dahil üst yönetimin görevine son verilmesi → Stratejik karar alma ve portföy yönetim süreçlerinde boşluk yaratabilir",
+        "Denetim kayyımlığı ve onay şartı → Holdingin sermaye piyasasındaki operasyonlarını ve iştirakleriyle olan mali koordinasyonunu yakından izlemeyi gerektirir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "ebe58a12ed5873bd",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Genel Müdür ve üst yönetim düzeyindeki görev sonlandırmaları operasyonel süreklilik riski yaratır",
+        "Yatırım holdingi yapısındaki aktif portföy yönetimi, onay mekanizmaları nedeniyle yavaşlayabilir"
+      ],
+      "summary": "Investco Holding A.Ş. hakkında uygulanan yönetim kayyımı tedbiri, Tasarruf Mevduatı Sigorta Fonu'nun 10.12.2026 tarihli kararı ve ilgili mahkeme kararlarıyla denetim kayyımına çevrilmiştir. Şirketin Yönetim Kurulu Başkanı, üyeleri ve Genel Müdürünün görevine son verilmiş; karar ve işlemleri onaya bağlı yeni yönetim kurulu üyeleri atanmıştır. Bu karar, holdingin üst yönetim kadrosunda köklü bir değişim yaratmıştır.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710173": {
+      "analysis_points": [
+        "Kayyım statüsünün denetim kayyımına dönüştürülmesi → Şirketin mülkiyet ve yönetim kontrolündeki hukuki belirsizliği ortadan kaldırmaz, sadece idari yapıyı değiştirir",
+        "Yeni yönetim kurulu ataması ve imza yetkileri → Banka kredi sözleşmelerindeki 'kontrol değişimi' maddelerini tetikleyebilir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "e806a38688dfaee2",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Üretim ve satış sözleşmelerindeki taraf riskleri, kayyımlık yapısının değişmesiyle banka kredi limitlerine yansıyabilir",
+        "Onay mekanizmasına tabi yönetim yapısı, elektrik üretim tesislerinin bakım ve işletme harcamalarındaki esnekliği azaltır"
+      ],
+      "summary": "Pamel Yenilenebilir Elektrik Üretim A.Ş. için uygulanan yönetim kayyımı tedbiri, Tasarruf Mevduatı Sigorta Fonu'nun 10.12.2026 tarihli kararı ve ilgili mahkeme kararlarıyla denetim kayyımına dönüştürülmüştür. Eski Yönetim Kurulu Başkanı ve üyelerinin görevine son verilmiş olup, işlemleri onay mekanizmasına tabi yeni yönetim kurulu üyeleri atanmıştır. Enerji sektöründe faaliyet gösteren şirketteki bu statü değişimi finansal ve operasyonel takip açısından önem arz etmektedir.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710175": {
+      "analysis_points": [
+        "Yönetim kayyımından denetim kayyımına geçiş → Ana ortaklık düzeyindeki denetim sıkılığının biçim değiştirdiğini, risklerin sürdüğünü gösterir",
+        "Yönetim kurulu kararlarının onay şartı → Grup içi fon transferleri ve portföy işlemlerinde onay süreçlerini uzatır"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "af9816678da39080",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Ana ortaklık seviyesindeki hukuki ve yönetsel belirsizlikler konsolide iştiraklerin finansman maliyetlerini olumsuz etkileyebilir",
+        "Yönetim kurulu kararlarının onay şartına bağlı olması ana ortaklığın yatırım ve portföy yönetim kararlarını kısıtlar"
+      ],
+      "summary": "Verusa Holding A.Ş. hakkında uygulanan yönetim kayyımı tedbiri, Tasarruf Mevduatı Sigorta Fonu'nun 10.12.2026 tarihli kararı ve mahkeme kararlarıyla denetim kayyımına dönüştürülmüştür. Şirkete daha önce atanan Yönetim Kurulu Başkanı ve üyelerinin görevine son verilmiş, kararları onay şartına bağlı yeni yönetim kurulu üyeleri atanmıştır. Bu durum ana ortaklık düzeyinde yönetim yapısının hukuki denetim altında yeniden yapılandırıldığını göstermektedir.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
+    },
+    "1710177": {
+      "analysis_points": [
+        "Yönetim kayyımlığından denetim kayyımlığına geçiş → Şirketin operasyonel serbestisinde kısmi rahatlama sağlar ancak denetim mekanizması devam eder",
+        "İki kişinin müştereken imzasına bağlı yeni yönetim kurulu ataması → Karar alma hızını ve stratejik hamleleri kısıtlayabilir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "d99f6dc8859d4381",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim organının karar ve işlemlerinin onay şartına bağlı olması operatif karar alma süreçlerini yavaşlatabilir",
+        "Hakkındaki adli tedbirler ve adli soruşturma süreci kurumsal yönetim risklerini artırmaktadır"
+      ],
+      "summary": "Verusaturk Girişim Sermayesi Yatırım Ortaklığı A.Ş. hakkında uygulanan yönetim kayyımı tedbiri, Tasarruf Mevduatı Sigorta Fonu'nun 10.12.2026 tarihli kararı ve İstanbul 3. Asliye Ceza Mahkemesi'nin kararlarıyla denetim kayyımına dönüştürülmüştür. Fon Kurulunca atanan eski yönetim organının görevine son verilmiş ve kararları onaya bağlı yeni yönetim kurulu üyeleri atanmıştır. Bu değişiklik şirket yönetiminde TMSF kontrolünün gevşediğini ancak denetimli yapının sürdüğünü göstermektedir.",
+      "ts": "2026-12-10T20:01:07.484862+03:00"
     }
   },
-  "updated_at": "2026-12-10T19:01:04.519953+03:00",
+  "updated_at": "2026-12-10T20:01:07.484862+03:00",
   "version": 1
 }
