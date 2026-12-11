@@ -1,24 +1,5 @@
 {
   "items": {
-    "1703283": {
-      "analysis_points": [
-        "Konkordato başvurusu yapıldı → Kısa vadeli borç ödemeleri durur, yasal koruma kalkanı altına girilir",
-        "Nakit akışı daralması ve artan finansman maliyetleri belirtildi → Ticari alacaklılar ve bankalar nezdinde temerrüt riski doğar, kredi limitleri dondurulur",
-        "Üretim ve ticari faaliyetlerin devam edeceği ifade edildi → Mahkeme sürecindeki geçici mühlet kararları ve tedbirler operasyonel devamlılığı doğrudan belirler"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "0b29bfd06438ac3a",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kısa vadeli ödeme dengelerinde bozulma",
-        "Artan finansman maliyetleri ve nakit akışında daralma",
-        "Konkordato başvurusunda bulunulması"
-      ],
-      "summary": "TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş. tarafından yapılan açıklamada, son dönemdeki ekonomik dalgalanmalar, artan finansman maliyetleri ve nakit akışındaki daralma nedeniyle kısa vadeli ödeme dengelerinin olumsuz etkilendiği belirtilmiştir. Şirket, finansal yükümlülüklerini yeniden yapılandırmak ve ticari faaliyetlerin sürdürülebilirliğini sağlamak amacıyla konkordato sürecine başvurmuştur. Bu durum, kredi riskinin en üst seviyeye ulaştığını ve kısa vadeli borç servisinin yapılamadığını gösteren kritik bir eşiktir.",
-      "ts": "2026-11-27T14:01:03.025897+03:00"
-    },
     "1703300": {
       "analysis_points": [
         "Sermaye artış tutarı 277.250.000 TL (Kaynak: Sermaye Düzeltmesi Olumlu Farkları) → Özkaynak kalemi içinde yer değiştirme olur, toplam özkaynak büyüklüğü değişmez",
@@ -6975,8 +6956,80 @@
       ],
       "summary": "İŞ FİNANSAL KİRALAMA A.Ş., 11.12.2026 tarihli bildirim ile borçlanma aracı ihracı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını duyurdu. Gerçekleştirilecek bu ihraç başvurusu şirketin fonlama yapısını ve borç vadesini doğrudan etkileyecektir. Belge metninde ihraç tutarı, vadesi veya faiz oranına ilişkin herhangi bir detay paylaşılmamıştır.",
       "ts": "2026-12-11T14:01:00.515702+03:00"
+    },
+    "1710369": {
+      "analysis_points": [
+        "Belgede ihraç limiti veya tutarı yer almıyor → İhracın net fonlama boyutu için KAP'taki başvuru belgeleri incelenmeli",
+        "Teminatlı menkul kıymet düzenlemeleri → Teminatsız borçlanma araçları ile teminatlı araç sahiplerinin hakları ayrıştırılmıştır"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "08d8ccb036b0ecda",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Fasdat Gıda Dağıtım Sanayi ve Ticaret A.Ş.'nin borçlanma aracı ihracına ilişkin ihraç belgesi ve SPK onayına dair bilgiler yayımlanmıştır. Belgede Tertip BASK ve teminatlı menkul kıymetlere ilişkin düzenlemelere yer verilmiştir.",
+      "ts": "2026-12-11T15:01:01.149284+03:00"
+    },
+    "1710372": {
+      "analysis_points": [
+        "Sözleşme bedeli veya finansal büyüklüğü belgede açıklanmamıştır → Şirket cirosuna ve FAVÖK'üne katkısı henüz hesaplanamıyor",
+        "Türkiye'deki tek yetkinin Tripy'ye verilmesi → 2027 ve sonrasında otonom lojistik araç satışlarından elde edilecek gelir potansiyeli takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "306c8b952dcbbbd2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "MİA Teknoloji A.Ş.'nin bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., Singapur merkezli Zelostech ile Seviye 4 tam otonom sürüş teknolojileri ve lojistik araçlarını kapsayan münhasır iş birliği anlaşması imzalamıştır. Anlaşma ile Türkiye'deki tek satış, bakım ve AR-GE yetkisi Tripy'ye verilmiş olup şirketin uluslararası büyüme ve teknoloji çeşitlendirme stratejisini desteklemektedir.",
+      "ts": "2026-12-11T15:01:01.149284+03:00"
+    },
+    "1710381": {
+      "analysis_points": [
+        "Kupon ödemesinin gerçekleştirilememesi → Borçlu temerrüde düşmüştür, diğer finansal borçlarda çapraz temerrüt (cross-default) riskleri incelenmelidir",
+        "Ödemenin yapılamadığı tutar belgede belirtilmemiş → Toplam borç servis kapasitesi ve nakit pozisyonu acilen denetlenmeli"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "6e877c6d1d69d356",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Borçlanma aracına ilişkin kupon ödemesinin vade tarihinde yapılamaması",
+        "Şirketin kısa vadeli likidite sıkıntısı ve nakit akışı stresi"
+      ],
+      "summary": "KontrmatİK Teknoloji Enerji ve Mühendislik A.Ş., TRSKNTR32719 ISIN kodlu ve 04.12.2026 vadeli özel sektör borçlanma aracına ait kupon ödemesi yükümlülüğünü vade tarihinde yerine getirememiştir. Bu durum şirket için doğrudan temerrüt ve likidite sıkıntısına işaret etmekte olup kredi profilini kritik düzeyde olumsuz etkilemektedir.",
+      "ts": "2026-12-11T15:01:01.149284+03:00"
+    },
+    "1710384": {
+      "analysis_points": [
+        "İhraç tavanı tutarı belgede belirtilmemiş → SPK onay süreci ve onaylanan limit takip edilmeli",
+        "Mevcut borç vadesi ve faiz maliyetleri → İhracın maliyet etkisi finansal giderler üzerinden izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "9919b7aa40b24237",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Garanti Finansal Kiralama A.Ş., borçlanma aracı ihracı için ihraç tavanı başvurusunda bulunmuştur. İşlem şirketin fonlama çeşitliliğini artırmaya yönelik rutin dışı finansman adımlarından biridir.",
+      "ts": "2026-12-11T15:01:01.149284+03:00"
+    },
+    "1710390": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisinin ayrılması → Yeni atama yapılana kadar kamuyu aydınlatma süreçlerinde aksama olup olmadığı takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "602be19f024be856",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş. Yatırımcı İlişkileri Yöneticisi Berati Usta'nın görevinden ayrıldığı duyurulmuştur. Bu bildirim rutin bir idari personel değişimi niteliğinde olup şirketin finansal yapısını veya operasyonel performansını etkilememektedir.",
+      "ts": "2026-12-11T15:01:01.149284+03:00"
     }
   },
-  "updated_at": "2026-12-11T14:01:00.515702+03:00",
+  "updated_at": "2026-12-11T15:01:01.149284+03:00",
   "version": 1
 }
