@@ -7046,8 +7046,22 @@
       ],
       "summary": "Aksigorta A.Ş., 23 Ekim 2026 tarihinde duyurulan İstanbul'daki sel olayı sonrasında şirkete ulaşan hasar ihbarlarına ilişkin inceleme, tespit ve değerlendirme süreçlerinin devam ettiğini güncellemiştir. Bildirimde herhangi bir hasar tutarı veya mali etki belirtilmemiştir. Bu durum, olayın bilançoya ve net hasar/prim oranına yansımasının henüz netleşmediğini göstermektedir.",
       "ts": "2026-12-11T08:00:56.502103+03:00"
+    },
+    "1710214": {
+      "analysis_points": [
+        "Kolaylaştırılmış usulde birleşme → Azınlık payı etkisi yok, konsolidasyonda net değişim yaratmaz",
+        "Zorlu Yenilenebilir A.Ş. %100 bağlı ortaklık → Grup içi varlık transferi operasyonel maliyetleri düşürür"
+      ],
+      "category": "M&A",
+      "has_document": false,
+      "hash": "f910f772130597a4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Zorlu Enerji Elektrik Üretim A.Ş., %100 oranında payına sahip olduğu Zorlu Yenilenebilir A.Ş. ile kolaylaştırılmış usulde birleşme kararı almıştır. Bu işlem grup içi yeniden yapılandırma niteliğinde olup, konsolide finansallarda doğrudan bir etki yaratmasa da yasal yapı ve operasyonel odaklanmayı sadeleştirecektir. Kolaylaştırılmış usulün seçilmesi sürecin daha hızlı ve düşük maliyetle tamamlanmasını sağlayacaktır.",
+      "ts": "2026-12-11T09:00:58.408002+03:00"
     }
   },
-  "updated_at": "2026-12-11T08:00:56.502103+03:00",
+  "updated_at": "2026-12-11T09:00:58.408002+03:00",
   "version": 1
 }
