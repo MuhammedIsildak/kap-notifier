@@ -7010,8 +7010,21 @@
       "red_flags": [],
       "summary": "Aksa Enerji Üretim A.Ş., Sermaye Piyasası Kurulu Kurumsal Yönetim Tebliği'nin 4.2.8 numaralı maddesi uyarınca Yönetici Sorumluluk Sigortası'nı ödenmiş sermayenin %25'ini aşan yıllık limitle 1 yıl süreyle yenilemiştir. Bu işlem, SPK düzenlemelerine uyum kapsamında gerçekleştirilen rutin bir idari ve yasal zorunluluktur. Şirketin operasyonel kârlılığı, borç yapısı veya nakit akışı üzerinde doğrudan maddi bir etkisi bulunmamaktadır.",
       "ts": "2026-12-11T10:01:14.345169+03:00"
+    },
+    "1710280": {
+      "analysis_points": [
+        "Sözleşme tutarı açıklanmadı → maliyet etkisi belirsiz, dönemsel faaliyet giderlerine yansıması finansal rapordan izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "1ef5e0bb020a3cfc",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., kurumsal sürdürülebilirlik çalışmaları kapsamında Deloitte Danışmanlık A.Ş. ile Sürdürülebilirlik Danışmanlığı Hizmet Sözleşmesi imzalamıştır. Bildirimde sözleşme bedeli, süresi veya maliyeti hakkında herhangi bir tutar açıklanmamıştır. Bu durum, rutin bir danışmanlık hizmeti alımı niteliğinde olup şirketin finansal yapısı veya nakit akışı üzerinde doğrudan kritik bir etki yaratmamaktadır.",
+      "ts": "2026-12-11T11:00:58.016296+03:00"
     }
   },
-  "updated_at": "2026-12-11T10:01:14.345169+03:00",
+  "updated_at": "2026-12-11T11:00:58.016296+03:00",
   "version": 1
 }
