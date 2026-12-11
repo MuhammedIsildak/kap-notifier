@@ -1,54 +1,5 @@
 {
   "items": {
-    "1703222": {
-      "analysis_points": [
-        "İhraç tavanı tutarı metinde belirtilmedi → SPK bülteni veya KAP ekindeki onaylı ihraç belgesinden limit kontrol edilmeli",
-        "Fonlama maliyeti ve vadesi açıklanmadı → tahvil veya bono ihracı gerçekleştiğinde piyasa faiz oranları ile spread maliyeti karşılaştırılmalı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "7bee232485e0d182",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Belge metninde ihraç tavanı tutarı ve vade bilgisi yer almamaktadır"
-      ],
-      "summary": "Doruk Faktoring A.Ş., borçlanma aracı ihracı için SPK onaylı ihraç tavanı sürecini tamamlamıştır. İlgili belge metninde SPK doküman doğrulama kodları yer almakta olup, tavan tutarına ilişkin sayısal detay metinde geçmemektedir. Bu onay, şirketin sermaye piyasalarından fonlama temin etmesi ve likidite yönetimi için yasal altyapıyı sağlamaktadır.",
-      "ts": "2026-11-27T12:01:01.179944+03:00"
-    },
-    "1703223": {
-      "analysis_points": [
-        "Karabük Şubesi'nin aktif kredi hacmi ve ciroya katkısı açıklanmadı → şube portföyünün merkez veya diğer şubelere devredilip devredilmediği mali tablolardan izlenmeli",
-        "Operasyonel gider tasarrufu tutarı belirtilmedi → genel yönetim giderlerindeki azalış sonraki dönem kârlılığından teyit edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "9eba7993ab457c8c",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Şube kapanışının portföye ve gelir etkisine dair finansal veri paylaşılmadı"
-      ],
-      "summary": "Huzur Faktoring A.Ş., 24.11.2026 tarihli yönetim kurulu kararına istinaden Karabük Şubesi'ni kapatmış ve bu durum 26.11.2026 tarihli Türkiye Ticaret Sicil Gazetesi'nde ilan edilmiştir. Şube ağındaki bu daralma, şirketin operasyonel yapılanmasında ve coğrafi yayılımında değişikliğe gittiğini göstermektedir. Bu hamle, maliyet optimizasyonu sağlarken bölgesel kredi hacmini ve komisyon gelirlerini doğrudan etkileyecektir.",
-      "ts": "2026-11-27T12:01:01.179944+03:00"
-    },
-    "1703274": {
-      "analysis_points": [
-        "ÇED başvuru tutarı ve yatırım bütçesi belgede açıklanmadı → Bakanlık onay süreci beklenmeli, onay sonrası 2027 capex tahminleri güncellenmeli",
-        "Proje 4 adet ruhsatlı sahada altın, gümüş ve bakır üretimini kapsıyor → onay alınması durumunda orta vadeli operasyonel çeşitliliğe ve rezerv yapısına doğrudan etki eder"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "138374d1cdd7c57f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "ÇED süreci onaylanmadan yatırım bütçesi ve inşaat takvimi netleşemiyor",
-        "Tutar veya yatırım maliyeti belgede belirtilmemiş → finansman ihtiyacı henüz hesaplanamıyor"
-      ],
-      "summary": "CVK Maden İşletmeleri Sanayi ve Ticaret A.Ş.'nin bağlı ortaklığı Orta Truva Madencilik San. Tic. A.Ş.'ye ait TV Tower Projesi kapsamında, Çanakkale sınırları içerisindeki 4 adet IV. Grup İşletme Ruhsatlı sahada altın, gümüş ve bakır üretimi ile tesis kurulmasını içeren ÇED başvurusu 27.11.2026 tarihinde E-ÇED sistemi üzerinden yapılmıştır. Proje dosyası daha önceki 28.12.2025 ve 08.05.2026 tarihli açıklamalar sonrasında yeniden gözden geçirilip revize edilmiştir. Bu başvuru, şirketin gelecek dönem üretim kapasitesi, operasyonel büyümesi ve madencilik yatırımlarının takvimi açısından kritik bir aşamayı temsil etmektedir.",
-      "ts": "2026-11-27T13:00:56.174609+03:00"
-    },
     "1703283": {
       "analysis_points": [
         "Konkordato başvurusu yapıldı → Kısa vadeli borç ödemeleri durur, yasal koruma kalkanı altına girilir",
@@ -7008,8 +6959,24 @@
       "red_flags": [],
       "summary": "ZKB Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alarak ihraç tavanı için süreci başlattı. Bildirimde ihraç tutarı, vade veya getiri oranına ilişkin herhangi bir rakamsal detay paylaşılmadı. Bu adım, şirketin borçlanma araçları yoluyla likidite temin etme mekanizmasını güncel tuttuğunu göstermektedir.",
       "ts": "2026-12-11T12:00:56.323360+03:00"
+    },
+    "1710360": {
+      "analysis_points": [
+        "Tutar ve vade bilgisi verilmedi → etki hesaplanamıyor, KAP ekine veya SPK onaylı ihraç belgesine bakılmalı",
+        "Borçlanma maliyeti ve vadesi belirtilmedi → şirketin mevcut borç vadesiyle uyumu ve refinansman riski net değil"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "822aa7de469c6a42",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı veya işlem tutarı açıklanmadı"
+      ],
+      "summary": "İŞ FİNANSAL KİRALAMA A.Ş., 11.12.2026 tarihli bildirim ile borçlanma aracı ihracı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını duyurdu. Gerçekleştirilecek bu ihraç başvurusu şirketin fonlama yapısını ve borç vadesini doğrudan etkileyecektir. Belge metninde ihraç tutarı, vadesi veya faiz oranına ilişkin herhangi bir detay paylaşılmamıştır.",
+      "ts": "2026-12-11T14:01:00.515702+03:00"
     }
   },
-  "updated_at": "2026-12-11T12:00:56.323360+03:00",
+  "updated_at": "2026-12-11T14:01:00.515702+03:00",
   "version": 1
 }
