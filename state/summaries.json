@@ -1,122 +1,5 @@
 {
   "items": {
-    "1703450": {
-      "analysis_points": [
-        "Tahsisli sermaye artırımı süreci başlatıldı → şirketin sermaye ve ortaklık yapısı güncellenecek"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": false,
-      "hash": "c40774beb16cea8b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Teknosa İç ve Dış Ticaret A.Ş., tahsisli sermaye artırımı işlemlerine ilişkin bildirimde bulundu. İşlem detayları sermaye artırımından elde edilecek fonun kullanım raporu ile uyumluluk göstermektedir. Şirketin finansal borç ödemesi ve sermaye yapısı için operasyonel bir adımdır.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
-    "1703451": {
-      "analysis_points": [
-        "Hacı Ömer Sabancı Holding A.Ş. tahsisli sermaye artırımına katılıyor → bağlı ortaklığın özkaynak yapısı güçleniyor"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "f6873e5ca6e5e5de",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Hacı Ömer Sabancı Holding A.Ş., Teknosa'nın tahsisli sermaye artırımına iştirak edeceğini bildirdi. Bu işlem grup içi sermaye desteği niteliği taşımaktadır. Şirketin finansal yapısının güçlendirilmesi açısından kritik önemdedir.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
-    "1703452": {
-      "analysis_points": [
-        "4.500.000.000 TL fon sağlanacak → fonun %100'ü finansal borçların geri ödenmesinde kullanılacak",
-        "Finansal borçların tasfiyesi → faiz giderlerinde kalıcı düşüş ve net borç/FAVÖK rasyosunda iyileşme sağlanır"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "9612dbe5070fad53",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Mevcut pay sahiplerinin yeni pay alma haklarının tamamen kısıtlanması"
-      ],
-      "summary": "Teknosa İç ve Dış Ticaret A.Ş., mevcut pay sahiplerinin haklarını kısıtlayarak Hacı Ömer Sabancı Holding A.Ş.'ye tahsisli olarak 4.500.000.000 TL fon sağlanacak şekilde sermayesini artıracağını açıkladı. Elde edilen fonun tamamı şirketin finansal borçlarının geri ödenmesinde kullanılacaktır. Bu durum özkaynak yapısını güçlendirirken borç yükünü doğrudan azaltacaktır.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
-    "1703454": {
-      "analysis_points": [
-        "Genel Müdür Yardımcısı pozisyonunda ayrılış gerçekleşti → Yeni atamanın yapılacağı tarihe kadar ilgili departmanda karar alma süreçleri yavaşlayabilir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "493eb4358ab3e042",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Destek Finans Faktoring A.Ş.'de Genel Müdür Yardımcısı olarak görev yapan Erdem Bayrak görevinden ayrılmıştır. Üst düzey yönetim değişiklikleri rutin idari süreçler kapsamında değerlendirilmekle birlikte, kritik bir birimde gerçekleştiği için operasyonel takibi gerektirir.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
-    "1703455": {
-      "analysis_points": [
-        "JCR Avrasya tarafından uzun vadeli ulusal not AA+ (tr) ve görünüm Stabil olarak teyit edildi → Borçlanma maliyetlerinde ve kredi erişiminde olumsuz bir değişiklik beklenmez",
-        "Kısa vadeli ulusal not J1+ (tr) seviyesinde korundu → Şirketin kısa vadeli borç servis kapasitesinin güçlü olduğu teyit edilmiş oldu"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "83a6fbb527af55e7",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Hızlı nakit dönüşüm döngüsü ve likidite yönetiminin kritik bağımlılığı"
-      ],
-      "summary": "JCR Avrasya, ŞOK Marketler Ticaret A.Ş.'nin kredi notunu uzun vadeli ulusal düzeyde AA+ (tr) ve görünümü Stabil olarak teyit etmiştir. Uzun vadeli uluslararası notu BB (Durağan) ve kısa vadeli ulusal notu J1+ (tr) (Durağan) olarak açıklanırken, etkin likidite yönetimi ve güçlü nakit rezervleri notu destekleyen unsurlar olarak belirtilmiştir.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
-    "1703457": {
-      "analysis_points": [
-        "14.11.2026 tarihinde TMSF'nin kayyım ataması yapıldı → Bankalar ve finansal kuruluşlar kredi limitlerini askıya alabilir veya erken ifa talep edebilir",
-        "Yönetim kuruluna çok sayıda yeni üyenin atanması → Karar alma süreçlerinde yavaşlama ve operasyonel riskler artar"
-      ],
-      "category": "TMSF/devir",
-      "has_document": true,
-      "hash": "83e4ff728d625a5b",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Şirkete TMSF'nin kayyım olarak atanması",
-        "Yönetim kurulunun tamamen yenilenmesi ve hukuki belirsizlik"
-      ],
-      "summary": "AK Faktoring A.Ş.'ye İstanbul 5. Sulh Ceza Hakimliği'nin 14.11.2026 tarihli kararıyla Tasarruf Mevduatı Sigorta Fonu (TMSF) kayyım olarak atanmış, TMSF Fon Kurulu kararlarıyla yönetim kurulu başkanlığı ve üyeliklerinde kapsamlı atamalar ve değişiklikler yapılmıştır. Şirket yönetiminin devredilmesi ve kayyım atanması, operasyonel süreklilik, kredi ilişkileri ve borç servis kapasitesi açısından en yüksek risk seviyesindedir.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
-    "1703458": {
-      "analysis_points": [
-        "5.000.000 ABD Doları nominal değerli Eurobond geri alındı → toplam nakit çıkışı kupon dahil 5.061.267,36 ABD Doları oldu",
-        "Nominal değer üzerinde (101,00 fiyatla) geri alım yapıldı → vadeye kadar faiz gideri optimizasyonu sağlandı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "636913ee6dcb00e0",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türk Telekomünikasyon A.Ş., XS2820499619 ISIN kodlu, 2029 vadeli 5.000.000 ABD Doları nominal değerli Eurobond'unu 101,00 fiyatla satın aldı. Kupon tahakkuku dahil toplam ödenecek tutar 5.061.267,36 ABD Doları oldu. Bu geri alım şirketin likidite yönetimi ve borç servisi faaliyetlerinin bir parçasıdır.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
-    "1703460": {
-      "analysis_points": [
-        "20.05.2026 tarihli birleşme kararı iptal edildi → inorganik büyüme ve konsolidasyon beklentileri rafa kalktı"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "df95a634ddae99fd",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sermaye piyasasındaki olumsuz gelişmeler nedeniyle stratejik işlemlerden vazgeçilmesi"
-      ],
-      "summary": "Özata Denizcilik Sanayi ve Ticaret A.Ş., 20.05.2026 tarihinde karar verilen Özata Tersanecilik'in devralınması suretiyle birleşme işleminden mevcut sermaye piyasasındaki gelişmeler nedeniyle vazgeçtiğini açıkladı. Bu karar, şirketlerin inorganik büyüme ve konsolidasyon stratejilerinin piyasa koşulları doğrultusunda askıya alındığını göstermektedir. Analist açısından operasyonel sinerji ve varlık birleştirme beklentilerinin gerçekleşmeyeceğini ifade eder.",
-      "ts": "2026-11-27T21:00:57.402188+03:00"
-    },
     "1703466": {
       "analysis_points": [
         "Yatırımcı ilişkileri ve komite üyeliklerindeki bu idari değişiklikler → şirketin operasyonel nakit akışını veya borç servis kapasitesini doğrudan etkilemez"
@@ -6874,8 +6757,39 @@
       "red_flags": [],
       "summary": "Deniz Yatırım Menkul Kıymetler A.Ş., Kuşadası Şubesi'nin faaliyetlerini sonlandırma kararı almıştır. Müşterilere diğer şubeler üzerinden hizmet verilmeye devam edilecektir. Bu idari karar, şirketin operasyonel ağında daralmaya işaret etse de finansal yapı üzerinde kritik bir etki yaratması beklenmemektedir.",
       "ts": "2026-12-11T20:00:59.605788+03:00"
+    },
+    "1710717": {
+      "analysis_points": [
+        "İhraç tavanı ve faiz oranı belgede belirtilmemiş → SPK onaylı nihai ihraç belgesi beklenmeli",
+        "Borçlanma aracı ihraç başvurusu yapıldı → Şirketin yakın vadeli borçlanma ve refinansman ihtiyacı finansal tablolardan incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "08e7bb49cb54ab7e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Belgede ihraç tutarı ve koşulları belirtilmemiş"
+      ],
+      "summary": "Metgün Enerji Yatırımları A.Ş., borçlanma aracı ihracına ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirdi. Bildirimde ihraç tavanı ve tutarına ilişkin detaylı bilgi metinde yer almamaktadır. Şirketin borçlanma tavanı yenilemesi veya yeni borçlanma aracı ihraç süreci başlatması finansman stratejisi açısından izlenmektedir.",
+      "ts": "2026-12-11T21:00:58.328859+03:00"
+    },
+    "1710719": {
+      "analysis_points": [
+        "Yeni tesis yatırımlarına 513.258.665,00 TL harcandı (%47,79) → 2027 ve sonrasında kapasite artışı ve üretim hacmine yansıması beklenir",
+        "Finansal borç ödemeleri için 53.697.551,73 TL (%5,00) kullanıldı → Şirketin kısa vadeli finansal borç yükünde bu tutar kadar azalma izlenmelidir",
+        "İşletme sermayesine 222.683.232,45 TL (%20,74) aktarıldı → Uzun vadeli ürün ve hizmet harcamalarının finansman kalitesine etkisi finansal tablolardan takip edilmelidir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "2464587a7567c832",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Altınay Savunma Teknolojileri A.Ş., halka arzdan elde ettiği 1.073.951.034,54 TL tutarındaki net fonun tamamının 4 Aralık 2026 itibarıyla izahnamede belirtilen amaçlar doğrultusunda %100 oranında kullanıldığını açıkladı. Fonun en büyük kısmı 513.258.665,00 TL (%47,79) ile yeni tesis ve üretim teknolojileri yatırımlarına ayrıldı. Bu rapor, halka arz gelirlerinin taahhüt edilen alanlara uygun şekilde harcandığını ve yatırım harcamalarının tamamlandığını göstermesi açısından önem taşımaktadır.",
+      "ts": "2026-12-11T21:00:58.328859+03:00"
     }
   },
-  "updated_at": "2026-12-11T20:00:59.605788+03:00",
+  "updated_at": "2026-12-11T21:00:58.328859+03:00",
   "version": 1
 }
