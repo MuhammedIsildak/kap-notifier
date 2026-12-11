@@ -1,112 +1,5 @@
 {
   "items": {
-    "1703300": {
-      "analysis_points": [
-        "Sermaye artış tutarı 277.250.000 TL (Kaynak: Sermaye Düzeltmesi Olumlu Farkları) → Özkaynak kalemi içinde yer değiştirme olur, toplam özkaynak büyüklüğü değişmez",
-        "Mevcut pay sahiplerine %1218,68 oranında bedelsiz pay verilecek → Halka açık piyasa derinliği ve işlem hacmi hisse adet artışından etkilenir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "55e004cd52bbefbb",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İç kaynaklı artış operasyonel nakit akışı yaratmadığı için borç servis kapasitesine doğrudan etki etmez"
-      ],
-      "summary": "Plastikkart Akıllı Kart İletişim Sistemleri Sanayi ve Ticaret A.Ş., 22.750.000 TL olan ödenmiş sermayesini %1218,68131 oranında (277.250.000 TL) artırarak 300.000.000 TL'ye ulaştırmıştır. Sermaye artışı Sermaye Düzeltmesi Olumlu Farkları hesabından karşılanmıştır. Bu işlem, şirketin bilançosundaki enflasyon düzeltme farklarının sermayeye ilave edilmesini tescil etmektedir.",
-      "ts": "2026-11-27T16:00:58.885667+03:00"
-    },
-    "1703302": {
-      "analysis_points": [
-        "Çıkarılmış sermaye 950.000.000 TL'den 3.800.000.000 TL'ye yükseliyor → Kayıtlı sermaye tavanı olan 3.900.000.000 TL'ye dayanılmıştır, yeni tavan izni gerekecektir",
-        "A grubu nama yazılı paylar 234.000.000 adetten 312.000.000 adete çıkıyor → İmtiyazlı pay sahiplerinin oy ve yönetim kurulu aday gösterme dengesi korunarak sermaye tabanı genişletilmiştir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "6d41ea5a4d5acf46",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kayıtlı sermaye tavanı 3.900.000.000 TL iken çıkarılmış sermayenin 3.800.000.000 TL'ye ulaşması, tavan artırım zorunluluğunu gündeme getirebilir"
-      ],
-      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., çıkarılmış sermayesini 950.000.000 TL'den 3.800.000.000 TL'ye çıkaran esas sözleşme tadil tasarısını paylaşmıştır. Şirketin kayıtlı sermaye tavanı 3.900.000.000 TL olup, çıkarılan payların dağılımı 312.000.000 TL A grubu, 624.000.000 TL B grubu ve 2.864.000.000 TL C grubu pay şeklinde düzenlenmiştir. Bu yapısal değişiklik, şirketin sermaye tavanı limitlerine yaklaşması ve pay gruplarındaki mülkiyet oranlarının güncellenmesi açısından izlenmelidir.",
-      "ts": "2026-11-27T16:00:58.885667+03:00"
-    },
-    "1703312": {
-      "analysis_points": [
-        "Önceki notlar prD (tr) / (Durağan) seviyesindedir → Şirketin borç servis kapasitesinde ve kredi profilinde ciddi bozulma ve temerrüt işareti bulunmaktadır",
-        "JCR Eurasia Rating sözleşmesi şirketin talebiyle iptal edilmiştir → Şeffaflık azalmakta olup, mevcut finansal yükümlülükler ve banka kredi sözleşmeleri risk altındadır",
-        "Tüm ulusal ve uluslararası ihraç ve kurum kredi notları hükümsüz kalmıştır → Borçlanma maliyetleri ve yeni finansman sağlama imkanları olumsuz etkilenecektir"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "1e4ee58f21f436fc",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kredi derecelendirme notunun 'prD (tr)' yani temerrüt seviyesinde olması",
-        "Şirket talebiyle kredi derecelendirme sözleşmesinin iptal edilmesi ve takip edilebilirliğin sonlandırılması"
-      ],
-      "summary": "JCR Avrasya Derecelendirme A.Ş. ile Kayatur Filo Kiralama Anonim Şirketi arasında 20.04.2021 tarihinde imzalanan kredi derecelendirme sözleşmesi, şirketin talebi üzerine iptal edilmiş ve derecelendirme süreci sonlandırılmıştır. Sözleşme iptali öncesinde şirketin Uzun ve Kısa Vadeli Ulusal Kurum Kredi Rating Notları 'prD (tr) / (Durağan)' seviyesinde bulunmakta olup, bu notlar temerrüt (Default) durumuna işaret etmektedir ve yayımlanan derecelendirme notları geçerliliğini yitirmiştir.",
-      "ts": "2026-11-27T16:00:58.885667+03:00"
-    },
-    "1703314": {
-      "analysis_points": [
-        "Toplantıda temsil edilen sermaye 4.002.403.218,675 TL → Asgari toplantı nisabının sağlandığı ve kararların oyçokluğu/oybirliği ile alındığı görülmektedir",
-        "01.06.2025-31.05.2026 özel hesap dönemi faaliyet raporu ve konsolide finansal tablolar okunmuş sayılmıştır → İlgili döneme ait ana mali veriler ve denetim raporu detayları için ilgili finansal rapor bildirimleri incelenmelidir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "f1a7fdfbeaafe522",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Fenerbahçe Futbol A.Ş., 01.06.2025-31.05.2026 özel hesap dönemine ait olağan genel kurul toplantısını 22.10.2026 tarihinde gerçekleştirmiştir. Toplantıda 6.250.000.000.-TL toplam sermayeye karşılık 4.002.403.218,675 TL sermaye temsil edilmiş, faaliyet raporu ve konsolide finansal tablolar okunmuş ve oylanmıştır. Bu bildirim rutin idari ve yasal bir süreç olup şirketin finansal yapısında doğrudan dönemsel bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-27T16:00:58.885667+03:00"
-    },
-    "1703316": {
-      "analysis_points": [
-        "Sermaye 22.750.000 TL'den 300.000.000 TL'ye çıkıyor (%1218,68 artış) → Pay başına nominal değer değişmezken hisse adedi artar, hisse fiyatı teorik olarak bölünür",
-        "Fon kaynağı sermaye düzeltmesi olumlu farkları (277.250.000 TL) → Nakit yaratmayan iç kaynak transferi olduğu için şirketin net borç veya FAVÖK yapısında doğrudan bir iyileşme yaratmaz"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "3c0d0bc6473fdf90",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sermaye artışının nakit girişine dayalı olmayıp enflasyon düzeltme farklarından kaynaklanması operasyonel likiditeyi doğrudan artırmaz"
-      ],
-      "summary": "Plastikkart Akıllı Kart İletişim Sistemleri Sanayi ve Ticaret A.Ş., 22.750.000 TL olan ödenmiş sermayesini %1218,68131 oranında artırarak 300.000.000 TL'ye yükseltmiştir. Artırılan 277.250.000 TL'lik tutar tamamen sermaye düzeltmesi olumlu farklarından karşılanmıştır. Bu iç kaynaklı sermaye artırımı, şirketin özkaynak yapısının enflasyon muhasebesi düzeltme farkları ile nominal olarak güçlendirilmesini sağlar.",
-      "ts": "2026-11-27T16:00:58.885667+03:00"
-    },
-    "1703322": {
-      "analysis_points": [
-        "Şirket sermayesi 50.000.000 TL → Sürdürülebilirlik güvence denetimi için Güney Bağımsız Denetim yetkilendirilmiştir",
-        "Denetim kapsamı 1 Ocak 2026 - 31 Aralık 2026 hesap dönemini kapsıyor → Yasal uyum maliyetleri ve raporlama takvimi bu denetçi koordinasyonunda yürütülecek"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "a7e0d773b4cd1e5e",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TEB Faktoring A.Ş., 27 Kasım 2026 tarihinde gerçekleştirdiği olağanüstü genel kurul toplantısında 1 Ocak 2026 - 31 Aralık 2026 hesap dönemi için Güney Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş.'yi TSRS Uyumlu Sürdürülebilirlik Raporu sınırlı güvence denetçisi olarak seçmiştir. 50.000.000 TL sermayeyi temsil eden pay sahiplerinin vekaleten katıldığı toplantıda denetçi seçimi oy birliğiyle onaylanmıştır. Bu atama, yasal raporlama uyum süreçlerinin yürütülmesi açısından önem taşımaktadır.",
-      "ts": "2026-11-27T16:00:58.885667+03:00"
-    },
-    "1703323": {
-      "analysis_points": [
-        "Toplantı sonuçları rutin genel kurul gündemini içeriyor → Finansal tablolar veya borç yapısı üzerinde doğrudan bir etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "41cc4e7e32ff9e20",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Plastikkart Akıllı Kart İletişim Sistemleri Sanayi ve Ticaret A.Ş., 2025 yılı olağan genel kurul toplantı sonuçlarını açıklamıştır. Rutin kurumsal yönetim faaliyetleri kapsamında gerçekleştirilen bu toplantı, şirketin operasyonel veya finansal yapısında doğrudan ani bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-27T16:00:58.885667+03:00"
-    },
     "1703332": {
       "analysis_points": [
         "Geçmiş yıllar zararlarının 1.634.430.000 TL'lik kısmı yedeklerden mahsup edildi → bilanço defter değeri sadeleşti ancak serbest yedek akçe havuzu daraldı",
@@ -7028,8 +6921,215 @@
       "red_flags": [],
       "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş. Yatırımcı İlişkileri Yöneticisi Berati Usta'nın görevinden ayrıldığı duyurulmuştur. Bu bildirim rutin bir idari personel değişimi niteliğinde olup şirketin finansal yapısını veya operasyonel performansını etkilememektedir.",
       "ts": "2026-12-11T15:01:01.149284+03:00"
+    },
+    "1710440": {
+      "analysis_points": [
+        "Olağanüstü genel kurul tamamlandı → ana faaliyetlerde veya bilançoda ani bir değişiklik yaratmıyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "cd33dbf5f155eeb7",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş., olağanüstü genel kurul toplantı sonucunu açıkladı. Açıklama kurumsal yönetim ve genel kurul süreçlerinin tamamlanmasına yöneliktir. Şirketin sermaye veya borç yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710448": {
+      "analysis_points": [
+        "Planlanan sermaye artışı 791.000.000 TL, net net gelir 787.850.000 TL → 621.145.989 TL borç kapatılacak, aylık ~17 milyon TL anapara ve faiz yükü ortadan kalkacak",
+        "Net fonun 114.464.729 TL'si vadesi geçen ticari borçlara, 52.239.282 TL'si işletme sermayesine ayrılacak → 28.02.2027'deki 59,53 TL/EUR öngörüsü tutmazsa fon açığı oluşabilir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "b65e6f1b7a6ee939",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirket son dönemde zarar etmeye başlamıştır ve yüksek finansman maliyetleri baskı yaratmaktadır",
+        "Borç kapamalarında 28.02.2027 tarihi için 1 Euro = 59,53 TL kuru öngörülmüştür, kur riski mevcuttur"
+      ],
+      "summary": "Çemaş Döküm, sektördeki daralmalar ve yüksek finansman maliyetleri nedeniyle yaşanan zarar sürecini tersine çevirmek amacıyla 791.000.000 TL tutarında bedelli sermaye artırımı kararı aldı. Halka arz/sermaye artırımından elde edilecek net 787.850.000 TL fonun 621.145.989 TL'lik kısmı leasing ve kredi borçlarının kapatılmasında, kalanı ise ticari borçlar ve işletme sermayesinde kullanılacak.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710452": {
+      "analysis_points": [
+        "Rutin genel kurul süreci → finansal tablolara veya borç yapısına doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "cef72bf73f5999a2",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Merko Gıda Sanayi ve Ticaret A.Ş., genel kurul toplantı sonucu hakkında bildirim yaptı. Bu bildirim, şirketin olağan genel kurul sürecine ilişkin idari aşamaları kapsamaktadır. Şirketin operasyonel veya finansal yapısına doğrudan ani bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710463": {
+      "analysis_points": [
+        "İhracın zamanlaması ve tutarı belirtilmedi → bankanın yakın vadeli likidite ihtiyacı KAP ekindeki tavan tutarından kontrol edilmeli",
+        "Mevcut borçlanma maliyetleri → piyasa faiz oranlarına göre ihraçların net faiz marjına etkisi hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "e7ac11f0bd66d191",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Vakıflar Bankası T.A.O. genel borçlanma aracı ihracat tavanı için yönetim kurulu kararı aldı. Bu karar, bankanın piyasa koşullarına göre tahvil veya bono ihraç edebilmesi için gerekli yasal altyapıyı güncel tutmasını sağlar. Tek başına bir borçlanma işlemi veya likidite girişi niteliği taşımamaktadır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710465": {
+      "analysis_points": [
+        "İhraç limiti ve vadesi açıklanmadı → fonlama maliyeti ve piyasa talebi henüz öngörülemiyor",
+        "Yeşil/Sürdürülebilir tema → uluslararası yatırımcılardan temin edilecek fonların maliyet avantajı izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "9c4756ae479d067c",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Vakıflar Bankası T.A.O. yeşil ve sürdürülebilir borçlanma aracı ihracına ilişkin limit tespiti için yönetim kurulu kararı aldı. Alınan bu karar, bankanın alternatif fonlama kaynaklarını çeşitlendirme ve ESG temalı borçlanma enstrümanlarını kullanma stratejisinin rutin bir adımıdır. Doğrudan bir ihraç tutarı veya maliyet içermediğinden bilanço üzerinde anlık bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710471": {
+      "analysis_points": [
+        "3 yıllık toplam gelir potansiyeli 153.059.934 TL → yıllık ortalama ~51 milyon TL ek ciro yaratır, ancak kesinleşmesi için sözleşme beklenmeli",
+        "Ek tesis yatırımı öngörülmüyor → mevcut altyapı kullanıldığı için FAVÖK marjına pozitif katkı sağlama potansiyeli var",
+        "Gerçekleşme koşulları teknik entegrasyon ve kullanıcı izinlerine bağlı → 2027 ilk çeyrek finansallarında fiili uygulama sayısı takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "57e699947eaeea7c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Henüz bağlayıcı sözleşme imzalanmadı, açıklanan rakamlar taahhüt niteliğinde değil",
+        "Gelir potansiyeli hesaplamaları %50 gerçekleşme varsayımına dayanıyor"
+      ],
+      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., ByteDance/TikTok platformu ile performans bazlı gelir modeli oluşturulması için görüşmelere başladığını açıkladı. Şirket, mevcut 2,5 milyon cihazlık altyapısı üzerinden 3 yıllık ön fizibiliteye göre toplam 153.059.934 TL gelir potansiyeli öngörmektedir. Henüz bağlayıcı bir sözleşme imzalanmamış olup, rakamlar taahhüt niteliği taşımamaktadır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710473": {
+      "analysis_points": [
+        "Belgede ihraç limit tutarı açıkça yer almamaktadır → SPK onaylı tavan tutarı dokümandan kontrol edilmelidir",
+        "1 yıllık yetki süresi içinde yapılacak tahvil/bono ihracının kupon oranları şirketin ortalama fonlama maliyetini belirleyecektir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "3a21484ea2bb5ba4",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Garanti Finansal Kiralama, borçlanma aracı ihracı için SPK onay bilgisini paylaştı. Bir yıllık geçerliliği bulunan bu ihraç tavanı, şirketin borçlanma yetkisini yenilemesine ve piyasa koşullarına göre fon temin etmesine imkan tanır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710476": {
+      "analysis_points": [
+        "Atanan kişinin Sermaye Piyasası Faaliyetleri Düzey 3 ve Kurumsal Yönetim Derecelendirme Lisansı var → Tebrik veya ek risk unsuru bulunmuyor, rutin atama"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "fd5caa056dadaac7",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Mopaş Marketçilik'in 11.12.2026 tarihli yönetim kurulu kararı ile, 12.11.2026'da boşalan Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komitesi Üyeliği görevlerine Derya Nuray Şahin atandı. Bu atama rutin bir kurumsal yönetim prosedürü olup şirketin finansal yapısı veya operasyonları üzerinde doğrudan bir etki yaratmamaktadır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710477": {
+      "analysis_points": [
+        "Toplantı nisabı sağlanamadı → kararlar 08.01.2027 tarihli ikinci toplantıya ertelendi"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "6f89781f650f8548",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İlk toplantıda asgari nisabın sağlanamaması hissedar katılımının düşük olduğunu gösteriyor"
+      ],
+      "summary": "Merko Gıda Sanayi ve Ticaret A.Ş.'nin 11.12.2026 tarihinde yapılan 01.07.2025-30.06.2026 özel hesap dönemi olağan genel kurul toplantısında asgari toplantı nisabı sağlanamadı. Şirketin 850.000.000,000 TL sermayesine karşılık yalnızca 1.567.452,79 adet pay temsil edildiğinden toplantı açılamadı. İkinci toplantı asgari nisap aranmaksızın 08.01.2027 tarihinde gerçekleştirilecek.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710479": {
+      "analysis_points": [
+        "Sözleşme bedeli KDV hariç ~53,48 mn USD (~2,7 milyar TL) → Şirketin mevcut özkaynak ve nakit pozisyonuna etkisi finansal raporlarda izlenmeli",
+        "İnşaat ve montaj işlerinin takvimi açıklanmadı → Tesisin devreye alma tarihi ve nakit çıkış projeksiyonları takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "74de70c40e8cb7f6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yüksek döviz cinsinden capex taahhüdü nakit akışı üzerinde baskı yaratabilir"
+      ],
+      "summary": "CVK Maden İşletmeleri'nin bağlı ortaklığı Aldridge Mineral Madencilik A.Ş., Yozgat Boğazlıyan'daki Yenipazar Polimetalik Maden İşletmesi Projesi kapsamında Cevher Hazırlama ve Zenginleştirme Tesisi'nin inşaat ve montaj işleri için KDV hariç yaklaşık 53,48 milyon ABD Doları (yaklaşık 2,7 milyar Türk Lirası) tutarında sözleşme imzaladı. Bu büyüklükteki yatırım harcaması (capex), şirketin gelecek döneme ilişkin üretim kapasitesi ve operasyonel büyüme stratejisi açısından kritik önem taşıyor.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710484": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → onaylanacak limit ve maliyetler bilinmiyor, SPK bülteni izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "6aa3931e41d85bc6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kalkınma Yatırım Varlık Kiralama A.Ş., kira sertifikası ihracı kapsamında ihraç tavanı için SPK'ya başvurduğunu bildirdi. Bu işlem, şirketin borçlanma araçları yoluyla likidite temin etme operasyonlarının bir parçasını oluşturmaktadır. İhraç limitinin onaylanması durumunda şirketin borçlanma yapısı ve vade kompozisyonu etkilenecektir.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710490": {
+      "analysis_points": [
+        "İhraç tavanı tutarı KAP özetinde belirtilmedi → SPK onaylı ihraç belgesi ve limit tutarı takip edilmeli",
+        "Onay sonrası piyasa koşullarına göre ihraç maliyeti (faiz oranları) şirketin finansman giderlerini doğrudan etkileyecektir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "c867bc755bf1121e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Halk Faktoring, borçlanma aracı ihracı gerçekleştirmek amacıyla Sermaye Piyasası Kurulu'na (SPK) ihraç tavanı başvurusunda bulundu. Bu başvuru finansman çeşitliliği ve likidite yönetimi açısından olağan bir borçlanma hazırlığıdır.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710493": {
+      "analysis_points": [
+        "Organizasyonel sadeleştirme → operasyonel verimlilik ve maliyet tasarrufu sağlayıp sağlamadığı izlenmeli",
+        "Üst düzey atama → stratejik yönetim süreçlerinde ani bir kayıp yaratmadığı rapor dönemlerinde teyit edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "6dd3baec7b4c2f46",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Lila Kağıt Sanayi ve Ticaret A.Ş. üst düzey yönetim organizasyonunda değişikliğe giderek iki pozisyonu tek çat altında birleştirdi. Pazarlama Grup Müdürü ve Hızlı Tüketim Kategori Planlama ve Operasyon Grup Müdürü pozisyonları kaldırılarak Hızlı Tüketim Kategori Grup Müdürü pozisyonu ihdas edildi. Bu göreve Çetin Karaca getirildi.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710495": {
+      "analysis_points": [
+        "1.983.231.658 TL net zarar → şirketin özkaynak yapısını ve borç ödeme kapasitesini zayıflatmaktadır, sermaye artırımı gereksinimi izlenmeli",
+        "Dağıtılacak kâr payı yok → yatırımcılar için temettü akışı kesintiye uğramıştır",
+        "Geçmiş yıl zararları kalemi büyüyor → bilanço sağlığı ve finansal borç/özkaynak dengesi takip edilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "33e804175e76aa23",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "SPK mevzuatına göre 1.983.231.658 TL net dönem zararı oluştu",
+        "Yasal kayıtlara göre 1.445.406.018,18 TL zarar kaydedildi",
+        "Zarar sebebiyle kâr payı dağıtımı yapılmadı"
+      ],
+      "summary": "Trabzonspor Sportif Yatırım ve Futbol İşletmeciliği Ticaret A.Ş.'nin 01.06.2025-31.05.2026 hesap dönemi Olağan Genel Kurul toplantısı gerçekleştirilmiştir. Şirket, SPK mevzuatına göre 1.983.231.658 TL, yasal kayıtlara göre ise 1.445.406.018,18 TL zarar bildirdi. Oluşan yüksek zarar nedeniyle geçmiş yıl zararlarında takip edilmesine ve kâr payı dağıtılmamasına oybirliğiyle karar verildi.",
+      "ts": "2026-12-11T16:00:59.996194+03:00"
     }
   },
-  "updated_at": "2026-12-11T15:01:01.149284+03:00",
+  "updated_at": "2026-12-11T16:00:59.996194+03:00",
   "version": 1
 }
