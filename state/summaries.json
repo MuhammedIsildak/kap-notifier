@@ -6788,8 +6788,22 @@
       "red_flags": [],
       "summary": "Altınay Savunma Teknolojileri A.Ş., halka arzdan elde ettiği 1.073.951.034,54 TL tutarındaki net fonun tamamının 4 Aralık 2026 itibarıyla izahnamede belirtilen amaçlar doğrultusunda %100 oranında kullanıldığını açıkladı. Fonun en büyük kısmı 513.258.665,00 TL (%47,79) ile yeni tesis ve üretim teknolojileri yatırımlarına ayrıldı. Bu rapor, halka arz gelirlerinin taahhüt edilen alanlara uygun şekilde harcandığını ve yatırım harcamalarının tamamlandığını göstermesi açısından önem taşımaktadır.",
       "ts": "2026-12-11T21:00:58.328859+03:00"
+    },
+    "1710727": {
+      "analysis_points": [
+        "11.12.2026 tarihli Olağanüstü Genel Kurul'da Yönetim Kurulu 5 üye olarak seçildi → Şirketin operasyonel karar alma mekanizmasında stratejik bir değişiklik raporlanmadı",
+        "Yeni üyelerin profilleri veya olası yönetim stratejisi değişiklikleri belirtilmedi → Yönetim kurulu görev dağılımı ve komite yapılaşmaları izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "0a907c9b42f0c429",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş.'nin 11.12.2026 tarihli Olağanüstü Genel Kurul Toplantısı'nda Yönetim Kurulu üyelerinin seçimi yapılmış ve kurulun 5 üyeden oluşmasına karar verilmiştir. Bu açıklama, rutin bir yönetim kurulu yapılandırması olup şirketin finansal veya operasyonel yapısını doğrudan etkileyecek bir nitelik taşımamaktadır.",
+      "ts": "2026-12-11T22:00:58.850782+03:00"
     }
   },
-  "updated_at": "2026-12-11T21:00:58.328859+03:00",
+  "updated_at": "2026-12-11T22:00:58.850782+03:00",
   "version": 1
 }
