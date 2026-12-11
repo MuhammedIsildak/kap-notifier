@@ -1,24 +1,5 @@
 {
   "items": {
-    "1703101": {
-      "analysis_points": [
-        "Yatırım amaçlı gayrimenkuller 141 milyon TL'den 11,1 milyar TL'ye yükseldi → Değerleme yöntemi ve bağımsız ikinci değerleme raporu incelenmeli, operasyonel nakit yaratma kapasitesi ile varlık tabanı ayrıştırılmalıdır",
-        "Kapasite kullanım oranı yaklaşık %10 (15.000 adet kapasiteye karşılık 1.378 üretim) → Esas faaliyet kârlılığı baskı altında kalmaya devam eder, sabit maliyetlerin karşılanması için üretim hacminde acil toparlanma gereklidir",
-        "2025 yılı net kârı esas faaliyetlerden bağımsız değerleme gelirlerinden oluşuyor → 2026 yılında benzer değerleme artışı olmaması durumunda sürdürülebilir kârlılık modeli bulunmuyor, esas faaliyet zararları net kârı baskılar"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "da1f776326103c88",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Traktör üretim kapasite kullanım oranının yaklaşık %10 seviyesine gerilemesi ve yıllık satışların 1.777 adette kalması",
-        "Personel sayısının 635'ten 529'a düşmesi ile birlikte hasılatta önemli düşüş ve esas faaliyet zararlarında artış yaşanması",
-        "Yatırım amaçlı gayrimenkullerin 141 milyon TL'den 11,1 milyar TL'ye çıkması ve net kârın sürdürülebilir olmayan değerleme gelirlerine dayanması"
-      ],
-      "summary": "TÜMOSAN Motor ve Traktör Sanayi A.Ş.'nin 26.11.2026 tarihinde gerçekleştirilen Olağan Genel Kurul toplantısında pay sahipleri tarafından şirketin operasyonel ve finansal yapısına ilişkin kritik sorular yöneltilmiştir. Bildirim metnine göre çalışan sayısı 2024 yılındaki 635 kişiden 2025 sonunda 529 kişiye gerilemiş, tek vardiyada 15.000 adet olan yıllık traktör üretim kapasitesine karşın 2025 yılında yalnızca 1.378 adet üretim ve 1.777 adet satış gerçekleştirilerek kapasite kullanımı yaklaşık yüzde 10 seviyesine düşmüştür. Ayrıca yatırım amaçlı gayrimenkullerin 141 milyon TL'den 11,1 milyar TL'ye yükseldiği ve 2025 yılındaki net kârın esas faaliyetlerden ziyade değerleme gelirlerinden kaynaklandığı belirtilmiştir.",
-      "ts": "2026-11-27T08:00:55.983517+03:00"
-    },
     "1703137": {
       "analysis_points": [
         "1,75 milyar TL tutarında pay alım sözleşmesi imzalandı ve 27.11.2026'da SPK'ya başvuruldu → Onay sonrasında şirketin likidite yapısı ve sermaye tabanı güçlenir",
@@ -7049,8 +7030,24 @@
       ],
       "summary": "Teknosa İç ve Dış Ticaret A.Ş., özkaynak yapısının güçlendirilmesi amacıyla mevcut pay sahiplerinin yeni pay alma haklarını kısıtlayarak 4.500.000.000 TL fon sağlanacak şekilde tahsisli sermaye artırımına gitmiş ve Hacı Ömer Sabancı Holding A.Ş. tarafından bu tutarda nakdi sermaye avansı ödenmiştir. Elde edilen fonun tamamı özel sektör borçlanma araçları dâhil olmak üzere finansal borçların anapara ve faiz ödemelerinde kullanılacaktır. Bu işlem şirketin finansal kaldıraç oranını düşürerek borç servis yükünü hafifletecektir.",
       "ts": "2026-12-10T22:01:03.363701+03:00"
+    },
+    "1710200": {
+      "analysis_points": [
+        "Hasar tutarı ve reasürans koruması açıklanmadı → bilançoya ve özkaynaklara net etkisi hesaplanamıyor, mali tablolardaki tazminat kalemleri izlenmeli",
+        "Süreç devam ediyor → sonraki finansal raporlarda teknik karşılıklar ve net hasar prim oranındaki değişimler takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "4db4142560ee3352",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Hasar ihbarlarının toplam finansal etkisinin ve tazminat yükünün tutarı açıklanmadı"
+      ],
+      "summary": "Aksigorta A.Ş., 23 Ekim 2026 tarihinde duyurulan İstanbul'daki sel olayı sonrasında şirkete ulaşan hasar ihbarlarına ilişkin inceleme, tespit ve değerlendirme süreçlerinin devam ettiğini güncellemiştir. Bildirimde herhangi bir hasar tutarı veya mali etki belirtilmemiştir. Bu durum, olayın bilançoya ve net hasar/prim oranına yansımasının henüz netleşmediğini göstermektedir.",
+      "ts": "2026-12-11T08:00:56.502103+03:00"
     }
   },
-  "updated_at": "2026-12-10T22:01:03.363701+03:00",
+  "updated_at": "2026-12-11T08:00:56.502103+03:00",
   "version": 1
 }
