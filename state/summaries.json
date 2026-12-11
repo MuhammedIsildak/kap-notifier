@@ -1,33 +1,5 @@
 {
   "items": {
-    "1703153": {
-      "analysis_points": [
-        "Genel kurul gündem maddeleri ve alınan kararlar metinde yer almıyor → ana ihraçcı veya fon havuzu üzerinde doğrudan finansal etki tespiti yapılamıyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "3d3ddedf227df315",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "KT Kira Sertifikaları Varlık Kiralama A.Ş.'nin 23.11.2026 tarihinde gerçekleştirilen Olağanüstü Genel Kurul toplantısına ilişkin kararlar tescil edilerek 25.11.2026 tarihli Türkiye Ticaret Sicil Gazetesi'nde yayımlanmıştır. Bu bildirim rutin bir tescil ve ilan sürecini içermekte olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır. Gündem ve alınan kararlar metinde paylaşılmamıştır.",
-      "ts": "2026-11-27T11:01:02.020614+03:00"
-    },
-    "1703193": {
-      "analysis_points": [
-        "Muğla şube portföyü ve çalışan sayısı belirtilmedi → operasyonel maliyet tasarrufu veya olası gelir kaybı hesaplanamıyor, genel müdürlük portföy devir detayları incelenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "12bcd55c1cb87fcb",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Muğla şubesinin portföy büyüklüğü ve tasfiye maliyeti açıklanmadı"
-      ],
-      "summary": "Huzur Faktoring A.Ş., 24/11/2026 tarihli yönetim kurulu kararına istinaden Muğla Şubesi'ni kapatmış ve bu karar 25/11/2026 tarihli Türkiye Ticaret Sicil Gazetesi'nde ilan edilmiştir. Şube kapama işlemleri, operasyonel ağın daralması veya maliyet optimizasyonu açısından şube bazlı gelir-gider dengesini etkileyebilir. Bildirimde şubenin portföy büyüklüğü veya tasfiye maliyetine ilişkin finansal veri yer almamaktadır.",
-      "ts": "2026-11-27T11:01:02.020614+03:00"
-    },
     "1703222": {
       "analysis_points": [
         "İhraç tavanı tutarı metinde belirtilmedi → SPK bülteni veya KAP ekindeki onaylı ihraç belgesinden limit kontrol edilmeli",
@@ -7023,8 +6995,21 @@
       "red_flags": [],
       "summary": "DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., kurumsal sürdürülebilirlik çalışmaları kapsamında Deloitte Danışmanlık A.Ş. ile Sürdürülebilirlik Danışmanlığı Hizmet Sözleşmesi imzalamıştır. Bildirimde sözleşme bedeli, süresi veya maliyeti hakkında herhangi bir tutar açıklanmamıştır. Bu durum, rutin bir danışmanlık hizmeti alımı niteliğinde olup şirketin finansal yapısı veya nakit akışı üzerinde doğrudan kritik bir etki yaratmamaktadır.",
       "ts": "2026-12-11T11:00:58.016296+03:00"
+    },
+    "1710326": {
+      "analysis_points": [
+        "İhraç tavanı tutarı ve vadesi açıklanmadı → fonlama maliyeti ve refinansman kapasitesi net olarak hesaplanamıyor, detaylı ihraç belgesi incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "75c963cdbe9db8bb",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ZKB Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alarak ihraç tavanı için süreci başlattı. Bildirimde ihraç tutarı, vade veya getiri oranına ilişkin herhangi bir rakamsal detay paylaşılmadı. Bu adım, şirketin borçlanma araçları yoluyla likidite temin etme mekanizmasını güncel tuttuğunu göstermektedir.",
+      "ts": "2026-12-11T12:00:56.323360+03:00"
     }
   },
-  "updated_at": "2026-12-11T11:00:58.016296+03:00",
+  "updated_at": "2026-12-11T12:00:56.323360+03:00",
   "version": 1
 }
