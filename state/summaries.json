@@ -7128,8 +7128,62 @@
       ],
       "summary": "Trabzonspor Sportif Yatırım ve Futbol İşletmeciliği Ticaret A.Ş.'nin 01.06.2025-31.05.2026 hesap dönemi Olağan Genel Kurul toplantısı gerçekleştirilmiştir. Şirket, SPK mevzuatına göre 1.983.231.658 TL, yasal kayıtlara göre ise 1.445.406.018,18 TL zarar bildirdi. Oluşan yüksek zarar nedeniyle geçmiş yıl zararlarında takip edilmesine ve kâr payı dağıtılmamasına oybirliğiyle karar verildi.",
       "ts": "2026-12-11T16:00:59.996194+03:00"
+    },
+    "1710518": {
+      "analysis_points": [
+        "İkinci toplantı tarihi 08.01.2027 → Finansal tabloların onayı ve kâr dağıtım kararları bu tarihe ertelendi"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "01132c2c839bc992",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yetersiz nisap nedeniyle genel kurul ertelendi"
+      ],
+      "summary": "Merko Gıda'nın 01.07.2025-30.06.2026 özel hesap dönemine ilişkin Olağan Genel Kurul Toplantısı gerekli nisabın sağlanamaması nedeniyle ertelenmiştir. İkinci toplantı 08.01.2027 tarihinde asgari toplantı nisabı aranmaksızın gerçekleştirilecektir. Bu durum, finansal tabloların onayı, kâr payı dağıtımı ve yönetim kurulu ibrazı gibi olağan genel kurul gündem maddelerinin karara bağlanmasını ertelemektedir.",
+      "ts": "2026-12-11T17:00:55.483347+03:00"
+    },
+    "1710530": {
+      "analysis_points": [
+        "Zorlu Enerji çıkarılmış sermayesi 5.000.000.000 TL, kayıtlı sermaye tavanı 6.000.000.000 TL → Birleşme sonrası konsolide borç ve varlık yapı değişiklikleri finansal tablolarda izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "6df35402d8a89833",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Zorlu Enerji, Zorlu Yenilenebilir Enerji A.Ş.'yi payların %100'üne sahip olması dolayısıyla kolaylaştırılmış usulde birleşme yöntemiyle devralmak üzere taslak birleşme sözleşmesi akdetmiştir. Devralan şirketin çıkarılmış sermayesi 5.000.000.000 TL olup, payları Borsa İstanbul Yıldız Pazar'da ZOREN koduyla işlem görmektedir. Bu birleşme, grup içi enerji varlıklarının konsolide edilerek operasyonel ve finansal yapının sadeleştirilmesini hedeflemektedir.",
+      "ts": "2026-12-11T17:00:55.483347+03:00"
+    },
+    "1710532": {
+      "analysis_points": [
+        "İhale 21.12.2026 tarihinde yapılacak → 1. oturum teklifleri ve katılım düzeyi izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "511f92a6cc975c59",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut GYO, Muğla Bodrum Turgutreis Arsa Satışı Karşılığı Gelir Paylaşımı İşi ihalesinin 1. oturumunun 21.12.2026 tarihinde yapılacağını duyurmuştur. Bu ihale, şirketin gelecekteki arsa portföyü gelirleri ve yeni proje geliştirme faaliyetleri açısından önem taşımaktadır. İhale sonucunda elde edilecek hasılat paylaşımı taahhütleri şirketin orta vadeli operasyonel performansını etkileyecektir.",
+      "ts": "2026-12-11T17:00:55.483347+03:00"
+    },
+    "1710569": {
+      "analysis_points": [
+        "Üst düzey atamalar gerçekleşti → Operasyonel süreçlerdeki olası stratejik değişimler dönemsel faaliyet raporlarından izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "0424c0c33c3254ad",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. yönetim kurulu kararıyla Yusuf Kayhan Üretim ve Planlama Direktörlüğüne, Barış Sürel ise Satış Pazarlama Direktörlüğüne atanmıştır. Bu atamalar rutin şirket içi üst düzey unvan ve organizasyon güncellemeleridir. Şirketin doğrudan finansal yapısını veya borç profilini etkileyecek bir nitelik taşımamaktadır.",
+      "ts": "2026-12-11T17:00:55.483347+03:00"
     }
   },
-  "updated_at": "2026-12-11T16:00:59.996194+03:00",
+  "updated_at": "2026-12-11T17:00:55.483347+03:00",
   "version": 1
 }
