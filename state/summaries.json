@@ -1,68 +1,5 @@
 {
   "items": {
-    "1703137": {
-      "analysis_points": [
-        "1,75 milyar TL tutarında pay alım sözleşmesi imzalandı ve 27.11.2026'da SPK'ya başvuruldu → Onay sonrasında şirketin likidite yapısı ve sermaye tabanı güçlenir",
-        "İşlem tamamlandığında pay devrinin ortaklık yapısına etkisi ve fonun şirkete nakit girişi detayları izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "bbb62ace532116e9",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "SPK onay sürecinin uzun sürme riski",
-        "Pay satışı yoluyla sermaye yapısında oluşabilecek değişimler"
-      ],
-      "summary": "GERSAN ELEKTRİK TİCARET VE SANAYİ A.Ş., Global Corporate Finance (GCF) ile 06.10.2026 tarihinde imzalanan Term Sheet ve 24.11.2026 tarihli nihai sözleşme kapsamında, 1,75 milyar TL tutarındaki mevcut payların alımına ilişkin Pay Satış Bilgi Formu'nun onaylanması için 27.11.2026 tarihinde SPK'ya resmî başvuruda bulunmuştur. Bu işlem, şirket için önemli bir sermaye/finansman hamlesi niteliği taşımaktadır.",
-      "ts": "2026-11-27T10:00:56.088791+03:00"
-    },
-    "1703138": {
-      "analysis_points": [
-        "Malvarlığı üzerindeki tedbirler 26.11.2026'da kaldırıldı → Yönetim kurulu başkanı üzerindeki hukuki risk kalktı, kredi kurumları ile ilişkiler normalleşir",
-        "Süreç boyunca operasyonel faaliyetlerin etkilenmediği belirtildi → Nakit akışında ve projelerde kesinti yaşanmadı"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "5649f514f07bb796",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yönetim kurulu başkanı hakkında yürütülen adli soruşturma süreci",
-        "Geçmişte şahsi varlıklar üzerine konulan kısıtlama tedbirleri"
-      ],
-      "summary": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., hâkim ortağı ve Yönetim Kurulu Başkanı Orhun Kartal hakkında İstanbul Cumhuriyet Başsavcılığı'nın 26.11.2026 tarihli yazısı ile şahsi malvarlığına yönelik tedbirlerin ve durdurma kararının kaldırıldığını bildirmiştir. Şirket, bu süreç boyunca ticari ve operasyonel faaliyetlerinin etkilenmediğini belirtmiştir. Yönetim kurulu başkanına yönelik kısıtlamaların kalkması, olası yönetimsel kilitlenmeleri ve itibar risklerini bertaraf etmektedir.",
-      "ts": "2026-11-27T10:00:56.088791+03:00"
-    },
-    "1703139": {
-      "analysis_points": [
-        "Hâkim ortak hakkında tedbir kararı süreci devam ediyor → Şirketin kurumsal yönetim riskleri artar, finansman görüşmeleri olumsuz etkilenir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "5cc71aab8db60e66",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Hâkim ortak ve yönetim kurulu başkanının malvarlığına yönelik kısıtlayıcı tedbirler",
-        "Şirket yönetiminde olası operasyonel ve stratejik belirsizlikler"
-      ],
-      "summary": "HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş., hâkim ortağı ve Yönetim Kurulu Başkanı Orhun Kartal'ın şahsi malvarlığına yönelik kısıtlama kararıyla ilgili 23.11.2026 tarihli açıklamasına istinaden güncelleme paylaşmıştır. Bildirimde tedbirlerin kaldırıldığına dair açık bir ifade yer almamakta, yalnızca önceki duyurunun güncellemesi olduğu belirtilmektedir.",
-      "ts": "2026-11-27T10:00:56.088791+03:00"
-    },
-    "1703140": {
-      "analysis_points": [
-        "Rutin bilgilendirme → Şirketin finansal veya operasyonel yapısına etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "b4dadf082d2a54fd",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "HİTİT BİLGİSAYAR HİZMETLERİ A.Ş., 26.11.2026 tarihinde analistlerle gerçekleştirilen telekonferans toplantısının kaydının internet sitesinde yayımlandığını duyurmuştur. Bu açıklama rutin bir yatırımcı ilişkileri bilgilendirmesi niteliğinde olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-27T10:00:56.088791+03:00"
-    },
     "1703153": {
       "analysis_points": [
         "Genel kurul gündem maddeleri ve alınan kararlar metinde yer almıyor → ana ihraçcı veya fon havuzu üzerinde doğrudan finansal etki tespiti yapılamıyor"
@@ -7060,8 +6997,21 @@
       "red_flags": [],
       "summary": "Zorlu Enerji Elektrik Üretim A.Ş., %100 oranında payına sahip olduğu Zorlu Yenilenebilir A.Ş. ile kolaylaştırılmış usulde birleşme kararı almıştır. Bu işlem grup içi yeniden yapılandırma niteliğinde olup, konsolide finansallarda doğrudan bir etki yaratmasa da yasal yapı ve operasyonel odaklanmayı sadeleştirecektir. Kolaylaştırılmış usulün seçilmesi sürecin daha hızlı ve düşük maliyetle tamamlanmasını sağlayacaktır.",
       "ts": "2026-12-11T09:00:58.408002+03:00"
+    },
+    "1710228": {
+      "analysis_points": [
+        "Yönetici Sorumluluk Sigortası ödenmiş sermayenin %25'ini aşan yıllık limitle 1 yıl süreyle yenilendi → Operasyonel veya finansal yapıda doğrudan bir değişiklik yaratmaz, rutin uyum işlemidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "9ddd4b1ad33d530f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Aksa Enerji Üretim A.Ş., Sermaye Piyasası Kurulu Kurumsal Yönetim Tebliği'nin 4.2.8 numaralı maddesi uyarınca Yönetici Sorumluluk Sigortası'nı ödenmiş sermayenin %25'ini aşan yıllık limitle 1 yıl süreyle yenilemiştir. Bu işlem, SPK düzenlemelerine uyum kapsamında gerçekleştirilen rutin bir idari ve yasal zorunluluktur. Şirketin operasyonel kârlılığı, borç yapısı veya nakit akışı üzerinde doğrudan maddi bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-11T10:01:14.345169+03:00"
     }
   },
-  "updated_at": "2026-12-11T09:00:58.408002+03:00",
+  "updated_at": "2026-12-11T10:01:14.345169+03:00",
   "version": 1
 }
