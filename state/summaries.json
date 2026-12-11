@@ -1,66 +1,5 @@
 {
   "items": {
-    "1703353": {
-      "analysis_points": [
-        "İkitelli Şubesi kapatıldı → bölgedeki müşteri portföyünün diğer şubelere devri ve operasyonel maliyet tasarrufu finansal tablolarda izlenmeli",
-        "24/11/2026 tarihli YKK ve 27/11/2026 tarihli Ticaret Sicil Gazetesi tescili tamamlandı → hukuki kapanış süreci usulüne uygun sonuçlandı"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "71164afe71d15f0a",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Şube kapanışı ile operasyonel daralma veya maliyet optimizasyonu yapılıyor"
-      ],
-      "summary": "Huzur Faktoring A.Ş., Yönetim Kurulu'nun 24 Kasım 2026 tarihli ve 2026/77 sayılı kararına istinaden İstanbul İkitelli Şubesi'ni kapatmıştır. Kapanış işlemi 27 Kasım 2026 tarihli ve 11718 sayılı Türkiye Ticaret Sicil Gazetesi'nde yayımlanmıştır.",
-      "ts": "2026-11-27T18:01:00.748057+03:00"
-    },
-    "1703355": {
-      "analysis_points": [
-        "Sermaye 30.000.000 TL'den 80.000.000 TL'ye çıkarıldı → bağlı ortaklığın lisanslı depoculuk yatırımları için özkaynak tabanı güçlendirildi",
-        "50.000.000 TL nakit avans daha önceden ödendi → ana şirketin nakit akışına ve net borç pozisyonuna bu aşamada ek bir nakit çıkış yükü getirmiyor"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "bdc29ec572242379",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kayseri Şeker Fabrikası A.Ş.'nin %100 bağlı ortaklığı Kayseri Şeker Tarım Ürünleri Lisanslı Depoculuk A.Ş.'nin sermayesi 30.000.000 TL'den 50.000.000 TL artırılarak 80.000.000 TL'ye çıkarılmıştır. Artırım tutarı olan 50.000.000 TL daha önce ana ortaklık tarafından sermaye avansı olarak nakden ödenmiştir.",
-      "ts": "2026-11-27T18:01:00.748057+03:00"
-    },
-    "1703361": {
-      "analysis_points": [
-        "Geçici süre 27 Kasım 2026'da başladı → 3 aylık koruma süresi içinde alacaklı bankalarla yapılandırma anlaşması denenecek",
-        "Ticari faaliyetlerin sürdürülebilirliği risk altında → konkordato komiseri raporları ve alacaklılar toplantıları takip edilmeli"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "7e3e234c10f3c0ab",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Grup şirketlerini kapsayan konkordato geçici süresi alındı",
-        "3 aylık kritik yasal koruma süreci başladı"
-      ],
-      "summary": "Tuğçelik Alüminyum ve Metal Mamülleri Sanayi ve Ticaret A.Ş. ve grup şirketleri için konkordato başvurusu kapsamında 27 Kasım 2026 tarihinde 3 aylık geçici süre alınmıştır. Bu gelişme, şirketin finansal yükümlülüklerini yerine getirmede ciddi likidite sıkıntısı yaşadığını ve borç yapılandırma sürecine girdiğini göstermektedir.",
-      "ts": "2026-11-27T18:01:00.748057+03:00"
-    },
-    "1703363": {
-      "analysis_points": [
-        "Sermaye 100.000.000 TL tam katılım ile temsil edildi → ortaklık yapısında olağan dışı bir uyuşmazlık bulunmuyor",
-        "Güney Bağımsız Denetim A.Ş. 1 Ocak - 31 Aralık 2026 dönemi için seçildi → TSRS uyumlu sürdürülebilirlik raporlaması yasal takvime uygun ilerliyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "b8a139c647141e62",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TEB Yatırım Menkul Değerler A.Ş., 26 Kasım 2026 tarihinde olağanüstü genel kurul toplantısı gerçekleştirmiştir. Toplantıda 100.000.000 TL sermayeyi temsilen tüm pay sahipleri hazır bulunmuş ve Güney Bağımsız Denetim A.Ş. 2026 hesap dönemi için sürdürülebilirlik raporu sınırlı güvence denetçisi olarak seçilmiştir.",
-      "ts": "2026-11-27T18:01:00.748057+03:00"
-    },
     "1703376": {
       "analysis_points": [
         "Güney Bağımsız Denetim seçildi → 2026 dönemi sürdürülebilirlik raporu sınırlı güvence denetimi bu kurum tarafından yürütülecek",
@@ -7145,8 +7084,128 @@
       "red_flags": [],
       "summary": "DCT Trading Dış Ticaret A.Ş., bir yurt içi alıcı ile 736.300 USD tutarında Kazak menşeli pamuk satış sözleşmesi imzalamıştır. Sözleşme kapsamında ürünler hemen teslim edilecek ve ödemesi peşinen tahsil edilecektir. Bu işlem şirketin kısa vadeli nakit akışına döviz bazlı doğrudan katkı sağlayacaktır.",
       "ts": "2026-12-11T18:00:59.407226+03:00"
+    },
+    "1710647": {
+      "analysis_points": [
+        "Tasfiye süreci kesinleşti → İştirakin varlıklarının nakde dönüşümü ve ana ortaklık bilançosuna etkisi izlenmeli",
+        "Hukuki süreç sona erdi → Belirsizliklerin ortadan kalkmasıyla şirketin operasyonel odaklanması takip edilmeli"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "5ef7ea4aa1afa005",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İştirakin tasfiye süreci",
+        "Yönetim kilitlenmesi ve hukuki süreçlerin sona ermesi"
+      ],
+      "summary": "Türk Altın İşletmeleri A.Ş.'nin iştiraki Koza Ltd.'nin tasfiyesine ilişkin İngiltere ve Galler İstinaf Mahkemesi, Hamdi Akın İpek'in istinaf izni ve yürütmeyi durdurma talebini reddetmiştir. Karar kesinleşmiş olup tasfiye süreci devam etmektedir.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
+    },
+    "1710648": {
+      "analysis_points": [
+        "Sermaye piyasası araç ihraç limiti tutarı açıklanmadı → onay sonrası maliyet ve vade yapıları incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "316fcb3567ff04b6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Tutar ve vadeye ilişkin bilgi verilmedi"
+      ],
+      "summary": "Qua Granite Hayal Yapı ve Ürünleri Sanayi Ticaret A.Ş., ihraç tavanına ilişkin SPK'ya başvuru yapıldığını açıklamıştır. Belge metni ve tutar bilgisi paylaşılmamıştır. Söz konusu başvuru, şirketin likidite yönetimi ve sermaye piyasalarından fon sağlama niyetini göstermektedir.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
+    },
+    "1710650": {
+      "analysis_points": [
+        "İhraç tutarı ve koşulları belirsiz → SPK onay bülteni beklenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "85a6129fddea5aae",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı ve vadesi açıklanmadı"
+      ],
+      "summary": "Qua Granite Hayal Yapı ve Ürünleri Sanayi Ticaret A.Ş., borçlanma aracı ihracı tavanı kapsamında Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirmiştir. Belge metni bulunmadığından ihraç tutarı ve türü açıklanmamıştır. Bu başvuru, şirketin yeni finansman yaratma veya mevcut borç yapısını yeniden yapılandırma hamlesi olarak önem taşımaktadır.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
+    },
+    "1710654": {
+      "analysis_points": [
+        "14.12.2026 tarihinde yapılacak genel kurulda ana sözleşme tadili ve yönetim kurulu üye seçimleri görüşülecek → yönetim yapısındaki olası değişikliklerin stratejiye etkisi izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "95bfa7ce87af5b9d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim kurulu üyeleri Mustafa Duman ve Sadettin Emecan'ın istifaları genel kurul onayına sunulacak"
+      ],
+      "summary": "HST Tarım A.Ş., 11.12.2026 tarihli yönetim kurulu kararı ile 2025 hesap dönemine ait Olağan Genel Kurul Toplantısı'nın 14.12.2026 tarihinde yapılacağını duyurmuştur. Gündem maddelerinde 2025 finansal tablolarının onayı, yönetim kurulu ibrası, ana sözleşme tadili ve bazı yönetim kurulu üyelerinin istifalarının görüşülmesi yer almaktadır. Bu bildirim, rutin bir genel kurul süreci olmakla birlikte yönetim değişiklikleri ve ana sözleşme tadilleri açısından izlenmelidir.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
+    },
+    "1710673": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → Şirketin kısa vadeli borç ödeme kapasitesi ve finansman maliyeti üzerindeki etkisi izlenmeli",
+        "İhraç vadesi ve faiz oranı → Piyasaya çıkış sonrası oluşacak maliyet, şirketin FAVÖK marjı üzerindeki baskı açısından değerlendirilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "4d23d71cf4805106",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Karsan Otomotiv Sanayii ve Ticaret A.Ş., borçlanma aracı ihracına ilişkin yönetim kurulu kararı almış ve ihraç tavanı için SPK'ya başvuruda bulunmuştur. Şirketin likidite yönetimi ve borç çevirme stratejisi açısından önemli bir adımdır.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
+    },
+    "1710674": {
+      "analysis_points": [
+        "Tahkim kararı tutarı açıklanmadı → Şirketin 2027 nakit projeksiyonları üzerinde potansiyel yükümlülük riski izlenmeli",
+        "Dava 23.06.2027'de görülecek → Karar çıkana kadar bilançoda şarta bağlı yükümlülük olarak takip edilmeli"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "05520109f1679d8e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Yurt dışı kaynaklı tahkim kararı ve tenfiz riski",
+        "Şirket aleyhine açılmış hukuki süreç"
+      ],
+      "summary": "Anel Elektrik Proje Taahhüt ve Ticaret A.Ş. aleyhine, Abu Dabi merkezli bir tahkim kararının Türkiye'de tanınması ve tenfizi için dava açılmıştır. 8 Ağustos 2024 tarihli tahkim kararı, şirketin bağlı ortaklığı Anel Emirates'i ilgilendirmekte olup, davanın ön inceleme duruşması 23.06.2027 tarihinde görülecektir.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
+    },
+    "1710696": {
+      "analysis_points": [
+        "Sermaye artırım tutarı açıklanmadı → Holdingin konsolide nakit akışına etkisi belirsiz"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "41c5854f78062152",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Inveo Yatırım Holding A.Ş., bağlı ortaklığı Inveo Portföy Yönetimi AŞ'nin sermaye artırımının tescil edildiğini duyurmuştur. Söz konusu işlem, holdingin bağlı ortaklık yapısındaki rutin bir sermaye düzenlemesidir.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
+    },
+    "1710701": {
+      "analysis_points": [
+        "Tahsisli sermaye artırım tutarı ve pay fiyatı açıklanmadı → İhraç sonrası oluşacak seyreltme etkisi hesaplanmalı",
+        "SPK onay süreci → Onay sonrası nakit girişi ve kullanım alanı (borç ödeme/yatırım) takip edilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "981bc40624e5564a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Teknosa İç ve Dış Ticaret A.Ş., tahsisli sermaye artırımı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapmıştır. İşlem, şirketin sermaye yapısını ve nakit pozisyonunu doğrudan etkileyecek bir finansal hamledir.",
+      "ts": "2026-12-11T19:01:00.259514+03:00"
     }
   },
-  "updated_at": "2026-12-11T18:00:59.407226+03:00",
+  "updated_at": "2026-12-11T19:01:00.259514+03:00",
   "version": 1
 }
