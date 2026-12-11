@@ -1,55 +1,5 @@
 {
   "items": {
-    "1703332": {
-      "analysis_points": [
-        "Geçmiş yıllar zararlarının 1.634.430.000 TL'lik kısmı yedeklerden mahsup edildi → bilanço defter değeri sadeleşti ancak serbest yedek akçe havuzu daraldı",
-        "VUK kayıtlarında 1.037.526.447 TL ihraç primi, 192.771.069,84 TL yasal yedek ve 404.132.483,16 TL olağanüstü yedek kullanıldı → dağıtılabilir kâr matrahı ve özkaynak kaliteleri yeniden şekillendi",
-        "Yönetimde istifalar ve atamalar (Murat PINAR, Huriye PANDUL, Ebru SAYILAN NEBOL) → yönetim kurulu kompozisyonu değişti, stratejik karar süreçleri izlenmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "04d3d19d36a04ee0",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "1.634.430.000 TL tutarındaki geçmiş yıllar zararı özkaynak kalemlerinden (yedekler ve primler) silindi",
-        "Yedek akçelerin ve ihraç primlerinin sıfırlanması/azaltılması gelecekteki temettü dağıtım kapasitesini kısıtlar"
-      ],
-      "summary": "Teknosa, 27.11.2026 tarihli olağanüstü genel kurulunda yönetim kurulu üyelik değişikliklerini onaylamış ve özkaynak yapısının sadeleştirilmesi amacıyla geçmiş yıllar zararlarının 1.634.430.000 TL'lik kısmını mahsup etmiştir. SPK düzenlemelerine göre hazırlanan tablolardaki zararlar pay primleri ve yedek akçelerden, VUK kayıtlarındaki 1.634.430.000 TL'lik kısım ise ihraç primleri, yasal yedekler ve olağanüstü yedeklerden düşülmüştür.",
-      "ts": "2026-11-27T17:01:05.630272+03:00"
-    },
-    "1703336": {
-      "analysis_points": [
-        "GES için 75 USD/MWs ve RES için 61 USD/MWs satış fiyatı garantisi → 2027 yılı döviz bazlı operasyonel nakit akışına öngörülebilirlik sağlar",
-        "1.011 MW toplam portföyün tamamının devreye alma takvimi → tam kapasiteye geçiş süresi 2027 cirosunu doğrudan etkiler",
-        "USD bazlı sabit fiyat garantisi → şirketin kur riskine karşı doğal hedge mekanizmasını güçlendirir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "e9b7985d670470bd",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kısmi üretim ve YEKDEM başvuru sürecine bağlı döviz bazlı nakit akışı gerçekleşme riski",
-        "Yerli katkı ek teşvik koşullarının devamlılığına bağımlılık"
-      ],
-      "summary": "Aksa Enerji, 10 ilde toplam 1.011 MW mekanik kurulu güç ve 970 MWh depolama kapasitesine sahip projeleri kapsamında Mersin Depolamalı RES ve Fatih Depolamalı GES'in kısmi üretime başlamasıyla 2027 yılı YEKDEM başvurularını tamamladı. Pamuk GES, Alıç GES, Fatih GES ve Mersin RES, 2027 başından itibaren USD bazlı sabit fiyat garantisiyle satış yapacak. Yerli katkı teşvikiyle ortalama satış fiyatının GES'ler için 75 USD/MWs, RES'ler için 61 USD/MWs olması beklenmektedir.",
-      "ts": "2026-11-27T17:01:05.630272+03:00"
-    },
-    "1703341": {
-      "analysis_points": [
-        "Gündem sadece denetçi seçimi → finansal tabloların denetim süreci dışında operasyonel veya finansal yapıyı etkileyen bir unsur bulunmuyor",
-        "04.12.2026 toplantı tarihi → genel kurul sonrası yasal bildirimlerin takibi gerekir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "8f1df088ca3de321",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "K2 Faktoring, 04.12.2026 tarihinde denetçi seçimi gündemiyle olağanüstü genel kurul toplantısı gerçekleştireceğini bildirdi. Toplantı Büyükdere Cad. Maslak adresinde yapılacak olup şirketin rutin idari süreçleri kapsamındadır.",
-      "ts": "2026-11-27T17:01:05.630272+03:00"
-    },
     "1703353": {
       "analysis_points": [
         "İkitelli Şubesi kapatıldı → bölgedeki müşteri portföyünün diğer şubelere devri ve operasyonel maliyet tasarrufu finansal tablolarda izlenmeli",
@@ -7182,8 +7132,21 @@
       "red_flags": [],
       "summary": "Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. yönetim kurulu kararıyla Yusuf Kayhan Üretim ve Planlama Direktörlüğüne, Barış Sürel ise Satış Pazarlama Direktörlüğüne atanmıştır. Bu atamalar rutin şirket içi üst düzey unvan ve organizasyon güncellemeleridir. Şirketin doğrudan finansal yapısını veya borç profilini etkileyecek bir nitelik taşımamaktadır.",
       "ts": "2026-12-11T17:00:55.483347+03:00"
+    },
+    "1710605": {
+      "analysis_points": [
+        "Sözleşme tutarı 736.300 USD ve ödeme peşin → Döviz cinsi kısa vadeli likiditeye anında nakit girişi sağlar"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "d1bc53b5da4bddc1",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DCT Trading Dış Ticaret A.Ş., bir yurt içi alıcı ile 736.300 USD tutarında Kazak menşeli pamuk satış sözleşmesi imzalamıştır. Sözleşme kapsamında ürünler hemen teslim edilecek ve ödemesi peşinen tahsil edilecektir. Bu işlem şirketin kısa vadeli nakit akışına döviz bazlı doğrudan katkı sağlayacaktır.",
+      "ts": "2026-12-11T18:00:59.407226+03:00"
     }
   },
-  "updated_at": "2026-12-11T17:00:55.483347+03:00",
+  "updated_at": "2026-12-11T18:00:59.407226+03:00",
   "version": 1
 }
