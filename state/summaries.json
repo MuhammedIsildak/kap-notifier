@@ -1,19 +1,5 @@
 {
   "items": {
-    "1703481": {
-      "analysis_points": [
-        "Mağaza alanı 2.950 m², personel sayısı 30 → Kira ve personel giderlerindeki artışın brüt kârlılık marjına etkisi 2026/12 bilançosunda takip edilmeli",
-        "Toplam mağaza sayısı 40'tan 43'e yükseldi (%7.5 fiziki büyüme) → Şirket genel cirosuna yansıma hızı sonraki çeyrek finansal raporlarında izlenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "361558076bd3edd9",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Çitlekçi Mağazacılık Gıda A.Ş., İstanbul Güngören'de 2.950 m² alana sahip ve 30 personelin istihdam edildiği yeni şubesinin 29.11.2026 tarihi itibarıyla faaliyete geçtiğini bildirdi. Bu açılışla birlikte şirketin Türkiye genelindeki toplam mağaza sayısı 43'e ulaştı. Gerçekleştirilen bu fiziki kapasite artışı, şirketin ciro ve satış hacmini desteklemesi beklenen stratejik bir yatırım hamlesidir.",
-      "ts": "2026-11-29T12:00:57.499981+03:00"
-    },
     "1703485": {
       "analysis_points": [
         "EcoVadis skoru 79'dan 88'e yükseldi → Doğrudan finansal tabloya veya nakit akışına etkisi bulunmuyor",
@@ -6761,8 +6747,21 @@
       ],
       "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., Türkiye ile Ermenistan arasında demiryolu taşımacılığına imkan sağlayan teknik düzenlemelerin tamamlandığını ve ilk demiryolu ihracat taşımacılığının gerçekleştirileceğini açıkladı. Bu gelişme şirket için yeni bir taşımacılık güzergahı ve hizmet pazarının oluşmasına imkan sağladı. Belgede herhangi bir sözleşme tutarı, hacim veya finansal etki öngörüsü paylaşılmadı.",
       "ts": "2026-12-13T10:00:57.647527+03:00"
+    },
+    "1710754": {
+      "analysis_points": [
+        "Genel kurul toplantısı yapıldı → Şirketin operasyonel veya finansal yapısına doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "7b9b63a35fb43cf4",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş., 13.12.2026 tarihinde 2025 yılı Olağan Genel Kurul Toplantısı'nı gerçekleştirmiştir. Bu bildirim rutin bir kurumsal yönetim işlemi niteliğinde olup şirketin finansal yapısında doğrudan bir değişikliğe yol açmamaktadır.",
+      "ts": "2026-12-13T18:01:05.556361+03:00"
     }
   },
-  "updated_at": "2026-12-13T10:00:57.647527+03:00",
+  "updated_at": "2026-12-13T18:01:05.556361+03:00",
   "version": 1
 }
