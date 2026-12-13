@@ -6778,8 +6778,21 @@
       ],
       "summary": "Kayseri Şeker Fabrikası A.Ş.'nin hâkim ortağı S.S. Kayseri Pancar Ekicileri Kooperatifi ile Katar merkezli Baladna Grubu arasında 13.12.2026 tarihinde Katar'ın başkenti Doha'da iyi niyet mutabakatı imzalanmıştır. Mutabakat, Baladna Grubu'nun Suriye'de planladığı şeker pancarı üretimi ve beyaz şeker üretimi projelerine ilişkindir. Bu gelişme, hâkim ortak seviyesinde uluslararası bir iş birliği potansiyeli barındırması nedeniyle şirketin stratejik ve operasyonel yönelimi açısından önem taşımaktadır.",
       "ts": "2026-12-13T20:01:06.300068+03:00"
+    },
+    "1710757": {
+      "analysis_points": [
+        "Pay alım teklifi fiyatı ve toplam fon ihtiyacı açıklanmadı → fonun kaynağı ve şirketin likiditesine etkisi bilinmiyor, ek açıklamalar beklenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "fb952de97684692d",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Atlantis Yatırım Holding A.Ş. Yönetim Kurulu Başkanı ve pay sahibi, diğer pay sahiplerine yönelik planlanan gönüllü pay alım teklifi sürecine ilişkin güncelleme yapma iradesini açıklamıştır. Bildirimde işlem tutarı, fiyat veya takvime dair somut bir rakam verilmemiştir. Sürecin finansal tablo veya nakit akışı üzerindeki etkisi belirsizdir.",
+      "ts": "2026-12-13T23:00:57.132798+03:00"
     }
   },
-  "updated_at": "2026-12-13T20:01:06.300068+03:00",
+  "updated_at": "2026-12-13T23:00:57.132798+03:00",
   "version": 1
 }
