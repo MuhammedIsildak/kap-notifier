@@ -1,61 +1,5 @@
 {
   "items": {
-    "1703466": {
-      "analysis_points": [
-        "Yatırımcı ilişkileri ve komite üyeliklerindeki bu idari değişiklikler → şirketin operasyonel nakit akışını veya borç servis kapasitesini doğrudan etkilemez"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "3e72f992bdff8d3a",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş. tarafından 27.11.2026 tarihinde Yatırımcı İlişkileri Bölümü Yöneticisi, üye değişiklikleri ve Kurumsal Yönetim Komitesi üyesi çıkarılmasına ilişkin güncelleme içermeyen bir Özel Durum Açıklaması yapılmıştır. Bu tür idari ve rutin personel/komite değişiklikleri şirketin operasyonel kârlılığını veya kredi profilini doğrudan etkilemeyen olağan kurumsal yönetim faaliyetleridir.",
-      "ts": "2026-11-27T23:01:02.243025+03:00"
-    },
-    "1703475": {
-      "analysis_points": [
-        "Genel kurul kararları tescil edildi → finansal tablolar veya nakit akışı üzerinde doğrudan bir etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "b0bcfc21199dd952",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Trabzon Liman İşletmeciliği A.Ş., 28.11.2026 tarihinde 2025 yılı Olağan Genel Kurul kararlarının tescil edildiğini bildirdi. Bildirim ekinde Elektronik Ticari Defter Sistemi (ETDS) doğrulama kodları yer aldı. Bu işlem rutin bir idari/kurumsal süreç olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-28T08:01:05.370062+03:00"
-    },
-    "1703477": {
-      "analysis_points": [
-        "Sigorta limiti şirket sermayesinin %25'ini aşmaktadır → poliçe bedeli veya primi nakit akışını etkilemeyecek büyüklüktedir, mali tablolar üzerindeki etkisi ihmal edilebilir seviyededir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "28761f6f3ec312f7",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Koton Mağazacılık Tekstil Sanayi ve Ticaret A.Ş., Sermaye Piyasası Kurulu Kurumsal Yönetim Tebliği'nin 4.2.8 numaralı maddesi gereğince Yönetici Sorumluluk Sigortası'nı yenilemiştir. Sigortanın toplam sorumluluk limiti şirket sermayesinin %25'ini aşmaktadır. Bu bildirim rutin bir kurumsal yönetim uyum işlemidir ve şirketin finansal veya operasyonel yapısında doğrudan bir değişikliğe yol açmamaktadır.",
-      "ts": "2026-11-28T10:00:56.718040+03:00"
-    },
-    "1703480": {
-      "analysis_points": [
-        "Proje bedeli ve şirketin payı açıklanmadı → etki hesaplanamıyor, KAP ekine veya detay açıklamaya bakılmalı",
-        "İş ortaklığının sermaye ve finansman yükümlülükleri net değil → nakit çıkışı yaratıp yaratmayacağı takip edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "898d3a067e37ade7",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Proje büyüklüğü ve sözleşme bedeli açıklanmadı",
-        "Şirketin iş ortaklığındaki payı ve finansal sorumluluğu belirtilmedi"
-      ],
-      "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş.'nin bağlı ortaklığı Pasifik Vagon Sanayi ve Ticaret A.Ş., elektrikli banliyö trenlerinde kullanılmak üzere pantograf sistemlerinin tasarımı ve üretimine yönelik bir projeye iş ortaklığı bünyesinde katılmıştır. Bildirimde projenin toplam tutarına, süresine veya şirketin payına ilişkin herhangi bir finansal büyüklük açıklanmamıştır. Bu durum, söz konusu iş anlaşmasının şirketin cirosuna ve nakit akışına olası finansal etkisinin doğrudan hesaplanmasını engellemektedir.",
-      "ts": "2026-11-28T20:01:01.971622+03:00"
-    },
     "1703481": {
       "analysis_points": [
         "Mağaza alanı 2.950 m², personel sayısı 30 → Kira ve personel giderlerindeki artışın brüt kârlılık marjına etkisi 2026/12 bilançosunda takip edilmeli",
@@ -6802,8 +6746,23 @@
       "red_flags": [],
       "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş.'nin 11.12.2026 tarihli Olağanüstü Genel Kurul Toplantısı'nda Yönetim Kurulu üyelerinin seçimi yapılmış ve kurulun 5 üyeden oluşmasına karar verilmiştir. Bu açıklama, rutin bir yönetim kurulu yapılandırması olup şirketin finansal veya operasyonel yapısını doğrudan etkileyecek bir nitelik taşımamaktadır.",
       "ts": "2026-12-11T22:00:58.850782+03:00"
+    },
+    "1710750": {
+      "analysis_points": [
+        "Yeni güzergah ve pazar oluştu → tutar açıklanmadı, etki hesaplanamıyor, KAP ekine ve ilk sefer hacimlerine bakılmalı"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "8514d803757eea86",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarı veya taşıma hacmi belgede belirtilmedi"
+      ],
+      "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., Türkiye ile Ermenistan arasında demiryolu taşımacılığına imkan sağlayan teknik düzenlemelerin tamamlandığını ve ilk demiryolu ihracat taşımacılığının gerçekleştirileceğini açıkladı. Bu gelişme şirket için yeni bir taşımacılık güzergahı ve hizmet pazarının oluşmasına imkan sağladı. Belgede herhangi bir sözleşme tutarı, hacim veya finansal etki öngörüsü paylaşılmadı.",
+      "ts": "2026-12-13T10:00:57.647527+03:00"
     }
   },
-  "updated_at": "2026-12-11T22:00:58.850782+03:00",
+  "updated_at": "2026-12-13T10:00:57.647527+03:00",
   "version": 1
 }
