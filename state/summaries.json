@@ -6760,8 +6760,26 @@
       "red_flags": [],
       "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş., 13.12.2026 tarihinde 2025 yılı Olağan Genel Kurul Toplantısı'nı gerçekleştirmiştir. Bu bildirim rutin bir kurumsal yönetim işlemi niteliğinde olup şirketin finansal yapısında doğrudan bir değişikliğe yol açmamaktadır.",
       "ts": "2026-12-13T18:01:05.556361+03:00"
+    },
+    "1710756": {
+      "analysis_points": [
+        "İyi niyet mutabakatı bağlayıcı finansal taahhüt içermiyor → somut sözleşme imzalanana kadar bilanço ve nakit akışına etkisi sıfırdır",
+        "Yatırımın finansman modeli ve Kayseri Şeker Fabrikası A.Ş.'nin projeye doğrudan sermaye katılımı belgede belirtilmedi → ortaklık payı ve sermaye çıkışı KAP ekinden netleştirilmeli",
+        "Suriye'deki üretim projesi → operasyonel riskler nedeniyle konsolide finansallara ve risk profiline yansımaları takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "88070a2b06dea4ac",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Mutabakat metninde herhangi bir yatırım tutarı veya finansal büyüklük açıklanmadı",
+        "Projenin Suriye'de gerçekleştirilecek olması yüksek jeopolitik ve operasyonel riskler barındırıyor"
+      ],
+      "summary": "Kayseri Şeker Fabrikası A.Ş.'nin hâkim ortağı S.S. Kayseri Pancar Ekicileri Kooperatifi ile Katar merkezli Baladna Grubu arasında 13.12.2026 tarihinde Katar'ın başkenti Doha'da iyi niyet mutabakatı imzalanmıştır. Mutabakat, Baladna Grubu'nun Suriye'de planladığı şeker pancarı üretimi ve beyaz şeker üretimi projelerine ilişkindir. Bu gelişme, hâkim ortak seviyesinde uluslararası bir iş birliği potansiyeli barındırması nedeniyle şirketin stratejik ve operasyonel yönelimi açısından önem taşımaktadır.",
+      "ts": "2026-12-13T20:01:06.300068+03:00"
     }
   },
-  "updated_at": "2026-12-13T18:01:05.556361+03:00",
+  "updated_at": "2026-12-13T20:01:06.300068+03:00",
   "version": 1
 }
