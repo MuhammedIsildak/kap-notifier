@@ -6540,8 +6540,34 @@
       ],
       "summary": "Özyaşar Tel ve Galvanizleme San. A.Ş.'nin bağlı ortaklığı Çokyaşar Halat, Birleşik Krallık pazarında depolama ve dağıtım faaliyetleri için acentelik ve konsinye satış sözleşmesi imzaladı. ABD'deki yapılanmanın ardından gelen bu adım, şirketin uluslararası satış ağını genişletme ve teslimat sürelerini kısaltma stratejisinin bir parçasıdır. Sözleşme tutarı açıklanmamış olup, operasyonel verimlilik ve ihracat hacmi üzerindeki etkisi orta vadede izlenecektir.",
       "ts": "2026-12-14T16:01:00.246690+03:00"
+    },
+    "1711164": {
+      "analysis_points": [
+        "İhraç tavanı limiti ve türü açıklanmadı → fonlama maliyeti ve vade yapısı bilinmiyor, SPK onay başvurusu takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "3e821d80138b756e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "TF Varlık Kiralama A.Ş. tarafından 14.12.2026 tarihinde Kira Sertifikası İhraç Tavanı SPK Başvurusu yapıldığı bildirilmiştir. Söz konusu işlem şirketin borçlanma araçları çeşitlendirmesi ve fon temini kapsamında gerçekleştirilmektedir. Belge metni bulunmamaktadır.",
+      "ts": "2026-12-14T17:01:00.264165+03:00"
+    },
+    "1711184": {
+      "analysis_points": [
+        "İhraç tavanı tutarı ve vadesi belgede belirtilmedi → etki hesaplanamıyor, KAP ekindeki SPK onaylı ihraç belgesi incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "c64d17ba5f452c28",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "AK Yatırım Menkul Değerler A.Ş. tarafından 14.12.2026 tarihinde İhraç Tavanına İlişkin Bildirim yayımlanmıştır. Bildirim ekinde SPK doküman doğrulama kodları yer almaktadır. Bu işlem, şirketin sermaye piyasası araçları ihracı için yasal tavan başvuru sürecinde olduğunu göstermektedir.",
+      "ts": "2026-12-14T17:01:00.264165+03:00"
     }
   },
-  "updated_at": "2026-12-14T16:01:00.246690+03:00",
+  "updated_at": "2026-12-14T17:01:00.264165+03:00",
   "version": 1
 }
