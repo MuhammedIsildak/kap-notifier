@@ -6791,8 +6791,21 @@
       "red_flags": [],
       "summary": "Atlantis Yatırım Holding A.Ş. Yönetim Kurulu Başkanı ve pay sahibi, diğer pay sahiplerine yönelik planlanan gönüllü pay alım teklifi sürecine ilişkin güncelleme yapma iradesini açıklamıştır. Bildirimde işlem tutarı, fiyat veya takvime dair somut bir rakam verilmemiştir. Sürecin finansal tablo veya nakit akışı üzerindeki etkisi belirsizdir.",
       "ts": "2026-12-13T23:00:57.132798+03:00"
+    },
+    "1710759": {
+      "analysis_points": [
+        "Urla RES elektriksel kurulu gücü 13 MWe'den 21,4 MWe'ye yükseldi (%64.6 artış) → Şirketin toplam portföy gücü 197,52 MWe'ye ulaştı, yıllık elektrik üretim hacmine ve brüt satış gelirlerine pozitif yansır"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "88c5bbe0fdce50db",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ENDA Enerji Holding A.Ş.'nin dolaylı bağlı ortaklığı İYTE RES Elektrik Üretim A.Ş. tarafından işletilen Urla RES'te kapasite artışı kapsamındaki T6 ve T7 türbinleri 11 Aralık 2026 itibarıyla devreye alınmıştır. Bu devreye alma ile santralin elektriksel kurulu gücü 13 MWe'den 21,4 MWe'ye yükselmiş, şirketin portföy toplam elektriksel kurulu gücü ise 189,12 MWe'den 197,52 MWe'ye çıkmıştır. Gerçekleşen bu kapasite artışı, şirketin üretim hacmini ve operasyonel nakit akışı potansiyelini doğrudan desteklemektedir.",
+      "ts": "2026-12-14T09:00:54.425902+03:00"
     }
   },
-  "updated_at": "2026-12-13T23:00:57.132798+03:00",
+  "updated_at": "2026-12-14T09:00:54.425902+03:00",
   "version": 1
 }
