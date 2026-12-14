@@ -451,8 +451,29 @@
         "source": "TEKFEN HOLDİNG A.Ş..pdf"
       },
       "ts": "2026-12-04T19:01:02.809813+03:00"
+    },
+    "1711309": {
+      "hash": "ad0183362b5e8037",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a2751af3161c0b"
+        ],
+        "current": "BBB+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BBB- / (Durağan)",
+          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
+        ],
+        "entity": "MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE AMBALAJ SANAYİ ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "A (tr)",
+        "red_flags": [],
+        "source": "MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE AMBALAJ SANAYİ A.Ş..pdf"
+      },
+      "ts": "2026-12-14T19:00:58.716787+03:00"
     }
   },
-  "updated_at": "2026-12-14T18:00:59.035737+03:00",
+  "updated_at": "2026-12-14T19:00:58.716787+03:00",
   "version": 1
 }

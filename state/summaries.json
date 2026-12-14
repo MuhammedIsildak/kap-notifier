@@ -1,111 +1,5 @@
 {
   "items": {
-    "1703811": {
-      "analysis_points": [
-        "Sermaye artış tutarı 90.000 TL → Ana ortaklığın nakit pozisyonuna etkisi ihmal edilebilir düzeydedir",
-        "Bağlı ortaklık pay oranı %100 → Konsolidasyon yapısında herhangi bir değişiklik yaratmaz"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "11d7fee8cc90733a",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Hareket Proje Taşımacılığı ve Yük Mühendisliği A.Ş., %100 bağlı ortaklığı Gürmaksan Makina San. Tic. Ltd. Şti.'nin 10.000 TL olan sermayesini 90.000 TL nakden artırarak 100.000 TL'ye çıkarma kararı almıştır. Artırım bedelinin tamamı ana ortaklık tarafından nakden karşılanacaktır. Bu işlem ana şirketin finansal yapısı üzerinde kayda değer bir etki yaratmayacak rutin bir bağlı ortaklık düzenlemesidir.",
-      "ts": "2026-11-30T18:01:02.584535+03:00"
-    },
-    "1703828": {
-      "analysis_points": [
-        "4 şube ticaret sicilinden terkin edildi → Şube kapatmalarının operasyonel giderlere ve komisyon gelirlerine net etkisi mali tablolardan izlenmeli",
-        "Kapatılan şubelerin 2026 yılı gelir ve maliyet içindeki payı açıklanmadı → Finansal raporlarda fiziki ağ daralmasının karlılığa yansıması incelenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "368c6cadab107027",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "QNB YATIRIM MENKUL DEĞERLER A.Ş., Ankara Başkent, Denizli, Çorlu ve Gebze şubelerinin kapatılmasına ilişkin tescil ve ilan işlemlerinin tamamlandığını ve şubelerin ticaret sicilinden terkin edildiğini bildirmiştir. Bu işlem, şirket operasyonlarında coğrafi küçülme veya dijital kanallara odaklanma stratejisinin bir parçası olarak operasyonel gider yapısını etkileyebilir.",
-      "ts": "2026-11-30T18:01:02.584535+03:00"
-    },
-    "1703838": {
-      "analysis_points": [
-        "İhraç tavanı tutarı belirsiz → SPK onayından sonra ihraç edilecek tahvil/bono hacmi finansal tablolardaki kaldıraç oranlarıyla birlikte incelenmelidir",
-        "Sektör gereği fonlama maliyeti kritik öneme sahiptir → İhraç faiz oranları piyasa ortalamaları ile kıyaslanmalıdır"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "106fe4e1103e8edb",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tutarı ve faiz koşulları belirtilmemiştir → Finansman maliyeti üzerindeki etkisi belirsizdir"
-      ],
-      "summary": "Ak Finansal Kiralama A.Ş., borçlanma aracı ihracı amacıyla Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını duyurmuştur. Finansal kiralama sektöründe faaliyet gösteren şirketin bu başvurusu fonlama kaynaklarını çeşitlendirmek ve likidite yönetmek amacıyla yapılmaktadır. Başvuru tutarına ilişkin detaylar bildirimde yer almamıştır.",
-      "ts": "2026-11-30T18:01:02.584535+03:00"
-    },
-    "1703842": {
-      "analysis_points": [
-        "İhraç tavanı tutarı açıklanmadı → SPK onay bülteni beklenmeli, onaylanan limit şirketin mevcut kısa vadeli borç stoğu ile karşılaştırılmalıdır",
-        "Borçlanma aracı ihracı planlanıyor → Şirketin finansman maliyeti ve faiz yükü artışları yakından izlenmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "ca83b7f6b458675b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tavanı tutarı açıklanmamıştır → Borçlanma kapasitesinin büyüklüğü net olarak değerlendirilememektedir"
-      ],
-      "summary": "Kapital Gayrimenkul Yatırımı Geliştirme ve İşletmecilik A.Ş., borçlanma aracı ihracı için Sermaye Piyasası Kurulu'na (SPK) ihraç tavanı başvurusunda bulunmuştur. Bu başvuru şirketin borçlanma limitini yenilemek veya borçlanma yoluyla finansman sağlamak amacıyla gerçekleştirilmiştir. İhraç tavanı tutarı ve vadesi KAP özetinde belirtilmemiştir.",
-      "ts": "2026-11-30T18:01:02.584535+03:00"
-    },
-    "1703863": {
-      "analysis_points": [
-        "Genel Müdür Yardımcılığı düzeyinde iki ayrılma gerçekleşti → Yerlerine yapılacak atamalar ve olası stratejik yön değişiklikleri izlenmeli",
-        "Ayrılış gerekçesi belirtilmedi → Şirket içi operasyonel süreklilik ve yönetim kademesindeki olası istikrar riskleri KAP üzerinden takip edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "c5bfe9ad24488f9d",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "İŞ FİNANSAL KİRALAMA A.Ş.'de Genel Müdür Yardımcısı unvanıyla görev yapan Sayın Sibel Doğan ve Sayın Ahmet Naci Narşap 30.11.2026 tarihi itibarıyla görevlerinden ayrılmıştır. Bildirimde yeni atamalara veya ayrılış gerekçesine ilişkin herhangi bir bilgi yer almamaktadır.",
-      "ts": "2026-11-30T18:01:02.584535+03:00"
-    },
-    "1703871": {
-      "analysis_points": [
-        "Sözleşme tutarı 1,75 Milyar TL, 4,25 Milyar TL'ye kadar yükseltilebilir → Maksimum tutara ulaşılması halinde ortaklık yapısında önemli seyreltme etkisi yaratır",
-        "SPK başvurusu pay satışı onayı niteliğindedir, zorunlu sermaye artırımı yoktur → Şirket nakit ihtiyacına göre zamanlamayı kendi belirler, operasyonel nakit akışı dönemsel olarak izlenmelidir",
-        "Kuzey Amerika operasyonlarının kurulması hedeflenmektedir → Yatırım harcamalarının geri dönüş süresi ve döviz bazlı gelir katkısı takip edilmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "00a7996051eba16e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sözleşme tutarının 1,75 Milyar TL'den 4,25 Milyar TL'ye çıkarılabilmesi potansiyel pay seyreltmesi riski taşır",
-        "İşlemin pay satışı mekanizması içermesi nedeniyle piyasada hisse arz baskısı yaratabilir"
-      ],
-      "summary": "Gersan Elektrik Ticaret ve Sanayi A.Ş., Global Corporate Finance (GCF) ve Sterling Atlantic, LLC ile 24 Kasım 2026'da imzalanan Sermaye Taahhüdü Yatırım Sözleşmesi kapsamında ek açıklama yapmıştır. Sözleşme 1,75 Milyar TL tutarında olup süreç doğrultusunda 4,25 Milyar TL tutarına kadar yükseltilebilecektir ve SPK'ya yapılan başvuru bir pay satış onayı başvurusudur. Yönetim Kurulu, sermaye artırımı yapma zorunluluğu bulunmadığını ve karar yetkisinin tamamen kendilerinde olduğunu belirtmiştir.",
-      "ts": "2026-11-30T18:01:02.584535+03:00"
-    },
-    "1703874": {
-      "analysis_points": [
-        "CFO pozisyonunda değişim yaşandı → Yeni mali döneme ilişkin finansal raporların açıklanma süreçleri ve denetim ilişkileri takip edilmelidir",
-        "Eski CFO grup içinde kalıyor → Stratejik finansman kararlarında devir sürecinin sürekliliği sağlanmıştır"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "8f15e7123a3f1dd8",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Dap Gayrimenkul Geliştirme A.Ş.'de Mali İşlerden sorumlu Genel Müdür Yardımcısı (CFO) Cengiz Sinanoğlu 30.11.2026 itibarıyla görevinden ayrılmış olup grup içinde kalmaya devam edecektir. Boşalan CFO pozisyonuna 01.12.2026 tarihi itibarıyla Savaş Kölemen atanmıştır. Bu üst düzey yönetim değişikliği finansal raporlama süreçlerinde geçici bir uyum dönemi yaratabilir.",
-      "ts": "2026-11-30T18:01:02.584535+03:00"
-    },
     "1703888": {
       "analysis_points": [
         "Uzun vadeli ulusal not AA- (tr) ve görünüm Negatif → nakit akışındaki zayıflama devam ederse not indirimi riski bulunur",
@@ -6578,8 +6472,153 @@
       ],
       "summary": "Yeni Gimat Gayrimenkul Yatırım Ortaklığı A.Ş., %100 oranında pay sahibi olduğu bağlı ortaklığı Sinerji AVM ve Otel Yönetimi A.Ş.'nin sermayesini 150.000.000 TL'den 200.000.000 TL nakit artışla 350.000.000 TL'ye yükseltmiş ve bu artış 14.12.2026 tarihli Ticaret Sicil Gazetesi'nde ilan edilmiştir. Bu işlem, bağlı ortaklığın finansal yapısının güçlendirilmesi ve özkaynak tabanının genişletilmesi açısından önem arz etmektedir. Ana ortaklığın nakit çıkışı gerektiren bu sermaye artırımı, konsolide nakit akışını ve ana ortaklığın likidite pozisyonunu doğrudan etkiler.",
       "ts": "2026-12-14T18:00:59.035737+03:00"
+    },
+    "1711289": {
+      "analysis_points": [
+        "3,2 milyar TL nakit çıkışı → Özak GYO'nun likidite durumu ve mevcut nakit pozisyonu üzerindeki etkisi incelenmeli",
+        "Sermaye artırımının kullanım amacı → otel işletmesinin yeni yatırım veya borç kapatma ihtiyacı olup olmadığı netleştirilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "7db6db4e3a8992a2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Özak Gayrimenkul Yatırım Ortaklığı A.Ş., %100 bağlı ortaklığı Özak Kemer Otel İşletmeleri A.Ş.'nin 250.000 TL olan sermayesini 3.200.000.000 TL nakden artırarak 3.200.250.000 TL'ye çıkarma kararı aldı. Bu işlem, bağlı ortaklığın sermaye yapısını güçlendirmek amacıyla gerçekleştirilen büyük ölçekli bir sermaye transferidir.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711309": {
+      "analysis_points": [
+        "Not indirimi → Şirketin mevcut kredi sözleşmelerindeki 'covenant' (finansal kısıtlar) maddeleri tetiklenip tetiklenmediği kontrol edilmeli",
+        "Borçlanma maliyeti → Not düşüşü, şirketin yeni finansman maliyetlerini artırabilir; 2027 finansal tablolarında faiz gideri/FAVÖK rasyosu izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "ad0183362b5e8037",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Kredi notunda bir kademe düşüş (downgrade)",
+        "Finansal risk profilinde bozulma sinyali"
+      ],
+      "summary": "JCR Avrasya, Mondi Turkey Oluklu Mukavva Kağıt ve Ambalaj Sanayi A.Ş.'nin uzun vadeli ulusal kredi notunu 'A (tr)' seviyesinden 'BBB+ (tr)' seviyesine indirmiştir. Görünüm 'Stabil' olarak korunmuştur.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711313": {
+      "analysis_points": [
+        "Tasfiye edilecek şirketin ana şirketin toplam varlıkları ve kârlılığı içindeki payı → finansal tablolara etkisi sınırlı olabilir",
+        "Tasfiye sürecinin tamamlanması → nakit akışı ve bilanço üzerindeki olası tek seferlik giderler izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "4d5ae90321a50ff5",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş., %100 bağlı ortaklığı olan Creastyle Expo Fuarcılık Hizmetleri A.Ş.'nin tasfiye edilmesine karar verdi. Söz konusu iştirakin tasfiyesi, ana şirketin operasyonel yapısının sadeleştirilmesi kapsamında değerlendirilmelidir.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711318": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → İhraç belgesi ile belirlenecek limitin bankanın toplam pasif büyüklüğüne oranı izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "b6438053356f6f1f",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Yapı ve Kredi Bankası A.Ş., yurtiçi borçlanma aracı ihraç tavanı için SPK'ya başvurdu. Bankanın genel borçlanma limitlerini yenileme veya artırma sürecini ifade eder.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711322": {
+      "analysis_points": [
+        "İhraç tutarı açıklanmadı → İhraç sonrası ana sermaye ve katkı sermaye rasyolarındaki değişim takip edilmeli",
+        "Sermaye benzeri borçlanma maliyeti → Bankanın mevcut borçlanma maliyetleri ile karşılaştırılarak net faiz marjına etkisi hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "3206db254b1b53aa",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Yapı ve Kredi Bankası A.Ş., yurtiçinde özkaynak hesaplamasına dahil edilecek nitelikte borçlanma aracı ihraç tavanı için SPK'ya başvurdu. Bu tür ihraçlar, bankanın sermaye yeterlilik rasyolarını (SYR) desteklemek amacıyla gerçekleştirilir.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711323": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → SPK onaylı ihraç belgesi yayınlandığında toplam limit ve vade yapısı incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "3995b2c206fa80e0",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Yapı ve Kredi Bankası A.Ş., yurtiçinde yapılandırılmış borçlanma aracı ihraç tavanı için SPK'ya başvurdu. İşlem, bankanın likidite yönetimi ve fonlama çeşitlendirme stratejisinin bir parçasıdır.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711324": {
+      "analysis_points": [
+        "İptal edilen portföyün büyüklüğü açıklanmadı → şirketin 2026 yılı büyüme hedefleri üzerindeki etkisi belirsiz",
+        "İhale iptali → şirketin operasyonel nakit akışı ve alacak yönetimi stratejisi açısından takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "b1007dd19ae3aa79",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhale iptal gerekçesinin belirtilmemesi"
+      ],
+      "summary": "Gelecek Varlık Yönetimi A.Ş., 03.11.2026 ve 20.11.2026 tarihli açıklamalarına atıfta bulunarak tahsili gecikmiş alacak portföy alımı ihalesinin iptal edildiğini duyurdu. İptalin gerekçesi veya finansal etkisi hakkında detaylı bilgi verilmedi.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711325": {
+      "analysis_points": [
+        "Yeni Genel Müdür'ün finansal geçmişi → Şirketin borçluluk yapısı ve nakit yönetimi politikalarında daha muhafazakar bir yaklaşıma geçilip geçilmeyeceği izlenmeli",
+        "Görev değişimi gerekçesi belirtilmedi → İstifanın operasyonel veya stratejik bir anlaşmazlıktan kaynaklanıp kaynaklanmadığı faaliyet raporlarından takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "c97380b81a67d152",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Genel Müdür değişikliği ile birlikte yönetim stratejisinde belirsizlik riski"
+      ],
+      "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş. Genel Müdürü Deniz Selen Kılıçözgürler istifa etmiş, yerine Atalay Gökçe atanmıştır. Atalay Gökçe'nin geçmiş bankacılık ve CFO deneyimi, şirketin finansal yönetim ve risk süreçlerinde stratejik bir değişikliğe gidilebileceğine işaret etmektedir.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711331": {
+      "analysis_points": [
+        "Bedelsiz sermaye artırımı → iştirakin özkaynak yapısında muhasebesel bir değişim olup nakit çıkışı yaratmaz",
+        "İştirakin sermaye yapısındaki büyüme → gelecekteki yatırım kapasitesi veya borçlanma limitleri açısından değerlendirilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "828a47667dccb087",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Lydia Holding A.Ş.'nin %50 iştiraki olan Bulls Hava Taşımacılığı A.Ş., 110.000.000 TL olan sermayesini 112.360.000 TL bedelsiz artırarak 222.360.000 TL'ye çıkarma kararı aldı. Şirketin pay oranı değişmeyecek olup, iştirakteki pay tutarı 111.180.000 TL'ye yükselecektir.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
+    },
+    "1711341": {
+      "analysis_points": [
+        "Likidite sağlayıcılığının sona ermesi → ilgili payın BIST'teki işlem derinliği ve volatilite üzerindeki etkisi izlenmeli",
+        "Fesih gerekçesi açıklanmadı → operasyonel bir değişiklik olup olmadığı takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c9c6ba0c4d1854a8",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "OYAK Yatırım Menkul Değerler A.Ş. ile MLP Sağlık Hizmetleri A.Ş. arasında 03.07.2026 tarihinde imzalanan likidite sağlayıcılığı sözleşmesi 14.12.2026 itibarıyla karşılıklı feshedildi. Sözleşmenin sona ermesi, ilgili payın piyasa yapıcı desteğinin kalktığını göstermektedir.",
+      "ts": "2026-12-14T19:00:58.716787+03:00"
     }
   },
-  "updated_at": "2026-12-14T18:00:59.035737+03:00",
+  "updated_at": "2026-12-14T19:00:58.716787+03:00",
   "version": 1
 }
