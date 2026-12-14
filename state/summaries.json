@@ -1,56 +1,5 @@
 {
   "items": {
-    "1703779": {
-      "analysis_points": [
-        "Geçmiş yıllar zararları nedeniyle kar dağıtımı yapılamadı → Şirketin özkaynak yapısı ve dağıtılabilir kâr ihtiyatı bulunmamaktadır",
-        "Toplantıda temsil edilen pay miktarı 2.628.366 adet → Toplam 31.862.500 adet pay içerisindeki temsil oranı düşük kalmış olup ortak katılımı sınırlıdır"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "d8a690e89e0a08a3",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "2025 mali yılında oluşan geçmiş yıllar zararları nedeniyle kar dağıtımı yapılamamıştır",
-        "Toplantı nisabının sağlanamaması nedeniyle ilk toplantının ertelenmesi ve vekalet işlemlerinde teknik aksaklıklar yaşanmıştır"
-      ],
-      "summary": "SMARTİKS YAZILIM A.Ş., 2025 yılına ilişkin ertelenmiş Olağan Genel Kurul toplantısını 30.11.2026 tarihinde gerçekleştirmiştir. Toplantıda finansal tablolar ve faaliyet raporu onaylanmış, yönetim kurulu üyeleri ibra edilmiştir. 2025 mali yılında oluşan geçmiş yıllar zararları nedeniyle kar dağıtımı yapılamayacağı kararı genel kurula sunulmuştur.",
-      "ts": "2026-11-30T17:01:08.373162+03:00"
-    },
-    "1703781": {
-      "analysis_points": [
-        "Toplam yatırım tutarı 10.000.000 Euro, bugüne kadar yapılan ön ödeme 1.983.956 Euro → Kalan yaklaşık 8.016.044 Euro'luk kısmın leasing yükümlülüğü olarak bilançoda borç kalemi yaratması beklenir",
-        "Leasing koşulları 1 yıl ödemesiz, 7 yıl vadeli ve %6,25 faiz oranlı → Şirketin 2027 ve sonrasındaki nakit çıkışlarında borç servis yükü artacaktır",
-        "Kapasite artışı 650.000 adet/yıl hedefini (300.000 adeti bu yatırımla) ve profil kapasitesini 36.000 ton/yıla çıkaracak → Yüksek otomasyon ile iş gücü ve enerji maliyetlerinde düşüş sağlanmazsa operasyonel kârlılık baskı altında kalabilir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "86718c5b7148667b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "10.000.000 Euro toplam yatırım tutarının önemli bir kısmı için borçlanma (leasing) kullanılması finansal kaldıraç oranlarını artırabilir",
-        "Yatırımın devreye alma tarihi 2027 yılı 3. çeyreği olduğundan nakit akışı ve kapasite artışının finansallara yansıması için uzun bir vade gerekmektedir"
-      ],
-      "summary": "EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş., kapı ve pencere ürün grubu ile profil tesisindeki kapasite artışı ve optimizasyon yatırımlarının toplam tutarını 10.000.000 Euro'ya yükseltmiştir. Yatırım kapsamında bugün itibarıyla 1.983.956 Euro ön ödeme yapılmış olup, finansman 1 yıl ödemesiz 7 yıl vadeli %6,25 faiz oranlı leasing ile sağlanmaktadır. Hatların 2027 yılı ikinci çeyreğinde kurulumunun tamamlanarak 3. çeyrekte devreye alınması planlanmaktadır.",
-      "ts": "2026-11-30T17:01:08.373162+03:00"
-    },
-    "1703794": {
-      "analysis_points": [
-        "Toplam mağaza sayısı 190, fiziksel perakende noktası 202 oldu → Mağaza optimizasyonunun ciro ve birim başına verimlilik üzerindeki net etkisi perakende raporlarından izlenmelidir",
-        "Faaliyet gösterilen il sayısı 47 → Coğrafi yayılım korunurken mağaza portföyündeki net değişim operasyonel giderleri etkileyecektir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "b977b89d40952ba4",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Bodrum'daki iki mağazanın kapanması turizm bölgelerindeki satış performansında daralma veya kârlılık baskısına işaret edebilir"
-      ],
-      "summary": "SAAT VE SAAT SANAYİ VE TİCARET A.Ş., Bursa High Garden franchise mağazası ile Boyner İstanbul ve Boyner Metropol İstanbul shop-in-shop satış noktalarının faaliyete başladığını, Muğla Bodrum Oasis ve Yalıkavak Marina mağazalarının ise kapandığını bildirmiştir. Bu gelişmeler sonucunda şirketin toplam mağaza sayısı 190'a, fiziksel perakende noktası sayısı 202'ye ulaşmıştır. Şirket perakende ağını genişletme ve optimize etme çalışmalarına devam etmektedir.",
-      "ts": "2026-11-30T17:01:08.373162+03:00"
-    },
     "1703811": {
       "analysis_points": [
         "Sermaye artış tutarı 90.000 TL → Ana ortaklığın nakit pozisyonuna etkisi ihmal edilebilir düzeydedir",
@@ -6566,8 +6515,71 @@
       "red_flags": [],
       "summary": "AK Yatırım Menkul Değerler A.Ş. tarafından 14.12.2026 tarihinde İhraç Tavanına İlişkin Bildirim yayımlanmıştır. Bildirim ekinde SPK doküman doğrulama kodları yer almaktadır. Bu işlem, şirketin sermaye piyasası araçları ihracı için yasal tavan başvuru sürecinde olduğunu göstermektedir.",
       "ts": "2026-12-14T17:01:00.264165+03:00"
+    },
+    "1711220": {
+      "analysis_points": [
+        "Atama rutin idari işlemdir → Şirketin finansal yapısına veya borç servis gücüne etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "c04c785f0b1fbd47",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bulls Girişim Sermayesi Yatırım Ortaklığı A.Ş., Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komite Üyesi ataması yapıldığını bildirmiştir. Bu bildirim rutin bir idari ve kurumsal yönetim ataması olup şirketin finansal yapısı veya operasyonel performansı üzerinde doğrudan bir etkiye sahip değildir.",
+      "ts": "2026-12-14T18:00:59.035737+03:00"
+    },
+    "1711240": {
+      "analysis_points": [
+        "Kupon ödemesi gerçekleştirilemedi → Nitelikli yatırımcılar nezdinde temerrüt durumu resmileşti",
+        "Geçici mühlet süresi devam ediyor → 10.02.2027 tarihine kadar mühlet süresi dolduğunda kalıcı mühlet veya iflas kararı riski izlenmelidir"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "4044fa437ebfc705",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "TRFKYTR62728 ISIN kodlu borçlanma aracının 14.12.2026 kupon ödemesi ödenemedi",
+        "Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2026/1015 E. sayılı dosyası ile 3 aylık geçici mühlet kararı bulunuyor",
+        "Şirket hakkında komiser heyeti görevlendirilmiş olup ticari faaliyetler denetim altında sürdürülmektedir"
+      ],
+      "summary": "Kayatur Filo Kiralama A.Ş., TRFKYTR62728 ISIN kodlu borçlanma aracına ilişkin 14.12.2026 tarihli kupon ödemesini gerçekleştirememiştir. Şirket hakkında Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2026/1015 E. sayılı dosyası ile 10.11.2026 tarihinden itibaren üç aylık geçici mühlet verilmiş ve komiser heyeti görevlendirilmiştir. Bu durum, şirketin borç servis kabiliyetini yitirdiğini ve konkordato sürecinin tahvilli borçları da kapsayacak şekilde devam ettiğini göstermektedir.",
+      "ts": "2026-12-14T18:00:59.035737+03:00"
+    },
+    "1711242": {
+      "analysis_points": [
+        "Yönetim kurulu üye sayısı 3'e indirildi → Karar alma mekanizması merkezileşiyor, ana ortak Letven Capital'in ağırlığı arttı",
+        "2025 mali yılı bilançosu ve faaliyet raporu onaylandı → Şirketin geçmiş dönem finansal durumu genel kurulca kabul edildi"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "36de8755d41ec214",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim kurulu üye sayısı 5'ten 3'e düşürülmüştür ve istifalar gerçekleşmiştir"
+      ],
+      "summary": "HST Tarım A.Ş., 14.12.2026 tarihli olağan genel kurul toplantısında 2025 mali yılı finansal tablolarını onaylamış, yönetim kurulu üyelerini ibra etmiş ve yönetim kurulu üye sayısını 3 kişiye düşüren ana sözleşme tadilini onaylamıştır. Mustafa Duman ve Sadettin Emecan istifa ederken, yeni yönetim kurulu üyeleri seçilmiştir. Bu genel kurul kararları, şirketin yönetim yapısında küçülmeye gidildiğini ve ortaklık yapısının yeniden şekillendirildiğini göstermektedir.",
+      "ts": "2026-12-14T18:00:59.035737+03:00"
+    },
+    "1711248": {
+      "analysis_points": [
+        "Sermaye artışı 200.000.000 TL nakit çıkış gerektirir → Yeni Gimat GYO'nun serbest nakit akışı ve kısa vadeli likiditesi daralır",
+        "Sinerji AVM ve Otel Yönetimi A.Ş. sermayesi 350.000.000 TL'ye ulaştı → Bağlı ortaklığın borçlanma kapasitesi artar, operasyonel kârlılığı izlenmelidir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "abd602c602566b90",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bağlı ortaklık için yapılan 200.000.000 TL'lik nakit sermaye artırımı ana ortaklığın likiditesini azaltır"
+      ],
+      "summary": "Yeni Gimat Gayrimenkul Yatırım Ortaklığı A.Ş., %100 oranında pay sahibi olduğu bağlı ortaklığı Sinerji AVM ve Otel Yönetimi A.Ş.'nin sermayesini 150.000.000 TL'den 200.000.000 TL nakit artışla 350.000.000 TL'ye yükseltmiş ve bu artış 14.12.2026 tarihli Ticaret Sicil Gazetesi'nde ilan edilmiştir. Bu işlem, bağlı ortaklığın finansal yapısının güçlendirilmesi ve özkaynak tabanının genişletilmesi açısından önem arz etmektedir. Ana ortaklığın nakit çıkışı gerektiren bu sermaye artırımı, konsolide nakit akışını ve ana ortaklığın likidite pozisyonunu doğrudan etkiler.",
+      "ts": "2026-12-14T18:00:59.035737+03:00"
     }
   },
-  "updated_at": "2026-12-14T17:01:00.264165+03:00",
+  "updated_at": "2026-12-14T18:00:59.035737+03:00",
   "version": 1
 }
