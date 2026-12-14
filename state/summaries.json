@@ -1,100 +1,5 @@
 {
   "items": {
-    "1704002": {
-      "analysis_points": [
-        "Proje bedeli 1.800.000,00 USD / 91.295.100,00 TL, 2025 hasılatının %1,93'ü → ciroya ve operasyonel kârlılığa katkısı sınırlı kalır",
-        "Proje teslimi 30.11.2026 itibarıyla tamamlandı → döviz cinsi nakit girişi 4. çeyrek nakit akış tablosunda likiditeyi destekler",
-        "İlave taleplerle bedel güncellendi → operasyonel maliyet kontrolü ve brüt kâr marjı Q4 finansallarında izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "60330ad24f3242fc",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Hat-San Gemi İnşaa Bakım Onarım Deniz Nakliyat Sanayi ve Ticaret A.Ş., yurt dışında yerleşik bir firma ile yürütülen gemi tamir, bakım ve onarım projesinin 30.11.2026 tarihi itibarıyla başarıyla teslim edildiğini bildirdi. İlave taleplerle birlikte projenin nihai bedeli 1.800.000,00 USD (30.11.2026 TCMB kuruyla yaklaşık 91.295.100,00 TL) olarak gerçekleşti. Bu tutar, şirketin 2025 yılı hasılatının yaklaşık %1,93'üne denk gelmektedir.",
-      "ts": "2026-11-30T21:00:59.354584+03:00"
-    },
-    "1704004": {
-      "analysis_points": [
-        "Yeniden yapılandırma tarihi 31.12.2026 olarak uzatıldı → bu tarihe kadar ana para/faiz ödemelerinde olası aksamalar hukuki ve finansal riski artırır",
-        "Nakdi ve gayri nakdi borç tutarı belgesinde verilmedi → toplam borç yükü ve teminat yapısı KAP dipnotlarından incelenmeli",
-        "Süreç 31.12.2026'ya kadar uzatıldı → yıl sonu bilançosunda kısa vadeli/uzun vadeli borç sınıflandırması değişebilir, likidite oranları yeniden hesaplanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "93ae96b701916190",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yeniden yapılandırma sürecinin sürekli güncellenmesi ve nihayete erdirilememesi",
-        "Finansal borçların vadelendirilmesinde kalıcı bir mutabakata varılamamış olması"
-      ],
-      "summary": "ANEL Elektrik Proje Taahhüt ve Ticaret A.Ş., finans kuruluşları ile olan nakdi ve gayri nakdi kredilerine ilişkin Yeniden Yapılandırma Sözleşmesi süreçlerinin devam etmesi nedeniyle sürenin 31 Aralık 2026 tarihine kadar uzatıldığını açıkladı. Sürecin sürekli olarak ertelenmesi, şirketin borç servis kapasitesinde ve nakit akış dengesinde devam eden yapısal sıkıntılara işaret etmektedir. Kredi profilindeki bu belirsizlik kısa vadeli likidite risklerini artırmaktadır.",
-      "ts": "2026-11-30T21:00:59.354584+03:00"
-    },
-    "1704013": {
-      "analysis_points": [
-        "CFO ayrılışı 30.11.2026 itibarıyla gerçekleşti → yerine atanacak yeni kişinin geçmiş tecrübesi ve göreve başlama tarihi açıklanmalı",
-        "Ayrılış gerekçesi belirtilmedi → operasyonel veya stratejik bir anlaşmazlık olup olmadığı sonraki açıklamalardan izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "1d4840025f64313c",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "CFO pozisyonunun boş kalması mali kontrol süreçlerini zayıflatabilir"
-      ],
-      "summary": "ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.'nin Finans Direktörlüğü (CFO) görevini yürüten Gökhan Tarıyan'ın görevi 30.11.2026 tarihi itibarıyla sona ermiştir. Bu ayrılış rutin bir üst düzey yönetici değişimi olup, finansal raporlama ve mali kontrol süreçlerinde yeni atamanın yapılıp yapılmayacağı takip edilmelidir. Şirketin finansal operasyonlarında olası bir aksama riskine karşı yeni CFO'nun atanma süreci önem arz etmektedir.",
-      "ts": "2026-11-30T22:00:57.424015+03:00"
-    },
-    "1704017": {
-      "analysis_points": [
-        "Kısa vadeli borçlanmalar 740.543.228 TL ve uzun vadeli borçlanmaların kısa vadeli kısımları 1.321.963.479 TL → Toplam kısa vadeli finansal borç yükü 2.062.506.707 TL olup 770.549.322 TL nakit ile kısa vadede refinansman ihtiyacı doğurur",
-        "Ana ortaklığa ait özkaynaklar 23.547.168.882 TL → Yüksek özkaynak tabanı zararı absorbe etse de zarar trendinin sürmesi sermaye erimesi riskini artırır"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "24f657537c283549",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "9 aylık net dönem zararı 1.875.362.208 TL seviyesine ulaşmıştır",
-        "Kısa vadeli yükümlülükler (11.140.127.421 TL) dönen varlıkları (7.239.782.071 TL) aşarak net işletme sermayesi açığı yaratmıştır"
-      ],
-      "summary": "Batıçim Batı Anadolu Sanayi ve Ticaret A.Ş.'nin 30.09.2026 tarihli konsolide finansal tablolarına göre şirket 30 Eylül 2026'da sona eren dokuz aylık dönemde 1.875.362.208 TL net dönem zararı açıklamıştır. Toplam kısa vadeli yükümlülükler 11.140.127.421 TL'ye yükselirken, nakit ve nakit benzerleri 770.549.322 TL seviyesindedir.",
-      "ts": "2026-11-30T23:00:57.618046+03:00"
-    },
-    "1704018": {
-      "analysis_points": [
-        "Çıkarılmış sermaye 5.580.000.000 TL → Sermaye tavanı 10.000.000.000 TL içinde artırım kapasitesi mevcuttur",
-        "İstifa eden bağımsız üye Ufuk Bala Yücel yerine Rengin Akıllıoğlu'nun adaylığı SPK'ya bildirilmiştir → Kurumsal yönetim komitelerinin işleyişi takip edilmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "01e70b912fffc203",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Bağımsız yönetim kurulu üyesinin dönem içinde görevden ayrılması kurumsal yönetim yapısında izlenmelidir"
-      ],
-      "summary": "Batıçim Batı Anadolu Sanayi ve Ticaret A.Ş., 01.01.2026 – 30.09.2026 ara dönem faaliyet raporunu açıklamıştır. Raporda 10.000.000.000 TL kayıtlı sermaye tavanı, 5.580.000.000 TL çıkarılmış sermaye yapısı ve yönetim kurulu değişiklikleri yer almakta olup, bağımsız yönetim kurulu üyeliğinde istifa ve yeni adaylık süreçleri bildirilmiştir.",
-      "ts": "2026-11-30T23:00:57.618046+03:00"
-    },
-    "1704020": {
-      "analysis_points": [
-        "Rutin genel kurul tescil süreci → Şirketin finansal görünümüne veya nakit akışına doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "bc0f1243e72f9393",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Trabzon Liman İşletmeciliği A.Ş., 2025 yılı olağan genel kurul kararlarının tescil tarihine ilişkin Elektronik Ticari Defter Sistemi (ETDS) doğrulama belgelerini yayımlamıştır. Bu bildirim rutin idari ve tescil süreçlerini içermekte olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-11-30T23:00:57.618046+03:00"
-    },
     "1704039": {
       "analysis_points": [
         "Son geçerli not prD (tr) / Durağan → Şirketin borç servisinde temerrüt durumunda olduğunu gösterir, yeni finansman sağlama imkanları kısıtlanır",
@@ -6233,8 +6138,36 @@
       ],
       "summary": "Doğan Şirketler Grubu Holding A.Ş., dolaylı bağlı ortaklığı Öncü Girişim'in sahibi olduğu Hepiyi Sigorta A.Ş. paylarının %65,01'inin UNIQA Österreich Versicherungen AG'ye 1.050.000.000 USD toplam hisse değeri üzerinden 682.605.000 USD bedelle satışını önemli nitelikte işlem kapsamında genel kurul onayına sunma kararı almıştır. İşlem tutarının şirketin son dönem finansal oranlarına göre önemlilik ölçütü olan %50'yi aşması nedeniyle işlem önemli nitelikte işlem sayılmıştır. Son bir aylık ağırlıklı ortalama fiyat olan 21,58 TL ayrılma hakkı kullanım fiyatı olarak belirlenmiştir.",
       "ts": "2026-12-14T21:00:55.996407+03:00"
+    },
+    "1711379": {
+      "analysis_points": [
+        "İçtüzük değişikliğinin detayları verilmedi → fonun yatırımcı getirisine veya risk yapısına etkisi belirsiz",
+        "Finansal tablo kalemi etkilenmiyor → kredi veya borçlanma maliyetine doğrudan yansıması bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "51481f9f1cf9b518",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Birleşik İpotek Finansmanı A.Ş., Türkiye Menkul Kıymetleştirme Şirketi Koç Finans Birinci Varlık Finansmanı Fonu içtüzük değişikliğini açıklamıştır. Güncelleme 14.12.2026 tarihinde yayımlanmış olup, konuya ilişkin daha önceki tarih 02.11.2026'dır. Yapılan değişiklik rutin bir fon operasyonu niteliğindedir.",
+      "ts": "2026-12-14T23:00:57.739491+03:00"
+    },
+    "1711380": {
+      "analysis_points": [
+        "İçtüzük değişikliği metni ve fon koşulları açıklanmadı → fon yapısındaki olası değişiklikler için fonun ana sözleşmesi incelenmelidir",
+        "Finansal tabloya doğrudan etki yok → bilanço kalemlerinde yaratacağı etki belirsiz"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "ac67055b8dd8ef91",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Birleşik İpotek Finansmanı A.Ş., TMKŞ Koç Finans İkinci Varlık Finansmanı Fonu'na ait içtüzük değişikliğini kamuoyuna duyurmuştur. İşlem 14.12.2026 tarihinde güncellenmiş olup, daha önceki açıklama 02.11.2026 tarihinde yapılmıştır. Bu bildirim operasyonel ve idari bir güncelleme niteliğinde olup şirketin finansal yapısını veya nakit akışını doğrudan etkilememektedir.",
+      "ts": "2026-12-14T23:00:57.739491+03:00"
     }
   },
-  "updated_at": "2026-12-14T21:00:55.996407+03:00",
+  "updated_at": "2026-12-14T23:00:57.739491+03:00",
   "version": 1
 }
