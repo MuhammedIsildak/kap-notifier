@@ -1,19 +1,5 @@
 {
   "items": {
-    "1703554": {
-      "analysis_points": [
-        "Yaklaşık 514 milyon TL nakit girişi tamamlandı → Şirketin likidite ve serbest nakit akışı pozisyonu güçlendi",
-        "Fon tasfiye süreci %100 oranında bitti → HPH'deki fon yatırımı riski sıfırlandı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "18781bdfd00b47b9",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "MOPAŞ Marketçilik Gıda Sanayi ve Ticaret A.Ş., Hedef Portföy Para Piyasası Katılım Fonu'ndaki (HPH) finansal yatırımının tasfiye sürecinde kalan %27,2'lik kısmını tahsil etmiştir. Yaklaşık 514 milyon TL tutarındaki fon yatırımının %100'ü tahsil edilerek tasfiye süreci tamamlanmıştır. Bu gelişme, şirketin likidite pozisyonuna ve kısa vadeli nakit varlıklarına doğrudan olumlu katkı sağlamaktadır.",
-      "ts": "2026-11-30T11:01:01.709949+03:00"
-    },
     "1703563": {
       "analysis_points": [
         "Fon kullanıcısı konkordato kesin mühletinde → kira sertifikası kupon ve anapara ödemeleri durdurulabilir veya ertelenebilir",
@@ -6716,8 +6702,36 @@
       "red_flags": [],
       "summary": "Erciyas Çelik Boru Sanayi A.Ş. yönetim kurulu bağımsız üyeliği için Hayrettin Kaplan aday olmuştur. Açıklamada adayın geçmiş iş deneyimleri ve bağımsızlık beyanı yer almaktadır. Bu bildirim rutin bir yönetsel atama süreci olup şirketin operasyonel veya finansal yapısını doğrudan etkilememektedir.",
       "ts": "2026-12-14T11:00:54.870662+03:00"
+    },
+    "1710929": {
+      "analysis_points": [
+        "İlk sipariş alındı ancak tutar belirtilmedi → İhracat hacmine ve döviz bazlı gelir yaratma kapasitesine yansıması belirsiz, ilk çeyrek finansal raporlarında izlenmeli",
+        "Atık kâğıt hammadde temini ROXCEL A.Ş. ağına bağlandı → Üretim maliyetlerinde olası optimizasyon ve marj iyileşmesi brüt kâr marjından takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "6e53088f6700318b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş., uluslararası kâğıt ticareti kuruluşu ROXCEL A.Ş. ile ihracat faaliyetlerinin geliştirilmesi ve hammadde temini için ticari iş birliği başlatmış ve ilk siparişi almıştır. Bu iş birliği, şirketin uluslararası müşteri portföyünü genişletmesini ve atık kâğıt gibi temel hammaddeleri rekabetçi koşullarda temin etmesini hedeflemektedir.",
+      "ts": "2026-12-14T12:00:54.714131+03:00"
+    },
+    "1710942": {
+      "analysis_points": [
+        "Alım tutarı 950.000 USD → Döviz cinsi borçlanma veya döviz pozisyonu üzerinde kısa vadeli nakit çıkışı yaratır",
+        "Teslimat dönemi Aralık ve Ocak 2026/2027 → 4. çeyrek ve 1. çeyrek işletme sermayesi ihtiyacını artırır"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "42ba9c37920fb850",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DCT Trading Dış Ticaret A.Ş., Aralık ve Ocak aylarında teslim alınmak üzere 2026/2027 sezonu Kazak menşeli 950.000 USD tutarında pamuk alım anlaşması imzalamıştır. Bu ticari işlem, şirketin hammadde tedarik sürecini ve ilgili dönemdeki stok maliyetini doğrudan etkiler.",
+      "ts": "2026-12-14T12:00:54.714131+03:00"
     }
   },
-  "updated_at": "2026-12-14T11:00:54.870662+03:00",
+  "updated_at": "2026-12-14T12:00:54.714131+03:00",
   "version": 1
 }
