@@ -1,40 +1,5 @@
 {
   "items": {
-    "1703563": {
-      "analysis_points": [
-        "Fon kullanıcısı konkordato kesin mühletinde → kira sertifikası kupon ve anapara ödemeleri durdurulabilir veya ertelenebilir",
-        "İhraççı Hedef Varlık Kiralama A.Ş. üzerindeki yasal takip süreçleri → yatırımcıya yapılacak ödemelerin fon havuzundaki nakit ile karşılanma durumu incelenmeli",
-        "Belgede toplam borç tutarı belirtilmemiş → ihraç büyüklüğü ve teminat yapısı KAP ekinden kontrol edilmeli"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "0b4d54aec4e6f0c3",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Fon kullanıcısı İnfinia Advanced Elektronik A.Ş. için 1 yıl süreyle kesin mühlet verilmiştir",
-        "Kira sertifikası ödemelerinin tahsilatında gecikme veya temerrüt riski doğmuştur"
-      ],
-      "summary": "Hedef Varlık Kiralama A.Ş.'nin fon kullanıcısı olan İnfinia Advanced Elektronik A.Ş. ile kefilleri hakkında T.C. Ankara 3. Asliye Ticaret Mahkemesinin 2026/555 Esas sayılı dosyası kapsamında 03.12.2026 tarihinden itibaren 1 yıl süreyle kesin mühlet verilmesine karar verilmiştir. Bu karar, kira sertifikası ihracına konu fon kullanıcısının ödeme güçlüğüne girdiğini ve hukuki koruma altında olduğunu göstermektedir. İhraççı konumundaki varlık kiralama şirketinin nakit akışını ve kupon/anapara ödemelerini doğrudan riske atmaktadır.",
-      "ts": "2026-11-30T12:01:02.399892+03:00"
-    },
-    "1703567": {
-      "analysis_points": [
-        "İşlem tutarı ve fonlama yapısı belirsiz → sermaye ihtiyacı veya borçlanma yaratıp yaratmayacağı finansal tablolardan izlenmeli",
-        "Rekabet Kurulu onayı ve ortaklık yapısı → sürecin tamamlama süresi ve tarafların pay oranları sonraki açıklamalardan takip edilmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "ad7e46cf08be581f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Satın alma ve ortaklık işlemlerine ilişkin finansal büyüklük veya tutar metinde yer almamaktadır",
-        "Çoklu ortak yapısıyla yürütülecek sürecin operasyonel ve finansal yükü belirsizdir"
-      ],
-      "summary": "Reysaş Gayrimenkul Yatırım Ortaklığı A.Ş., Reysaş Taşımacılık ve Lojistik Ticaret A.Ş., Yönetim Kurulu Başkan Yardımcısı Egemen Döven ve Egemen Oto Kiralama A.Ş. ortaklığıyla bir satın alma görüşmesi başlatılmış ve Rekabet Kurulu onayı süreci gündeme alınmıştır. İşlemin detayları ve finansal büyüklüğü henüz tam olarak netleşmemekle birlikte şirketlerin ortak yapısını ve portföyünü etkileyecek stratejik bir adımdır. Ortaklık yapısındaki bu girişim şirketin varlık ve borç dengesinde değişim yaratabilecektir.",
-      "ts": "2026-11-30T12:01:02.399892+03:00"
-    },
     "1703580": {
       "analysis_points": [
         "İşlem tutarı veya prim maliyeti açıklanmadı → operasyonel giderlere etkisi belirsiz, finansal tabloların genel idari giderler kalemi kontrol edilmeli"
@@ -6730,8 +6695,34 @@
       "red_flags": [],
       "summary": "DCT Trading Dış Ticaret A.Ş., Aralık ve Ocak aylarında teslim alınmak üzere 2026/2027 sezonu Kazak menşeli 950.000 USD tutarında pamuk alım anlaşması imzalamıştır. Bu ticari işlem, şirketin hammadde tedarik sürecini ve ilgili dönemdeki stok maliyetini doğrudan etkiler.",
       "ts": "2026-12-14T12:00:54.714131+03:00"
+    },
+    "1710970": {
+      "analysis_points": [
+        "Sürkit Holding 103.626.430 TL nominal pay ile temsil ediliyor → Hakim ortak kontrolü devam ediyor, karar yeter sayısı sağlandı"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "f6e92ce4ef275c34",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "BEST BRANDS GRUP ENERJİ YATIRIM A.Ş.'nin 13.11.2026 tarihli Olağanüstü Genel Kurul Hazır Bulunanlar Listesi yayımlanmıştır. Sürkit Holding A.Ş. 103.626.430 TL nominal pay ile toplantıda temsil edilmiştir. Açıklamada sermaye veya ortaklık yapısında doğrudan bir değişime yol açacak finansal karar detayı yer almamaktadır.",
+      "ts": "2026-12-14T13:00:56.418889+03:00"
+    },
+    "1710992": {
+      "analysis_points": [
+        "Kritik finans departmanı çalışanı ayrıldı → Muhasebe süreçlerinde geçici aksama riski, yeni atama hızı izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "56812a0b3a6f27c1",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DOFER YAPI MALZEMELERİ SANAYİ VE TİCARET A.Ş.'de Muhasebe Müdürü Yardımcısı Şahin Öztaş 10.12.2026 tarihinde işten ayrılmıştır. İçsel Bilgi Erişim Listesi'nde yer alan bir çalışanın ayrılışı operasyonel ve idari bir rutin olup finansal yapıya doğrudan etkisi bulunmamaktadır.",
+      "ts": "2026-12-14T13:00:56.418889+03:00"
     }
   },
-  "updated_at": "2026-12-14T12:00:54.714131+03:00",
+  "updated_at": "2026-12-14T13:00:56.418889+03:00",
   "version": 1
 }
