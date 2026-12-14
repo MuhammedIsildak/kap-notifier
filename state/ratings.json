@@ -1,28 +1,5 @@
 {
   "items": {
-    "1703499": {
-      "hash": "0bdc151046737157",
-      "info": {
-        "action": "Teyit",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328ca1fcb99501a22aff80d24270"
-        ],
-        "current": "BBB (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: BB / (Durağan Görünüm)",
-          "Kısa vadeli ulusal: J2 (tr) / (Durağan Görünüm)"
-        ],
-        "entity": "İŞBİR SENTETİK DOKUMA SANAYİ ANONİM ŞİRKETİ",
-        "outlook": "Stabil",
-        "previous": "",
-        "red_flags": [
-          "2025 yıl ında kaldıraç metriklerinde görülen bozulmanın, işletme sermayesi ihtiyacı nedeniyle 2026 yılı dokuz aylık finansallarına göre de devam etmesi."
-        ],
-        "source": "jcrer_İşbir_Sentetik_SPK_KAP_Bildirim_Formu_2026.pdf"
-      },
-      "ts": "2026-11-30T10:00:58.154379+03:00"
-    },
     "1703693": {
       "hash": "bcc667fda97f58b9",
       "info": {
@@ -614,6 +591,6 @@
       "ts": "2026-12-04T19:01:02.809813+03:00"
     }
   },
-  "updated_at": "2026-12-14T10:00:57.451093+03:00",
+  "updated_at": "2026-12-14T11:00:54.870662+03:00",
   "version": 1
 }
