@@ -1,51 +1,5 @@
 {
   "items": {
-    "1704816": {
-      "hash": "976e488f6f199809",
-      "info": {
-        "action": "Not indirimi",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328ca1fcb99501a231d47baa0dca"
-        ],
-        "current": "BB (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: B+ / (Negatif)",
-          "Kısa vadeli ulusal: J3 (tr) / (Durağan)"
-        ],
-        "entity": "İZMİR DEMİR ÇELİK SAN.A.Ş.",
-        "outlook": "Negatif",
-        "previous": "BBB- (tr)",
-        "red_flags": [
-          "Çeyrek itibarıyla likidite üzerinde baskı oluşturan ve artan kısa vadeli finansal borçluluğa karşın oldukça sınırlı FAVÖK üretimi nedeniyle yüksek kaldıraç metrikleri."
-        ],
-        "source": "İZMİR DEMİR ÇELİK SAN. A.Ş..pdf"
-      },
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704818": {
-      "hash": "0ee732706f656977",
-      "info": {
-        "action": "Not indirimi",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328ca1fcb99501a231d5de650efb"
-        ],
-        "current": "BB+ (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: B+ / (Durağan)",
-          "Kısa vadeli ulusal: J3 (tr) / (Durağan)"
-        ],
-        "entity": "Q YATIRIM BANKASI ANONİM ŞİRKETİ",
-        "outlook": "Negatif",
-        "previous": "BBB- (tr)",
-        "red_flags": [
-          "Yukarıda bahsedilen hususların Banka’nın faaliyetlerine yönelik oluşturduğu aşağı yönlü riskler ve finansal gücüne ilişkin yarattığı belirsizlik Esas itibarıyla yukarıdaki hususlar kapsamında \"Q YATIRIM BANKASI ANONİM ŞİRKETİ\" nin Uzun Vade"
-        ],
-        "source": "Q YATIRIM BANKASI ANONİM ŞİRKETİ.pdf"
-      },
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
     "1704878": {
       "hash": "b1047abedf50fb30",
       "info": {
@@ -244,6 +198,6 @@
       "ts": "2026-12-15T19:01:02.317001+03:00"
     }
   },
-  "updated_at": "2026-12-15T19:01:02.317001+03:00",
+  "updated_at": "2026-12-15T20:00:59.283015+03:00",
   "version": 1
 }

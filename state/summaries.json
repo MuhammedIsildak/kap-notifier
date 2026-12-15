@@ -1,193 +1,5 @@
 {
   "items": {
-    "1704770": {
-      "analysis_points": [
-        "İhraç tavanı 150.000.000 ABD Doları'na kadar onaylandı → Bankanın ana sermaye tabanı ve bilanço büyüme kapasitesi güçlenecek",
-        "24.11.2027 vadeli ihraç için ek 200 milyon ABD Doları geri alım/geri ödeme yetkisi verildi → Likidite ve borç vade yönetimi esnekliği artırıldı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "7c6a42276539d071",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Fibabanka A.Ş., bankanın büyümesini desteklemek amacıyla yurt dışında 150.000.000 ABD Doları veya muadili tutara kadar, üç tertibi aşmayacak şekilde İlave Ana Sermaye Hesaplamasına Dahil Edilebilir Borçlanma Aracı ihracı için BDDK onayı almıştır. Ayrıca, bu ihracın gerçekleşmesi durumunda 24.11.2027 vadeli ihracın halihazırdaki 70 milyon ABD Doları geri alım onayına ek olarak ilave 200 milyon ABD Doları daha geri alım/geri ödeme yapılması uygun bulunmuştur.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704782": {
-      "analysis_points": [
-        "Yatırımcı ilişkileri birimine Sn. Ali Nihat Özel atandı → Kurumsal iletişim ve paydaş yönetimi süreçlerinde rutin atama gerçekleşti, operasyonel ve finansal etki bulunmuyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "1f48eabf517180c4",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Seyitler Kimya Sanayi A.Ş., 01.12.2026 tarihli yönetim kurulu toplantısında Yatırımcı İlişkileri Birim Yöneticisi ve Kurumsal Yönetim Kurulu Üyeliği görevlerine Sn. Ali Nihat Özel'in atanmasına karar vermiştir. Bu atama rutin bir kurumsal yönetim ve idari işlemdir.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704788": {
-      "analysis_points": [
-        "Yurt içi ihraç tavanı SPK tarafından onaylandı → Belgede tutar belirtilmediği için finansman kapasitesine etkisi hesaplanamıyor, KAP ekindeki ihraç belgesi kontrol edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "4bd5813285f033f0",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Midas Menkul Değerler A.Ş.'nin yurt içi borçlanma aracı ihraç tavanı başvurusunun SPK tarafından onaylandığı bildirilmiştir. İlgili belgede SPK doküman doğrulama kodları paylaşılmış olup tavan tutarına yer verilmemiştir.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704793": {
-      "analysis_points": [
-        "Yurt dışı ihraç tavanı SPK tarafından onaylandı → Belgede tutar belirtilmediği için limit ve ihraç maliyeti etkileri hesaplanamıyor, detaylar için SPK onaylı ihraç belgesi incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "77f661f3527142a5",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Midas Menkul Değerler A.Ş.'nin yurt dışı borçlanma aracı ihraç tavanı başvurusunun SPK tarafından onaylandığı bildirilmiştir. Belge metninde SPK doküman doğrulama kodları yer almakta olup finansal tutar belirtilmemiştir.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704814": {
-      "analysis_points": [
-        "Yatırım bedeli 190.000 USD + KDV (toplam 228.000 USD) → Tamamı özkaynaklarla karşılandı, kısa vadeli borçlanma yaratmadı",
-        "Montaj 14-23 Kasım 2026 tarihlerinde planlı duruşta yapıldı → 4. çeyrek üretim hacminde ve operasyonel kârlılıkta kayıp oluşmadı"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "34acae417068ed5e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "SUMAŞ Suni Tahta ve Mobilya Sanayii A.Ş., Edremit fabrikasında elektrik altyapısı modernizasyon projesinin ilk fazını 190.000 USD + KDV (toplam 228.000 USD) maliyetle tamamlamıştır. Ödemeler Mayıs-Kasım 2026 döneminde tamamen özkaynaklarla yapılmış ve montaj 14-23 Kasım 2026 tarihleri arasında planlı üretim duruşunda gerçekleştirilmiştir. Bu yatırım, üretim hatlarında elektrik kaynaklı arıza riskini azaltarak enerji sürekliliğini ve verimliliğini artırmayı hedeflemektedir.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704816": {
-      "analysis_points": [
-        "Uzun vadeli ulusal not BBB- -> BB (tr) indirildi ve görünüm Negatif → Şirketin refinansman riski belirgin şekilde artmıştır",
-        "Kısa vadeli ulusal not J3 (tr) / (Durağan) → Kısa vadeli borç servis kapasitesi zayıflamakta olup nakit akışı yakından izlenmelidir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "976e488f6f199809",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kısa vadeli finansal borçlarda artış yaşanırken FAVÖK üretimi oldukça sınırlı kalmaktadır",
-        "Yüksek kaldıraç metrikleri ve likidite üzerindeki baskı temerrüt riskini artırmaktadır"
-      ],
-      "summary": "JCR Avrasya, İzmir Demir Çelik San. A.Ş.'nin kredi derecelendirme notunu güncellemiştir. Uzun vadeli ulusal notu 'BBB-' seviyesinden 'BB (tr)' seviyesine iki kademe düşürülmüş ve görünüm Negatif olarak teyit edilmiştir. Artan kısa vadeli finansal borçluluk ve sınırlı FAVÖK üretimi şirketin kaldıraç metrikleri üzerinde baskı oluşturmaktadır.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704818": {
-      "analysis_points": [
-        "Uzun vadeli ulusal not BBB- -> BB+(tr) indirildi ve görünüm Negatif → Bankanın yeni borçlanma maliyetleri artar, toptan fonlama maliyetleri yukarı yönlü baskılanır",
-        "Kısa vadeli ulusal not J3 (tr) / (Durağan) → Kısa vadeli likidite çevriminde mevcut limitlerin korunması bankanın ana likidite testi olacaktır"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "0ee732706f656977",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Uzun vadeli ulusal not yatırım yapılabilir seviyenin altına (speculative/alt kategoriye) düşmüştür",
-        "Görünümün Negatif olması ilave not indirimi riskini artırmaktadır"
-      ],
-      "summary": "JCR Avrasya, Q Yatırım Bankası Anonim Şirketi'nin kredi notunu revize etmiştir. Uzun vadeli ulusal notu 'BBB-' seviyesinden 'BB+ (tr)' seviyesine indirilmiş ve görünüm Negatif olarak belirlenmiştir. Bu not indirimi bankanın borçlanma maliyetlerini artırabileceği gibi likidite ve finansal gücüne yönelik aşağı yönlü riskler barındırmaktadır.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704819": {
-      "analysis_points": [
-        "BDDK onayı bekleniyor → Onay süreci tamamlanana kadar atama resmiyet kazanmaz"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "03e6fe8c3f472d34",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Vakıf Faktoring A.Ş.'de 1 Aralık 2026 tarihinde yapılan Yönetim Kurulu toplantısında, Yönetim Kurulu Üyesi Sultan Dilek Akkaş istifaen ayrılmıştır. Yerine, BDDK onayına tabi olmak üzere Hüseyin Terlemez atanmıştır. Bu değişiklik rutin bir idari atama olup şirketin operasyonel ve finansal yapısında doğrudan bir etki yaratmamaktadır.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704833": {
-      "analysis_points": [
-        "Rutin kurumsal yönetim politikası güncellemesi → şirketin finansal yapısına veya nakit akışına doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "ac936d0216b8a73b",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Z Gayrimenkul Yatırım Ortaklığı A.Ş., bağış ve yardım politikası ile bilgilendirme politikasını yasal düzenlemeler çerçevesinde belirlemiştir. Söz konusu politikalar esas sözleşme hükümleri ve SPK ilkeleri uyumlu olarak güncellenmiştir.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704834": {
-      "analysis_points": [
-        "ESG puanı 81'e yükseldi → uluslararası sürdürülebilirlik kriterli borçlanmalarda maliyet avantajı sağlayabilir",
-        "Not '2' olarak teyit edildi → mevcut ÇSY performansında istikrar korunuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "f861c64b330e2676",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Galata Wind Enerji A.Ş.'nin Sustainable Fitch tarafından yürütülen ÇSY (ESG) Kurumsal Derecelendirme süreci tamamlanmıştır. Şirketin kurumsal derecelendirme notu '2' olarak teyit edilmiş, toplam puanı ise bir önceki döneme kıyasla 3 puan artarak 81 seviyesine yükselmiştir.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704836": {
-      "analysis_points": [
-        "Zorunlu pay alım teklifi onaylandı → şirketin nakit çıkışı ve fonlama ihtiyacı teklif tutarına göre şekillenecek",
-        "Süreç geçmiş tarihlerden bu yana devam ediyor → fon çıkışının zamanlaması likidite planından takip edilmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "50733decb643e09a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Pay alım teklifinin toplam tutarı belgede yer almıyor"
-      ],
-      "summary": "Polisan Holding A.Ş., zorunlu pay alım teklifi sürecine ilişkin SPK başvurusunun onaylandığını bildirmiştir. Açıklamada daha önceki tarihli başvuru süreçlerine atıfta bulunulmuştur.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704847": {
-      "analysis_points": [
-        "Yönetim kademesinde rutin değişiklik → operasyonel veya finansal yapı üzerinde doğrudan ani bir etki beklenmiyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "dcb6315488c36fbd",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Avrasya Gayrimenkul Yatırım Ortaklığı A.Ş., 01.12.2026 tarihli Yönetim Kurulu kararıyla Genel Müdürlük görevine İsmail Erten'in atandığını duyurmuştur. Bu atama rutin bir idari yönetim değişikliği niteliğindedir.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
-    "1704852": {
-      "analysis_points": [
-        "Satın alma bedeli ve finansman yöntemi açıklanmadı → konsolide borçlanma ve nakit pozisyonuna etkisi netleştirilmeli",
-        "Güntner Group GmbH'in ciro ve FAVÖK büyüklüğü belirtilmedi → Koç Holding konsolide finansallarına operasyonel katkısı hesaplanamıyor",
-        "Münhasır müzakere aşamasında → bağlayıcı sözleşme imzalanana kadar işlem risk taşımaya devam ediyor"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "0491edabe3517f36",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İşlemin büyüklüğü ve satın alma bedeli belgede açıklanmadı",
-        "Kapanış şartları ve müzakerelerin sonucu belirsiz"
-      ],
-      "summary": "Koç Holding A.Ş., Almanya merkezli Güntner Group GmbH'in paylarının satın alınması amacıyla bağlayıcı teklif vererek münhasır müzakere sürecine başlamıştır. İşlem kapsamında Güntner'in hisselerinin kontrolünün Koç Holding bünyesinde kalacak şekilde çoğunluğunun satın alınması öngörülmektedir. Süreç daha önce 18 Eylül 2026 tarihli bağlayıcı olmayan teklif aşamasında rekabet ve pazarlık gücünün korunması amacıyla ertelenmiş olup, taraflar arasında bağlayıcı sözleşmelerin imzalanması ve kapanış şartlarının tamamlanmasına bağlıdır.",
-      "ts": "2026-12-01T19:01:08.398017+03:00"
-    },
     "1704856": {
       "analysis_points": [
         "60 mn TL nakit çıkışı → Alkim Alkali'nin kısa vadeli likidite durumu ve serbest nakit akışı üzerinde baskı oluşturup oluşturmadığı kontrol edilmeli",
@@ -6074,8 +5886,56 @@
       "red_flags": [],
       "summary": "Consus Enerji İşletmeciliği ve Hizmetleri A.Ş., %100 bağlı ortaklıkları olan Mavibayrak Doğu Enerji, Tres Enerji ve Mavibayrak Enerji'nin sermayelerini toplamda 530 milyon TL artırmıştır. Söz konusu sermaye artışları, şirketin bu ortaklıklardan olan nakit alacaklarının sermayeye eklenmesi yoluyla gerçekleştirilmiştir.",
       "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1712016": {
+      "analysis_points": [
+        "01.06.2025-31.05.2026 döneminde zarar oluştu → özkaynaklar ve borç servisi kapasitesi bağımsız denetim raporundan incelenmeli",
+        "Kâr dağıtımı yapılamayacağı netleşti → temettü verimi beklentisi olan yatırımcılar için nakit getiri potansiyeli bulunmuyor"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "edd02d1c44de3ab1",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "01.06.2025 - 31.05.2026 özel hesap döneminde zarar oluştu",
+        "Zarar nedeniyle kâr payı dağıtımı yapılamayacak"
+      ],
+      "summary": "Beşiktaş Futbol Yatırımları Sanayi ve Ticaret A.Ş., 01.06.2025 - 31.05.2026 özel hesap dönemine ilişkin 16.12.2026 tarihinde Olağan Genel Kurul toplantısı düzenleyeceğini duyurmuştur. Yönetim kurulu, söz konusu özel hesap döneminde zarar oluşması nedeniyle kâr dağıtımı yapılamayacağını genel kurula teklif etmiştir. Şirketin zarar açıklaması ve kâr payı dağıtamayacak olması mali yapının zayıf seyrini ve özkaynak baskısını teyit etmektedir.",
+      "ts": "2026-12-15T20:00:59.283015+03:00"
+    },
+    "1712020": {
+      "analysis_points": [
+        "6 bağlı ortaklık, 1 iştirak ve 3 finansal yatırım bulunuyor → portföydeki şirketlerin kârlılık ve borçluluk yapıları konsolide dipnotlardan incelenmeli",
+        "Hasılat enerji, kimya, tarım gibi çok farklı sektörlere dağılıyor → segment bazlı kârlılık oranları takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "dc5e7e56e63828b3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İz Yatırım Holding A.Ş., 04.03.2022 tarihli Genel Kurul kararıyla yatırım holding statüsüne geçtiğini ve faaliyetlerini bağlı ortaklık ve iştirakleri üzerinden sürdürdüğünü açıklamıştır. Bugün itibarıyla şirketin 6 bağlı ortaklığı, 1 iştiraki ve 3 finansal yatırımı bulunmakta olup konsolide hasılatı enerji, kimyevî maddeler, tarım, teknoloji, motorlu araçlar, mücevherat ve internet hizmetlerinden kaynaklanmaktadır. Bu açıklama operasyonel bir gelişmeden ziyade mevcut holding yapısının ve portföy çeşitlemesinin yatırımcıya hatırlatılması niteliğindedir.",
+      "ts": "2026-12-15T20:00:59.283015+03:00"
+    },
+    "1712021": {
+      "analysis_points": [
+        "Bağlı ortaklık büyüklüğü ve ciroya katkısı açıklanmadı → konsolide gelir tablosuna etkisi bilinmiyor, KAP ekindeki mali tablolardan teyit edilmeli",
+        "Tasfiye süreci masrafları veya varlık satışı nakit akışı yaratacak mı → net nakit pozisyonuna etkisi 2027/1 çeyrek bilançosunda izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "5d8b93c5790fc91a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İtalya'daki bağlı ortaklığın tasfiyesi uluslararası operasyonlarda daralma veya zarar yazma riskini barındırabilir",
+        "Tasfiye sürecine ilişkin herhangi bir finansal maliyet veya varlık büyüklüğü tutarı açıklanmadı"
+      ],
+      "summary": "Vestel Elektronik Sanayi ve Ticaret A.Ş., Avrupa pazarındaki stratejisi ve operasyonel verimliliği artırmak amacıyla İtalya'daki bağlı ortaklığı Gruppo Industriale Vesit S.p.A. nezdinde gönüllü tasfiye sürecinin başlatılmasına karar vermiştir. Bu karar, şirketin uluslararası operasyonlarında sadeleşmeye gittiğini ve verimsiz veya stratejik uyumu kalmayan varlıkları tasfiye ettiğini göstermektedir. Tasfiye sürecinin konsolide finansallara olası etkileri ve varlık satış/tasfiye maliyetleri yakından izlenmelidir.",
+      "ts": "2026-12-15T20:00:59.283015+03:00"
     }
   },
-  "updated_at": "2026-12-15T19:01:02.317001+03:00",
+  "updated_at": "2026-12-15T20:00:59.283015+03:00",
   "version": 1
 }
