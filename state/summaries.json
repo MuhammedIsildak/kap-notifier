@@ -1,19 +1,5 @@
 {
   "items": {
-    "1704309": {
-      "analysis_points": [
-        "İhraç tavanı tutarı açıklanmadı → fonlama kapasitesi ve limitin büyüklüğü belirsiz, SPK başvuru dokümanı incelenmeli",
-        "Kira sertifikasının vadesi ve getiri oranı belirtilmedi → bilançodaki finansal borç vade yapısına ve fais/kâr payı maliyetine etkisi henüz hesaplanamıyor"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "6fed383fd7b15f1f",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "DK Yıldız Varlık Kiralama A.Ş., 01.12.2026 tarihli Yönetim Kurulu kararıyla kira sertifikası (sukuk) ihracı için ihraç tavanına ilişkin karar almıştır. Bu bildirim, şirketin borçlanma araçları yoluyla fonlama temin etme sürecini başlattığını göstermektedir. Detaylı ihraç tutarı ve vade bilgisi bu aşamada yer almamaktadır.",
-      "ts": "2026-12-01T12:01:00.811039+03:00"
-    },
     "1704331": {
       "analysis_points": [
         "İhraç tavanı 10.000.000.000 TL → Halka arz edilmeksizin tahsisli/nitelikli yatırımcıya satış vade ve faiz maliyetleri açısından fonlama yapısını doğrudan etkiler",
@@ -6047,8 +6033,22 @@
       ],
       "summary": "GEN İlaç ve Sağlık Ürünleri Sanayi ve Ticaret A.Ş., Devlet Malzeme Ofisi (DMO) Aralık 2026 3 Aylık İlaç Alım İhalesi kapsamında ilişkili tarafı Salutem Ecza Deposu üzerinden toplam 376.135.691 TL tutarında satış katkısı elde edeceğini açıkladı. İhale kapsamında Salutem'in uhdesinde kalan ilaçlar GEN tarafından temin edilecektir. Bu tutar, şirketin kısa vadeli operasyonel gelirlerine doğrudan katkı sağlayacaktır.",
       "ts": "2026-12-15T12:00:54.181486+03:00"
+    },
+    "1711617": {
+      "analysis_points": [
+        "Adres değişikliği ticaret siciline tescil ve TTSG'de ilan edilecek → yasal tebligat süreçleri yeni adres (Büyükoyumca Mah. 5274 Sk. No:12) üzerinden yürütülür",
+        "Değişiklik SPK ve Ticaret Bakanlığı onayına tabi → onay süreci tamamlanana kadar eski adres tescilli kalır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "aba2568b8b48809b",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş., Esas Sözleşme'nin 'Merkez ve Şubeler' başlıklı 4. maddesinde adres değişikliği yapmak amacıyla SPK'ya başvuruda bulunmuştur. Şirketin merkezi Samsun Atakum'daki İncesu Mah. Sırıncak Cad. No: 100 İç Kapı No:1 adresinden, Büyükoyumca Mah. 5274 Sk. No:12 adresine taşınmıştır. Bu idari ve teknik güncelleme, operasyonel yapıyı veya finansal tabloları doğrudan etkilemeyen rutin bir süreçtir.",
+      "ts": "2026-12-15T13:00:54.634194+03:00"
     }
   },
-  "updated_at": "2026-12-15T12:00:54.181486+03:00",
+  "updated_at": "2026-12-15T13:00:54.634194+03:00",
   "version": 1
 }
