@@ -219,8 +219,31 @@
         "source": "GARANTİ BBVA OPERASYONEL KİRALAMA HİZMETLERİ ANONİM ŞİRKETİ.pdf"
       },
       "ts": "2026-12-15T16:00:54.819959+03:00"
+    },
+    "1711964": {
+      "hash": "ed3a611a09a66223",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99301a279538b5c7d2f"
+        ],
+        "current": "AA (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "GOODYEAR LASTİKLERİ TÜRK ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "AA+ (tr)",
+        "red_flags": [
+          "Rekabet Kurumu’nun Haziran 2026 tarihli kararıyla uygulanan idari para cezası."
+        ],
+        "source": "GOODYEAR LASTİKLERİ TÜRK ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-15T19:01:02.317001+03:00"
     }
   },
-  "updated_at": "2026-12-15T18:00:59.270843+03:00",
+  "updated_at": "2026-12-15T19:01:02.317001+03:00",
   "version": 1
 }

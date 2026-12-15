@@ -1,67 +1,5 @@
 {
   "items": {
-    "1704642": {
-      "analysis_points": [
-        "İhraç tavanı tutarı belgede yer almıyor → Etki hesaplanamıyor, SPK onaylı ihraç belgesi incelenmeli",
-        "Kısa vadeli borçlanma araçları ihraç belgesi → Şirketin likidite yönetimi ve fonlama maliyetleri takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "c3fd89a9ed1d1ce1",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Belge metninde net ihraç tutarı belirtilmemiş"
-      ],
-      "summary": "Tacirler Yatırım Menkul Değerler A.Ş.'nin borçlanma aracı ihraç belgesi ve başvuru formuna ilişkin KAP bildirimi yayımlanmıştır. Belge metninde ihraç tavanı veya tutarına ilişkin net bir rakam yer almamakla birlikte, şirketin borçlanma araçları ihraç tavanı yenileme veya başvuru sürecinde olduğu görülmektedir.",
-      "ts": "2026-12-01T18:01:04.897767+03:00"
-    },
-    "1704649": {
-      "analysis_points": [
-        "Yatırımcı ilişkileri biriminde görev değişimi → Operasyonel veya finansal risk oluşturmaz",
-        "Tutar veya finansal etki yok → Bilanço kalemlerini etkilemez"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "e2da08251ff20444",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Mega Metal Sanayi ve Ticaret A.Ş.'de SPK ve Yatırımcı İlişkilerinden Sorumlu Genel Müdür Yardımcısı Mehmet Ömür Özüpek 01.12.2026 itibarıyla görevinden ayrılmış, aynı tarih itibarıyla bu göreve Beren Erdem Hamaratgil atanmıştır. Bu değişiklik olağan kurumsal yönetim ve idari atama niteliğinde olup şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-12-01T18:01:04.897767+03:00"
-    },
-    "1704681": {
-      "analysis_points": [
-        "Çatalağzı Termik Santrali ve liman altyapıları iş birliği potansiyeli → Somut yatırım tutarı açıklanmadığı için capex etkisi hesaplanamıyor",
-        "Yeşil dönüşüm ve düşük karbonlu üretim odaklı görüşmeler → Uzun vadeli operasyonel verimlilik ve maliyet yapılarına olası yansıması takip edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "79c12171729ee6d6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Görüşmeler henüz iyi niyet ve ön değerlendirme aşamasında, kesinleşmiş bir tutar yok"
-      ],
-      "summary": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş. ile Aydem Enerji, Çatalağzı Termik Santrali ve liman altyapıları başta olmak üzere lojirlik, sürdürülebilirlik ve enerji verimliliği alanlarında potansiyel iş birliği fırsatlarını değerlendirmek üzere bir araya gelmiştir. Görüşmeler iyi niyet ve ön değerlendirme çerçevesinde yürütülmekte olup, somut bir finansal büyüklük veya bağlayıcı sözleşme tutarı henüz açıklanmamıştır.",
-      "ts": "2026-12-01T18:01:04.897767+03:00"
-    },
-    "1704701": {
-      "analysis_points": [
-        "JCR Avrasya ile derecelendirme sözleşmesi iptal edildi → Şirketin dış borçlanma maliyetleri ve kredi kalitesi izlenebilirliği azaldı",
-        "Yeni bir derecelendirme kuruluşu ile anlaşma yapılmadıysa → Borçlanma araçları ihraçlarında ek risk primi talep edilebilir"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "4dc37602bbfdec25",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kredi derecelendirme sözleşmesinin feshedilmesi şeffaflığı azaltabilir"
-      ],
-      "summary": "Uşak Seramik Sanayi A.Ş., JCR Avrasya Derecelendirme A.Ş. ile 13.12.2022 tarihinde imzalanan Kredi Derecelendirme Sözleşmesi'ni iptal ederek derecelendirme sürecini sonlandırmıştır. Bu durum, şirketin dışsal kredi derecelendirme izlemesinden çıkmasına ve finansman maliyetlerinin veya borçlanma koşullarının şeffaflığının değerlendirilmesinde ek bilgi ihtiyacına yol açmaktadır.",
-      "ts": "2026-12-01T18:01:04.897767+03:00"
-    },
     "1704770": {
       "analysis_points": [
         "İhraç tavanı 150.000.000 ABD Doları'na kadar onaylandı → Bankanın ana sermaye tabanı ve bilanço büyüme kapasitesi güçlenecek",
@@ -6031,8 +5969,113 @@
       "red_flags": [],
       "summary": "TAB Gıda Sanayi ve Ticaret A.Ş.'nin 23.11.2026 tarihli Olağanüstü Genel Kurul toplantısına katılan pay sahiplerinin listesi yayımlanmıştır. Bildirim, genel kurulun idari bir sürecine ilişkin olup finansal bir değişiklik içermemektedir.",
       "ts": "2026-12-15T18:00:59.270843+03:00"
+    },
+    "1711959": {
+      "analysis_points": [
+        "Yönetim istikrarı → İstifanın gerekçesi açıklanmadı, şirketin stratejik yönetim kadrosundaki değişimlerin operasyonel sürekliliğe etkisi izlenmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "1173fb0447ff3094",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Üst düzey yönetici ayrılığı"
+      ],
+      "summary": "A1 Capital Yatırım Menkul Değerler A.Ş. Genel Müdür Yardımcısı Üzeyir Doğan'ın görevinden istifası kabul edilmiştir.",
+      "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1711964": {
+      "analysis_points": [
+        "Notun bir kademe düşürülmesi → Şirketin kredi risk priminde (CDS) veya banka kredi faizlerinde sınırlı bir artışa yol açabilir",
+        "Rekabet Kurumu cezası → Şirketin nakit akışında tek seferlik bir çıkışa ve net borçluluk oranlarında kısa vadeli bir yükselişe neden olur",
+        "Not indirimi gerekçesi → Şirketin 2027 yılı faaliyet kâr marjlarının ceza ve operasyonel maliyetler nedeniyle baskılanıp baskılanmadığı izlenmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "ed3a611a09a66223",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Not indirimi (AA+ -> AA)",
+        "Rekabet Kurumu tarafından uygulanan idari para cezası"
+      ],
+      "summary": "JCR Avrasya, Goodyear Lastikleri Türk Anonim Şirketi'nin kredi notunu 'AA+ (tr)' seviyesinden 'AA (tr)' seviyesine indirmiştir. Not indirimi, şirketin finansal profili üzerindeki baskıları ve Haziran 2026 tarihli Rekabet Kurumu cezasını yansıtmaktadır.",
+      "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1711970": {
+      "analysis_points": [
+        "Borç geri alımı → Şirketin döviz cinsi borç yükünü azaltma ve faiz giderlerini optimize etme stratejisi olarak izlenmelidir",
+        "Likidite kullanımı → 5,79 milyon USD nakit çıkışı, şirketin serbest nakit akışı ve döviz pozisyonu üzerindeki etkisi açısından değerlendirilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "f20b358eac36235d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Telekomünikasyon A.Ş., 2029 vadeli Eurobond'larından 5,715 milyon ABD Doları nominal değerindeki kısmını 100,778 fiyatla geri almıştır. İşlem için kupon tahakkuku dahil toplam 5,791 milyon ABD Doları ödeme yapılmıştır.",
+      "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1711989": {
+      "analysis_points": [
+        "Proje tamamlanması → ARGE sürecinin nihayetlenmesi, ilgili projenin ticarileşme veya operasyonel aşamaya geçtiğini gösterir",
+        "Operasyonel verimlilik → Şube kapatılması, idari giderlerin azaltılması ve operasyonların merkezileştirilmesi olarak değerlendirilmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "63968c48905d469b",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Orge Enerji Elektrik Taahhüt A.Ş., Bilişim Vadisi'nde bulunan şubesini, E-Şarj Gelişim Projesi'nin ARGE belgesi alınarak tamamlanması sebebiyle kapatmıştır. Şube, teknoloji ekosistemine erişim ve teşviklerden yararlanmak amacıyla 23 Ekim 2024 tarihinde kurulmuştu.",
+      "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1711998": {
+      "analysis_points": [
+        "Ulusal notun 'AA (tr)' seviyesinde teyit edilmesi → Şirketin yerel piyasadaki borçlanma maliyetlerinde bir değişiklik beklenmemelidir",
+        "Uluslararası notun 'BB' seviyesinde kalması → Şirketin döviz cinsi borçlanma maliyetlerinin mevcut risk primi seviyesinde devam edeceği anlamına gelir"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "1d4d7cce0ab66cb6",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Avrasya Derecelendirme A.Ş., Goodyear Lastikleri T.A.Ş.'nin Uzun Vadeli Ulusal Kredi Notunu 'AA (tr)', Kısa Vadeli Ulusal Kredi Notunu 'J1+ (tr)' ve görünümlerini 'Durağan' olarak teyit etmiştir. Uluslararası yabancı ve yerel para notları ise 'BB / Durağan' seviyesinde korunmuştur.",
+      "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1712002": {
+      "analysis_points": [
+        "Finansal durum → Geçmiş yıl zararlarının varlığı, şirketin özkaynak karlılığı ve temettü ödeme kapasitesi üzerinde baskı oluşturmaya devam etmektedir",
+        "Genel kurul nisabı → İlk toplantıda nisap sağlanamaması, kurumsal yönetim ve hissedar katılımı açısından takip edilmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "dd57ecd4148e3cdd",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Geçmiş yıl zararları nedeniyle temettü dağıtılamaması"
+      ],
+      "summary": "Smartiks Yazılım A.Ş.'nin 2025 yılı Olağan Genel Kurul toplantısı 30 Kasım 2026 tarihinde gerçekleştirilmiştir. Toplantıda geçmiş yıllar zararları nedeniyle kar dağıtımı yapılamayacağı kararı onaylanmıştır.",
+      "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1712006": {
+      "analysis_points": [
+        "Nakit alacakların sermayeye dönüştürülmesi → Bağlı ortaklıkların bilançosunda borç yükü azalır, özkaynak yapısı güçlenir",
+        "Grup içi nakit akışı → Şirketin bağlı ortaklıklara sağladığı finansman desteğinin geri dönüşü yerine sermayeleştirilmesi, nakit çıkışı yaratmadan ortaklıkların finansal rasyolarını iyileştirir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "c40759b2058f4129",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Consus Enerji İşletmeciliği ve Hizmetleri A.Ş., %100 bağlı ortaklıkları olan Mavibayrak Doğu Enerji, Tres Enerji ve Mavibayrak Enerji'nin sermayelerini toplamda 530 milyon TL artırmıştır. Söz konusu sermaye artışları, şirketin bu ortaklıklardan olan nakit alacaklarının sermayeye eklenmesi yoluyla gerçekleştirilmiştir.",
+      "ts": "2026-12-15T19:01:02.317001+03:00"
     }
   },
-  "updated_at": "2026-12-15T18:00:59.270843+03:00",
+  "updated_at": "2026-12-15T19:01:02.317001+03:00",
   "version": 1
 }
