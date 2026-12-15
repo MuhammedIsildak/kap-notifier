@@ -1,68 +1,5 @@
 {
   "items": {
-    "1704568": {
-      "analysis_points": [
-        "Toplam 432,2 MW kurulu güç için 2027 YEKDEM başvurusu tamamlandı → USD bazlı sabit fiyat garantisi nakit akışının öngörülebilirliğini destekler",
-        "YEKDEM süresi biten santrallerin elektriği piyasa takas fiyatından satacağı belirtildi → Spot piyasa fiyat hareketleri 2027 gelir volatilitesini etkileyebilir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "fbe878c834312527",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Akfen Yenilenebilir Enerji A.Ş., toplam 432,2 MW kurulu güce sahip 12 lisanslı santral (HES, GES, RES) için 2027 takvim yılı kapsamında EPDK'ya YEKDEM başvurusunu tamamlamıştır. USD bazında sabit fiyat garantisi sunan YEKDEM mekanizması, şirketin nakit akışı öngörülebilirliği ve döviz bazlı gelir yapısı açısından kritik önem taşımaktadır.",
-      "ts": "2026-12-01T17:01:02.035970+03:00"
-    },
-    "1704571": {
-      "analysis_points": [
-        "İhraç tutarı ve vade bilgisi belgede yok → Etki hesaplanamıyor, başvuru detayları KAP ekinden kontrol edilmelidir",
-        "SPK başvuru süreci başlatıldı → Onaylanan ihraç tutarı şirketin fonlama maliyetlerine ve borç vadesine yansır"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "3fb4a689f4bb31a6",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Belge metni bulunmuyor ve ihraç tutarı açıklanmadı"
-      ],
-      "summary": "KT Kira Sertifikaları Varlık Kiralama A.Ş. tarafından kira sertifikası ihracı için SPK başvurusunda bulunulmuştur. İlgili bildirim için metin veya ek detay sağlanmamıştır. Varlık kiralama şirketlerinin ihraç başvuruları fonlama yapısı ve borçlanma maliyetleri açısından izlenmektedir.",
-      "ts": "2026-12-01T17:01:02.035970+03:00"
-    },
-    "1704593": {
-      "analysis_points": [
-        "Belge metninde tutar belirtilmemiş → Etki hesaplanamıyor, KAP ekindeki SPK onaylı ihraç tavanı belgesi incelenmelidir",
-        "İhraç tavanı onayı alındı → Şirketin borçlanma araçları yoluyla likidite sağlama kapasitesi takip edilmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "b3a4c4b2f4ce6773",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Belge metninde ihraç tutarı veya limite dair bilgi bulunmuyor"
-      ],
-      "summary": "Bilkom Bilişim Hizmetleri A.Ş. tarafından ihraç tavanına ilişkin SPK onay sürecine dair bildirim yayımlanmıştır. Belge metninde yalnızca doğrulama kodları yer almakta olup finansal tutar veya limit bilgisi belirtilmemiştir. İhraç tavanı limiti netleştiğinde şirketin borçlanma maliyeti ve likidite yönetimi ayrıca değerlendirilmelidir.",
-      "ts": "2026-12-01T17:01:02.035970+03:00"
-    },
-    "1704595": {
-      "analysis_points": [
-        "Ali Ercan hakkında adli kontrol tedbiri uygulanması → Şirket yönetiminde ve operasyonel kararlarda olası aksamalar izlenmelidir",
-        "Faaliyetlerin kesintisiz devam ettiği açıklaması → Ticari ilişkiler, banka limitleri ve kredi derecelendirmeleri üzerindeki olası yansımalar takip edilmelidir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "07b4b7717bd7e0c5",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yönetici/hissedar hakkında devam eden adli süreç",
-        "Adli kontrol tedbiri uygulanması"
-      ],
-      "summary": "Q Yatırım Holding A.Ş.'de devam eden adli süreç kapsamında Ali Ercan mahkeme kararıyla adli kontrol tedbiriyle serbest bırakılmıştır. Şirket faaliyetlerinin kesintisiz devam ettiği belirtilmiştir. Yönetim kademesini ve ana hissedar yapısını yakından ilgilendiren hukuki süreçler operasyonel riskler açısından takip edilmelidir.",
-      "ts": "2026-12-01T17:01:02.035970+03:00"
-    },
     "1704642": {
       "analysis_points": [
         "İhraç tavanı tutarı belgede yer almıyor → Etki hesaplanamıyor, SPK onaylı ihraç belgesi incelenmeli",
@@ -6036,8 +5973,66 @@
       "red_flags": [],
       "summary": "Emlak Konut GYO, Van Edremit Eminpaşa projesi için arsa satışı karşılığı gelir paylaşımı ihalesinin 1. oturumunun 23.12.2026 tarihinde yapılacağını duyurdu. İhale süreci, şirketin portföy geliştirme stratejisi kapsamında yeni bir proje başlangıcını temsil etmektedir.",
       "ts": "2026-12-15T17:00:58.688208+03:00"
+    },
+    "1711890": {
+      "analysis_points": [
+        "70.200.000 TL kurucu avans → Fonun piyasa başlangıç büyüklüğünü belirler",
+        "23.12.2026 işlem tarihi → İlgili endeks üzerindeki likidite hareketleri takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "5a0c8d11dd7a3d59",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Osmanlı Portföy BIST 30 Kaldıraçlı 2X Endeksi Hisse Senedi Yoğun (TL) Borsa Yatırım Fonu, 70.200.000 TL kurucu avans tahsisi ile 1.755.000 adet katılma payı oluşturmuştur. Fonun 23.12.2026 tarihinde Borsa İstanbul'da işlem görmeye başlaması için başvuru yapılmıştır.",
+      "ts": "2026-12-15T18:00:59.270843+03:00"
+    },
+    "1711938": {
+      "analysis_points": [
+        "Şube kapatma kararı → Operasyonel giderlerde tasarruf beklentisi, ancak gelir kaybı etkisi izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "9b63df345d6ef2a1",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Huzur Faktoring A.Ş., Manisa şubesinin kapatılmasına ilişkin yönetim kurulu kararının tescil edildiğini duyurdu. Şube kapanışı operasyonel bir düzenleme olup, şirketin genel finansal yapısı üzerinde doğrudan bir etki yaratması beklenmemektedir.",
+      "ts": "2026-12-15T18:00:59.270843+03:00"
+    },
+    "1711942": {
+      "analysis_points": [
+        "1.983.231.658 TL zarar → Özkaynak erimesi ve borçluluk rasyoları üzerindeki baskı incelenmeli",
+        "Kâr payı dağıtılmaması → Şirketin nakit akışı ve finansman ihtiyacı açısından değerlendirilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "91d217f40f51cbb4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "1.983.231.658 TL dönem zararı",
+        "Geçmiş yıl zararlarının birikmesi",
+        "Temettü dağıtım kapasitesinin olmaması"
+      ],
+      "summary": "Trabzonspor Sportif Yatırım ve Futbol İşletmeciliği Ticaret A.Ş.'nin 01.06.2025-31.05.2026 hesap dönemine ilişkin Olağan Genel Kurulu tescil edilmiştir. Şirket, SPK mevzuatına göre 1.983.231.658 TL zarar açıklamış olup, geçmiş yıl zararları nedeniyle kâr payı dağıtılmamasına karar verilmiştir.",
+      "ts": "2026-12-15T18:00:59.270843+03:00"
+    },
+    "1711949": {
+      "analysis_points": [
+        "Hazirun listesi → Kurumsal yatırımcı dağılımındaki değişimler izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "5ea9ffd5ad730a78",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "TAB Gıda Sanayi ve Ticaret A.Ş.'nin 23.11.2026 tarihli Olağanüstü Genel Kurul toplantısına katılan pay sahiplerinin listesi yayımlanmıştır. Bildirim, genel kurulun idari bir sürecine ilişkin olup finansal bir değişiklik içermemektedir.",
+      "ts": "2026-12-15T18:00:59.270843+03:00"
     }
   },
-  "updated_at": "2026-12-15T17:00:58.688208+03:00",
+  "updated_at": "2026-12-15T18:00:59.270843+03:00",
   "version": 1
 }
