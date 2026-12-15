@@ -6166,8 +6166,22 @@
       "red_flags": [],
       "summary": "Birleşik İpotek Finansmanı A.Ş., TMKŞ Koç Finans İkinci Varlık Finansmanı Fonu'na ait içtüzük değişikliğini kamuoyuna duyurmuştur. İşlem 14.12.2026 tarihinde güncellenmiş olup, daha önceki açıklama 02.11.2026 tarihinde yapılmıştır. Bu bildirim operasyonel ve idari bir güncelleme niteliğinde olup şirketin finansal yapısını veya nakit akışını doğrudan etkilememektedir.",
       "ts": "2026-12-14T23:00:57.739491+03:00"
+    },
+    "1711386": {
+      "analysis_points": [
+        "Rutin iç atamalar → Şirketin operasyonel veya finansal yapısına doğrudan etkisi bulunmuyor",
+        "Finansal ve kredi profiline etkisi yok → Bilanço kalemlerinde veya borç servis kapasitesinde değişim yaratmaz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "3b7a21b154e874e6",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ENPARA BANK A.Ş. tarafından yapılan açıklamada, mevcut çalışanlar Serpil Polat Temur'un Müşteri Yönetimi'nden sorumlu Genel Müdür Yardımcısı ve Emel Sünter'in Dijital Kanal Yönetimi'nden sorumlu Genel Müdür Yardımcısı olarak atandığı duyuruldu. Söz konusu atamalar rutin birer iç atama niteliğinde olup, şirketin finansal yapısı veya kredi profili üzerinde doğrudan bir etki yaratmamaktadır.",
+      "ts": "2026-12-15T09:00:55.738634+03:00"
     }
   },
-  "updated_at": "2026-12-14T23:00:57.739491+03:00",
+  "updated_at": "2026-12-15T09:00:55.738634+03:00",
   "version": 1
 }
