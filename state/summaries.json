@@ -5809,8 +5809,23 @@
       ],
       "summary": "Hektaş Ticaret T.A.Ş., tahsisli sermaye artırımı sürecini tamamlayarak esas sözleşme değişikliğini tescil ettirdi. Bu işlem, şirketin özkaynak yapısını güçlendirmeyi ve muhtemelen finansal borçluluk oranlarını iyileştirmeyi hedeflemektedir. Sermaye artırımının büyüklüğü ve ihraç fiyatı, mevcut pay sahipleri üzerindeki seyreltme etkisini belirleyecektir.",
       "ts": "2026-12-15T21:00:56.120396+03:00"
+    },
+    "1712033": {
+      "analysis_points": [
+        "Şişecam'ın ödenmiş sermayesi 3.063.214.056,17 TL'den değişmemektedir → ana ortaklığın sermaye yapısında seyreltici etki yaratmaz",
+        "Kromer Krom'un sermayesi 250.000,00 TL ve EPDK ön onayına başvuru yapılmıştır → EPDK onayı tamamlanana kadar devir süreci izlenmelidir",
+        "Rekabet Kurulu'ndan izin alınmasına gerek duyulmamıştır → kontrol değişikliği yaratmayan iç yapılandırma olarak kalacaktır"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "d4028adbd732c538",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Şişe ve Cam Fabrikaları A.Ş., Krom işletmesi ve Mersin Kromsan Fabrikası'nı iştirak modeliyle kolaylaştırılmış usulde kısmi bölünme yoluyla Kromer Krom Kimyasalları Sanayi ve Ticaret A.Ş.'ye devretmektedir. Bu işlem sonucunda Şişecam'ın ödenmiş sermayesi değişmezken, devralan Kromer Krom'un ödenmiş sermayesi 250.000,00 TL'dir. İşlem, Şişecam'ın ana konsolide finansalları ve operasyonel yapısı üzerinde doğrudan bir sermaye kaybına yol açmamakla birlikte, grup içi varlık optimizasyonu niteliği taşımaktadır.",
+      "ts": "2026-12-15T22:01:07.574658+03:00"
     }
   },
-  "updated_at": "2026-12-15T21:00:56.120396+03:00",
+  "updated_at": "2026-12-15T22:01:07.574658+03:00",
   "version": 1
 }
