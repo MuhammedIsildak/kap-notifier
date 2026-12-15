@@ -1,41 +1,5 @@
 {
   "items": {
-    "1704331": {
-      "analysis_points": [
-        "İhraç tavanı 10.000.000.000 TL → Halka arz edilmeksizin tahsisli/nitelikli yatırımcıya satış vade ve faiz maliyetleri açısından fonlama yapısını doğrudan etkiler",
-        "BDDK ihraç limiti aşım sorumluluğu bankaya ait → Limit takibi ve asgari vade kurallarına uyum risk yönetimi açısından izlenmelidir",
-        "Tescil gerekmeyen ihraç belgesi → Satıştan en az bir gün önce KAP'ta ilan edilerek borçlanma süreci başlatılmalıdır"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "701f15634c5aafab",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "13.04.2026 tarihli yönetim kurulu kararının zamanında açıklanmaması nedeniyle SPK tarafından uyarı alması",
-        "İhraç limitinin talep edilen 30 milyar TL'den 10 milyar TL'ye düşürülmesi"
-      ],
-      "summary": "Sermaye Piyasası Kurulu, Türk Ekonomi Bankası A.Ş.'nin 30.000.000.000 TL tutarındaki başvurusunu 10.000.000.000 TL olarak onaylamıştır. Borçlanma araçları halka arz edilmeksizin nitelikli yatırımcılara veya tahsisli olarak ihraç edilecektir. Kurul, bankanın daha önceki bir yönetim kurulu kararını zamanında açıklamaması nedeniyle uyarılmasına karar vermiştir.",
-      "ts": "2026-12-01T13:01:02.844021+03:00"
-    },
-    "1704342": {
-      "analysis_points": [
-        "Ballıca'daki kiralık tesisten mülkiyeti ait yeni tesise geçiş → Kira giderlerinin ortadan kalkması FAVÖK marjını olumlu etkiler",
-        "Samsun 1. Asliye Ticaret Mahkemesi 2026/1923 E. sayılı dava → Hakem kararının iptali süreci hukuki risk olarak takip edilmelidir",
-        "Şubat 2027'de sona eren kira sözleşmesi → Taşınma maliyetlerinin amortisman ve nakit akışına etkisi finansal tablolardan izlenmelidir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "ded37d7d01af522a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Samsun 1. Asliye Ticaret Mahkemesi 2026/1923 E. sayılı dosyada hakem kararının iptali davasının bekletici mesele yapılması",
-        "Şubat 2027'de sona erecek kira sözleşmesi ve operasyonel taşınma süreci"
-      ],
-      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., Ballıca'daki kiralık tesisinden mülkiyeti grup şirketlerine ait olan yeni tesise taşındığını ve Şubat 2027'de sona erecek kira sözleşmesi giderlerinin ortadan kaldırılacağını bildirmiştir. Şirket merkezi Atakum/Samsun adresine taşınmış ve tescil edilmiştir. Ayrıca Samsun 1. Asliye Ticaret Mahkemesi'nin 2026/1923 E. sayılı dosyasında hakem kararının iptaline ilişkin davanın bekletici mesele yapılmasına karar verilmiştir.",
-      "ts": "2026-12-01T13:01:02.844021+03:00"
-    },
     "1704445": {
       "analysis_points": [
         "Yatırım tutarı 1.029.256.152 TL → Şirketin özkaynak ve kısa vadeli nakit projeksiyonuna etkisi incelenmeli"
@@ -6047,8 +6011,27 @@
       "red_flags": [],
       "summary": "REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş., Esas Sözleşme'nin 'Merkez ve Şubeler' başlıklı 4. maddesinde adres değişikliği yapmak amacıyla SPK'ya başvuruda bulunmuştur. Şirketin merkezi Samsun Atakum'daki İncesu Mah. Sırıncak Cad. No: 100 İç Kapı No:1 adresinden, Büyükoyumca Mah. 5274 Sk. No:12 adresine taşınmıştır. Bu idari ve teknik güncelleme, operasyonel yapıyı veya finansal tabloları doğrudan etkilemeyen rutin bir süreçtir.",
       "ts": "2026-12-15T13:00:54.634194+03:00"
+    },
+    "1711646": {
+      "analysis_points": [
+        "Esas faaliyet zararı 35,9 milyon TL ve finansman gideri 156 milyon TL → operasyonel nakit akışı borç servis kapasitesini karşılayamayabilir, finansal borç kalitesi izlenmeli",
+        "Net kâr 20,7 milyon TL'ye geriledi (%80 düşüş) → dağıtılabilir kâr tabanı daraldığı için temettü potansiyeli zayıfladı",
+        "Hasılat 129,4 milyon TL'ye düştü → kapasite kullanım oranları ve elektrik üretim hacimleri gözden geçirilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "8af0b0d5402cbac6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Hasılatın 183,1 milyon TL'den 129,4 milyon TL'ye gerilemesi ve esas faaliyetlerden 35,9 milyon TL zarar oluşması",
+        "Net dönem kârının yaklaşık %80 oranında düşerek 20,7 milyon TL'ye gerilemesi",
+        "Finansman giderlerinin 156 milyon TL seviyesine yükselmesi ve operasyonel kârlılığı baskılaması"
+      ],
+      "summary": "Zedur Enerji Elektrik Üretim A.Ş.’nin 15.12.2026 tarihinde gerçekleştirilen 2025 yılı Olağan Genel Kurul Toplantısı'nda finansal tablolar ve yönetim kurulu ibra edilmiştir. Toplantıda açıklanan verilere göre hasılat 183,1 milyon TL'den 129,4 milyon TL'ye gerilerken, net dönem kârı %80 azalışla 101,1 milyon TL'den 20,7 milyon TL'ye düşmüştür. Esas faaliyetlerden 35,9 milyon TL zarar oluşması ve finansman giderlerinin 156 milyon TL seviyesine yükselmesi şirketin operasyonel kârlılığı ve nakit akış profili açısından risk teşkil etmektedir.",
+      "ts": "2026-12-15T14:01:09.067837+03:00"
     }
   },
-  "updated_at": "2026-12-15T13:00:54.634194+03:00",
+  "updated_at": "2026-12-15T14:01:09.067837+03:00",
   "version": 1
 }
