@@ -1,62 +1,5 @@
 {
   "items": {
-    "1704445": {
-      "analysis_points": [
-        "Yatırım tutarı 1.029.256.152 TL → Şirketin özkaynak ve kısa vadeli nakit projeksiyonuna etkisi incelenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "38a7eedc0ba3e8a5",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., elektrikli mobilite yatırımları kapsamında 1.029.256.152 TL büyüklüğündeki motosiklet imalatı projesi için T.C. Sanayi ve Teknoloji Bakanlığı'ndan Öncelikli Finansman Belgesi almıştır. Belge, şirketin bu ölçekteki yatırımı için teşvik ve finansman imkanlarına erişimini düzenler.",
-      "ts": "2026-12-01T15:01:04.284399+03:00"
-    },
-    "1704461": {
-      "analysis_points": [
-        "İhraç tavanı 20.000.000.000 TL → Gerçekleşen ihraç tutarları ve maliyetleri fonlama portföyünde izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "72e3e070d0bfa168",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Garanti Finansal Kiralama A.Ş., Emlak Varlık Kiralama A.Ş. aracılığıyla 20.000.000.000 TL'ye kadar nominal değerde yurtiçinde tahsisli ve/veya nitelikli yatırımcılara satışa yönelik kira sertifikası ihracı için SPK'ya başvuru kararı almıştır. İşlem, fon kullanıcısı olarak şirketin borçlanma tavanı ve likidite çeşitliliğini artıracaktır.",
-      "ts": "2026-12-01T15:01:04.284399+03:00"
-    },
-    "1704462": {
-      "analysis_points": [
-        "Uzun vadeli ulusal not BB+ (tr)'den B (tr)'ye düştü → Yeni borçlanma maliyetleri ve mevcut kredi limitleri gözden geçirilmeli",
-        "Kasım 2026 kupon ödemesi yapılmadı → Temerrüt riski ve yapılandırma sözleşmesinin koşulları takip edilmeli"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "367cba1e5a8a71e4",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kasım 2026 itibarıyla kupon ödemesinin gerçekleştirilmemesi",
-        "Devam eden Eurobond yapılandırma müzakereleri ve finansal taahhütlerin askıya alınması",
-        "Uzun vadeli ulusal notun B (tr) seviyesine inmesi ve görünümün Negatif olması"
-      ],
-      "summary": "JCR Avrasya, Vestel Elektronik Sanayi ve Ticaret Anonim Şirketi'nin uzun vadeli ulusal kredi notunu BB+ (tr)'den B (tr)'ye indirmiş ve görünümü Negatif olarak belirlemiştir. Not indirimi, Eurobond yapılandırma müzakereleri sürerken Kasım 2026 itibarıyla kupon ödemesinin gerçekleştirilememesi ve finansal taahhüt hükümlerinin askıya alınması sonrasında gerçekleşmiştir.",
-      "ts": "2026-12-01T15:01:04.284399+03:00"
-    },
-    "1704467": {
-      "analysis_points": [
-        "Toplam sendikasyon 802 milyon ABD Doları (465 milyon USD + 306,5 milyon EUR) → Vade ve maliyet oranları dış borç çevirme rasyolarına işlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "cc4316ad82d84cb5",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türkiye Halk Bankası A.Ş., 23 ülkeden 42 bankanın katılımıyla 465 milyon ABD Doları ve 306,5 milyon Euro olmak üzere iki dilimden oluşan toplam 802 milyon ABD Doları karşılığı sendikasyon kredisi temin etmiştir. Bu işlem bankanın dış kaynak çevirme oranını ve likidite yapısını doğrudan destekler.",
-      "ts": "2026-12-01T15:01:04.284399+03:00"
-    },
     "1704480": {
       "analysis_points": [
         "Belgede tutar belirtilmemiş → İhraç tutarı ve vadesi belirsiz, sonraki KAP açıklamaları izlenmeli",
@@ -6030,8 +5973,54 @@
       ],
       "summary": "Zedur Enerji Elektrik Üretim A.Ş.’nin 15.12.2026 tarihinde gerçekleştirilen 2025 yılı Olağan Genel Kurul Toplantısı'nda finansal tablolar ve yönetim kurulu ibra edilmiştir. Toplantıda açıklanan verilere göre hasılat 183,1 milyon TL'den 129,4 milyon TL'ye gerilerken, net dönem kârı %80 azalışla 101,1 milyon TL'den 20,7 milyon TL'ye düşmüştür. Esas faaliyetlerden 35,9 milyon TL zarar oluşması ve finansman giderlerinin 156 milyon TL seviyesine yükselmesi şirketin operasyonel kârlılığı ve nakit akış profili açısından risk teşkil etmektedir.",
       "ts": "2026-12-15T14:01:09.067837+03:00"
+    },
+    "1711674": {
+      "analysis_points": [
+        "Tutar açıklanmadı → ihraç limiti ve finansal kapasite SPK bülteninden teyit edilmeli",
+        "Belge içeriği yetersiz → operasyonel ve finansal etki hesaplanamıyor"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "9ef602c9f8e262aa",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı ve koşulları belgede belirtilmedi"
+      ],
+      "summary": "D Varlık Kiralama A.Ş.'nin kira sertifikası ihraç tavanına ilişkin onay alınmıştır. Belge metninde ihraç tutarı, tavanı veya vadesine dair herhangi bir finansal büyüklük paylaşılmamıştır. Metin yalnızca SPK doğrulama bağlantılarını içermektedir.",
+      "ts": "2026-12-15T15:01:11.620442+03:00"
+    },
+    "1711685": {
+      "analysis_points": [
+        "İhraç tavanı 4.000.000.000 TL → şirketin kısa/orta vadeli fonlama kapasitesini belirler",
+        "Satış şekli tahsisli ve/veya nitelikli yatırımcılara → halka açık piyasa likiditesini doğrudan etkilemez, kurumsal borçlanma maliyeti izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "8e00902d2d0db3db",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kuveyt Türk Yatırım Menkul Değerler A.Ş. fon kullanıcısı olarak, KT Sukuk Varlık Kiralama A.Ş. aracılığıyla 4.000.000.000 TL ihraç tavanı ile yurtiçinde halka arz edilmeksizin tahsisli ve/veya nitelikli yatırımcılara satış yöntemiyle kira sertifikası ihracı için karar almıştır. Bu işlem, şirket için önemli bir borçlanma ve likidite sağlama aracıdır. İhraç tavanı şirketin finansman yapılandırmasında kullanılacaktır.",
+      "ts": "2026-12-15T15:01:11.620442+03:00"
+    },
+    "1711686": {
+      "analysis_points": [
+        "Sözleşme tutarı açıklanmadı → birim maliyetlere ve FAVÖK marjına etkisi bilançoda görülecek",
+        "Geçerlilik tarihi 01/09/2026-31/12/2027 → geçmiş aylara ait olası geriye dönük fark ödemeleri nakit akışını tek seferde etkileyebilir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "2e22d47f216265f9",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Toplu iş sözleşmesi maliyet artış oranı ve toplam tutarı açıklanmadı"
+      ],
+      "summary": "Çemaş Döküm Sanayi AŞ ile Birleşik Metal İşçileri Sendikası arasında 01/09/2026-31/12/2027 tarihleri arasında geçerli olacak Toplu İş Sözleşmesi imzalanmıştır. Bildirimde sözleşme maliyetine ve maaş artış oranlarına ilişkin bir tutar yer almamaktadır. Bu durum, şirketin işçilik maliyetlerindeki değişimin net olarak öngörülebilmesini engellemektedir.",
+      "ts": "2026-12-15T15:01:11.620442+03:00"
     }
   },
-  "updated_at": "2026-12-15T14:01:09.067837+03:00",
+  "updated_at": "2026-12-15T15:01:11.620442+03:00",
   "version": 1
 }

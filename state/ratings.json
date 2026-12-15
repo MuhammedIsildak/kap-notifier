@@ -1,28 +1,5 @@
 {
   "items": {
-    "1704462": {
-      "hash": "367cba1e5a8a71e4",
-      "info": {
-        "action": "Not indirimi",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328da1fcbb9e01a23141424b6e11"
-        ],
-        "current": "B (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: CCC / (Negatif)",
-          "Kısa vadeli ulusal: J4 (tr) / (Negatif)"
-        ],
-        "entity": "VESTEL ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
-        "outlook": "Negatif",
-        "previous": "BB+ (tr)",
-        "red_flags": [
-          "Devam eden Eurobond yapılandırma müzakereleri kapsamında, finansal taahhüt hükümlerinin askıya alınmasına ilişkin onayın ardından Kasım/2026 itibariyle kupon ödemesinin gerçekleştirilmemesi."
-        ],
-        "source": "jcrer_vestelelektronik_SPK_Bildirim_2026 (1).pdf"
-      },
-      "ts": "2026-12-01T15:01:04.284399+03:00"
-    },
     "1704816": {
       "hash": "976e488f6f199809",
       "info": {
@@ -223,6 +200,6 @@
       "ts": "2026-12-14T19:00:58.716787+03:00"
     }
   },
-  "updated_at": "2026-12-15T14:01:09.067837+03:00",
+  "updated_at": "2026-12-15T15:01:11.620442+03:00",
   "version": 1
 }
