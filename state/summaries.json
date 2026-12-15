@@ -1,174 +1,5 @@
 {
   "items": {
-    "1704048": {
-      "analysis_points": [
-        "Toplam 1 milyar ABD Doları eşdeğerinde sendikasyon kredisi temin edildi ve geçen yıla göre %100'ün üzerinde yenilendi → dış finansmana erişim gücünü ve likiditeyi korur, döviz cinsi borç vadesini uzatır",
-        "Kredi 456,5 milyon USD, 369 milyon EUR ve 460,5 milyon CNY olmak üzere üç farklı para biriminden oluşuyor → bilanço döviz sepeti risk yönetimi ve maliyetler takip edilmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "180e0789570d61f6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TÜRKİYE VAKIFLAR BANKASI T.A.O., 23 ülkeden 43 bankanın katılımıyla üç dilimden oluşan toplam 1 milyar ABD Doları eşdeğerinde (456,5 milyon ABD Doları, 369 milyon Euro ve 460,5 milyon Çin Yuanı) sürdürülebilirlik temalı sendikasyon kredisi temin etmiştir. Banka, söz konusu sendikasyon kredisini geçen yılın aynı dönemine göre %100'ün üzerinde yenilemiştir.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704065": {
-      "analysis_points": [
-        "Kasım 2026 enerji satışı 433.978 MWh ve 1.137.637.537,94 TL (KDV hariç) → şirketin ilgili dönem cirosuna doğrudan nakit ve gelir girişi sağlar, kârlılığı destekler"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "eba7543676243edf",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.'nin bağlı ortaklığı Aras Elektrik Perakende Satış A.Ş., Kasım 2026 dönemi için 433.978 MWh enerji satışı gerçekleştirmiştir. Gerçekleşen satışın KDV hariç toplam tutarı 1.137.637.537,94 TL olarak açıklanmıştır.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704066": {
-      "analysis_points": [
-        "Mevcut sermaye 5.000.000.000 TL, bedelli artırım 10.000.000.000 TL → Sermaye tabanı %200 oranında güçlenerek 15.000.000.000 TL'ye ulaşır",
-        "Rüçhan hakkı kısıtlanan tutar 0 TL → Mevcut ortakların pay oranlarının korunması sağlanır"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "ee2ddfa1546fe9ba",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türkiye Emlak Katılım Bankası A.Ş., 27.10.2026 tarihli yönetim kurulu kararıyla mevcut 5.000.000.000 TL olan sermayesini 10.000.000.000 TL bedelli artırımla 15.000.000.000 TL'ye yükseltme kararı aldı. Artırımın tamamı rüçhan hakkı kullandırılan tutar olarak gerçekleştirilecek olup kısıtlanan tutar bulunmuyor.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704067": {
-      "analysis_points": [
-        "Aralık 2026 enerji satışı 223.200 MWh ve 772.891.120 TL (KDV hariç) → piyasa fiyatlarına bağlı olarak ciro ve kârlılığı olumlu etkiler, nihai tutar piyasa koşullarına göre şekillenir"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "1e919ec3526ea647",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.'nin bağlı ortaklığı Aras Elektrik Perakende Satış A.Ş., Aralık 2026 dönemi için 223.200 MWh enerji satış anlaşması imzalamıştır. Anlaşmaya konu KDV hariç toplam tutar 772.891.120,00 TL olup, piyasa fiyatlarına bağlı olarak toplam tutar değişebilecektir.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704073": {
-      "analysis_points": [
-        "Yatırım tutarı ~170.000 EUR → 2,5 yılda amortisman öngörüsü ile yıllık ~68.000 EUR operasyonel tasarruf/katkı sağlar"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "6bad225c4b027ff1",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırım tutarının şirket ölçeğine göre nakit akışına etkisi izlenmeli"
-      ],
-      "summary": "DCT Trading Dış Ticaret A.Ş., bağlı ortaklığı YAKA IKE'nin Yunanistan'daki yaban mersini üretim faaliyetleri için yaklaşık 170.000 EUR tutarında paketleme makinesi yatırımı yapılmasına karar verdi. Bu yatırım, 500 tonluk hedef hasadın otomasyonla hızla paketlenmesini sağlayarak işçilik tasarrufu ve operasyonel verimlilik getirecek. Yatırım maliyetinin 2,5 yılda amorti edilmesi öngörülüyor.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704095": {
-      "analysis_points": [
-        "Belgede mağaza sayısı veya finansal veri belirtilmemiş → etki hesaplanamıyor, KAP ekine veya detaylı rapora bakılmalı"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "7b50e5f18e369a4c",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "DAGİ GİYİM SANAYİ VE TİCARET A.Ş., Kasım 2026 dönemi mağaza sayısına ilişkin açıklama yapmıştır. Belge metninde herhangi bir sayısal veri, mağaza adedi veya finansal tutar yer almamaktadır.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704097": {
-      "analysis_points": [
-        "Bükreş stok ve dağıtım noktası faaliyete geçti → AB ve Balkan pazarlarında teslimat süreleri kısalır, ihracat hacmine olumlu yansır"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "f28e02966703a1b8",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kuzey Boru A.Ş., Avrupa Birliği ve Balkan pazarlarındaki ihracatını artırmak amacıyla Romanya'nın başkenti Bükreş'te stok ve dağıtım noktası üzerinden satışlara başladığını açıkladı. Bu adım, şirketin bölgedeki lojistik ve dağıtım kabiliyetini doğrudan destekleyecek.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704101": {
-      "analysis_points": [
-        "Adli kontrol ile serbest bırakılma → Üretim ve satış faaliyetleri kesintisiz sürüyor, dava gelişmeleri takip edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "1b24118f25ce354b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yönetici kadrosuna yönelik adli süreçler devam etmektedir"
-      ],
-      "summary": "Qua Granite Hayal Yapı ve Ürünleri Sanayi Ticaret A.Ş., Ali Ercan ve Hakkı Çatman hakkında devam eden adli süreçte ilgili mahkeme tarafından adli kontrol tedbiriyle serbest bırakılmalarına karar verildiğini duyurdu. Şirket, üretim, satış ve diğer tüm operasyonel faaliyetlerin kesintisiz sürdüğünü belirtti.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704102": {
-      "analysis_points": [
-        "Adli kontrol tedbiriyle serbest bırakılma → Şirket operasyonları kesintisiz devam ediyor, hukuki sürecin nihai sonucu izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "6ca6391a5d3d866a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Ana ortak veya üst düzey yönetim üzerindeki hukuki süreçler operasyonel risk yaratabilir"
-      ],
-      "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş., Ali Ercan hakkında devam eden adli süreç kapsamında mahkeme tarafından adli kontrol tedbiriyle serbest bırakılmasına karar verildiğini bildirdi. Şirket, turizm ve diğer operasyonel faaliyetlerinin kesintisiz devam ettiğini açıkladı.",
-      "ts": "2026-12-01T10:00:59.042457+03:00"
-    },
-    "1704125": {
-      "analysis_points": [
-        "Uzun vadeli (TR) AA ve kısa vadeli (TR) A1+ notları teyit edildi, görünüm Stabil → Borçlanma maliyetlerinde değişim beklenmez",
-        "Net kiralama alacakları 2026/06 itibarıyla 19,5 milyar TL'ye ulaştı (%23,2 artış) → Aktif büyümesi likidite oranlarıyla uyumlu izlenmeli",
-        "NPL oranı %1,0 ile %1,9 olan sektör ortalamasının altında kaldı → Kredi risk kalitesi sektörden olumlu ayrışıyor"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "bf41562cf9a7684e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sektördeki pazar payının %5,1'den %4,5'e gerilemesi",
-        "2026 yılı 1. yarıyıl sonunda (-) 110,6 milyon TL yabancı para pozisyonu açığı"
-      ],
-      "summary": "Saha Kurumsal Yönetim ve Kredi Derecelendirme Hizmetleri A.Ş., BNP Paribas Finansal Kiralama A.Ş.'nin uzun vadeli ulusal kredi notunu (TR) AA ve kısa vadeli ulusal kredi notunu (TR) A1+ olarak teyit etmiştir. Şirketin kredi notu görünümü \"Stabil\" olarak belirlenmiştir. Güçlü ortaklık yapısı, düşük NPL oranları (%1,0) ve artan net kiralama alacakları (19,5 milyar TL) notun teyit edilmesinde etkili olmuştur.",
-      "ts": "2026-12-01T11:00:56.886170+03:00"
-    },
-    "1704150": {
-      "analysis_points": [
-        "İrtibat bürosunun operasyonel hacme etkisi belirsiz → mali tablolar üzerindeki tasarruf etkisi izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "6b73220f632f3fc9",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Piramit Menkul Kıymetler A.Ş., Balıkesir İrtibat Bürosu'nun 30.11.2026 tarihi itibarıyla kapatılmasına karar vermiştir. Kapanış kararı 06.11.2026 tarihli ve 2026/34 numaralı yönetim kurulu toplantısında alınmıştır. Bu işlem şirketin operasyonel ağını daraltan rutin bir idari karardır.",
-      "ts": "2026-12-01T11:00:56.886170+03:00"
-    },
-    "1704221": {
-      "analysis_points": [
-        "Yeni atanacak yöneticinin lisans ve tecrübe durumu → SPK uyum süreci takip edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "f61c095fa799c3ac",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Akenerji Elektrik Üretim A.Ş.'de Finansman ve Mali İşler Genel Müdür Yardımcılığı ve Kurumsal Yönetim Komitesi Üyeliği görevini yürüten Özge Özen Aksoy 01.12.2026 tarihi itibarıyla görevinden ayrılmıştır. Sermaye Piyasası Kurulu düzenlemeleri uyarınca ilgili lisanslara sahip yeni bir yöneticinin atanması için süreç başlatılmıştır. Bu değişiklik, rutin bir üst düzey yönetici istifası olup şirketin operasyonel veya finansal yapısında doğrudan bir risk teşkil etmemektedir.",
-      "ts": "2026-12-01T11:00:56.886170+03:00"
-    },
     "1704309": {
       "analysis_points": [
         "İhraç tavanı tutarı açıklanmadı → fonlama kapasitesi ve limitin büyüklüğü belirsiz, SPK başvuru dokümanı incelenmeli",
@@ -6200,8 +6031,24 @@
       "red_flags": [],
       "summary": "PC İletişim ve Medya Hizmetleri Sanayi Ticaret A.Ş., 14.12.2026 tarihinde gerçekleştirilen yatırımcı webinarı sunumunun, gelen sorulara dair ek slaytlar eklenerek şirketin kurumsal internet sitesinde yayınlandığını bildirdi. Bu açıklama rutin bir yatırımcı ilişkileri ve bilgilendirme faaliyeti niteliğindedir. Şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-15T10:00:55.317559+03:00"
+    },
+    "1711548": {
+      "analysis_points": [
+        "Sözleşme tutarı 376.135.691 TL ve süre 3 aylık dönemi kapsıyor → 2026 sonu ve 2027 ilk çeyrek cirosuna dönemsel olarak yansır, yıllık ciro içindeki payı son finansallarla kıyaslanmalı",
+        "İşlemin ilişkili taraf (Salutem Ecza Deposu) aracılığıyla yapılması → tahsilat vade yapısı ve kâr marjı koşullarının emsaline uygunluğu denetlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "31aa2a751df1a2bc",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İlişkili taraf (Salutem Ecza Deposu) üzerinden işlem gerçekleştirilmesi"
+      ],
+      "summary": "GEN İlaç ve Sağlık Ürünleri Sanayi ve Ticaret A.Ş., Devlet Malzeme Ofisi (DMO) Aralık 2026 3 Aylık İlaç Alım İhalesi kapsamında ilişkili tarafı Salutem Ecza Deposu üzerinden toplam 376.135.691 TL tutarında satış katkısı elde edeceğini açıkladı. İhale kapsamında Salutem'in uhdesinde kalan ilaçlar GEN tarafından temin edilecektir. Bu tutar, şirketin kısa vadeli operasyonel gelirlerine doğrudan katkı sağlayacaktır.",
+      "ts": "2026-12-15T12:00:54.181486+03:00"
     }
   },
-  "updated_at": "2026-12-15T10:00:55.317559+03:00",
+  "updated_at": "2026-12-15T12:00:54.181486+03:00",
   "version": 1
 }
