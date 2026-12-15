@@ -1,24 +1,5 @@
 {
   "items": {
-    "1704039": {
-      "analysis_points": [
-        "Son geçerli not prD (tr) / Durağan → Şirketin borç servisinde temerrüt durumunda olduğunu gösterir, yeni finansman sağlama imkanları kısıtlanır",
-        "Derecelendirme sözleşmesinin feshedilmesi → Bağımsız izlenebilirlik ortadan kalkar, mevcut borç sözleşmelerindeki teminat veya akit şartları (covenants) ihlal edilebilir",
-        "Alternatif bir derecelendirme kuruluşu ile anlaşma bilgisi verilmedi → Şeffaflık azalır, banka ve finans kuruluşlarının risk algısı olumsuz etkilenir"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "9815669406f61bf8",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kredi derecelendirme sözleşmesinin şirket talebiyle iptal edilmesi",
-        "Son açıklanan notların 'prD' (temerrüt) seviyesinde bulunması",
-        "Şirketin resmi derecelendirme takibinin dışına çıkması"
-      ],
-      "summary": "JCR Avrasya Derecelendirme A.Ş. ile Uşak Seramik Sanayi Anonim Şirketi arasında 13.12.2022 tarihinde imzalanan kredi derecelendirme sözleşmesi, şirket'in talebi üzerine iptal edilmiş ve derecelendirme süreci sonlandırılmıştır. Bu iptalle birlikte, 30.09.2026 tarihinde yayımlanan prD (tr) / (Durağan) seviyesindeki uzun/kısa vadeli ulusal ve uluslararası kredi rating notları geçerliliğini yitirmiştir. Mevcut notların 'prD' (temerrüt/default işareti) seviyesinde olması ve sözleşmenin feshedilmesi, kredi kalitesi ve izlenebilirliği açısından kritik bir risk oluşturmaktadır.",
-      "ts": "2026-12-01T09:00:59.404135+03:00"
-    },
     "1704048": {
       "analysis_points": [
         "Toplam 1 milyar ABD Doları eşdeğerinde sendikasyon kredisi temin edildi ve geçen yıla göre %100'ün üzerinde yenilendi → dış finansmana erişim gücünü ve likiditeyi korur, döviz cinsi borç vadesini uzatır",
@@ -6180,8 +6161,47 @@
       "red_flags": [],
       "summary": "ENPARA BANK A.Ş. tarafından yapılan açıklamada, mevcut çalışanlar Serpil Polat Temur'un Müşteri Yönetimi'nden sorumlu Genel Müdür Yardımcısı ve Emel Sünter'in Dijital Kanal Yönetimi'nden sorumlu Genel Müdür Yardımcısı olarak atandığı duyuruldu. Söz konusu atamalar rutin birer iç atama niteliğinde olup, şirketin finansal yapısı veya kredi profili üzerinde doğrudan bir etki yaratmamaktadır.",
       "ts": "2026-12-15T09:00:55.738634+03:00"
+    },
+    "1711428": {
+      "analysis_points": [
+        "Ayrılma hakkı kullanım fiyatına ilişkin güncel rakam metinde yer almadı → ilgili tutar için KAP'taki ana ek beyanlar incelenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "89eacecd3ae190dc",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Doğan Şirketler Grubu Holding A.Ş., ayrılma hakkı kullanım fiyatı hakkında bilgilendirme amacıyla güncellemeli bir özel durum açıklaması yapmıştır. Açıklama metninde 14.12.2026 tarihli önceki açıklamaya atıfta bulunulmuştur. İşlem, sermaye piyasası mevzuatı çerçevesinde yürütülen olağan bir kurumsal süreci temsil etmektedir.",
+      "ts": "2026-12-15T10:00:55.317559+03:00"
+    },
+    "1711429": {
+      "analysis_points": [
+        "Görevlendirmeler şirket içinden yapıldı → yönetim stratejisinde ani bir dış değişiklik sinyali bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "b4836192fdf1eb49",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Enpara Bank A.Ş.'de halihazırda görev yapmakta olan Serpil Polat Tomur Müşteri Yönetimi'nden sorumlu Genel Müdür Yardımcılığına, Emel Sünter ise Dijital Kanal Yönetimi'nden sorumlu Genel Müdür Yardımcılığına atanmıştır. İlgili atama düzeltme açıklaması olarak kamuya duyurulmuştur. Şirket içinden yapılan bu atamalar rutin kurumsal yönetim ve idari değişiklikler kapsamındadır.",
+      "ts": "2026-12-15T10:00:55.317559+03:00"
+    },
+    "1711439": {
+      "analysis_points": [
+        "Tutar veya finansal veri açıklanmadı → bilanço veya nakit akışı üzerine doğrudan etki hesaplanamıyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "699e0b05685ed619",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "PC İletişim ve Medya Hizmetleri Sanayi Ticaret A.Ş., 14.12.2026 tarihinde gerçekleştirilen yatırımcı webinarı sunumunun, gelen sorulara dair ek slaytlar eklenerek şirketin kurumsal internet sitesinde yayınlandığını bildirdi. Bu açıklama rutin bir yatırımcı ilişkileri ve bilgilendirme faaliyeti niteliğindedir. Şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-15T10:00:55.317559+03:00"
     }
   },
-  "updated_at": "2026-12-15T09:00:55.738634+03:00",
+  "updated_at": "2026-12-15T10:00:55.317559+03:00",
   "version": 1
 }
