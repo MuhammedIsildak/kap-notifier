@@ -6019,8 +6019,54 @@
       ],
       "summary": "Çemaş Döküm Sanayi AŞ ile Birleşik Metal İşçileri Sendikası arasında 01/09/2026-31/12/2027 tarihleri arasında geçerli olacak Toplu İş Sözleşmesi imzalanmıştır. Bildirimde sözleşme maliyetine ve maaş artış oranlarına ilişkin bir tutar yer almamaktadır. Bu durum, şirketin işçilik maliyetlerindeki değişimin net olarak öngörülebilmesini engellemektedir.",
       "ts": "2026-12-15T15:01:11.620442+03:00"
+    },
+    "1711720": {
+      "analysis_points": [
+        "Görünüm Negatif olarak belirlendi → borçlanma maliyetlerinde artış ve yeni finansman sağlama imkanlarında daralma yaşanabilir",
+        "Uzun vadeli ulusal not A+ (tr) teyit edildi → mevcut borç servis kapasitesi korunuyor ancak aşağı yönlü baskı devam ediyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "e005c24d1d0229f7",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Uzun vadeli ulusal not görünümünün Negatif olması kredi riskinin arttığına işaret eder"
+      ],
+      "summary": "JCR Avrasya, GARANTİ BBVA OPERASYONEL KİRALAMA HİZMETLERİ A.Ş.'nin kredi derecelendirme notunu güncelledi. Şirketin uzun vadeli ulusal notu A+ (tr) olarak teyit edilirken, görünümü Negatif olarak belirlendi. Ayrıca uzun vadeli uluslararası notu BB (Durağan) ve kısa vadeli ulusal notu J1 (tr) (Durağan) olarak açıklandı.",
+      "ts": "2026-12-15T16:00:54.819959+03:00"
+    },
+    "1711743": {
+      "analysis_points": [
+        "SPK başvuru tutarı ve rüçhan hakkı kullanım fiyatı açıklandı → bedelli onay süreci ve halka arz oransal etkisi netleşir",
+        "Elde edilecek fonun kullanım yeri (borç kapatma vs. işletme sermayesi) belirtilmelidir → fon dağılımı netleşmeden nakit akışına etkisi hesaplanamaz"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "43f75ab27f03c6bb",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bedelli sermaye artırımı ortaklar üzerinde ilave nakit yükü oluşturur"
+      ],
+      "summary": "ÇEMAŞ DÖKÜM SANAYİ A.Ş., 15.12.2026 tarihinde Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim kapsamında Bedelli Sermaye Artırımına İlişkin SPK Başvurusu yapıldığını duyurdu. Bu işlem şirketin özkaynak yapısını ve fonlama ihtiyacını doğrudan etkileyeceği için yatırımcılar ve mali yapının güçlendirilmesi açısından önem taşımaktadır. SPK onay süreci ve elde edilecek fonun kullanım yeri izlenmelidir.",
+      "ts": "2026-12-15T16:00:54.819959+03:00"
+    },
+    "1711749": {
+      "analysis_points": [
+        "Toplantı nisabı ve katılan pay tutarları belgede listelenmiştir → yönetim kontrol yapısında olağan dışı bir değişim görünmüyor",
+        "Genel kurul tutanağında kâr dağıtımı veya ana sözleşme maddesi verilmedi → finansal tabloya doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "e9a3d77f9179f222",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ÇAN2 TERMİK A.Ş., 15.12.2026 tarihinde 2025 Olağan Genel Kurul Toplantısı Sonucu ve hazır bulunanlar listesine ilişkin bildirimde bulundu. ODAŞ Elektrik ve çeşitli uluslararası fonların temsilcilerinin katıldığı toplantıda rutin idari ve genel kurul işlemleri gerçekleştirildi. Şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-15T16:00:54.819959+03:00"
     }
   },
-  "updated_at": "2026-12-15T15:01:11.620442+03:00",
+  "updated_at": "2026-12-15T16:00:54.819959+03:00",
   "version": 1
 }
