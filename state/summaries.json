@@ -1,129 +1,5 @@
 {
   "items": {
-    "1704926": {
-      "analysis_points": [
-        "İhraç tutarı, vadesi ve faiz oranları belgede belirtilmemiş → somut finansal etki hesaplanamıyor, ihraç gerçekleştiğinde maliyetler incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "d1b29b539b859b74",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Invest-AZ Yatırım Menkul Değerler A.Ş. tarafından ihraç tavanına ilişkin bildirim yapılmıştır. Bu bildirim rutin bir sermaye piyasası aracı ihraç tavanı başvuru/onay sürecini göstermektedir ve doğrudan şirketin mevcut finansal yapısında ani bir değişiklik yaratmaz.",
-      "ts": "2026-12-02T10:00:59.210593+03:00"
-    },
-    "1704937": {
-      "analysis_points": [
-        "Toplam borçlanma tutarı 417,5 mn USD + 329 mn EUR (367 gün) ve 207,5 mn USD + 64 mn EUR (736 gün) → dış kaynak çevirme oranı ve likidite pozisyonu desteklenmiştir",
-        "Maliyetler 367 gün için SOFR+%1,25 / Euribor+%1,00 ve 736 gün için SOFR+%1,75 / Euribor+%1,45 → vade uzadıkça maliyet artışı net faiz marjı üzerinde baskı unsuru olarak izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "cb39479999383856",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türkiye İş Bankası A.Ş., toplamda 417,5 milyon ABD Doları ve 329 milyon Euro tutarında 367 gün vadeli ile 207,5 milyon ABD Doları ve 64 milyon Euro tutarında 736 gün vadeli olmak üzere dört dilimden oluşan sürdürülebilir sendikasyon kredisi anlaşması imzalamıştır. 367 gün vadeli dilimlerin maliyeti SOFR+%1,25 ve Euribor+%1,00, 736 gün vadeli dilimlerin maliyeti ise SOFR+%1,75 ve Euribor+%1,45 olarak gerçekleşmiştir. Bu işlem, bankanın dış kaynak maliyetini ve likidite yönetimini doğrudan etkileyen önemli bir borçlanma gelişmesidir.",
-      "ts": "2026-12-02T10:00:59.210593+03:00"
-    },
-    "1704989": {
-      "analysis_points": [
-        "Uzun Vadeli Yabancı/Yerel Para Notu BB- / Durağan görünüm (01.12.2026) → yatırım yapılabilir seviyenin altında kalıyor, uluslararası borçlanma maliyetlerini doğrudan etkiler",
-        "Ulusal Uzun Vadeli Notu AA-(tur) / Durağan → yerel piyasada tahvil ihraçlarında referans seviye oluşturur",
-        "Hissedar Destek Notu BB- → ana hissedarın destek kapasitesi not seviyesini sınırlıyor, borçlanma koşullarında hissedar bağımlılığı sürecek"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "d72af5af515ffbe6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Fitch Ratings, 01.12.2026 tarihinde Vakıf Finansal Kiralama A.Ş.'ye ilk kez kredi derecelendirme notları atamıştır. Uzun Vadeli Yabancı ve Yerel Para Notu BB- / Durağan görünüm, Kısa Vadeli Yabancı ve Yerel Para Notu B, Ulusal Uzun Vadeli Notu AA-(tur) / Durağan ve Hissedar Destek Notu BB- olarak belirlenmiştir. Bu notlar şirketin borçlanma maliyetlerini ve sermaye piyasalarındaki borçlanma kapasitesini doğrudan etkileyecektir.",
-      "ts": "2026-12-02T11:01:03.291792+03:00"
-    },
-    "1705023": {
-      "analysis_points": [
-        "Denizli şubesi kapatıldı (30/11/2026 TTSG) → operasyonel maliyetlerde düşüş veya bölgesel hacim kaybı doğurur, finansallardaki kompozisyon değişimi izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "51cddf90f132f1fb",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Huzur Faktoring A.Ş., Denizli şubesinin 24/11/2026 tarihli YKK kararıyla kapatıldığını ve kapanışın 30/11/2026 tarihli 11719 sayılı TTSG'de yayımlandığını duyurmuştur. Şube kapanışları operasyonel daralma veya maliyet optimizasyonu açısından izlenmelidir, ancak tek başına kritik bir finansal bozulma sinyali vermez.",
-      "ts": "2026-12-02T11:01:03.291792+03:00"
-    },
-    "1705038": {
-      "analysis_points": [
-        "Şube adres değişikliği → kredi riskine veya borç servisine doğrudan etkisi yok"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "e9eb27dc75764003",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Huzur Faktoring A.Ş., Ankara şubesinin adres değişikliğinin 05/11/2026 tarihli YKK ile gerçekleştiğini ve 11/11/2026 tarih ve 11706 sayılı TTSG ile tescil edildiğini bildirmiştir. Bu açıklama operasyonel bir güncelleme niteliğinde olup mali yapı üzerinde bir değişiklik içermemektedir.",
-      "ts": "2026-12-02T11:01:03.291792+03:00"
-    },
-    "1705040": {
-      "analysis_points": [
-        "İdari işlem ve adres değişikliği → finansal tabloya veya nakit akışına etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "c9c521fb7122553c",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Huzur Faktoring A.Ş., İzmir şubesinin adres değişikliğinin 23/11/2026 tarihli YKK ile gerçekleştiğini ve 01/12/2026 tarih ve 11720 sayılı TTSG ile tescil edildiğini bildirmiştir. Bu bildirim rutin bir idari işlem olup şirketin finansal yapısı veya kredi profili üzerinde doğrudan bir etki yaratmamaktadır.",
-      "ts": "2026-12-02T11:01:03.291792+03:00"
-    },
-    "1705055": {
-      "analysis_points": [
-        "Kredi notu TR AA- ve görünüm Stabil olarak açıklandı → Şirketin tahvil ihraçlarında ve banka borçlanmalarında referans faiz oranlarını olumlu etkileyebilir",
-        "Tahsili gecikmiş alacak (TGA) oranında sektör ortalamalarının üzerine çıkma riski var → Aktif kalitesi ve tahsilat performansı periyodik olarak izlenmelidir"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "9eb7850cc16564bb",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Burgan Leasing Seçilmiş Finansal Göstergeleri (1.000 TL) Aktif Toplamı 2026/06 itibarıyla 23.619.170 TL seviyesindedir",
-        "Tahsili gecikmiş alacak (TGA) oranında sektör ve peer grup ortalamalarının belirgin şekilde üzerine çıkacak kalıcı bir bozulma yaşanması risk unsuru oluşturmaktadır"
-      ],
-      "summary": "İstanbul Uluslararası Derecelendirme Hizmetleri A.Ş. (Turkrating), Burgan Leasing'in kredi derecelendirmesine ilişkin basın özetini yayımlamıştır. Şirketin kredi notu TR AA- olarak belirlenmiş ve görünüm Stabil olarak açıklanmıştır. Bu gelişme şirketin borçlanma maliyetleri ve sermaye piyasalarındaki finansman erişimi açısından önem taşımaktadır.",
-      "ts": "2026-12-02T12:01:07.076928+03:00"
-    },
-    "1705076": {
-      "analysis_points": [
-        "Takvim tarihleri 22/01/2027 ve 23/07/2027 olarak belirlendi → Bu tarihlerde yayımlanacak raporlar Türkiye'nin ülke kredi risk primini ve borçlanma maliyetlerini etkileyebilir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "46ce56599b9a04b9",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Dünya Kredi Derecelendirme A.Ş. (WR-World Rating), Türkiye'nin 2027 yılına ilişkin Sovereign Rating raporlarının gözden geçirilme ve açıklanma takvimini duyurmuştur. Buna göre ilk gözden geçirme 22/01/2027, ikinci gözden geçirme ise 23/07/2027 tarihlerinde yapılacaktır. Bildirim rutin bir takvim açıklaması olup şirketlerin operasyonel veya finansal yapısını doğrudan etkilememektedir.",
-      "ts": "2026-12-02T12:01:07.076928+03:00"
-    },
-    "1705121": {
-      "analysis_points": [
-        "Sermaye 69.000.000 TL, mevcut toplantı nisabı 11.231.227 TL → Asgari toplantı nisabı sağlanamadığı için karar alınamamıştır, yeni toplantı tarihi beklenmelidir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "48e0a9d7e6f649df",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.'nin 02.12.2026 tarihli genel kurul toplantısına ilişkin hazır bulunanlar listesi yayımlanmıştır. Şirketin 69.000.000 TL sermayesine karşılık mevcut toplantı nisabı 11.231.227 TL olarak gerçekleşmiştir. Bildirim rutin bir genel kurul prosedürü olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-12-02T13:01:01.414142+03:00"
-    },
     "1705163": {
       "analysis_points": [
         "Yatırımcı sunumu yayımlandı → Şirketin güncel operasyonel ve finansal hedefleri sunum üzerinden teyit edilmeli"
@@ -5821,8 +5697,22 @@
       ],
       "summary": "OPET Petrolcülük A.Ş., 10.000.000.000 TL'lik ihraç tavanı kapsamında 2.000.000.000 TL nominal değerli, 364 gün vadeli ve 15.12.2027 itfa tarihli TRFOPASA2713 ISIN kodlu tahvilin nitelikli yatırımcılara satışını tamamlamıştır. Bu borçlanma işlemi şirketin kısa/orta vadeli likidite yapısını ve finansman maliyetlerini doğrudan etkileyecektir.",
       "ts": "2026-12-16T09:00:55.208798+03:00"
+    },
+    "1712258": {
+      "analysis_points": [
+        "Bedelsiz sermaye artırım oranı ve tutarı açıklanmadı → etki hesaplanamıyor, KAP ekindeki SPK onaylı ana belgelere bakılmalı",
+        "Ödenmiş sermaye değişimi → hisse başına kâr ve piyasa çarpanları yeniden hesaplanmalı"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "5ce52bb98979415a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş., bedelsiz sermaye artırımı ile ilgili Sermaye Piyasası Kurulu (SPK) onayını duyurmuştur. Bu işlem şirketin özkaynak yapısını ve ödenmiş sermayesini etkilemektedir. Belge metni sağlanmadığından artırım oranı ve tutarı raporda yer almamaktadır.",
+      "ts": "2026-12-16T13:01:07.575638+03:00"
     }
   },
-  "updated_at": "2026-12-16T09:00:55.208798+03:00",
+  "updated_at": "2026-12-16T13:01:07.575638+03:00",
   "version": 1
 }
