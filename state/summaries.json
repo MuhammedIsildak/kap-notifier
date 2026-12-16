@@ -1,24 +1,5 @@
 {
   "items": {
-    "1704905": {
-      "analysis_points": [
-        "Bağımsız denetim raporunda sonuç bildirmekten kaçınıldı → finansal tabloların doğruluğu ve varlık kalitesi bağımsız olarak teyit edilemiyor",
-        "Yönetim 1 Ekim 2026'da TMSF'ye devredildi → bankanın fonlama maliyetleri ve muhabir banka limitleri olumsuz etkilenebilir, likidite akışı izlenmeli",
-        "Eski yönetim hakkında adli süreç devam ediyor ve önceki döneme ilişkin incelemeler sonuçlandırılmadı → olası ilave karşılıklar veya bilanço düzeltmeleri takip edilmeli"
-      ],
-      "category": "TMSF/devir",
-      "has_document": true,
-      "hash": "5677132c72054006",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Bağımsız denetçinin sonuç bildirmekten kaçınması (denetim görüşü verilememesi)",
-        "Nitelikli pay sahiplerine ait payların ortaklık haklarının TMSF tarafından kullanılmaya başlanması ve adli süreç",
-        "Mevcut yönetim kurulunun 1 Ocak - 30 Eylül 2026 dönemi için sorumluluk beyanı sunmaması ve tabloları onaylamaması"
-      ],
-      "summary": "Tera Yatırım Bankası A.Ş.'nin 30 Eylül 2026 tarihli finansal raporuna ilişkin bağımsız denetçi, BDDK kararı doğrultusunda yönetim haklarının TMSF'ye devredilmesi ve eski yönetim hakkında adli süreç başlatılması nedeniyle sonuç bildirmekten kaçınmıştır. 1 Ekim 2026 itibarıyla banka yönetimi TMSF tarafından atanan kurul tarafından devralınmıştır. Bu durum, bankanın finansal tablolarının denetlenememesine ve mevcut yönetimin önceki döneme ilişkin sorumluluk beyanı vermemesine yol açmıştır.",
-      "ts": "2026-12-02T08:00:57.483025+03:00"
-    },
     "1704926": {
       "analysis_points": [
         "İhraç tutarı, vadesi ve faiz oranları belgede belirtilmemiş → somut finansal etki hesaplanamıyor, ihraç gerçekleştiğinde maliyetler incelenmeli"
@@ -5824,8 +5805,24 @@
       "red_flags": [],
       "summary": "Türkiye Şişe ve Cam Fabrikaları A.Ş., Krom işletmesi ve Mersin Kromsan Fabrikası'nı iştirak modeliyle kolaylaştırılmış usulde kısmi bölünme yoluyla Kromer Krom Kimyasalları Sanayi ve Ticaret A.Ş.'ye devretmektedir. Bu işlem sonucunda Şişecam'ın ödenmiş sermayesi değişmezken, devralan Kromer Krom'un ödenmiş sermayesi 250.000,00 TL'dir. İşlem, Şişecam'ın ana konsolide finansalları ve operasyonel yapısı üzerinde doğrudan bir sermaye kaybına yol açmamakla birlikte, grup içi varlık optimizasyonu niteliği taşımaktadır.",
       "ts": "2026-12-15T22:01:07.574658+03:00"
+    },
+    "1712048": {
+      "analysis_points": [
+        "2.000.000.000 TL nominal değerli tahvil ihracı → 15.12.2027 itfa tarihinde nakit çıkışı yaratır, kupon/faiz oranı belgede belirtilmemiş olup finansman giderlerine etkisi KAP ekindeki ihraç belgesinden hesaplanmalıdır",
+        "364 gün vade → şirketin kısa vadeli borç stokunu ve döner sermaye finansman maliyetini artırır"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "70223e6307b06cc4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "364 gün vadeli yüksek tutarlı borçlanma kısa vadeli likidite baskısı yaratabilir"
+      ],
+      "summary": "OPET Petrolcülük A.Ş., 10.000.000.000 TL'lik ihraç tavanı kapsamında 2.000.000.000 TL nominal değerli, 364 gün vadeli ve 15.12.2027 itfa tarihli TRFOPASA2713 ISIN kodlu tahvilin nitelikli yatırımcılara satışını tamamlamıştır. Bu borçlanma işlemi şirketin kısa/orta vadeli likidite yapısını ve finansman maliyetlerini doğrudan etkileyecektir.",
+      "ts": "2026-12-16T09:00:55.208798+03:00"
     }
   },
-  "updated_at": "2026-12-15T22:01:07.574658+03:00",
+  "updated_at": "2026-12-16T09:00:55.208798+03:00",
   "version": 1
 }
