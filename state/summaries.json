@@ -1,77 +1,5 @@
 {
   "items": {
-    "1705658": {
-      "analysis_points": [
-        "Bedelli ve bedelsiz sermaye artırımı SPK onaylandı → Şirketin özkaynak tabanı güçlenirken pay başına hisse değeri ve rüçhan hakları süreci takip edilmeli",
-        "Bedelli sermaye artışı tutarı KAP ekinde yer alıyor → Şirkete girecek net nakit girişi ve fonun kullanım yeri incelenmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": false,
-      "hash": "d43e628c896b849b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "BURSA ÇİMENTO FABRİKASI A.Ş., şirket sermayesinin bedelli ve bedelsiz artırımına ilişkin Sermaye Piyasası Kurulu (SPK) onayını duyurmuştur. Bu işlem şirketin özkaynak yapısını ve ödenmiş sermayesini doğrudan değiştirecektir.",
-      "ts": "2026-12-02T20:01:02.410714+03:00"
-    },
-    "1705664": {
-      "analysis_points": [
-        "Yatırımcı ilişkileri yöneticisi istifa etti → Şirketin kamuyu aydınlatma süreçlerinde geçici aksama olup olmadığı yeni atamayla izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "bc76e454cffe61a3",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ATLANTİS YATIRIM HOLDİNG A.Ş. bünyesinde 12.09.2025 tarihinden beri Yatırımcı İlişkileri Bölümü Yöneticisi olan Burak Deniz 02.12.2026 tarihi itibarıyla görevinden istifa etmiştir. Bu ayrılış rutin bir idari personel değişikliği olup şirketin finansal yapısına veya kredi profiline doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-02T20:01:02.410714+03:00"
-    },
-    "1705665": {
-      "analysis_points": [
-        "Haklar bedelsiz olarak devralındı → Şirketin varlık tabanında ve operasyonel hacminde potansiyel büyüme yaratıp yaratmadığı yeni projelerle takip edilmeli",
-        "Devre ilişkin finansal büyüklük veya maliyet metinde belirtilmedi → Ek sözleşme şartları ve taahhütler incelenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "0c64c17affc6ab62",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş., Emlak Konut GYO A.Ş. ve Bainbridge Gayrimenkul Ticaret A.Ş. ile akdedilen Sözleşme Devri Protokolü ile Emlak Konut GYO ve Bainbridge arasındaki iş birliği protokolünün tarafı haline gelmiştir. Bainbridge Gayrimenkul adına düzenlenen tüm haklar bedelsiz olarak Katılımevim'e geçmiştir.",
-      "ts": "2026-12-02T20:01:02.410714+03:00"
-    },
-    "1705672": {
-      "analysis_points": [
-        "İhraç tavanı için SPK'ya başvuru yapıldı → Onaylanacak tavan tutarı ve borçlanma maliyetleri şirketin finansman stratejisini belirler",
-        "İhracın vadesi ve faiz yapısı açıklanmadı → Gerçekleşmesi durumunda kısa vadeli borç stoku ve faiz gideri yüküne etkisi hesaplanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "fdfab68c976fc523",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "KOÇ SİSTEM BİLGİ VE İLETİŞİM HİZMETLERİ A.Ş., ihraç tavanına ilişkin 02.12.2026 tarihinde Sermaye Piyasası Kurulu'na (SPK) başvuru gerçekleştirmiştir. Bu başvuru şirketin gelecekteki borçlanma araçları ihracı yoluyla finansman sağlaması açısından önem taşımaktadır.",
-      "ts": "2026-12-02T20:01:02.410714+03:00"
-    },
-    "1705679": {
-      "analysis_points": [
-        "TMSF kararıyla yönetim değişti → Şirketin operasyonel devamlılığı, kredi limitleri ve borç servis kapasitesi risk altında olabilir",
-        "Eski genel müdürün görevi sona erdi ve yeni CEO/Genel Müdür atandı → Yeni yönetimin ilk bilançoda açıklayacağı strateji ve karşılık politikaları izlenmeli"
-      ],
-      "category": "TMSF/devir",
-      "has_document": true,
-      "hash": "4981b427aadab8c6",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "TMSF Kurul kararıyla yönetim ve üst düzey atama yapılması",
-        "Genel Müdür ve CEO pozisyonlarında ani değişim"
-      ],
-      "summary": "SÜMER FAKTORİNG A.Ş. yönetiminde Tasarruf Mevduatı Sigorta Fonu (TMSF) Kurulu kararıyla üst düzey değişiklik yapılmıştır. 25.11.2026 tarihli ve 2026/817 iş sayılı karar uyarınca Genel Müdürlük görevine İsmail Hatunoğlu, CEO'luk görevine Arif Kürşad Orhun atanırken, eski Genel Müdür Serhat Kutlu'nun görevi sona ermiştir.",
-      "ts": "2026-12-02T20:01:02.410714+03:00"
-    },
     "1705683": {
       "analysis_points": [
         "Bedelsiz sermaye artırımı tescil edildi → Şirketin ödenmiş sermayesi güncellendi, hisse adetleri ve fiyatı piyasada bölünmeye uğradı"
@@ -5819,8 +5747,21 @@
       ],
       "summary": "JCR Avrasya, Kiler Gayrimenkul Yatırım Ortaklığı A.Ş.'nin uzun vadeli ulusal kredi notunu AA (tr) seviyesinden AA- (tr) seviyesine düşürdü. Görünüm 'Stabil' olarak korunurken, not indirimi şirketin kredi profilinde bir zayıflamaya işaret etmektedir.",
       "ts": "2026-12-16T20:00:59.563550+03:00"
+    },
+    "1712824": {
+      "analysis_points": [
+        "Rutin kurumsal yönetim komitesi üye ataması → şirketin finansal yapısına veya borç servis kapasitesine doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "10b2f659c0e67e4a",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Doğanlar Mobilya Grubu İmalat Sanayi ve Ticaret A.Ş., 16.12.2026 tarihli yönetim kurulu kararıyla Kurumsal Yönetim Komitesi üyelerini yeniden belirlemiştir. Sitare Sezgin Komite Başkanı, Muhterem Şenel ve Aysun Vardan ise üye olarak atanmıştır. Bu idari atama rutin bir kurumsal yönetim düzenlemesidir ve şirketin operasyonel veya finansal yapısını doğrudan etkilememektedir.",
+      "ts": "2026-12-16T21:00:56.761304+03:00"
     }
   },
-  "updated_at": "2026-12-16T20:00:59.563550+03:00",
+  "updated_at": "2026-12-16T21:00:56.761304+03:00",
   "version": 1
 }
