@@ -1,48 +1,5 @@
 {
   "items": {
-    "1705356": {
-      "analysis_points": [
-        "Tutar açıklanmadı → bilanço içindeki borçlanma yapısına etkisi hesaplanamıyor, SPK süreci takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "9935a7694b83a10f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tavanı limiti ve vadesi belirtilmedi"
-      ],
-      "summary": "Huzur Faktoring A.Ş., ihraç tavanına ilişkin bildirimde bulundu. Bu işlem şirketin borçlanma araçları yoluyla likidite sağlama kapasitesini belirleyecektir. Başvuru tutarı ve koşulları hakkında metinde detay verilmemiştir.",
-      "ts": "2026-12-02T17:01:12.667874+03:00"
-    },
-    "1705393": {
-      "analysis_points": [
-        "Şube adresi Yenişehir Mah. Ankara Cad. 360 Office N405A Pendik/İstanbul → ek kira veya operasyonel gider yansıması finansal raporda izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "8a364170849e5b16",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Beta Enerji ve Teknoloji A.Ş., İstanbul Pendik'te yeni bir şube açılışının 02.12.2026 tarihinde İstanbul Ticaret Sicili Müdürlüğü tarafından tescil edildiğini duyurdu. Söz konusu işlem idari ve rutin bir organizasyonel gelişmedir. Şirketin operasyonel ve finansal yapısı üzerinde doğrudan kritik bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-02T17:01:12.667874+03:00"
-    },
-    "1705408": {
-      "analysis_points": [
-        "İhraç tutarı açıklanmadı → fonlama maliyeti ve vadesi belirsiz, SPK onay belgesi beklenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "bfb298eeece9b137",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç limitine ilişkin tutar ve vade bilgisi verilmedi"
-      ],
-      "summary": "K2 Faktoring A.Ş., borçlanma aracı ihraç limitine ilişkin SPK'ya başvuru yapıldığını bildirdi. Gerçekleşmesi durumunda şirketin fonlama çeşitliliği ve likidite yapısı etkilenecektir. İhraç tutarı ve vadesine ilişkin detaylar açıklama metninde yer almamaktadır.",
-      "ts": "2026-12-02T17:01:12.667874+03:00"
-    },
     "1705480": {
       "analysis_points": [
         "360.000.000 TL sermayeden 73.202.900 TL sermaye temsil edildi → erteleme nedeniyle nisap aranmadı, kararlar oy çokluğuyla alındı",
@@ -5769,8 +5726,27 @@
       "red_flags": [],
       "summary": "Beşiktaş Futbol Yatırımları Sanayi ve Ticaret A.Ş.'nin 01.06.2025-31.05.2026 özel hesap dönemine ait Olağan Genel Kurul toplantısı 16.12.2026 tarihinde gerçekleştirilmiştir. Toplantıda faaliyet raporları ve finansal tablolar onaylanmıştır.",
       "ts": "2026-12-16T17:01:01.117473+03:00"
+    },
+    "1712506": {
+      "analysis_points": [
+        "62,46 milyon TL tutarındaki gecikme → Şirketin kısa vadeli nakit akışında ciddi bir darboğaz olduğunu gösterir, vadesi gelen diğer borçların ödenip ödenemeyeceği izlenmelidir",
+        "Yasal takip süreci başlamadı → Bankalarla yapılacak yeniden yapılandırma görüşmelerinin sonucu, şirketin faaliyet sürekliliği (going concern) açısından kritik eşiktir",
+        "Finansal borçların toplam tutarı ve vade yapısı → Şirketin toplam borçluluk düzeyi ile bu gecikmenin münferit mi yoksa sistemik bir likidite sorunu mu olduğu finansal raporlardan teyit edilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "9d9aec8e56637a7b",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Kredi geri ödemelerinde 62,46 milyon TL tutarında gecikme",
+        "Finansal ve operasyonel zorlukların açıkça beyan edilmesi",
+        "Likidite sıkışıklığına işaret eden ödeme aksaklığı"
+      ],
+      "summary": "Durukan Şekerleme Sanayi ve Ticaret A.Ş., iki ayrı bankaya olan toplam 62.462.564 TL tutarındaki kredi geri ödemelerinde gecikme yaşandığını duyurmuştur. Şirket, sürecin henüz yasal takip aşamasında olmadığını ve bankalarla görüşmelerin sürdüğünü belirtmiştir.",
+      "ts": "2026-12-16T18:01:00.699077+03:00"
     }
   },
-  "updated_at": "2026-12-16T17:01:01.117473+03:00",
+  "updated_at": "2026-12-16T18:01:00.699077+03:00",
   "version": 1
 }
