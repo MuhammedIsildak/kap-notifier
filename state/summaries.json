@@ -1,106 +1,5 @@
 {
   "items": {
-    "1705163": {
-      "analysis_points": [
-        "Yatırımcı sunumu yayımlandı → Şirketin güncel operasyonel ve finansal hedefleri sunum üzerinden teyit edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "9f39e6b8d877c43a",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "PC İletişim ve Medya Hizmetleri Sanayi Ticaret A.Ş., 14 Aralık 2026 tarihinde bir yatırımcı bilgilendirme toplantısı düzenleyeceğini duyurdu. Toplantı detayları ve katılım linki şirket web sitesinde paylaşılmıştır.",
-      "ts": "2026-12-02T15:01:00.568180+03:00"
-    },
-    "1705166": {
-      "analysis_points": [
-        "Yönetim kurulu üye değişiklikleri → Şirketin stratejik karar alma süreçlerinde bir değişiklik olup olmadığı izlenmeli",
-        "İstifa eden üyelerin yerine atanacak isimler → Kurumsal yönetim ilkeleri açısından değerlendirilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "866a5f6e4f648bd2",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Yönetim kurulunda toplu istifa süreci",
-        "Yönetim yapısında belirsizlik"
-      ],
-      "summary": "Quick Sigorta A.Ş.'nin 02.12.2026 tarihli Olağanüstü Genel Kurulu'nda, Levent Uluçeçen'in istifasıyla boşalan yönetim kurulu üyeliğine Mustafa Necat Özdemir'in seçimi onaylandı. Ayrıca toplantı sırasında mevcut yönetim kurulu üyelerinden bazılarının istifa ettiği bilgisi paylaşıldı.",
-      "ts": "2026-12-02T15:01:00.568180+03:00"
-    },
-    "1705177": {
-      "analysis_points": [
-        "TSRS uyum süreci → Şirketin regülasyon uyum maliyetleri ve raporlama şeffaflığı açısından takip edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "2793ed9a81140caa",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Quick Sigorta A.Ş., 2026 yılı sürdürülebilirlik raporu güvence denetimi için Güreli Yeminli Mali Müşavirlik ve Bağımsız Denetim Hizmetleri A.Ş.'yi seçti. Karar, 02.12.2026 tarihli Olağanüstü Genel Kurul'da onaylandı.",
-      "ts": "2026-12-02T15:01:00.568180+03:00"
-    },
-    "1705179": {
-      "analysis_points": [
-        "4 milyar TL borçlanma tavanı → Şirketin net borç/FAVÖK rasyosuna etkisi ve faiz yükü hesaplanmalı",
-        "Vade 2 yıl → Şirketin nakit akış projeksiyonları ile borç geri ödeme takvimi uyumu kontrol edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "57cfbf439d63bd08",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "4 milyar TL'lik yüksek borçlanma tavanı",
-        "Kısa vadeli (2 yıl) borçlanma yapısı"
-      ],
-      "summary": "Tiryaki Agro Gıda Sanayi ve Ticaret A.Ş., halka arz edilmeksizin 4 milyar TL'ye kadar borçlanma aracı ihracı için Yönetim Kurulu'na 15 ay süreyle yetki verdi. İhraç işlemleri için Ziraat Yatırım ile aracılık sözleşmesi imzalanmasına karar verildi.",
-      "ts": "2026-12-02T15:01:00.568180+03:00"
-    },
-    "1705184": {
-      "analysis_points": [
-        "Pay oranı %11,08'e yükseldi → Hissedar yapısındaki konsolidasyonun yönetim üzerindeki etkisi izlenmeli",
-        "İşlem tutarı 1,25 mn TL → Şirket paylarına olan güvenin bir göstergesi olarak değerlendirilmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "2fece100d4c2082d",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "GÜRİŞ İnşaat ve Mühendislik A.Ş., 02.12.2026 tarihinde 7,91 TL ortalama fiyattan 158.011 TL nominal değerli MOGAN Enerji payı alımı gerçekleştirdi. Bu işlemle birlikte GÜRİŞ'in MOGAN sermayesindeki payı %11,0838 seviyesine ulaştı.",
-      "ts": "2026-12-02T15:01:00.568180+03:00"
-    },
-    "1705278": {
-      "analysis_points": [
-        "Sipariş tutarı açıklanmadı -> ciroya ve nakit akışına etkisi hesaplanamıyor, finansal rapordaki payı incelenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "337e6715fae2a262",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kartonsan Dış Ticaret A.Ş., 1.000 tonluk ilk siparişle faaliyetlerine başlamıştır. Bu bildirim operasyonel bir başlangıç niteliğinde olup, şirketin ana finansal tablolarına etkisi siparişin tutarına ve kârlılığına bağlıdır.",
-      "ts": "2026-12-02T16:00:58.543801+03:00"
-    },
-    "1705289": {
-      "analysis_points": [
-        "Sermaye 69.000.000 TL, halka açık kısım %85,08 -> ortaklık yapısı ve oy haklarında olağan dışı bir değişim bulunmuyor",
-        "Yönetim kurulu üye adayları açıklandı -> operasyonel stratejideki olası değişimler takip edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "fd4b574b2b96c454",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Trend Gayrimenkul Yatırım Ortaklığı A.Ş., 2025 yılı olağan genel kurul ikinci toplantısına ilişkin gündem maddelerini ve yönetim kurulu üye adaylarının özgeçmişlerini açıklamıştır. Şirketin sermayesi 69.000.000 TL olup kayıtlı sermaye tavanı 300.000.000 TL'dir.",
-      "ts": "2026-12-02T16:00:58.543801+03:00"
-    },
     "1705356": {
       "analysis_points": [
         "Tutar açıklanmadı → bilanço içindeki borçlanma yapısına etkisi hesaplanamıyor, SPK süreci takip edilmeli"
@@ -5741,8 +5640,78 @@
       ],
       "summary": "QNB Finansal Kiralama A.Ş., yurtdışında borçlanma aracı ihracı gerçekleştirmek amacıyla SPK'ya başvuru yapmıştır. İhraç tavanı ve vadesi gibi finansal detaylar henüz açıklanmamıştır. Bu işlem, şirketin dış kaynak ihtiyacını ve borç çevirme stratejisini doğrudan etkileyecektir.",
       "ts": "2026-12-16T14:01:06.329067+03:00"
+    },
+    "1712436": {
+      "analysis_points": [
+        "Lisans genişletme başvurusunun onay takvimi ve bütçesi paylaşılmadı → EPDK süreci ve capex bütçesi beklenmeli",
+        "Yeni bölgelerin şebeke yatırımları finansman ihtiyacı doğurabilir → nakit akışı ve borçlanma maliyeti izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "5bab6ba7df8650d5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Enerya Enerji A.Ş.'nin bağlı ortaklığı Enerya Erzincan Gaz Dağıtım A.Ş., Erzincan ilinde Merkez ilçe Yaylabaşı Yerleşkesi ve Otlukbeli ilçesini kapsayacak şekilde doğal gaz dağıtım lisansının genişletilmesi için EPDK'ya başvurmuştur. Alınan bu karar, şirketin dağıtım hacmini artırarak orta vadeli operasyonel büyümesine katkı sağlayacaktır. Yatırımın finansman modeli ve öngörülen altyapı harcamaları izlenmelidir.",
+      "ts": "2026-12-16T16:01:01.526774+03:00"
+    },
+    "1712438": {
+      "analysis_points": [
+        "EPDK başvuru onay süreci ve yatırım maliyeti açıklanmadı → onay tarihi ve capex tutarı takip edilmeli",
+        "Yeni hizmet bölgelerinin abone potansiyeli ve altyapı maliyeti belirtilmedi → operasyonel kârlılık üzerindeki net etkisi belirsiz"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "e92e7b02cf3498d8",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş.'nin dolaylı bağlı ortaklığı Enerya Erzincan Gaz Dağıtım A.Ş., Erzincan Belediyesi ve Otlukbeli Belediyesi talepleri doğrultusunda lisans kapsamını genişletme kararı almıştır. Merkez ilçe Yaylabaşı Yerleşkesi ve Otlukbeli ilçesini kapsayacak şekilde EPDK'ya başvuru yapılmıştır. Bu gelişme, şirketin operasyonel tabanını ve coğrafi yayılımını büyüterek uzun vadeli potansiyel gelir yaratma kapasitesini etkiler.",
+      "ts": "2026-12-16T16:01:01.526774+03:00"
+    },
+    "1712446": {
+      "analysis_points": [
+        "Kolaylaştırılmış usulde birleşme kararı alındı → ek sermaye artırımı veya pay değişimi olmayacak",
+        "Grup içi konsolidasyon tamamlandı → konsolide finansal tablolar üzerindeki operasyonel sadeleşme etkisi izlenecek"
+      ],
+      "category": "M&A",
+      "has_document": false,
+      "hash": "10add4fdd59aa402",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Meditera Tıbbi Malzeme Sanayi ve Ticaret A.Ş., %100 bağlı ortaklığı Altera Medikal Sanayi ve Ticaret A.Ş.'yi devralmak suretiyle kolaylaştırılmış usulde birleşme kararı almıştır. Bu iç konsolidasyon işlemi, grup içi organizasyonel yapıyı sadeleştirerek operasyonel verimlilik sağlamayı amaçlar. Şirket portföyündeki yapısal entegrasyon maliyet ve yönetim kolaylığı açısından önem taşır.",
+      "ts": "2026-12-16T16:01:01.526774+03:00"
+    },
+    "1712449": {
+      "analysis_points": [
+        "2025 Olağan Genel Kurul toplantısı yapıldı → rutin kurumsal süreç tamamlandı",
+        "Toplantı nisabı sağlandı → karar yeter sayısı oluştu"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "32c23a1892d411e6",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Odaş Elektrik Üretim Sanayi Ticaret A.Ş., 16.12.2026 tarihinde gerçekleştirilen 2025 Olağan Genel Kurul Toplantısı'na ilişkin hazır bulunanlar listesini yayımlamıştır. Toplantı katılım bilgileri ve pay sahipliği yapısı belgede yer almaktadır. Rutin bir kurumsal genel kurul idari işlemidir.",
+      "ts": "2026-12-16T16:01:01.526774+03:00"
+    },
+    "1712458": {
+      "analysis_points": [
+        "2026 yılı TSRS zorunlu güvence denetimi için KPMG seçildi → denetim maliyetinin finansal tablolara etkisi izlenmeli",
+        "Sürdürülebilirlik raporlama süreçleri yasal takvime uygun ilerliyor → düzenleyici uyum riski bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "07f72d322d4f80a1",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Odaş Elektrik Üretim Sanayi Ticaret A.Ş., 16.12.2026 tarihli Olağan Genel Kurul toplantısında, 2026 yılı hesap dönemi Kurumsal Sürdürülebilirlik Raporlarına Yönelik Zorunlu Güvence Denetimi için KPMG Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş.'nin seçilmesini onaylamıştır. Bu atama, TSRS standartlarına uyum kapsamında yasal zorunlulukların yerine getirilmesini sağlar. Şirketin kurumsal yönetim ve denetim süreçlerinin standartlara uygun yürütüldüğünü gösterir.",
+      "ts": "2026-12-16T16:01:01.526774+03:00"
     }
   },
-  "updated_at": "2026-12-16T14:01:06.329067+03:00",
+  "updated_at": "2026-12-16T16:01:01.526774+03:00",
   "version": 1
 }
