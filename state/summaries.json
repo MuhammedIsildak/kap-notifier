@@ -5711,8 +5711,38 @@
       "red_flags": [],
       "summary": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş., bedelsiz sermaye artırımı ile ilgili Sermaye Piyasası Kurulu (SPK) onayını duyurmuştur. Bu işlem şirketin özkaynak yapısını ve ödenmiş sermayesini etkilemektedir. Belge metni sağlanmadığından artırım oranı ve tutarı raporda yer almamaktadır.",
       "ts": "2026-12-16T13:01:07.575638+03:00"
+    },
+    "1712322": {
+      "analysis_points": [
+        "Pay oranı %11,0910'a ulaştı → Hakim ortak grubunun şirketteki kontrol gücü ve uzun vadeli stratejik bağlılığı teyit edildi",
+        "İşlem tutarı 1,5 mn TL → Şirketin piyasa değeri ve likiditesi üzerinde doğrudan bir fiyat etkisi yaratmayacak kadar düşük bir hacim"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "d851993b54259776",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "GÜRİŞ İnşaat ve Mühendislik A.Ş., 16.12.2026 tarihinde 7,60 TL ortalama fiyattan 197.598 TL nominal değerli MOGAN Enerji Yatırım Holding A.Ş. payı satın almıştır. Bu işlemle birlikte GÜRİŞ İnşaat'ın MOGAN sermayesindeki payı %11,0910 seviyesine yükselmiştir. İşlemin toplam tutarı 1.500.930 TL olarak gerçekleşmiştir.",
+      "ts": "2026-12-16T14:01:06.329067+03:00"
+    },
+    "1712337": {
+      "analysis_points": [
+        "İhraç tutarı açıklanmadı → Şirketin döviz cinsi borçluluk yapısı ve kur riski üzerindeki etkisi belirsiz",
+        "İhraç vadesi ve faiz oranı belirtilmedi → Şirketin finansman maliyeti ve nakit akış projeksiyonları için KAP ekleri izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "0bb8b010dfb3dd87",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç tutarı ve maliyetine ilişkin bilgi verilmedi"
+      ],
+      "summary": "QNB Finansal Kiralama A.Ş., yurtdışında borçlanma aracı ihracı gerçekleştirmek amacıyla SPK'ya başvuru yapmıştır. İhraç tavanı ve vadesi gibi finansal detaylar henüz açıklanmamıştır. Bu işlem, şirketin dış kaynak ihtiyacını ve borç çevirme stratejisini doğrudan etkileyecektir.",
+      "ts": "2026-12-16T14:01:06.329067+03:00"
     }
   },
-  "updated_at": "2026-12-16T13:01:07.575638+03:00",
+  "updated_at": "2026-12-16T14:01:06.329067+03:00",
   "version": 1
 }
