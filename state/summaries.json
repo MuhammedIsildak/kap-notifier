@@ -5710,8 +5710,67 @@
       "red_flags": [],
       "summary": "Odaş Elektrik Üretim Sanayi Ticaret A.Ş., 16.12.2026 tarihli Olağan Genel Kurul toplantısında, 2026 yılı hesap dönemi Kurumsal Sürdürülebilirlik Raporlarına Yönelik Zorunlu Güvence Denetimi için KPMG Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş.'nin seçilmesini onaylamıştır. Bu atama, TSRS standartlarına uyum kapsamında yasal zorunlulukların yerine getirilmesini sağlar. Şirketin kurumsal yönetim ve denetim süreçlerinin standartlara uygun yürütüldüğünü gösterir.",
       "ts": "2026-12-16T16:01:01.526774+03:00"
+    },
+    "1712460": {
+      "analysis_points": [
+        "SPK'nın ek süre talebini reddetmesi → İdari para cezası veya yönetimsel yaptırım riski doğurabilir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "8a556925ced946a0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Yatırımcı ilişkileri yönetiminde süreklilik ve mevzuat uyumunda aksama"
+      ],
+      "summary": "JANTSA Jant Sanayi ve Ticaret A.Ş., Yatırımcı İlişkileri Bölüm Yöneticisi ataması için SPK'dan ek süre talep etmiştir. Şirket, mevzuata uygun yönetici atama çalışmalarının devam ettiğini ve mevcut yöneticinin görevini sürdürdüğünü belirtmiştir.",
+      "ts": "2026-12-16T17:01:01.117473+03:00"
+    },
+    "1712483": {
+      "analysis_points": [
+        "Altera'nın 75.000.000 TL sermayesi ve Meditera'nın 119.000.000 TL sermayesi → Birleşme sonrası konsolide bilançoda özkaynak yapısında sadeleşme ve operasyonel giderlerde tasarruf beklentisi",
+        "Kolaylaştırılmış usulde birleşme → Hukuki ve finansal süreçlerin hızlanması ve maliyet avantajı sağlar"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "d41844f846334116",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Meditera Tıbbi Malzeme Sanayi ve Ticaret A.Ş., %100 bağlı ortaklığı olan Altera Medikal Sanayi ve Ticaret A.Ş.'yi devralma suretiyle kolaylaştırılmış usulde birleşme kararı almıştır. Birleşme işlemi, operasyonel verimlilik ve yönetimsel sadeleşme amacı taşımaktadır.",
+      "ts": "2026-12-16T17:01:01.117473+03:00"
+    },
+    "1712494": {
+      "analysis_points": [
+        "Kâr dağıtılmaması → Şirketin nakit pozisyonunu koruma veya yatırım finansmanı ihtiyacı olarak değerlendirilmelidir",
+        "Muhalefet şerhleri → Şirket yönetimi ile azınlık pay sahipleri arasındaki olası uyuşmazlıkların hukuki riskleri izlenmelidir"
+      ],
+      "category": "Genel Kurul",
+      "has_document": true,
+      "hash": "61ddb0e7ed132b08",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Pay sahibi Ahmet Ali Şahin tarafından gündem maddelerine muhalefet şerhi konulması"
+      ],
+      "summary": "Tuğçelik Alüminyum ve Metal Mamulleri Sanayi ve Ticaret A.Ş.'nin 2025 yılına ilişkin Olağan Genel Kurul toplantısı 02.12.2026 tarihinde yapılmıştır. Şirket, 2025 yılı net dönem kârının dağıtılmayarak geçmiş yıl kârlarına aktarılmasına karar vermiştir.",
+      "ts": "2026-12-16T17:01:01.117473+03:00"
+    },
+    "1712500": {
+      "analysis_points": [
+        "Genel kurulda alınan kararların finansal tablolara etkisi → Şirketin borçluluk ve nakit akışı yönetimi açısından faaliyet raporu detayları incelenmelidir",
+        "Özel hesap dönemi (01.06-31.05) → Sektörel dinamikler gereği nakit akışının sezonluk etkileri takip edilmelidir"
+      ],
+      "category": "Genel Kurul",
+      "has_document": true,
+      "hash": "1d86c79a2bd82add",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Beşiktaş Futbol Yatırımları Sanayi ve Ticaret A.Ş.'nin 01.06.2025-31.05.2026 özel hesap dönemine ait Olağan Genel Kurul toplantısı 16.12.2026 tarihinde gerçekleştirilmiştir. Toplantıda faaliyet raporları ve finansal tablolar onaylanmıştır.",
+      "ts": "2026-12-16T17:01:01.117473+03:00"
     }
   },
-  "updated_at": "2026-12-16T16:01:01.526774+03:00",
+  "updated_at": "2026-12-16T17:01:01.117473+03:00",
   "version": 1
 }
