@@ -1,77 +1,5 @@
 {
   "items": {
-    "1705683": {
-      "analysis_points": [
-        "Bedelsiz sermaye artırımı tescil edildi → Şirketin ödenmiş sermayesi güncellendi, hisse adetleri ve fiyatı piyasada bölünmeye uğradı"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "de0f1cb66bae72ff",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Flap Kongre Toplantı Hizmetleri Otomotiv ve Turizm A.Ş.'nin bedelsiz sermaye artırımı tescil edilmiştir. Bu işlem şirketin özkaynak yapısında nominal bir değişim yaratırken, piyasa değerini doğrudan etkileyen operasyonel bir nakit akışı yaratmaz.",
-      "ts": "2026-12-02T21:01:00.412280+03:00"
-    },
-    "1705706": {
-      "analysis_points": [
-        "Cezalı vergi tarhiyatı kaldırıldı → Şirketin nakit akışı üzerinde olası dava karşılığı riski ortadan kalktı",
-        "İstinaf süreci lehte tamamlandı → Temyiz aşaması ve olası Danıştay süreçleri takip edilmelidir"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "c44c36f646fec80a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "CASA Emtia Petrol Kimyevi ve Türevleri Sanayi ve Ticaret A.Ş.'nin 16.02.2026 tarihli açıklamasına konu olan vergi uyuşmazlığında, İstanbul Bölge İdare Mahkemesi 4. Vergi Dava Dairesi şirket lehine karar vermiştir. Cezalı vergi tarhiyatlarının kaldırılmasına hükmedilmiştir. Bu karar, şirketin nakit çıkışı yaratabilecek potansiyel bir vergi yükümlülüğünden kurtulması açısından finansal risklerin azalması yönünde olumludur.",
-      "ts": "2026-12-02T21:01:00.412280+03:00"
-    },
-    "1705708": {
-      "analysis_points": [
-        "Net kar payı 2.163.498.324 TL, ödeme tarihi 07.12.2026 → Şirketin bu tarihteki likidite ve nakit pozisyonu doğrudan azalacak",
-        "Genel kanuni yedek akçe 243.082.789 TL ayrıldı → Yasal yedekler artarken özkaynak kalemi kardan düşülerek güncellenecek"
-      ],
-      "category": "Temettü",
-      "has_document": true,
-      "hash": "b49afddb2d86297e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "2.163.498.324 TL net nakit çıkışı şirketin likidite ve net nakit/borç pozisyonunu etkileyecektir"
-      ],
-      "summary": "Oyak Çimento Fabrikaları A.Ş.'nin 02.12.2026 tarihli Olağanüstü Genel Kurulunda, geçmiş yıl karlarından 2.430.827.892 TL brüt kar payı dağıtılması ve 243.082.789 TL genel kanuni yedek akçe ayrılması kararlaştırılmıştır. Pay sahiplerine toplam 2.430.827.892 TL brüt, 2.163.498.324 TL net nakit kar payının tek seferde 07.12.2026 tarihinde ödenmesi teklifi oy çokluğuyla kabul edilmiştir. Bu yüksek tutarlı nakit temettü dağıtımı şirketin serbest nakit akışından önemli bir nakit çıkışına işaret etmektedir.",
-      "ts": "2026-12-02T21:01:00.412280+03:00"
-    },
-    "1705709": {
-      "analysis_points": [
-        "Toplam alım bedeli 8.833.864.400 TL → Emlak Konut'un kısa vadeli nakit çıkışı ve fonlama maliyeti artabilir",
-        "Payların %75'i üç GYO'ya devredildi → Emlak Konut'un nihai payı %5'e düşerek konsolide edilecek risk ve proje maliyeti paylaştırıldı"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "6b9329c3391ca98c",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "8.833.864.400 TL tutarındaki büyük nakit/finansman çıkışının şirket likiditesine ve borçlanma ihtiyacına etkisi izlenmelidir"
-      ],
-      "summary": "Emlak Konut GYO, TOKİ ile imzaladığı protokol kapsamında İstanbul Başakşehir Mahmutbey'deki 195.736,34 m²'lik taşınmazların %80 payını 8.833.864.400 TL bedelle satın almıştır. Bu tutarın %75'lik kısmı Ziraat GYO, Halk GYO ve Vakıf GYO'ya eşit olarak (%25'er) devredilmiş; nihai paylar Emlak Konut %5, TOKİ %20 ve üç kamu GYO'su %25'er olarak belirlenmiştir. İşlem, büyük ölçekli bir gayrimenkul portföy edinimi ve kamusal GYO'lar arası iş birliği içermektedir.",
-      "ts": "2026-12-02T21:01:00.412280+03:00"
-    },
-    "1705723": {
-      "analysis_points": [
-        "Sigorta 1 yıl süreyle yenilendi → Kurumsal yönetim uyum kriteri karşılandı, finansal tabloya maddi bir etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "44c0e1d94e90cf4e",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Oyak Çimento Fabrikaları A.Ş., SPK Kurumsal Yönetim İlkeleri gereğince Yönetici Sorumluluk Sigortası'nı 1 yıl süreyle yenilemiştir. Bu bildirim rutin kurumsal yönetim uygulaması niteliğindedir.",
-      "ts": "2026-12-02T21:01:00.412280+03:00"
-    },
     "1705726": {
       "analysis_points": [
         "Proje bedeli 21-22 milyon USD aralığında → döviz bazlı ciroya doğrudan katkı sağlar, kur riskine karşı doğal hedge oluşturur",
@@ -5760,8 +5688,27 @@
       "red_flags": [],
       "summary": "Doğanlar Mobilya Grubu İmalat Sanayi ve Ticaret A.Ş., 16.12.2026 tarihli yönetim kurulu kararıyla Kurumsal Yönetim Komitesi üyelerini yeniden belirlemiştir. Sitare Sezgin Komite Başkanı, Muhterem Şenel ve Aysun Vardan ise üye olarak atanmıştır. Bu idari atama rutin bir kurumsal yönetim düzenlemesidir ve şirketin operasyonel veya finansal yapısını doğrudan etkilememektedir.",
       "ts": "2026-12-16T21:00:56.761304+03:00"
+    },
+    "1712832": {
+      "analysis_points": [
+        "Bağımsız denetçi görüş vermekten kaçındı → 30 Eylül 2026 tarihli konsolide finansal tabloların doğruluğu ve varlık/yükümlülük yapısı güvence altında değil, finansal risk analizi yapılamıyor",
+        "Yönetim 1 Ekim 2026'da TMSF'ye devredildi ve eski yönetim için adli süreç devam ediyor → Bankanın kredi değerliliği, fonlama maliyetleri ve ana para piyasası erişimi doğrudan olumsuz etkilenir, likidite stres testi uygulanmalı",
+        "Emre Tezmen'in %95 payına TMSF tarafından el konuldu → Ortaklık yapısındaki belirsizlik ve hukuki süreçler nedeniyle olası bir sermaye artırımı veya ana ortak destek mekanizması askıya alınmıştır"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "69ee0d50a134bda2",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "BDDK'nın 30 Eylül 2026 tarihli ve 11578 sayılı kararı ile TMSF'nin yönetime el koyması",
+        "Bağımsız denetçinin 30 Eylül 2026 tarihli finansal tablolar için 'Sonuç Bildirmekten Kaçınma' görüşü vermesi",
+        "Eski yönetim hakkında devam eden adli süreçler ve cari yönetim tarafından önceki dönem işlemlerine ilişkin değerlendirmelerin tamamlanmamış olması"
+      ],
+      "summary": "Tera Yatırım Bankası A.Ş.'nin 30 Eylül 2026 tarihli konsolide finansal raporuna ilişkin bağımsız denetim raporunda, BDDK ve TMSF kararları doğrultusunda bankada yönetim ve ortaklık haklarına müdahale edildiği duyuruldu. Emre Tezmen'in %95 ve Oğuz Tezmen'in %0,01 oranındaki paylarına ilişkin temettü dışındaki ortaklık hakları Tasarruf Mevduatı Sigorta Fonu (TMSF) tarafından kullanılmaya başlandı ve yönetim 1 Ekim 2026 itibarıyla TMSF atanan yönetim kuruluna devredildi. Eski yönetim hakkındaki adli süreçler ve denetim kısıtları nedeniyle bağımsız denetçi şirketin 30 Eylül 2026 tarihli ara dönem konsolide finansal tabloları hakkında \"Sonuç Bildirmekten Kaçınma\" (olumsuz/görüş vermekten kaçınma) raporu düzenledi.",
+      "ts": "2026-12-16T23:00:56.188265+03:00"
     }
   },
-  "updated_at": "2026-12-16T21:00:56.761304+03:00",
+  "updated_at": "2026-12-16T23:00:56.188265+03:00",
   "version": 1
 }
