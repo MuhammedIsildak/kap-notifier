@@ -152,8 +152,189 @@
         "source": "GOODYEAR LASTİKLERİ TÜRK ANONİM ŞİRKETİ.pdf"
       },
       "ts": "2026-12-15T19:01:02.317001+03:00"
+    },
+    "1712669": {
+      "hash": "79f6b890a64b5f8d",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99301a27ebc1f162a65"
+        ],
+        "current": "AA+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+        "outlook": "Pozitif",
+        "previous": "",
+        "red_flags": [
+          "Net borçluluğun görece yatay seyretmesine rağmen, azalan kârlılığa bağlı olarak finansal kaldıraç ve karşılama göstergelerindeki bozulma.",
+          "Ağırlıklı olarak uzun vadeli finansman yapısıyla desteklenen yüksek likidite rezervleri ve pozitif operasyonel nakit akışları."
+        ],
+        "source": "PEGASUS HAVA TAŞIMACILIĞI A.Ş..pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712670": {
+      "hash": "aff277a0cb79b6bc",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a27e7ac9375ca9"
+        ],
+        "current": "AA- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "KİLER HOLDİNG ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "AA (tr)",
+        "red_flags": [
+          "Çeyreği itibarıyla faaliyetlerden kaynaklanan nakit akışı (CFO) ve faaliyetlerden serbest nakit akışının (FOCF) negatif olması."
+        ],
+        "source": "KİLER HOLDİNG ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712672": {
+      "hash": "d3c7e4d94d31576f",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99401a27e798a945c75"
+        ],
+        "current": "AA- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "AA (tr)",
+        "red_flags": [],
+        "source": "KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712674": {
+      "hash": "1c7ce5693fbbb374",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a27e7804ce591d"
+        ],
+        "current": "BB (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: B+ / (Negatif)",
+          "Kısa vadeli ulusal: J3 (tr) / (Negatif)"
+        ],
+        "entity": "KORTEKS MENSUCAT SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BB+ (tr)",
+        "red_flags": [
+          "Yüksek borçluluğun finansal kaldıraç profilini baskı altına alması ve yeniden yapılandırma ihtiyacına neden olması."
+        ],
+        "source": "KORTEKS MENSUCAT SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712676": {
+      "hash": "727c25245f8b3918",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a27e7f4de45a79"
+        ],
+        "current": "BB (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: B+ / (Negatif)",
+          "Kısa vadeli ulusal: J3 (tr) / (Negatif)"
+        ],
+        "entity": "DURUKAN ŞEKERLEME SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BBB- (tr)",
+        "red_flags": [],
+        "source": "DURUKAN ŞEKERLEME SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712688": {
+      "hash": "270ae12eda2ca13f",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99301a27f77162b3b19"
+        ],
+        "current": "AA- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "KİLER HOLDİNG ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "AA (tr)",
+        "red_flags": [
+          "Çeyreği itibarıyla faaliyetlerden kaynaklanan nakit akışı (CFO) ve faaliyetlerden serbest nakit akışının (FOCF) negatif olması."
+        ],
+        "source": "Kiler Holding JCR Eurasia Rating Bildirim Formu 2026.pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712770": {
+      "hash": "0137c08fe4b6fddf",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99301a27f728d8c3a98"
+        ],
+        "current": "AA- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "AA (tr)",
+        "red_flags": [],
+        "source": "jcrer_Kiler GYO_SPK-KAP_bildirim_draft_2026.pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712772": {
+      "hash": "eedc16f0560c1a9d",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a27e2b062a57fd",
+          "4028328da1fcbb9e01a27e2b064157fe"
+        ],
+        "current": "AA+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+        "outlook": "Pozitif",
+        "previous": "",
+        "red_flags": [
+          "Net borçluluğun görece yatay seyretmesine rağmen, azalan kârlılığa bağlı olarak finansal kaldıraç ve karşılama göstergelerindeki bozulma.",
+          "Ağırlıklı olarak uzun vadeli finansman yapısıyla desteklenen yüksek likidite rezervleri ve pozitif operasyonel nakit akışları."
+        ],
+        "source": "JCR - EN.pdf"
+      },
+      "ts": "2026-12-16T19:01:01.684678+03:00"
     }
   },
-  "updated_at": "2026-12-16T18:01:00.699077+03:00",
+  "updated_at": "2026-12-16T19:01:01.684678+03:00",
   "version": 1
 }

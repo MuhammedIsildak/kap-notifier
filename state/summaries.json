@@ -1,120 +1,5 @@
 {
   "items": {
-    "1705480": {
-      "analysis_points": [
-        "360.000.000 TL sermayeden 73.202.900 TL sermaye temsil edildi → erteleme nedeniyle nisap aranmadı, kararlar oy çokluğuyla alındı",
-        "Net kâr dağıtılmayıp geçmiş yıl karlarına aktarıldı → dağıtılabilir nakit temettü akışı gerçekleşmeyecek"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "eb60ce85a5426b7d",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "2025 yılı net kârının ortaklara dağıtılmayarak geçmiş yıl karlarına aktarılması nakit temettü verimini sıfırlamaktadır"
-      ],
-      "summary": "Tuğçelik Alüminyum ve Metal Mamulleri Sanayi ve Ticaret A.Ş., ilk toplantıda nisap sağlanamaması nedeniyle 02.12.2026 tarihinde 2. Olağan Genel Kurul toplantısını gerçekleştirmiştir. Toplantıda 2025 yılı finansal tabloları onaylanmış, yönetim kurulu ibra edilmiş ve 2025 yılı net dönem kârının dağıtılmayarak geçmiş yıl karlarına aktarılmasına karar verilmiştir.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
-    "1705484": {
-      "analysis_points": [
-        "İhrac tavanı 3 mld TL → TL cinsinden önemli kaynak temini, mevcut TL likiditesini destekler (vade, kupon, ihrac fiyatı belgede belirtilmemiş → maliyet ve nakit akışı etkisi hesaplanamıyor, SPK onayı ve ihrac koşulları beklenmeli)",
-        "Farklı vadelerde ihraç → vade profili yönetimi esnekliği",
-        "Münhasıran yetkili yatırım kuruluşu Türkiye Emlak Katılım Bankası → dağıtım kanalı garantili, talep riski azalır"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "ed7e2bfbf8ac3895",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Alternatif Finansal Kiralama A.Ş., Emlak Varlık Kiralama A.Ş. aracılığıyla yurt içinde 3.000.000.000 TL nominal değerde, farklı vadelerde kira sertifikası ihracı kararı almıştır. Şirket fon kullanıcısı, Türkiye Emlak Katılım Bankası münhasıran yetkili yatırım kuruluşu olacak.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
-    "1705485": {
-      "analysis_points": [
-        "İhrac tavanı 20 mn USD/EUR → şirketin yabancı kaynaklı finansman çeşitliliği artar, döviz cinsinden nakit girişi beklentisi (tutar, vade, kupon ve ihrac fiyatı belgede belirtilmemiş → maliyet ve nakit akışı etkisi hesaplanamıyor, SPK onayı ve ihrac koşulları beklenmeli)",
-        "Farklı vadelerde ihraç → vade profili uzatma imkanı, yeniden finansman riskinin dağıtılması",
-        "Emlak VKŞ aracılığıyla sukuk yapısı → katılım finansmanı kanalı, konvensiyonel borçlanmaya alternatif"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "63fb829d8562ec0c",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Alternatif Finansal Kiralama A.Ş., Emlak Varlık Kiralama A.Ş. aracılığıyla yurt dışında 20.000.000 USD/EUR nominal değerde, farklı vadelerde kira sertifikası ihracı kararı almıştır. Şirket fon kullanıcısı olacak, SPK'ya başvuru yapılacaktır.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
-    "1705487": {
-      "analysis_points": [
-        "SPK onayı alındı → ihraç tutarı, kupon oranı ve vade koşulları netleştiğinde döviz borç servisi maliyeti hesaplanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "e9405f97cf05023f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Vestel Elektronik Sanayi ve Ticaret A.Ş., yurt dışı tahvil (Eurobond) ihracı için Sermaye Piyasası Kurulu'ndan (SPK) onay almıştır. Bu gelişme, şirketin döviz cinsinden borçlanma ve uluslararası piyasalardan uzun vadeli likidite sağlama sürecinde kritik bir aşamadır.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
-    "1705518": {
-      "analysis_points": [
-        "Yönetim kurulu başkan ve vekili aile üyelerinden oluşuyor → kurumsal yönetimde bağımsız denetim/denge açısından izlenmesi gereken yapı, mali tabloya doğrudan etkisi yok",
-        "Rutin görev dağılımı → kredi profili, borç yapısı veya nakit akışı üzerinde anlık etkisi yok"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "642f160746c93a80",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Tuğçelik Alüminyum A.Ş., 2 Aralık 2026 tarihli Olağan Genel Kurul sonrası Mehmet Nergiz'i Yönetim Kurulu Başkanı, Burak Nergiz'i Başkan Vekili olarak atamıştır. Aile içi yönetim yapısı devam etmektedir.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
-    "1705538": {
-      "analysis_points": [
-        "Satın alma tutarı 10,1 mn USD → brüt borç stoğunda azalma, faiz giderinde yıllık ~kupon oranı kadar tasarruf (kupon oranı belgede belirtilmemiş → tam etki hesaplanamıyor, KAP ekine bakılmalı)",
-        "İşlem 100,80 fiyatından (parın üstünde) → yeniden yapılandırma veya indirimli satın alma değil, rutin borç yönetimi",
-        "Vade 2029 → yakın vadeli ödeme yükümlülüğü yok, likidite üzerindeki etki 10,1 mn USD tek seferlik çıkış"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "9268eb91dc391541",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Türk Telekomünikasyon A.Ş., 2 Aralık 2026 tarihinde 2029 vadeli Eurobond (ISIN: XS2820499619) nominal 10.000.000 USD değerinde 100,80 fiyatından satın almıştır. Kupon tahakkuku dahil toplam ödeme 10.108.680,56 USD gerçekleşmiştir. İşlem, şirketin açık piyasada kendi borcunu geri almasıdır.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
-    "1705546": {
-      "analysis_points": [
-        "İhraç tutarı ve vadesi açıklanmadı → fonlama maliyeti ve vade yapısı belirsiz, ihraç belgesi beklenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "642d79f709f7a4f9",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Emlak Varlık Kiralama A.Ş. yurt içinde kira sertifikası ihracına ilişkin yönetim kurulu kararı almıştır. Bu bildirim rutin bir ihraç tavanı hazırlığı niteliğinde olup, şirketin borçlanma araçları yoluyla likidite temin etme hamlesini gösterir.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
-    "1705547": {
-      "analysis_points": [
-        "Belge metni yok → ihrac tavanı, vade, kupon ve para birimi bilgisi yok → etki hesaplanamıyor, KAP'te tam bildirim ve SPK onayı beklenmeli",
-        "Alternatif Finansal Kiralama'nın yurt dışı ihracı (1705485) ile aynı VKŞ üzerinden → 20 mn USD/EUR tavanı bu şirket için de geçerli olabilir, doğrulama gerekir"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "6f00ff4afc888773",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Emlak Varlık Kiralama A.Ş., yurt dışında kira sertifikası ihracı için yönetim kurulu kararı alındığını bildirmiştir. Belge metni sağlanmadığı için tutar, vade ve koşullar belirlenememiştir.",
-      "ts": "2026-12-02T18:01:05.732604+03:00"
-    },
     "1705589": {
       "analysis_points": [
         "Kira süresi 25 yıl ve ihale KAPEX LLC uhdesinde tamamlandı → Özbekistan'daki tesis yatırımının inşaat takvimi ve capex bütçesi izlenmelidir",
@@ -5745,8 +5630,267 @@
       ],
       "summary": "Durukan Şekerleme Sanayi ve Ticaret A.Ş., iki ayrı bankaya olan toplam 62.462.564 TL tutarındaki kredi geri ödemelerinde gecikme yaşandığını duyurmuştur. Şirket, sürecin henüz yasal takip aşamasında olmadığını ve bankalarla görüşmelerin sürdüğünü belirtmiştir.",
       "ts": "2026-12-16T18:01:00.699077+03:00"
+    },
+    "1712642": {
+      "analysis_points": [
+        "Yatırımın tamamlanma oranı ve güncel bütçesi açıklanmadı → 2026-2027 dönemi CAPEX projeksiyonları için ek açıklama beklenmelidir",
+        "GES yatırımının enerji maliyetlerine etkisi → Üretim maliyetlerinde beklenen tasarruf oranı (baz puan) yatırımın geri dönüş süresini belirleyecektir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "8da77717f114fe00",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Europap Tezol Kağıt Sanayi ve Ticaret A.Ş., 14.08.2025 tarihli Güneş Enerjisi Santrali (GES) yatırımına ilişkin güncel bir açıklama yapmıştır. Yatırımın güncel durumu ve finansal etkileri belgede detaylandırılmamıştır.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712652": {
+      "analysis_points": [
+        "Bağımsız üye adaylığı → SPK kurumsal yönetim tebliği uyum süreci kapsamında rutin bir işlemdir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "9bd5615bf5f0ceba",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "A1 Capital Yatırım Menkul Değerler A.Ş.'de bağımsız yönetim kurulu üyesi adayı Ali İhsan Şahin'in bağımsızlık beyanı sunulmuştur. Bildirim, kurumsal yönetim ilkeleri gereği yapılan rutin bir adaylık sürecini içermektedir.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712662": {
+      "analysis_points": [
+        "Ceza tutarı açıklanmadı → Etki hesaplanamıyor, KAP ekindeki ceza tebligatı incelenmelidir",
+        "Cezanın gerekçesi (kamuyu aydınlatma eksikliği vb.) → Şirketin kurumsal yönetim ilkelerine uyum performansı değerlendirilmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "3f13244b13a2f494",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Regülasyon uyum riski"
+      ],
+      "summary": "Girişim Elektrik Sanayi Taahhüt ve Ticaret A.Ş. hakkında Sermaye Piyasası Kurulu tarafından idari para cezası uygulandığı bildirilmiştir. Belge metninde ceza tutarı ve gerekçesi belirtilmemiştir.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712666": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri fonksiyonunda değişiklik → Şirketin kurumsal iletişim ve şeffaflık süreçlerinde operasyonel süreklilik izlenmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "752109e35252dfe2",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Ticaret A.Ş. bünyesinde Yatırımcı İlişkileri Yöneticisi olarak Ayşe Ata görevlendirilmiştir. Bu, rutin bir idari atama işlemidir.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712669": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not AA+ (tr) ve görünüm Pozitif → not artışı potansiyeli korunuyor, finansman maliyetleri olumlu etkilenebilir",
+        "Uzun vadeli uluslararası not BB (Durağan) → döviz bazlı borçlanma maliyetleri ve ülke risk primi seviyesine bağlı kalmaya devam ediyor",
+        "Kısa vadeli ulusal not J1+ (tr) / Durağan → kısa vadeli borç servis kapasitesi güçlü kalmayı sürdürüyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "79f6b890a64b5f8d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Net borçluluğun görece yatay seyretmesine rağmen azalan kârlılığa bağlı olarak finansal kaldıraç ve karşılama göstergelerinde bozulma",
+        "Ağırlıklı olarak uzun vadeli finansman yapısıyla desteklenen yüksek likidite rezervleri ve pozitif operasyonel nakit akışları"
+      ],
+      "summary": "JCR Avrasya, 16.12.2026 tarihinde PEGASUS HAVA TAŞIMACILIĞI A.Ş.'nin uzun vadeli ulusal kredi notunu AA+ (tr) olarak teyit ederken görünümü Pozitif belirlemiştir. Uzun vadeli uluslararası not BB (Durağan), kısa vadeli ulusal not ise J1+ (tr) (Durağan) olarak açıklanmıştır. Bu değerlendirme, yüksek likidite rezervleri ve pozitif operasyonel nakit akışlarına rağmen azalan kârlılığa bağlı olarak finansal kaldıraç ve karşılama göstergelerinde bozulma riski barındırması açısından kredi profili için önem taşımaktadır.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712670": {
+      "analysis_points": [
+        "CFO ve FOCF negatif → Şirketin operasyonel nakit yaratma kapasitesinin borç ödeme takvimini karşılamada yetersiz kaldığı izlenmelidir",
+        "Negatif görünüm → Kredi notunun daha da düşme riski taşıdığını gösterir",
+        "Uluslararası not BB/Durağan → Finansal borçların çevrilmesinde maliyet artışı ve likidite baskısı izlenmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "aff277a0cb79b6bc",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Negatif faaliyet nakit akışı (CFO)",
+        "Negatif serbest nakit akışı (FOCF)",
+        "Negatif görünüm"
+      ],
+      "summary": "JCR Avrasya, Kiler Holding A.Ş.'nin uzun vadeli ulusal kredi notunu AA (tr) seviyesinden AA- (tr) seviyesine indirmiş ve görünümü Negatif olarak belirlemiştir. Not indirimi, faaliyetlerden nakit akışının negatif seyretmesi ile ilişkilendirilmiştir.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712671": {
+      "analysis_points": [
+        "Kolaylaştırılmış usulde birleşme → Hukuki ve operasyonel süreçlerin hızlanması, maliyet tasarrufu sağlar",
+        "Altera'nın 75 milyon TL sermayesi → Meditera'nın konsolide finansallarına etkisi, operasyonel giderlerdeki sadeleşme ile takip edilmeli",
+        "İmtiyazlı pay yapısı → Birleşme sonrası yönetim kontrolünde bir değişiklik öngörülmüyor, mevcut imtiyazlar korunmaktadır"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "c8270aa5213968b9",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Meditera Tıbbi Malzeme Sanayi ve Ticaret A.Ş., %100 bağlı ortaklığı olan Altera Medikal Sanayi ve Ticaret A.Ş.'yi devralmak suretiyle kolaylaştırılmış usulde birleşme kararı almıştır. İşlem, operasyonel verimliliği artırmak ve grup içi yapılandırmayı sadeleştirmek amacıyla gerçekleştirilmektedir. Birleşme sonrası Meditera'nın hukuki varlığı devam edecektir.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712672": {
+      "analysis_points": [
+        "AA- (tr) seviyesine not indirimi → Şirketin borçlanma maliyetlerinde marjinal artışa neden olabilir",
+        "Stabil görünüm → Kredi profilinin mevcut seviyede korunacağı beklentisini yansıtır",
+        "Uluslararası not BB/Durağan → Döviz bazlı borçlanma maliyetlerinin takibi gereklidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "d3c7e4d94d31576f",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Not indirimi"
+      ],
+      "summary": "JCR Avrasya, Kiler Gayrimenkul Yatırım Ortaklığı A.Ş.'nin uzun vadeli ulusal kredi notunu AA (tr) seviyesinden AA- (tr) seviyesine indirmiştir. Görünüm Stabil olarak korunmuştur.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712673": {
+      "analysis_points": [
+        "Sözleşme kapsamındaki personel sayısı ve zam oranı açıklanmadı → Bankanın 2027 personel giderleri bütçesi, mutabakat sonrası netleşecek"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "b21c350570beda21",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Personel maliyetlerinde enflasyon üzeri artış riski"
+      ],
+      "summary": "Yapı ve Kredi Bankası A.Ş. ile BASİSEN arasında 22. Dönem Toplu İş Sözleşmesi görüşmeleri başladı. Sözleşme, bankanın personel giderleri ve sendikal haklar üzerinde belirleyici olacaktır.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712674": {
+      "analysis_points": [
+        "Yeniden yapılandırma ihtiyacı → Nakit akışının borç servisini karşılamada yetersiz kaldığını gösterir",
+        "Not indirimi → Mevcut kredi limitlerinin daralmasına ve faiz yükünün artmasına neden olur",
+        "Finansal kaldıraç baskısı → Özkaynak kârlılığını düşürerek finansal kırılganlığı artırır"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "1c7ce5693fbbb374",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Yüksek finansal kaldıraç",
+        "Yeniden yapılandırma ihtiyacı",
+        "Negatif görünüm"
+      ],
+      "summary": "JCR Avrasya, Korteks Mensucat Sanayi ve Ticaret A.Ş.'nin uzun vadeli ulusal kredi notunu BB+ (tr) seviyesinden BB (tr) seviyesine indirmiş ve görünümü Negatif olarak belirlemiştir. Not indirimi, yüksek borçluluk seviyesinin yarattığı finansal baskı ve yeniden yapılandırma ihtiyacına dayandırılmıştır.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712676": {
+      "analysis_points": [
+        "Notun BB (tr) seviyesine gerilemesi → Kredi sözleşmelerindeki 'covenant' maddelerinin tetiklenme riski artar",
+        "Negatif görünüm → Finansal borçların yeniden yapılandırılması veya ek teminat ihtiyacı doğabilir",
+        "Uluslararası not B+/Negatif → Dış finansmana erişim maliyetlerinde belirgin artışa yol açar"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "727c25245f8b3918",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Notun yatırım yapılabilir seviyenin altına inmesi",
+        "Negatif görünüm"
+      ],
+      "summary": "JCR Avrasya, Durukan Şekerleme Sanayi ve Ticaret A.Ş.'nin uzun vadeli ulusal kredi notunu BBB- (tr) seviyesinden BB (tr) seviyesine indirmiş ve görünümü Negatif olarak belirlemiştir. Not indirimi, şirketin kredi profilindeki zayıflamayı yansıtmaktadır.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712680": {
+      "analysis_points": [
+        "İşletme sermayesi için ayrılan 295 milyon TL → Şirketin kısa vadeli borç çevirme kapasitesinin zayıflığına işaret edebilir, nakit akış tablosu izlenmeli",
+        "Yeni yatırımlar için ayrılan 436,7 milyon TL → Yatırımların getiri oranları (yield) ve portföye katkısı, şirketin net aktif değer artış hızı ile kıyaslanmalı",
+        "Rüçhan hakkı kullanım fiyatı 1,00 TL → Piyasa fiyatı ile olan iskonto oranı, bedelliye katılım iştahını ve nakit girişinin kesinliğini belirleyecektir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "92b36cede5da7201",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Portföyde yoğunlaşma riski ve gelir üreten varlık hacmindeki azalma",
+        "Net fonun %36,4 gibi yüksek bir kısmının işletme sermayesi ve kredi ödemelerine ayrılması",
+        "Gayrimenkul satış hızının belirsizliği nedeniyle nakit akışında öngörülebilirlik kaybı"
+      ],
+      "summary": "Şeker Gayrimenkul Yatırım Ortaklığı A.Ş., 813.555.283 TL nominal değerli payların ihracı ile %100 oranında bedelli sermaye artırımı kararı almıştır. Elde edilecek 809,6 milyon TL net fonun %54'ü yeni yatırımlara, %36,4'ü işletme sermayesine ve %9,6'sı mevcut yatırımların finansmanına ayrılacaktır. Şirket, Şeker Kule'nin konuta dönüşümü sonrası azalan gelir üreten varlık hacmini ve likidite ihtiyacını bu kaynakla dengelemeyi hedeflemektedir.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712685": {
+      "analysis_points": [
+        "Şube kapatma maliyeti ve personel çıkış tazminatları açıklanmadı → 2026 sonu faaliyet giderlerinde (OPEX) marjinal bir düşüş beklenebilir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "57e4d978f112e2ff",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Deniz Yatırım Menkul Kıymetler A.Ş., Eskişehir şubesinin faaliyetlerini sonlandırdığını duyurdu. İşlem, şirketin operasyonel ağını daraltan rutin bir şube kapatma kararıdır.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712688": {
+      "analysis_points": [
+        "CFO ve FOCF negatif → İşletme sermayesi döngüsündeki bozulma borç çevirme kapasitesini zayıflatır",
+        "Not indirimi ve negatif görünüm → Banka kredilerinde maliyet artışı ve teminat taleplerinde sıkılaşma beklenebilir",
+        "Uluslararası not BB/Durağan → Yabancı para cinsinden borçlanma maliyetlerinde artışa neden olur"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "270ae12eda2ca13f",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Negatif faaliyet nakit akışı (CFO)",
+        "Negatif serbest nakit akışı (FOCF)",
+        "Negatif görünüm ile not indirimi"
+      ],
+      "summary": "JCR Avrasya, Kiler Holding A.Ş.'nin uzun vadeli ulusal kredi notunu AA (tr) seviyesinden AA- (tr) seviyesine indirmiş ve görünümü Negatif olarak belirlemiştir. Not indirimi, şirketin faaliyetlerden nakit akışının (CFO) ve serbest nakit akışının (FOCF) negatif seyretmesi nedeniyle gerçekleşmiştir.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712770": {
+      "analysis_points": [
+        "Not indirimi → Şirketin borçlanma maliyetleri ve kredi limitleri üzerinde olumsuz baskı oluşturabilir",
+        "AA (tr) -> AA- (tr) → Kredi notundaki bir kademelik düşüş, şirketin finansal risk profilindeki zayıflamayı yansıtmaktadır"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "0137c08fe4b6fddf",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Avrasya, Kiler Gayrimenkul Yatırım Ortaklığı A.Ş.'nin kredi notunu AA (tr) seviyesinden AA- (tr) seviyesine indirmiştir. Görünüm Stabil olarak korunmuştur.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
+    },
+    "1712772": {
+      "analysis_points": [
+        "Finansal kaldıraç göstergeleri → Kârlılık marjlarındaki daralma devam ederse, borç çevirme oranları üzerindeki baskı artabilir",
+        "Likidite rezervleri → Uzun vadeli finansman yapısı, operasyonel nakit akışındaki dalgalanmalara karşı tampon görevi görüyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "eedc16f0560c1a9d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Azalan kârlılığa bağlı olarak finansal kaldıraç ve karşılama göstergelerinde bozulma",
+        "Net borçluluğun görece yatay seyretmesi"
+      ],
+      "summary": "JCR Avrasya, Pegasus Hava Taşımacılığı A.Ş.'nin kredi notunu AA+ (tr) olarak teyit etmiş ve görünümü Pozitif olarak belirlemiştir. Şirketin güçlü likidite rezervleri ve operasyonel nakit akışı notu destekleyen temel unsurlar olarak vurgulanmıştır.",
+      "ts": "2026-12-16T19:01:01.684678+03:00"
     }
   },
-  "updated_at": "2026-12-16T18:01:00.699077+03:00",
+  "updated_at": "2026-12-16T19:01:01.684678+03:00",
   "version": 1
 }
