@@ -5900,8 +5900,22 @@
       ],
       "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., Çin'in Sichuan eyaletinde faaliyet gösteren kamu sermayeli Sichuan Port & Shipping Investment Group'un iştiraki SPSI Cloud Port Development Group Co., Ltd. ile stratejik iş birliğine yönelik bir Mutabakat Zaptı (MoU) imzalamıştır. Belgede sözleşme tutarı, finansal büyüklük veya taahhüt edilen hacim yer almamaktadır. Bu durum, anlaşmanın operasyonel ve finansal etkisinin şimdilik ölçülemediğini göstermektedir.",
       "ts": "2026-12-17T13:01:07.612059+03:00"
+    },
+    "1713077": {
+      "analysis_points": [
+        "Belgede finansal büyüklük veya hedef tutar açıklanmadı → strateji belgesinin detayları için KAP ekindeki sunum incelenmeli",
+        "İhracat odaklı büyüme stratejisi sunuldu → 2030 hedeflerine ilişkin kapasite veya yatırım bütçesi rakamları raporda yer alıyor mu kontrol edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "d8c3f8940df8675e",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kuzey Boru A.Ş., 'Kuzey Rotası 2030 – İhracat Odaklı Büyüme Stratejisi' konulu analist toplantı sunumunun kurumsal internet sitesinde yayımlandığını 17.12.2026 tarihinde bildirmiştir. Açıklanan herhangi bir finansal tutar, yatırım kararı veya sözleşme bedeli bulunmamaktadır. Bu durum rutin yatırımcı ilişkileri ve bilgilendirme faaliyetidir.",
+      "ts": "2026-12-17T14:00:54.585023+03:00"
     }
   },
-  "updated_at": "2026-12-17T13:01:07.612059+03:00",
+  "updated_at": "2026-12-17T14:00:54.585023+03:00",
   "version": 1
 }
