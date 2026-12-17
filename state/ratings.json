@@ -1,26 +1,5 @@
 {
   "items": {
-    "1706263": {
-      "hash": "32329c4aab6fbef7",
-      "info": {
-        "action": "Temerrüt",
-        "agency": "JCR Avrasya",
-        "attachments": [
-          "4028328da1fcbb9e01a23ba42ef672d3"
-        ],
-        "current": "D (tr)",
-        "details": [
-          "Uzun vadeli uluslararası: D D",
-          "Kısa vadeli ulusal: D (tr) D (tr)"
-        ],
-        "entity": "TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu",
-        "outlook": "Temerrüt",
-        "previous": "CCC (tr)",
-        "red_flags": [],
-        "source": "TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu.pdf"
-      },
-      "ts": "2026-12-03T19:01:00.593790+03:00"
-    },
     "1706486": {
       "hash": "9129c2f8eaca3465",
       "info": {
@@ -377,6 +356,6 @@
       "ts": "2026-12-17T09:00:59.466956+03:00"
     }
   },
-  "updated_at": "2026-12-17T19:00:56.804918+03:00",
+  "updated_at": "2026-12-17T20:00:58.521156+03:00",
   "version": 1
 }
