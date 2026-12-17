@@ -1,50 +1,5 @@
 {
   "items": {
-    "1706320": {
-      "analysis_points": [
-        "Fon kullanım raporu kabul edildi → fonların kısa vadeli borç ödemesinde mi yoksa işletme sermayesinde mi kullanılacağı KAP ekindeki rapordan kontrol edilmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "6e14e37b2435393e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Fon kullanım raporundaki projelere tahsis edilen nakit tutarları metinde belirtilmedi"
-      ],
-      "summary": "VİKİNG KAĞIT VE SELÜLOZ A.Ş., 26.11.2026 tarihli tahsisli sermaye artırımına ilişkin fon kullanım yeri raporunun 03.12.2026 tarihli Yönetim Kurulu kararıyla kabul edildiğini duyurdu. SPK Pay Tebliği'nin 33. Maddesi kapsamında hazırlanan rapor, elde edilecek fonların şirketin finansal yapısında hangi alanda kullanılacağını göstermesi açısından kritik önemdedir. Belgede fonun tahsis edileceği spesifik tutar veya proje detayları metin içinde yer almamaktadır.",
-      "ts": "2026-12-03T20:01:00.363258+03:00"
-    },
-    "1706369": {
-      "analysis_points": [
-        "Tahsisli sermaye tutarı ve fiyatı açıklanmadı → mevcut pay sahiplerindeki seyreltme oranı SPK onayından sonra netleşecek"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": false,
-      "hash": "53736fffed2d40ca",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Tahsisli sermaye artırımının tutarı ve ihraç fiyatı bildirimde açıklanmadı"
-      ],
-      "summary": "VİKİNG KAĞIT VE SELÜLOZ A.Ş., tahsisli sermaye artırımına ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirdi. 03.12.2026 tarihinde yapılan bu açıklama, şirketin özkaynak yapısını güçlendirme ve finansman sağlama hamlesi olarak önem taşımaktadır. Tahsisli sermaye artışının tutarı ve kimlere yapılacağı sürecin mali etkisini belirleyecektir.",
-      "ts": "2026-12-03T20:01:00.363258+03:00"
-    },
-    "1706371": {
-      "analysis_points": [
-        "İhraç tavanı limiti belirtilmedi → SPK onayından sonra çıkacak toplam borçlanma sınırı bankanın bilanço büyüklüğüne oranlanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "94deef5d00e81666",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tavanı limiti ve borçlanma aracının türü açıklanmadı"
-      ],
-      "summary": "ŞEKERBANK T.A.Ş., borçlanma aracı ihraç edilmesi amacıyla 03.12.2026 tarihinde Sermaye Piyasası Kurulu'na (SPK) ihraç tavanı başvurusunda bulundu. Banka bilançolarında fonlama çeşitliliğini artıran ve likidite yönetimi sağlayan bu başvuru, bankanın gelecekteki borçlanma maliyetleri ve vade yapısı için önem arz etmektedir. İhraç tavanı limiti ve türü bildirimde yer almamaktadır.",
-      "ts": "2026-12-03T20:01:00.363258+03:00"
-    },
     "1706403": {
       "analysis_points": [
         "Sigorta poliçesi tutarı sermayenin %25'ini aşıyor (net rakam verilmedi) → kesin prim maliyeti bilinmediği için nakit çıkışı etkisi hesaplanamıyor, maliyetler genel idari giderler içinde izlenmeli"
@@ -6009,8 +5964,52 @@
       "red_flags": [],
       "summary": "Flap Kongre Toplantı Hizmetleri Otomotiv ve Turizm A.Ş. A Grubu imtiyazlı paylar olağanüstü özel kurul sonuçlarını açıklamıştır. Bildirimde imtiyazlı pay sahiplerine ilişkin kurul işlemlerinin sonuçları paylaşılmış olup, şirketin operasyonel veya finansal yapısını doğrudan etkileyen bir tutar veya veri yer almamaktadır.",
       "ts": "2026-12-17T20:00:58.521156+03:00"
+    },
+    "1713410": {
+      "analysis_points": [
+        "Kayıtlı sermaye sistemine geçiş başvurusu güncellendi → SPK onay süreci ve olası sermaye işlemleri izlenmeli",
+        "Belgede finansal büyüklük veya tutar yer almıyor → Şirket üzerindeki doğrudan finansal etkisi belirsiz"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "d69eb003e353492c",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş., CW Solar Cell Enerji A.Ş.'nin kayıtlı sermaye sistemine geçiş başvurusuna ilişkin güncelleme açıklaması yapmıştır. Açıklamada detaylı finansal veya operasyonel veri yer almamaktadır. Sermaye sistemi değişikliği şirketin ileride yapabileceği sermaye artırımları için altyapı oluşturmaktadır.",
+      "ts": "2026-12-17T21:00:54.783505+03:00"
+    },
+    "1713411": {
+      "analysis_points": [
+        "TİS görüşmelerinde anlaşma sağlanamadı → Grev kararı veya arabuluculuk sonrası yasal süreçler takip edilmeli",
+        "İşçilik maliyeti artış oranı belirsiz → Maliyet artışının FAVÖK marjına etkisi henüz hesaplanamıyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "52c22cbe6932b6af",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Resmi arabuluculuk safhasının uyuşmazlıkla sonuçlanması"
+      ],
+      "summary": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.'nin Selüloz İş Sendikası ile yürüttüğü toplu iş sözleşmesi görüşmelerinde anlaşma sağlanamamış ve resmi arabuluculuk safhası uyuşmazlıkla sonuçlanmıştır. Bu gelişme, işçilik maliyetleri ve olası bir grev kararının operasyonel süreklilik ile nakit akışı üzerindeki olası etkileri açısından takip edilmelidir. TİS sürecinin anlaşmazlıkla sonuçlanması, ilerleyen dönemde maliyet baskısını artırabilir.",
+      "ts": "2026-12-17T21:00:54.783505+03:00"
+    },
+    "1713413": {
+      "analysis_points": [
+        "Genel Müdürlük görevine Ayhan Salih Kuşakçı atandı → Şirketin stratejik yönelimi ve olası yönetim politikası değişiklikleri izlenmeli",
+        "Tarih 18.12.2026 itibarıyla görev devri gerçekleşiyor → Operasyonel geçiş süreci takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "0c4086d78668f3c0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.'de 18.12.2026 tarihinden itibaren geçerli olmak üzere Bülent Çobanoğlu'nun yerine Ayhan Salih Kuşakçı Genel Müdür olarak atanmıştır. Atanan yöneticinin sermaye piyasaları ve finans alanındaki geçmiş deneyimleri şirketin stratejik yönelimi açısından önem taşımaktadır. Rutin bir üst düzey yönetici ataması olup doğrudan finansal risk barındırmamaktadır.",
+      "ts": "2026-12-17T21:00:54.783505+03:00"
     }
   },
-  "updated_at": "2026-12-17T20:00:58.521156+03:00",
+  "updated_at": "2026-12-17T21:00:54.783505+03:00",
   "version": 1
 }
