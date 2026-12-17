@@ -1,33 +1,5 @@
 {
   "items": {
-    "1706001": {
-      "analysis_points": [
-        "İşlem teknik ve idari güncelleme → finansal tablolara, nakit akışına veya borç servisine doğrudan etkisi bulunmuyor",
-        "SPK rehber uyumu → ilgili faaliyet başlığı altındaki yasal zorunlulukların yerine getirildiği anlamına gelir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "c141f51c1b8c372c",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türk Ekonomi Bankası A.Ş., SPK'nın 17.06.2026 tarihli ve 37/1118 sayılı kararı uyarınca Yatırım Hizmet ve Faaliyetleri ile Yatırım Kuruluşlarına İlişkin Rehber'de açılan 'G. Alım Satım Aracılığı Faaliyeti' başlığı doğrultusunda 'Kamuyu Aydınlatma Esaslarına İlişkin Duyuru' belgesini güncellemiştir. Bu bildirim teknik ve idari bir güncelleme niteliğinde olup şirketin finansal yapısında veya operasyonlarında doğrudan maddi bir değişiklik yaratmamaktadır.",
-      "ts": "2026-12-03T14:01:05.103893+03:00"
-    },
-    "1706008": {
-      "analysis_points": [
-        "Bedelli ve bedelsiz oranları metinde açıklanmadı → sermaye artırımının rüçhan hakkı kullanımı ve ortaklar üzerindeki nakit çıkışı etkisi SPK onaylı ihraç belgesinden incelenmeli",
-        "Artırılan tutar belirtilmedi → şirketin özkaynak tabanına sağlayacağı nominal ve efektif katkı finansal tablolardan takip edilmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": false,
-      "hash": "929f04a414125562",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "BURSA ÇİMENTO FABRİKASI A.Ş., bedelli ve bedelsiz sermaye artırımına ilişkin SPK onayının alındığını bildirmiştir. Bu işlem şirketin özkaynak yapısını, ödenmiş sermayesini ve hissedarlık yapısını doğrudan değiştirecektir. Analist için bu sermaye hareketi, şirketin bilanço büyüklüğünü ve fonlama yapısını izlemek adına önem taşımaktadır.",
-      "ts": "2026-12-03T15:00:59.447027+03:00"
-    },
     "1706035": {
       "analysis_points": [
         "İhraç tavanı tutarı ve koşulları metinde açıklanmadı → etki hesaplanamıyor, KAP ekindeki güncel ihraç belgesi incelenmeli"
@@ -5914,8 +5886,38 @@
       "red_flags": [],
       "summary": "Kuzey Boru A.Ş., 'Kuzey Rotası 2030 – İhracat Odaklı Büyüme Stratejisi' konulu analist toplantı sunumunun kurumsal internet sitesinde yayımlandığını 17.12.2026 tarihinde bildirmiştir. Açıklanan herhangi bir finansal tutar, yatırım kararı veya sözleşme bedeli bulunmamaktadır. Bu durum rutin yatırımcı ilişkileri ve bilgilendirme faaliyetidir.",
       "ts": "2026-12-17T14:00:54.585023+03:00"
+    },
+    "1713121": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → fonlama kapasitesine etkisi mevcut limitlerle kıyaslanarak görülmeli",
+        "İhraç tarihi ve faiz yapısı belirtilmedi → maliyet ve vade uyumu izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "61ae434ce28cff38",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı ve vadesine ilişkin detay verilmedi"
+      ],
+      "summary": "LİDER FAKTORİNG A.Ş., borçlanma aracı ihraç limitine ilişkin başvuru yapıldığını bildirmiştir. Faktoring şirketleri için fonlama kaynaklarının çeşitlendirilmesi ve borçlanma tavanının yenilenmesi likidite yönetimi açısından kritik önem taşır. Belgede ihraç tutarı veya vadesine ilişkin bilgi verilmemiştir.",
+      "ts": "2026-12-17T15:01:03.783396+03:00"
+    },
+    "1713124": {
+      "analysis_points": [
+        "Kurulu güç 2,500 MWe AC / 3,315 MWp DC → enerji maliyet tasarrufu operasyonel kârlılığa yansıtılmalı",
+        "Yatırımın toplam maliyeti ve geri dönüş süresi belirtilmedi → nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "d005b8fb25a17ab5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "OFİS YEM GIDA SANAYİ TİCARET A.Ş., Çorum Sungurlu'da kurulu 2,500 MWe AC / 3,315 MWp DC gücündeki GES projesinin kabul işlemlerinin tamamlandığını ve elektrik üretimine başladığını duyurmuştur. Bu yatırım, şirketin enerji maliyetlerini düşürerek operasyonel kârlılığa (FAVÖK) olumlu katkı sağlayabilir. Yatırımın toplam maliyeti ve yıllık getiri beklentisi belgede yer almamaktadır.",
+      "ts": "2026-12-17T15:01:03.783396+03:00"
     }
   },
-  "updated_at": "2026-12-17T14:00:54.585023+03:00",
+  "updated_at": "2026-12-17T15:01:03.783396+03:00",
   "version": 1
 }
