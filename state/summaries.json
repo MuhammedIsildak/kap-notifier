@@ -5698,8 +5698,111 @@
       ],
       "summary": "JCR Avrasya, Durukan Şekerleme Sanayi ve Ticaret A.Ş.'nin kredi notunu BBB- (tr) seviyesinden BB (tr) seviyesine indirmiş ve görünümü Negatif olarak belirlemiştir. Uzun vadeli uluslararası not B+ (Negatif), kısa vadeli ulusal not ise J3 (tr) (Negatif) olarak teyit edilmiştir. Bu not indirimi, şirketin kredi profilinde bozulmaya işaret etmekte olup borçlanma maliyetlerini doğrudan yukarı yönlü etkileyebilir.",
       "ts": "2026-12-17T09:00:59.466956+03:00"
+    },
+    "1712868": {
+      "analysis_points": [
+        "Sermaye 13 katına çıkarıldı → Şirketin özkaynak yapısı ve bedelsiz potansiyeli yeniden değerlendirilmeli",
+        "Kayıtlı sermaye tavanı 99.000.000 TL olarak korunuyor → Mevcut tavanın aşılması durumunda yeni bir SPK izni ve genel kurul yetkisi gerekecektir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "1292ed8582742e7b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Oncosem Onkolojik Sistemler San.Tic. A.Ş., çıkarılmış sermayesini 23.850.000 TL'den 310.050.000 TL'ye yükseltmiştir. Söz konusu artırım, esas sözleşmenin 6. maddesinde yapılan değişiklikle tescil edilmiştir.",
+      "ts": "2026-12-17T10:00:56.635875+03:00"
+    },
+    "1712871": {
+      "analysis_points": [
+        "Sipariş tutarı 39.465.565 USD → 2026-2027 cirosuna döviz bazlı katkı sağlar, gelir tablosunda döviz açık pozisyonunu hedge edebilir",
+        "Teslimatlar 2026'da başlayıp 2027'de tamamlanacak → faturalama ve tahsilat takvimi işletme sermayesi nakit akışına yansıtılmalı"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "39296ae4625c065c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Netaş Telekomünikasyon A.Ş., Türkiye'deki bir telekom operatöründen Set Top Box (STB) ve Fixed Wireless Access (FWA) satışına ilişkin toplam 39.465.565 ABD Doları tutarında sipariş almıştır. Teslimatların 2026 yılında başlayıp 2027 içinde tamamlanması planlanmaktadır. Bu büyüklükteki sipariş, şirketin döviz bazlı gelir akışını ve ilgili yıllardaki ciro performansını doğrudan destekleyecektir.",
+      "ts": "2026-12-17T10:00:56.635875+03:00"
+    },
+    "1712879": {
+      "analysis_points": [
+        "Emlak Katılım sukuk programı 2.000.000.000 TL itfayla kapandı → yeni tavan veya yenileme ihraçları takip edilmeli",
+        "Kuveyt Türk programında 2.063.000.000 TL itfa edildi ve tavan kapsamında devam ediyor → kısa vadeli işletme sermayesi maliyeti faiz oranlarına göre izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "533d11f0a4642f70",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Efor Yatırım Sanayi Ticaret A.Ş., %100 bağlı ortaklığı Efor Gübre Madencilik'in fon kullanıcısı olduğu Emlak Katılım Bankası aracılı 2.000.000.000 TL'lik sukuk programını 16.12.2026'daki son itfa ile tamamlamış, Kuveyt Türk ile yürütülen programda ise 2.063.000.000 TL'lik 16 tertip itfa edilmiştir. Sağlanan kaynaklar yaş çay alımı ve işletme sermayesi finansmanında kullanılmıştır. Bu durum şirket için düzenli borç servis performansı ve sermaye piyasalarına erişim kabiliyetini göstermektedir.",
+      "ts": "2026-12-17T10:00:56.635875+03:00"
+    },
+    "1712882": {
+      "analysis_points": [
+        "Kripto varlık platformu alımı → İş Yatırım'ın komisyon gelirlerine yeni bir segment eklenmesi ve operasyonel risklerin (regülasyon/siber güvenlik) yönetimi izlenmeli",
+        "Satın alma bedeli → KAP bildiriminde tutar belirtilmemiş, finansal raporlarda 'şerefiye' ve 'yatırım maliyeti' kalemleri kontrol edilmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "a0dce2ba8fadfc5a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "İş Yatırım Menkul Değerler A.Ş., Futurance Kripto Varlık Alım Satım Platformu A.Ş.'nin %100 payının satın alınması için gerekli SPK onayını almıştır. Satın alma süreci, şirketin dijital varlık piyasasına giriş stratejisi kapsamında gerçekleşmektedir.",
+      "ts": "2026-12-17T10:00:56.635875+03:00"
+    },
+    "1712883": {
+      "analysis_points": [
+        "Stok ve dağıtım noktası → İhracat hacminde artış ve lojistik maliyetlerinde optimizasyon beklenmeli",
+        "Pazar genişlemesi → Mısır pazarındaki satışların toplam ciro içindeki payı 2027 finansallarında izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9b35fc0e1cd4ff3b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Kuzey Boru A.Ş., 'Kuzey Rotası 2030' stratejisi kapsamında Mısır'ın başkenti Kahire'de stok ve dağıtım noktası oluşturmuştur. Bu adım, şirketin Kuzey Afrika ve Orta Doğu pazarlarındaki operasyonel varlığını artırmayı hedeflemektedir.",
+      "ts": "2026-12-17T10:00:56.635875+03:00"
+    },
+    "1712884": {
+      "analysis_points": [
+        "5,1 MWp kapasite → Tamamlanması durumunda enerji maliyetlerinde düşüş ve operasyonel verimlilik artışı beklenmeli",
+        "Ruhsat ve bağlantı süreci → 2026 sonuna kadar devreye alınmazsa yatırımın geri dönüş süresi (ROI) uzayacaktır"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "ae06d7e1a3a22627",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Ruhsat süreçlerinin devam etmesi",
+        "Bağlantı noktası onayına bağımlılık"
+      ],
+      "summary": "İşbir Sentetik Dokuma Sanayi A.Ş., Balıkesir Kepsut'taki 5,1 MWp güneş enerjisi yatırımında panel, inverter ve çelik konstrüksiyon montajlarının tamamlandığını bildirmiştir. Dağıtım şirketi bağlantı noktası ve ruhsat süreçleri ile ilgili çalışmalar devam etmektedir.",
+      "ts": "2026-12-17T10:00:56.635875+03:00"
+    },
+    "1712886": {
+      "analysis_points": [
+        "Şirket itibarı ve marka değeri → Hukuki süreçlerin maliyeti ve olası müşteri mağduriyetleri izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "7362e0367db97156",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Kurumsal kimlik hırsızlığı",
+        "Yatırımcı dolandırıcılığı riski"
+      ],
+      "summary": "Işıklar Enerji ve Yapı Holding A.Ş., şirket unvanı ve kurumsal kimliğinin kullanıldığı sahte bir internet sitesi (isiklarmenkul.com.tr) tespit edildiğini duyurmuştur. Şirket, söz konusu site ile herhangi bir bağı olmadığını ve hukuki süreç başlatılacağını belirtmiştir.",
+      "ts": "2026-12-17T10:00:56.635875+03:00"
     }
   },
-  "updated_at": "2026-12-17T09:00:59.466956+03:00",
+  "updated_at": "2026-12-17T10:00:56.635875+03:00",
   "version": 1
 }
