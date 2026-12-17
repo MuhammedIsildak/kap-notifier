@@ -5916,8 +5916,21 @@
       "red_flags": [],
       "summary": "OFİS YEM GIDA SANAYİ TİCARET A.Ş., Çorum Sungurlu'da kurulu 2,500 MWe AC / 3,315 MWp DC gücündeki GES projesinin kabul işlemlerinin tamamlandığını ve elektrik üretimine başladığını duyurmuştur. Bu yatırım, şirketin enerji maliyetlerini düşürerek operasyonel kârlılığa (FAVÖK) olumlu katkı sağlayabilir. Yatırımın toplam maliyeti ve yıllık getiri beklentisi belgede yer almamaktadır.",
       "ts": "2026-12-17T15:01:03.783396+03:00"
+    },
+    "1713143": {
+      "analysis_points": [
+        "Poliçe prim tutarı açıklanmadı → nakit çıkışının maliyete etkisi belirsiz, mali tablolardaki genel idari giderler kalemi incelenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "4042724f224143fc",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Meditera Tıbbi Malzeme Sanayi ve Ticaret A.Ş., Sermaye Piyasası Kurulu'nun II-17.1 sayılı Kurumsal Yönetim Tebliği'nin 4.2.8 numaralı ilkesi uyarınca şirket sermayesinin %25'ini aşacak tutarda 1 yıl süreli Yönetici Sorumluluk Sigortası poliçesi imzalamıştır. Bu bildirim rutin bir kurumsal yönetim uyum işlemidir ve şirketin finansal yapısı, nakit akışı veya kredi profili üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-17T16:00:56.461352+03:00"
     }
   },
-  "updated_at": "2026-12-17T15:01:03.783396+03:00",
+  "updated_at": "2026-12-17T16:00:56.461352+03:00",
   "version": 1
 }
