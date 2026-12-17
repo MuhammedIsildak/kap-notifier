@@ -1,83 +1,5 @@
 {
   "items": {
-    "1706111": {
-      "analysis_points": [
-        "Yönetim Kurulu'nun borçlanma aracı ihracı kararı → İhraç tavanı ve tutarı açıklanmadığı için şirketin borç stokuna ve finansman maliyetine olası etkisi belirsiz",
-        "Sermaye piyasası yoluyla borçlanma → Şirketin kısa vadeli likidite ihtiyacını veya büyüme finansmanını borçlanma yoluyla karşılayacağını gösteriyor"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "f21cc0dd7a435ed8",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Tiryaki Agro Gıda Sanayi ve Ticaret A.Ş., yurtiçinde borçlanma aracı ihracına ilişkin Yönetim Kurulu kararı aldı. Bu karar, şirketin operasyonlarını finanse etmek veya borç yapılandırmak amacıyla sermaye piyasalarından fon temin etme hazırlığında olduğunu göstermektedir.",
-      "ts": "2026-12-03T17:01:01.757210+03:00"
-    },
-    "1706113": {
-      "analysis_points": [
-        "Yatırım tutarı açıklanmadı → Şirketin kısa vadeli nakit akışı ve capex bütçesine etkisi hesaplanamıyor",
-        "Resmi kurum işlemlerinin başlatılması → Projenin henüz izin ve onay aşamasında olduğu, fiili yatırım harcamalarının ilerleyen dönemde başlayacağı anlaşılıyor"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "542e901d22598695",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırımın toplam bütçesi ve finansman yöntemi açıklanmadı",
-        "Ertelenmiş bir açıklama olması sebebiyle sürecin geçmişi ve detayları kamuyla paylaşılmadı"
-      ],
-      "summary": "Onur Yüksek Teknoloji A.Ş., planlanan enerji yatırımları kapsamında bağlı ortaklığı üzerinden resmi kurum işlemlerini başlattı. Açıklama ertelenmiş bir açıklama olarak yapıldı. Şirketin yeni bir yatırım alanına yönelmesi ve bağlı ortaklık eliyle süreci yürütmesi operasyonel yapı ve nakit çıkışları açısından önem taşımaktadır.",
-      "ts": "2026-12-03T17:01:01.757210+03:00"
-    },
-    "1706126": {
-      "analysis_points": [
-        "42 milyon Euro niyet mektubu → Kesin kredi sözleşmesine dönüştüğünde dış kaynaklı uzun vadeli borçlanma maliyeti ve döviz cinsi borç stoku artar",
-        "Görüşme ve süreçler devam ediyor → Projelerin finansal kapanış tarihi henüz netleşmediği için capex takvimi belirsiz"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "e25434f4375d790b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Niyet mektubu aşamasında olması nedeniyle kesinleşmiş bir kredi sözleşmesi bulunmuyor"
-      ],
-      "summary": "Hun Yenilenebilir Enerji Üretim A.Ş., Romanya ve Letonya'daki güneş enerjisi ve batarya projelerinin finansmanı için Çin devletinin İhracat Kredi Sigorta kurumu Sinosure'dan 42 milyon Euro tutarlı niyet mektubu aldı. Projelerle ilgili görüşmeler ve süreçler devam ediyor. Bu gelişme, şirketin yurt dışı yatırımları için dış kaynak ve uzun vadeli finansman sağlama potansiyelini artırması açısından önemlidir.",
-      "ts": "2026-12-03T17:01:01.757210+03:00"
-    },
-    "1706131": {
-      "analysis_points": [
-        "02.12.2026 vadeli anapara ödemelerinin yapılamaması → Fonun likidite krizinde olduğu ve yatırımcılar açısından temerrüt riskinin somutlaştığı görülüyor",
-        "2. ihraç notunun CCC- düzeyine indirilmesi → Fonun diğer borç servislerinde de temerrüt yayılım (cross-default) riskinin yüksek olduğunu gösteriyor"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "a825a55f1fc7a815",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Fonda yeterli para bulunamaması nedeniyle anapara ödemelerinin yapılamaması",
-        "4. ve 5. ihraçlar için 'kısmi temerrüt (FD)' notunun verilmesi",
-        "3. ihraçta temerrüt yaşanmış olması"
-      ],
-      "summary": "Saha Kurumsal Yönetim ve Kredi Derecelendirme Hizmetleri A.Ş., TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu'nun kredi derecelendirme notlarını güncelledi. Fonda yeterli para bulunamaması nedeniyle 02.12.2026 vadeli 4. ve 5. ihraçların anapara ödemeleri yapılamadı ve ilgili ihraçların notu 'kısmi temerrüt (FD)' olarak belirlendi. Ayrıca 2. ihraçtaki diğer ihraçların temerrüde düşmesi ve anapara ödemelerinin yapılamaması sebebiyle bu ihraçtin kredi derecelendirme notu 'CCC-' seviyesine indirildi.",
-      "ts": "2026-12-03T17:01:01.757210+03:00"
-    },
-    "1706137": {
-      "analysis_points": [
-        "Olağan genel kurul sonucu → Şirketin operasyonel veya finansal yapısında doğrudan risk ya da getiri yaratan bir unsur bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "d2920117e192966e",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Link Bilgisayar Sistemleri Yazılımı ve Donanımı Sanayi ve Ticaret A.Ş., olağan genel kurul sonucunu açıkladı. Bu bildirim rutin şirket içi yönetsel süreçleri kapsamakta olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-12-03T17:01:01.757210+03:00"
-    },
     "1706180": {
       "analysis_points": [
         "Toplantıda temsil edilen pay 27.037.914 adet (toplam 105.000.000 TL sermaye) → nisap sağlandı, karar yeter sayıları sağlandı",
@@ -5957,8 +5879,95 @@
       "red_flags": [],
       "summary": "Zorlu Enerji Elektrik Üretim A.Ş., yönetici sorumluluk sigortasını SPK Kurumsal Yönetim Tebliği'ne uygun olarak şirket sermayesinin %25'ini aşan bir limit ile yeniledi. Bu işlem, yasal uyum gereklilikleri kapsamında yapılan rutin bir sigorta yenilemesidir.",
       "ts": "2026-12-17T17:00:56.118530+03:00"
+    },
+    "1713248": {
+      "analysis_points": [
+        "Genel kurul kararları tescil edildi → Şirket ana sözleşmesi veya yönetim organlarında rutin idari işlemler tamamlandı",
+        "Finansal tablo kalemi açıklanmadı → Bilanço, gelir tablosu veya nakit akışı üzerinde doğrudan etki tespit edilmedi"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "d94ffbd766f5e834",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Link Bilgisayar Sistemleri Yazılımı ve Donanımı Sanayi ve Ticaret A.Ş., 17.12.2026 tarihinde Olağan Genel Kurul kararlarının tescil ve ilan edildiğini bildirmiştir. Bu bildirim rutin bir yönetsel ve idari süreç olup, şirketin finansal yapısında, borç profilinde veya nakit akışında doğrudan bir değişiklik yaratmamaktadır. Şirketin kredi ve sermaye piyasası pozisyonu açısından maddi bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-17T18:01:00.631181+03:00"
+    },
+    "1713270": {
+      "analysis_points": [
+        "Yönetim değişikliği rutin bir atama → Şirketin finansal stratejisinde veya kurumsal yönetim risklerinde bir değişim beklenmiyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "8248e80bcd4e22f2",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "ASCE Gayrimenkul Yatırım Ortaklığı A.Ş.'de Yatırımcı İlişkileri Yöneticisi Mehmet Cahit Baran görevinden ayrılmış, yerine Aysu Topcu atanmıştır. Bu değişiklik rutin bir idari süreç olup şirketin operasyonel veya finansal yapısında bir değişikliğe işaret etmemektedir.",
+      "ts": "2026-12-17T18:01:00.631181+03:00"
+    },
+    "1713296": {
+      "analysis_points": [
+        "Yeşil borçlanma aracı → Bankanın daha düşük maliyetli veya uzun vadeli sürdürülebilir finansman kaynaklarına erişimini kolaylaştırabilir",
+        "Tutar açıklanmadı → İhraç edilecek tutar, bankanın sürdürülebilir varlık portföyünün büyüklüğü ve fonlama maliyetleri açısından izlenmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "022dbda51ac96e15",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Vakıflar Bankası T.A.O., yeşil/sürdürülebilir borçlanma aracı ihraç limiti için SPK'ya başvurmuştur. Bu adım, bankanın ESG (Çevresel, Sosyal ve Yönetişim) kriterlerine uygun fonlama kaynaklarına erişimini artırmayı hedeflemektedir.",
+      "ts": "2026-12-17T18:01:00.631181+03:00"
+    },
+    "1713297": {
+      "analysis_points": [
+        "İhraç tavanı başvurusu → Bankanın önümüzdeki dönemde piyasa koşullarına göre borçlanma maliyetlerini ve vade yapısını optimize etmesi beklenir",
+        "Tutar açıklanmadı → SPK onayından sonra ihraç edilecek tutar ve vade yapısı, bankanın net faiz marjı ve likidite rasyoları üzerinde etkili olacaktır"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "313dfa1a0887a615",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Vakıflar Bankası T.A.O., borçlanma aracı ihraç limitine ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuruda bulunmuştur. İhraç tavanı, bankanın likidite yönetimi ve fonlama stratejisi kapsamında yeni borçlanma enstrümanları oluşturulmasına olanak tanımaktadır.",
+      "ts": "2026-12-17T18:01:00.631181+03:00"
+    },
+    "1713305": {
+      "analysis_points": [
+        "Bölge müdürü atamaları → Şirketin operasyonel yapısında veya stratejisinde bir değişiklik beklenmiyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "45bec20d35c092a6",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "TGS Dış Ticaret A.Ş., Ege ve Bursa Bölge Müdürlüklerine yeni atamalar yapmıştır. Bu atamalar şirketin olağan idari süreçleri kapsamında gerçekleşmiştir.",
+      "ts": "2026-12-17T18:01:00.631181+03:00"
+    },
+    "1713316": {
+      "analysis_points": [
+        "Yaptırım listesine giriş → AB nezdindeki operasyonel kısıtlamalar, şirketin uluslararası tedarik zinciri ve finansal işlemlerinde operasyonel riskleri artırır",
+        "6 aylık gözden geçirme süreci → Bu süre zarfında şirketin AB ile yürüteceği uyum süreci, yaptırımların tamamen kaldırılması veya kalıcı hale gelmesi açısından kritik öneme sahiptir",
+        "Rusya ticaretinin sonlandırılması → Şirketin ciro kaybı ve alternatif tedarik kanallarının maliyeti, önümüzdeki iki çeyrekteki FAVÖK marjları üzerinde izlenmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "1c48d21ec6c19ba1",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "AB yaptırım listesine dahil edilme riski",
+        "Rusya ile geçmiş ticari ilişkilerin yarattığı uyum riski",
+        "6 aylık askıya alma süresinin sonunda yaptırımların kalıcı hale gelme ihtimali"
+      ],
+      "summary": "Opet Petrolcülük A.Ş., AB'nin 22'nci yaptırım paketi kapsamında listeye alınmış, ancak şirkete özgü olarak kısıtlayıcı tedbirler 6 ay süreyle askıya alınmıştır. Şirket, Kasım ayı sonu itibarıyla Rusya ile ticari faaliyetlerini sonlandırdığını ve yaptırım mevzuatına uyum sağladığını belirtmiştir.",
+      "ts": "2026-12-17T18:01:00.631181+03:00"
     }
   },
-  "updated_at": "2026-12-17T17:00:56.118530+03:00",
+  "updated_at": "2026-12-17T18:01:00.631181+03:00",
   "version": 1
 }
