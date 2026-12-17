@@ -1,22 +1,5 @@
 {
   "items": {
-    "1705799": {
-      "analysis_points": [
-        "Finansal tutar açıklanmadı → kısa vadeli ciro ve FAVÖK etkisi hesaplanamıyor, bağlayıcı sözleşme metni beklenmeli",
-        "2033 yılı sektörel büyüklük beklentisi 58 Milyar Dolar → Ar-Ge harcamalarının şirketin nakit çıkışlarına etkisi izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "855a35ba8b5e1588",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Mutabakat zaptının bağlayıcı finansal büyüklüğü veya taahhüt tutarı açıklanmadı",
-        "İş birliğinin şirketin nakit akışına ve cirosuna katkı takvimi belirsiz"
-      ],
-      "summary": "MİA Teknoloji A.Ş.'nin bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., Singapur merkezli küresel bir otonom mobilite şirketiyle otonom mobilite teknolojilerinin geliştirilmesi ve uluslararası pazarlarda yaygınlaştırılmasını kapsayan bir Mutabakat Zaptı imzalamıştır. Açıklanan anlaşmada finansal tutar veya taahhüt yer almamakla birlikte, iş birliği otonom araçlar ve yazılım altyapı sistemlerinde ortak Ar-Ge ve küresel pazarlara açılımı hedeflemektedir. Bu stratejik adım, şirketin gelecekteki büyüme potansiyeli ve uluslararası gelir çeşitliliği açısından önem taşımaktadır.",
-      "ts": "2026-12-03T11:01:02.108151+03:00"
-    },
     "1706001": {
       "analysis_points": [
         "İşlem teknik ve idari güncelleme → finansal tablolara, nakit akışına veya borç servisine doğrudan etkisi bulunmuyor",
@@ -5837,8 +5820,39 @@
       ],
       "summary": "MİA TEKNOLOJİ A.Ş., Gazi Üniversitesi Teknopark'ta yürütülen 265.819.783,09 TL bütçeli ARVis AR Tabanlı Altyapı Görselleştirme ve İnteraktif Tadilat Rehberlik Sistemi Projesi'nin 01.05.2025 tarihinde başlayıp 16.12.2026 tarihinde Sanayi ve Teknoloji Bakanlığı ile Gazi Teknopark tarafından başarıyla tescillendiğini bildirmiştir. Tamamlanan bu yüksek bütçeli AR-GE projesi, şirketin teknoloji portföyünü genişletmesi ve ticarileştirme potansiyeli açısından önemlidir. Proje bütçesinin şirketin finansal tablolarına ve nakit akışına olan net etkisi proje çıktıları üzerinden takip edilmelidir.",
       "ts": "2026-12-17T11:00:55.078456+03:00"
+    },
+    "1713002": {
+      "analysis_points": [
+        "Proje bütçesi 3.312.293,66 TL → şirketin ana finansal büyüklükleri ve cirosu içinde, bilançoda doğrudan maddi bir ağırlık yaratmayacak kadar küçüktür",
+        "Proje başarıyla tescillendi → bu Ar-Ge çıktılarının ticari ürüne dönüştürülerek şirketin gelir tablosuna katkı sağlama tarihi ve potansiyeli takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9ca3e91251c582f8",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Mia Teknoloji A.Ş.'nin bağlı ortaklığı Tripy tarafından Gazi Üniversitesi Teknopark'ta yürütülen otonom sürüş donanım ve yazılım entegrasyonu Ar-Ge projesi, 3.312.293,66 TL bütçe ile 30.11.2026 tarihinde tamamlanmış ve 17.12.2026 tarihinde Sanayi ve Teknoloji Bakanlığı tarafından onaylanmıştır. Proje, standart bir elektrikli aracın şirket içi imkanlarla otonom sürüş test platformuna dönüştürülmesini kapsamaktadır. Bu gelişme teknolojik kabiliyet artışı sağlasa da, tutar itibarıyla şirketin finansal tablolarında doğrudan büyük bir etki yaratmamaktadır.",
+      "ts": "2026-12-17T12:01:02.729443+03:00"
+    },
+    "1713030": {
+      "analysis_points": [
+        "İhraç tavanı 25.000.000.000 TL → SPK onayından sonraki 1 yıllık sürede kullanılacak kısmın bilanço pasifindeki fonlama dağılımına etkisi izlenmeli",
+        "Kira sertifikası ihracının nihai maliyeti ve vadeleri açıklanmadı → bankanın net kâr marjı ve fonlama maliyeti üzerindeki baskısı henüz hesaplanamıyor"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "ac7eab3bd1fda4d9",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tutarı 25.000.000.000 TL gibi yüksek bir tavan içermekte olup, fonlama maliyetleri ve vade yapısı belirsizdir",
+        "Satışın tahsisli ve/veya nitelikli yatırımcılara yapılacak olması, borçlanmanın piyasa dışı konsantre riskler barındırabileceğini gösterir"
+      ],
+      "summary": "Hayat Finans Katılım Bankası A.Ş. Yönetim Kurulu, 15.12.2026 tarihli kararıyla yurt içinde halka arz edilmeksizin tahsisli ve/veya nitelikli yatırımcılara satılmak üzere 25.000.000.000 TL tutarında kira sertifikası ihraç tavanı için SPK'ya başvuru kararı almıştır. Bu ihraç tavanı, bankanın orta vadeli fonlama yapısını ve likidite yönetimini doğrudan etkileyecek büyük ölçekli bir borçlanma aracı yetkisidir. İhracın gerçekleştirilmesi durumunda vade yapısı ve maliyeti bankanın faiz/kâr payı giderleri üzerinde belirleyici olacaktır.",
+      "ts": "2026-12-17T12:01:02.729443+03:00"
     }
   },
-  "updated_at": "2026-12-17T11:00:55.078456+03:00",
+  "updated_at": "2026-12-17T12:01:02.729443+03:00",
   "version": 1
 }
