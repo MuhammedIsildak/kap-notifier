@@ -5851,8 +5851,57 @@
       ],
       "summary": "Hayat Finans Katılım Bankası A.Ş. Yönetim Kurulu, 15.12.2026 tarihli kararıyla yurt içinde halka arz edilmeksizin tahsisli ve/veya nitelikli yatırımcılara satılmak üzere 25.000.000.000 TL tutarında kira sertifikası ihraç tavanı için SPK'ya başvuru kararı almıştır. Bu ihraç tavanı, bankanın orta vadeli fonlama yapısını ve likidite yönetimini doğrudan etkileyecek büyük ölçekli bir borçlanma aracı yetkisidir. İhracın gerçekleştirilmesi durumunda vade yapısı ve maliyeti bankanın faiz/kâr payı giderleri üzerinde belirleyici olacaktır.",
       "ts": "2026-12-17T12:01:02.729443+03:00"
+    },
+    "1713035": {
+      "analysis_points": [
+        "Toplam 388 milyon ABD Doları tutarında finansman sağlandı → 10 yıla varan vadeler bilanço vade uyumunu destekler",
+        "Yurt dışı nakit havale akımlarına dayalı seküritizasyon yapıldı → dış borçlanma maliyeti ve döviz likiditesi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "f5ad995d5ec83fd2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Denizbank A.Ş., yurt dışı nakit havale akımlarına dayalı seküritizasyon programı kapsamında 243 milyon ABD Doları ve 135 milyon Avro olmak üzere toplam yaklaşık 388 milyon ABD Doları tutarında seküritizasyon finansmanı temin etmiştir. İşlem 10 yıla varan vadeler içermektedir ve bankanın dış kaynak erişimi ile likidite yapısını desteklemektedir.",
+      "ts": "2026-12-17T13:01:07.612059+03:00"
+    },
+    "1713046": {
+      "analysis_points": [
+        "Esas faaliyet zararı 35,9 milyon TL ve finansman giderleri 156 milyon TL → operasyonel kârlılık borç servis kapasitesini karşılamıyor",
+        "Net dönem kârı 20,7 milyon TL'ye geriledi (%80 düşüş) → özkaynak kârlılığı zayıflıyor, nakit akışı baskı altında",
+        "Genel kurulda yönetim kurulu ibralarına muhalefet şerhi konuldu → kurumsal yönetim ve paydaş ilişkilerinde risk unsuru"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "c72b2fa78c51be52",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Hasılat 183,1 milyon TL'den 129,4 milyon TL'ye geriledi, net dönem kârı 101,1 milyon TL'den 20,7 milyon TL'ye düştü",
+        "Esas faaliyetlerden 35,9 milyon TL zarar oluştu, finansman giderleri 156 milyon TL seviyesine yükseldi",
+        "Pay sahipleri tarafından yönetimin faaliyet performansına ve ibralarına yönelik sert muhalefet şerhleri konuldu"
+      ],
+      "summary": "Zedur Enerji Elektrik Üretim A.Ş.'nin 15.12.2026 tarihli 2025 yılı Olağan Genel Kurulunda finansal tablolar oy çokluğuyla kabul edilmiş, pay sahipleri hasılatın 183,1 milyon TL'den 129,4 milyon TL'ye gerilemesi, net kârın %80 düşüşle 20,7 milyon TL'ye inmesi ve 35,9 milyon TL esas faaliyet zararı oluşması nedeniyle muhalefet şerhi koymuştur. Şirketin finansman giderlerinin 156 milyon TL seviyesine yükseldiği ve esas faaliyetlerden zarar eden yapının sürdürülebilirliğinin sorgulandığı belirtilmiştir.",
+      "ts": "2026-12-17T13:01:07.612059+03:00"
+    },
+    "1713051": {
+      "analysis_points": [
+        "Finansal büyüklük ve taahhüt tutarı açıklanmadı → etki hesaplanamıyor, bağlayıcı sözleşme metni ve hacim verileri takip edilmeli",
+        "Kamu sermayeli Sichuan Port & Shipping Investment Group ile iş birliği → uluslararası demiryolu taşımacılığı hacminde potansiyel artış yaratabilir ancak somut ciro katkısı bilinmiyor"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "18dc25f334f62a2d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Mutabakat zaptının (MoU) finansal büyüklüğü veya taahhüt tutarı açıklanmadı"
+      ],
+      "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., Çin'in Sichuan eyaletinde faaliyet gösteren kamu sermayeli Sichuan Port & Shipping Investment Group'un iştiraki SPSI Cloud Port Development Group Co., Ltd. ile stratejik iş birliğine yönelik bir Mutabakat Zaptı (MoU) imzalamıştır. Belgede sözleşme tutarı, finansal büyüklük veya taahhüt edilen hacim yer almamaktadır. Bu durum, anlaşmanın operasyonel ve finansal etkisinin şimdilik ölçülemediğini göstermektedir.",
+      "ts": "2026-12-17T13:01:07.612059+03:00"
     }
   },
-  "updated_at": "2026-12-17T12:01:02.729443+03:00",
+  "updated_at": "2026-12-17T13:01:07.612059+03:00",
   "version": 1
 }
