@@ -1,31 +1,5 @@
 {
   "items": {
-    "1706035": {
-      "analysis_points": [
-        "İhraç tavanı tutarı ve koşulları metinde açıklanmadı → etki hesaplanamıyor, KAP ekindeki güncel ihraç belgesi incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "fac7f02cc5450eda",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Aktif Yatırım Bankası A.Ş., ihraç tavanına ilişkin bildirimde düzeltme yapıldığını açıklamıştır. Açıklamada detaylı finansal tutar veya borçlanma limiti verilmemiştir. İşlem, bankanın rutin borçlanma araçları ihracı hazırlıkları kapsamındadır.",
-      "ts": "2026-12-03T16:01:01.336881+03:00"
-    },
-    "1706062": {
-      "analysis_points": [
-        "Genel kurul toplantı tarihi 04 Aralık 2026 olarak belirlendi → 2025 yılı kâr dağıtım önerisi ve finansal tablolar bu toplantıda kesinleşecek"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "68f63d9ad514f286",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş., 2025 yılı hesap ve faaliyetlerine ilişkin Olağan Genel Kurul Toplantısı'nın 04 Aralık 2026 tarihinde yapılacağını duyurmuştur. Bildirim rutin bir genel kurul çağrısı ve bilgilendirme dokümanı güncellemesi niteliğindedir. Şirketin finansal yapısında veya kredi profilinde doğrudan bir değişikliğe yol açmaz.",
-      "ts": "2026-12-03T16:01:01.336881+03:00"
-    },
     "1706111": {
       "analysis_points": [
         "Yönetim Kurulu'nun borçlanma aracı ihracı kararı → İhraç tavanı ve tutarı açıklanmadığı için şirketin borç stokuna ve finansman maliyetine olası etkisi belirsiz",
@@ -5929,8 +5903,62 @@
       "red_flags": [],
       "summary": "Meditera Tıbbi Malzeme Sanayi ve Ticaret A.Ş., Sermaye Piyasası Kurulu'nun II-17.1 sayılı Kurumsal Yönetim Tebliği'nin 4.2.8 numaralı ilkesi uyarınca şirket sermayesinin %25'ini aşacak tutarda 1 yıl süreli Yönetici Sorumluluk Sigortası poliçesi imzalamıştır. Bu bildirim rutin bir kurumsal yönetim uyum işlemidir ve şirketin finansal yapısı, nakit akışı veya kredi profili üzerinde doğrudan bir etkisi bulunmamaktadır.",
       "ts": "2026-12-17T16:00:56.461352+03:00"
+    },
+    "1713154": {
+      "analysis_points": [
+        "980.000 USD tutarındaki satış → Şirketin yıllık net satış gelirleri içindeki payı ve brüt kâr marjı etkisi, finansal raporlarda ciro kaleminden takip edilmelidir",
+        "Tahsilat vadesi belirtilmemiş → Nakit akış tablosunda ticari alacaklar kalemindeki değişim izlenmelidir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "ae299a2c17060afd",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "DCT Trading Dış Ticaret A.Ş., bir yurt içi alıcı ile 980.000 USD tutarında Azeri menşeli pamuk satış sözleşmesi imzaladı. Sözleşme, şirketin ticari faaliyetleri kapsamında gerçekleşen bir satış işlemidir.",
+      "ts": "2026-12-17T17:00:56.118530+03:00"
+    },
+    "1713179": {
+      "analysis_points": [
+        "Atama rutin bir idari işlem → Şirketin finansal yapısı veya operasyonel riskleri üzerinde doğrudan bir etkisi bulunmuyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "198a37b10448fb3f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Girişim Elektrik Sanayi Taahhüt ve Ticaret A.Ş., Yatırımcı İlişkileri Bölümü'ne Alper Büke Erol'un uzman olarak atandığını ve Kurumsal Yönetim Komitesi'nde görevlendirildiğini duyurdu. Söz konusu atama, şirketin idari süreçlerine ilişkin rutin bir personel değişikliğidir.",
+      "ts": "2026-12-17T17:00:56.118530+03:00"
+    },
+    "1713180": {
+      "analysis_points": [
+        "300 mn USD ihraç onayı → Bankanın dış kaynaklı likidite ihtiyacını karşılamasına olanak sağlar, ihraç gerçekleştiğinde faiz gideri ve vade yapısı izlenmelidir",
+        "İhraç yöntemi (tahsisli/halka arz) → İhraç maliyeti ve yatırımcı profili, bankanın sermaye yeterlilik rasyoları üzerindeki etkisi açısından takip edilmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "7dd01709c8f30eed",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Fibabanka A.Ş., yurt dışında 300.000.000 ABD Doları veya muadili tutara kadar borçlanma aracı ihracı için BDDK onayını aldı. İhraç, piyasa koşullarına göre çeşitli vade ve faiz oranları ile gerçekleştirilecektir.",
+      "ts": "2026-12-17T17:00:56.118530+03:00"
+    },
+    "1713197": {
+      "analysis_points": [
+        "Sigorta limiti sermayenin %25'i üzerinde → Yasal uyum gerekliliği karşılanmış olup, şirket üzerinde ek bir finansal yük veya risk oluşturmamaktadır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "48311abb6cbdd61d",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Zorlu Enerji Elektrik Üretim A.Ş., yönetici sorumluluk sigortasını SPK Kurumsal Yönetim Tebliği'ne uygun olarak şirket sermayesinin %25'ini aşan bir limit ile yeniledi. Bu işlem, yasal uyum gereklilikleri kapsamında yapılan rutin bir sigorta yenilemesidir.",
+      "ts": "2026-12-17T17:00:56.118530+03:00"
     }
   },
-  "updated_at": "2026-12-17T16:00:56.461352+03:00",
+  "updated_at": "2026-12-17T17:00:56.118530+03:00",
   "version": 1
 }
