@@ -5801,8 +5801,44 @@
       ],
       "summary": "Işıklar Enerji ve Yapı Holding A.Ş., şirket unvanı ve kurumsal kimliğinin kullanıldığı sahte bir internet sitesi (isiklarmenkul.com.tr) tespit edildiğini duyurmuştur. Şirket, söz konusu site ile herhangi bir bağı olmadığını ve hukuki süreç başlatılacağını belirtmiştir.",
       "ts": "2026-12-17T10:00:56.635875+03:00"
+    },
+    "1712963": {
+      "analysis_points": [
+        "Sermaye artırım tutarı ve rüçhan hakkı kullanım fiyatı KAP ekinde açıklanmalıdır → fonun şirkete net nakit girişi hesaplanabilir",
+        "Mevcut özkaynak büyüklüğü ve son bilançodaki borç stoğu oranı → artırılacak sermayenin borç ödemeye mi yoksa işletme sermayesine mi gideceği tespit edilmelidir",
+        "SPK onay süreci ve halka arz/rüçhan haklarının kullanım takvimi → şirketin likidite projeksiyonlarına etkisi dönemsel olarak izlenmelidir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "a95f1c7d34f5aa92",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bedelli sermaye artırımının şirketin mevcut ortakları üzerindeki seyreltici etkisi",
+        "Toplanacak fonların kullanım alanlarının netliği ve etkinliği"
+      ],
+      "summary": "ÇEMAŞ DÖKÜM SANAYİ A.Ş., sermaye artırımı ve azaltımı işlemlerine ilişkin olarak Sermaye Piyasası Kurulu'na (SPK) bedelli sermaye artırımı başvurusunda bulunmuştur. Bu işlem şirketin özkaynak yapısını ve likidite pozisyonunu doğrudan etkileyecek bir sermaye piyasası işlemidir. Bedelli sermaye artırımının başarı oranı ve şirketin fon kullanım raporundaki hedefleri finansal görünümü açısından yakından izlenmelidir.",
+      "ts": "2026-12-17T11:00:55.078456+03:00"
+    },
+    "1712991": {
+      "analysis_points": [
+        "Proje bütçesi 265.819.783,09 TL → şirketin son yıllık cirosuna oranı ve gelir tablosundaki teşvik gelir kalemi incelenmelidir",
+        "Projenin tamamlanma tarihi 16.12.2026 → finansal tablolarda yaratacağı varlık veya gelir kalemi değişimi 2026/12 dönemi bilançosunda görülmelidir",
+        "Ticarileşme aşaması ve ürün satış gelirleri → 2027 yılı FAVÖK ve nakit akış projeksiyonlarına katkısı takip edilmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "d3cf0929b76fbd1b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Proje bütçesinin (265.819.783,09 TL) şirketin dönemsel varlıklarına ve ciroya katkısının zamanlaması net değil",
+        "AR-GE teşviklerinin nakit tahsilat süreci ve olası tahsilat riskleri"
+      ],
+      "summary": "MİA TEKNOLOJİ A.Ş., Gazi Üniversitesi Teknopark'ta yürütülen 265.819.783,09 TL bütçeli ARVis AR Tabanlı Altyapı Görselleştirme ve İnteraktif Tadilat Rehberlik Sistemi Projesi'nin 01.05.2025 tarihinde başlayıp 16.12.2026 tarihinde Sanayi ve Teknoloji Bakanlığı ile Gazi Teknopark tarafından başarıyla tescillendiğini bildirmiştir. Tamamlanan bu yüksek bütçeli AR-GE projesi, şirketin teknoloji portföyünü genişletmesi ve ticarileştirme potansiyeli açısından önemlidir. Proje bütçesinin şirketin finansal tablolarına ve nakit akışına olan net etkisi proje çıktıları üzerinden takip edilmelidir.",
+      "ts": "2026-12-17T11:00:55.078456+03:00"
     }
   },
-  "updated_at": "2026-12-17T10:00:56.635875+03:00",
+  "updated_at": "2026-12-17T11:00:55.078456+03:00",
   "version": 1
 }
