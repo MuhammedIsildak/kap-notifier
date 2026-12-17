@@ -1,32 +1,5 @@
 {
   "items": {
-    "1705726": {
-      "analysis_points": [
-        "Proje bedeli 21-22 milyon USD aralığında → döviz bazlı ciroya doğrudan katkı sağlar, kur riskine karşı doğal hedge oluşturur",
-        "Tamamlanma tarihi 2027 yıl sonu → nakit akışı ve gelir tabanına yansımalar 2027 vadesine yayılacaktır"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "3c32547df9dd8047",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türk Prysmian Kablo ve Sistemleri A.Ş., yurt dışında yerleşik bir müşterinin enerji gemilerinin kablo tedariki işine ilişkin teklifinin onaylandığını bildirdi. Projenin toplam bedelinin KDV hariç 21.000.000 USD ile 22.000.000 USD arasında olması öngörülürken, tamamlanma tarihi 2027 yıl sonu olarak planlandı. Bu büyük ölçekli uluslararası sözleşme, şirketin döviz bazlı gelir tabanını ve ihracat hacmini doğrudan destekleyecektir.",
-      "ts": "2026-12-02T23:01:07.890305+03:00"
-    },
-    "1705738": {
-      "analysis_points": [
-        "Atanan kişilerin isimleri ve unvanları metinde açıklanmadı → operasyonel etki belirsiz, yönetim kurulu karar metni incelenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "5fbd60bbc7d0cac6",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş., 02 Aralık 2026 tarihli Yönetim Kurulu kararıyla uluslararası faaliyetler ve coğrafi/sektörel uzmanlaşmanın artırılması amacıyla üst yönetim yapısının güçlendirilmesine yönelik atamalar yapılmasına karar verildiğini bildirmiştir. Belgede atanan kişilerin unvanları, isimleri veya sayısal bir etki belirtilmemiştir. Bu durum rutin bir kurumsal idari işlem niteliğindedir.",
-      "ts": "2026-12-03T09:00:58.646986+03:00"
-    },
     "1705799": {
       "analysis_points": [
         "Finansal tutar açıklanmadı → kısa vadeli ciro ve FAVÖK etkisi hesaplanamıyor, bağlayıcı sözleşme metni beklenmeli",
@@ -5707,8 +5680,26 @@
       ],
       "summary": "Tera Yatırım Bankası A.Ş.'nin 30 Eylül 2026 tarihli konsolide finansal raporuna ilişkin bağımsız denetim raporunda, BDDK ve TMSF kararları doğrultusunda bankada yönetim ve ortaklık haklarına müdahale edildiği duyuruldu. Emre Tezmen'in %95 ve Oğuz Tezmen'in %0,01 oranındaki paylarına ilişkin temettü dışındaki ortaklık hakları Tasarruf Mevduatı Sigorta Fonu (TMSF) tarafından kullanılmaya başlandı ve yönetim 1 Ekim 2026 itibarıyla TMSF atanan yönetim kuruluna devredildi. Eski yönetim hakkındaki adli süreçler ve denetim kısıtları nedeniyle bağımsız denetçi şirketin 30 Eylül 2026 tarihli ara dönem konsolide finansal tabloları hakkında \"Sonuç Bildirmekten Kaçınma\" (olumsuz/görüş vermekten kaçınma) raporu düzenledi.",
       "ts": "2026-12-16T23:00:56.188265+03:00"
+    },
+    "1712839": {
+      "analysis_points": [
+        "Not BBB- (tr)'den BB (tr)'ye iki kademe düştü → mevcut kredilerde olası faiz artışları ve refinansman maliyetlerinde yükseliş tetiklenir",
+        "Görünüm Negatif → yakın vadede ek not indirimi riski bulunuyor",
+        "Kısa vadeli ulusal not J3 (tr) → kısa vadeli likidite ve borç servisi kapasitesi yakından izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "a9a74846ff7c02ae",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi notunun yatırım yapılabilir seviyenin altına (BB tr) düşmesi",
+        "Görünümün Negatif olması"
+      ],
+      "summary": "JCR Avrasya, Durukan Şekerleme Sanayi ve Ticaret A.Ş.'nin kredi notunu BBB- (tr) seviyesinden BB (tr) seviyesine indirmiş ve görünümü Negatif olarak belirlemiştir. Uzun vadeli uluslararası not B+ (Negatif), kısa vadeli ulusal not ise J3 (tr) (Negatif) olarak teyit edilmiştir. Bu not indirimi, şirketin kredi profilinde bozulmaya işaret etmekte olup borçlanma maliyetlerini doğrudan yukarı yönlü etkileyebilir.",
+      "ts": "2026-12-17T09:00:59.466956+03:00"
     }
   },
-  "updated_at": "2026-12-16T23:00:56.188265+03:00",
+  "updated_at": "2026-12-17T09:00:59.466956+03:00",
   "version": 1
 }

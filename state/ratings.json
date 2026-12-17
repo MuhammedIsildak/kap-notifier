@@ -354,8 +354,29 @@
         "source": "jcrer_Kiler GYO_SPK-KAP_bildirim_2026.pdf"
       },
       "ts": "2026-12-16T20:00:59.563550+03:00"
+    },
+    "1712839": {
+      "hash": "a9a74846ff7c02ae",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99501a282693eed754c"
+        ],
+        "current": "BB (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: B+ / (Negatif)",
+          "Kısa vadeli ulusal: J3 (tr) / (Negatif)"
+        ],
+        "entity": "DURUKAN ŞEKERLEME SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "BBB- (tr)",
+        "red_flags": [],
+        "source": "DURUKAN ŞEKERLEME SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-17T09:00:59.466956+03:00"
     }
   },
-  "updated_at": "2026-12-16T23:00:56.188265+03:00",
+  "updated_at": "2026-12-17T09:00:59.466956+03:00",
   "version": 1
 }
