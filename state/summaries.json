@@ -1,88 +1,5 @@
 {
   "items": {
-    "1706592": {
-      "analysis_points": [
-        "Uzun Vadeli Ulusal Kurum Kredi Rating notu 'BBB (tr)' ve görünüm 'Durağan' olarak korundu → Borçlanma maliyetlerinde ani bir değişim beklenmez, mevcut kredi koşulları geçerliliğini korur",
-        "Kısa vade ağırlıklı fonlama yapısı ve artan yabancı para açık pozisyonu mevcut → Nakit akışı ve işletme sermayesi ihtiyacı yakından izlenmeli, vade uyumsuzluğu likidite riskini artırabilir",
-        "Planlanan halka arz süreci ve dondurma segmenti yatırımları raporda yer alıyor → Öz kaynakların payının artması ve kaldıraç oranının gerilemesi için halka arz gelirlerinin borç kapatmada kullanımı takip edilmeli"
-      ],
-      "category": "Kredi notu",
-      "has_document": true,
-      "hash": "94a5df0221c2179b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırım harcamalarından kaynaklanan finansal kaldıraç oranının FAVÖK'e kıyasla karşılama kapasitesini azaltması",
-        "2025 yılında artan yabancı para açık pozisyonu ve oluşan kur zararları",
-        "Kısa vade ağırlıklı fonlama yapısının likidite metrikleri üzerinde baskı oluşturması ve uzun nakde dönüş süresi"
-      ],
-      "summary": "JCR Eurasia Rating, Milk Academy Süt Ürünleri Sanayi ve Ticaret A.Ş.'nin Uzun Vadeli Ulusal Kurum Kredi Rating notunu 'BBB (tr)' olarak teyit etmiş ve not görünümünü 'Durağan' olarak korumuştur. Kısa Vadeli Ulusal Kurum Kredi Rating Notu 'J2 (tr)' (Durağan Görünüm), Uzun Vadeli Uluslararası Yabancı ve Yerel Para Kurum Kredi Rating Notları ise 'BB' (Durağan Görünüm) olarak belirlenmiştir. Bu derecelendirme, şirketin ciro ve FAVÖK artışını olumlu bulurken, kısa vadeli ağırlıklı fonlama yapısı ve yatırım harcamalarından kaynaklanan finansal kaldıraç baskısına dikkat çekmektedir.",
-      "ts": "2026-12-04T12:00:59.430409+03:00"
-    },
-    "1706612": {
-      "analysis_points": [
-        "Faaliyetlerin 2 yıl durdurulması → şirketin gelir akışının kesilmesi ve sabit giderlerin özkaynakları eritmesi sonucu borç ödeme kapasitesinin tükenmesi",
-        "Müşteri varlıklarının durumu → yasal yükümlülükler ve olası tazminat talepleri şirketin bilançosunda ek yükümlülük yaratır",
-        "Faaliyet izni iptali riski → 2 yıllık sürenin sonunda lisansın tamamen iptal edilme ihtimali izlenmelidir"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "d40448947718ea08",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "2 yıl süreyle faaliyetlerin durdurulması",
-        "Operasyonel sürekliliğin kaybı",
-        "Lisans veya mevzuat uyumuna ilişkin ciddi riskler"
-      ],
-      "summary": "Metro Menkul Değerler A.Ş.'nin faaliyetleri, SPK'nın 03.12.2026 tarihli kararı uyarınca 04.12.2026 tarihinden itibaren 2 yıl süreyle geçici olarak durduruldu. Bu durum şirketin operasyonel sürekliliğinin sona erdiğini ve gelir yaratma kapasitesinin tamamen durduğunu göstermektedir.",
-      "ts": "2026-12-04T13:01:00.017172+03:00"
-    },
-    "1706632": {
-      "analysis_points": [
-        "İhraç tavanı tutarı açıklanmadı → şirketin borçlanma kapasitesi ve vadesi belirsiz",
-        "İhraç edilecek borçlanma araçlarının faiz yapısı → şirketin finansman maliyetini ve net faiz marjını doğrudan etkiler"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "65e7d78f86895a2b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "İş Yatırım Menkul Değerler A.Ş., borçlanma aracı ihracı için SPK'ya tavan başvurusunda bulundu. İhraç tavanı, şirketin likidite yönetimi ve piyasa koşullarına göre borçlanma esnekliğini belirleyen bir üst sınırdır.",
-      "ts": "2026-12-04T13:01:00.017172+03:00"
-    },
-    "1706633": {
-      "analysis_points": [
-        "Bedelsiz oranının açıklanması → hisse fiyatında oransal düzeltme gerçekleşir",
-        "İç kaynakların sermayeye eklenmesi → şirketin özkaynak yapısında bir değişim yaratmaz, sadece sermaye kalemleri arası transfer gerçekleşir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": false,
-      "hash": "ea1687c820f4e3c8",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Halk Gayrimenkul Yatırım Ortaklığı A.Ş.'nin bedelsiz sermaye artırımı SPK tarafından onaylandı. Bedelsiz sermaye artırımı şirketin nakit yapısını doğrudan değiştirmeyip sadece iç kaynakların sermayeye eklenmesini sağlayan muhasebesel bir işlemdir.",
-      "ts": "2026-12-04T13:01:00.017172+03:00"
-    },
-    "1706636": {
-      "analysis_points": [
-        "Tahsisli satış fiyatı piyasa değerinin altında kalırsa → özkaynaklarda değer kaybı ve hisse fiyatında baskı oluşur",
-        "İhraç edilecek tutar açıklanmadı → şirketin nakit ihtiyacının büyüklüğü ve kullanım alanı (borç ödeme vs. yatırım) KAP eklerinden netleştirilmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": false,
-      "hash": "01cfee5fa99b4d5e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Tahsisli artırımın hangi fiyattan ve kime yapılacağı belirsiz",
-        "Mevcut pay sahipleri için seyreltme etkisi"
-      ],
-      "summary": "Viking Kağıt ve Selüloz A.Ş., tahsisli sermaye artırımı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını duyurdu. Tahsisli sermaye artırımı, mevcut ortakların rüçhan haklarının kısıtlanarak belirli yatırımcılara hisse ihracı anlamına geldiğinden, şirketin ortaklık yapısı ve hisse başına kâr üzerinde doğrudan etki yaratacaktır.",
-      "ts": "2026-12-04T13:01:00.017172+03:00"
-    },
     "1706661": {
       "analysis_points": [
         "Rüçhan hakkı kullanım tarihleri açıklandı → ortakların sermaye artırımına katılım oranları nakit çıkışlarını belirler",
@@ -6031,8 +5948,25 @@
       ],
       "summary": "Alnus Yatırım Menkul Değerler A.Ş.'ye, İstanbul 5. Sulh Ceza Hâkimliğinin 14.11.2026 tarihli kararı doğrultusunda Tasarruf Mevduatı Sigorta Fonu (TMSF) kayyım olarak atanmıştır. Fon Kurulu kararıyla şirket yönetimi yeniden yapılandırılmış, Yönetim Kurulu Başkanlığına Nevzat Avunç ve Genel Müdürlük görevine Nurettin Ellialtıoğlu getirilmiştir. Bu gelişme, aracı kurumun operasyonel sürekliliği, müşteri varlık güvenliği ve kredi profili açısından en yüksek risk kategorisinde değerlendirilmektedir.",
       "ts": "2026-12-18T12:00:54.054132+03:00"
+    },
+    "1713603": {
+      "analysis_points": [
+        "Sözleşme tutarı açıklanmadı → etki hesaplanamıyor, KAP ekine veya mali tablolara bakılmalı",
+        "Süre 5+5 yıllık model olarak belirlendi → 2027 sonrasındaki uzun vadeli faaliyet gelirlerine katkı potansiyeli taşır"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "71a2c89b88ba55dc",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarı veya beklenen hacim belgede yer almamaktadır",
+        "Münhasırlık hükümlerinin taahhütleri ve maliyetleri belirsizdir"
+      ],
+      "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., China Railway Container Transport, Kazakistan Demiryolları, Azerbaycan Demiryolları ve Gürcistan Demiryolları ortaklığı olan Middle Corridor Multimodal Ltd. (MCM) ile 5+5 yıllık toplam on yıllık stratejik ortaklık genel anlaşması imzalamıştır. 18.12.2026 tarihinde İstanbul'da imzalanan bu anlaşma, hukuken bağlayıcı münhasırlık hükümleri içermektedir. Söz konusu anlaşma tutarı ve finansal büyüklüğü belgede belirtilmemiştir.",
+      "ts": "2026-12-18T13:01:13.855884+03:00"
     }
   },
-  "updated_at": "2026-12-18T12:00:54.054132+03:00",
+  "updated_at": "2026-12-18T13:01:13.855884+03:00",
   "version": 1
 }
