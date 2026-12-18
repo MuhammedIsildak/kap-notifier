@@ -6252,8 +6252,25 @@
       ],
       "summary": "Türk Prysmian Kablo ve Sistemleri A.Ş., ana ortağı Prysmian Group ile olan lisans ve hizmet sözleşmelerinden doğan alacak feragat desteğini 2027 ve 2028 yıllarını kapsayacak şekilde 2 yıl daha uzattı. TCMB 1 hafta repo faizinin çeyrek bazlı ortalamasının %15 ve üzerinde gerçekleşmesi durumunda, şirket ilgili dönemlerdeki sözleşme bedellerini ödemeyecek. Bu destek, şirketin yüksek finansman maliyetleri ve döviz riski kaynaklı operasyonel yükünü hafifletmeyi amaçlamaktadır.",
       "ts": "2026-12-18T21:00:58.774770+03:00"
+    },
+    "1713924": {
+      "analysis_points": [
+        "Toplam tarhiyat 74.260.838,22 TL → Uzlaşma veya dava sonuçlanana kadar şarta bağlı yükümlülük olarak bilançoda izlenmeli",
+        "Vergi aslı için dava açılacak, ceza için uzlaşma talep edilecek → 213 sayılı VUK hükümleri kapsamında nakit çıkışı zamanlaması dava ve uzlaşma süreçlerine bağlı"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "5294703eb37df01b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "74.260.838,22 TL tutarında nakit çıkış riski oluşturan vergi tarhiyatı",
+        "48.395.680,80 TL tutarında yüksek oranlı vergi ziyaı cezası"
+      ],
+      "summary": "Europap Tezol Kağıt Sanayi ve Ticaret A.Ş. adına 2021 hesap dönemi indirimli kurumlar vergisi incelemesi sonucunda toplam 74.260.838,22 TL vergi/ceza ihbarnamesi tebliğ edilmiştir. Tutarın 25.865.157,42 TL'si kurumlar vergisi aslı, 48.395.680,80 TL'si vergi ziyaı cezasından oluşmaktadır. Şirket vergi aslı için dava açacağını, cezalar için uzlaşma talep edeceğini bildirmiştir.",
+      "ts": "2026-12-18T22:00:59.268540+03:00"
     }
   },
-  "updated_at": "2026-12-18T21:00:58.774770+03:00",
+  "updated_at": "2026-12-18T22:00:59.268540+03:00",
   "version": 1
 }
