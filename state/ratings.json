@@ -308,8 +308,24 @@
         "source": "DURUKAN ŞEKERLEME SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
       },
       "ts": "2026-12-17T09:00:59.466956+03:00"
+    },
+    "1713795": {
+      "hash": "162c5fa2e4b667fc",
+      "info": {
+        "action": "Not artırımı",
+        "agency": "Fitch",
+        "attachments": [],
+        "current": "CCC",
+        "details": [],
+        "entity": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
+        "outlook": "—",
+        "previous": "C",
+        "red_flags": [],
+        "source": ""
+      },
+      "ts": "2026-12-18T18:00:58.469174+03:00"
     }
   },
-  "updated_at": "2026-12-18T16:00:57.682511+03:00",
+  "updated_at": "2026-12-18T18:00:58.469174+03:00",
   "version": 1
 }

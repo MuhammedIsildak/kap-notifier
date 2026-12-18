@@ -1,44 +1,5 @@
 {
   "items": {
-    "1706810": {
-      "analysis_points": [
-        "İhraç tutarı ve vade bilgisi verilmedi → fonlama yapısına etkisi net olarak hesaplanamıyor, detaylı ihraç belgesi beklenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "83d8cd6d1617ee4a",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "NUROL YATIRIM BANKASI A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alındığını bildirmiştir. Alınan bu karar bankanın alternatif finansman kaynaklarına erişimini ve likidite yapısını doğrudan etkiler. İhraca ilişkin tutar ve ihraç tavanı detayları metinde yer almamaktadır.",
-      "ts": "2026-12-04T17:00:58.259619+03:00"
-    },
-    "1706834": {
-      "analysis_points": [
-        "İhraç tutarı ve vadesi açıklanmadı → fonlama maliyeti ve piyasa koşulları izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "7e2c13de5f49dd98",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "İŞ FİNANSAL KİRALAMA A.Ş. borçlanma aracı ihracı için genel müdürlüğe yetki verilmesine ilişkin ihraç tavanı bildiriminde bulunmuştur. Bu karar, şirketin ilerleyen dönemdeki fonlama maliyetleri ve likidite yönetimi açısından borçlanma imkanlarını genişletmektedir. Tutar ve vade bilgisi bu aşamada açıklanmamıştır.",
-      "ts": "2026-12-04T17:00:58.259619+03:00"
-    },
-    "1706837": {
-      "analysis_points": [
-        "Bağımsız denetçi Birleşik Uzmanlar YMM A.Ş. olarak belirlendi → 2026 mali tabloları denetim süreci bu kurum tarafından yürütülecek"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "568f9853703fe017",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "K2 FAKTORİNG A.Ş., 04.12.2026 tarihinde gerçekleştirilen olağanüstü genel kurul toplantısında alınan kararları açıklamıştır. Toplantı kapsamında yönetim kurulu başkan vekili İbrahim Yentür toplantı başkanlığına seçilmiş ve 2026 yılı için bağımsız denetçi olarak Birleşik Uzmanlar Yeminli Mali Müşavirlik ve Bağımsız Denetim A.Ş. 1 yıl süreyle seçilmiştir. Bu bildirim rutin bir kurumsal yönetim işlemidir.",
-      "ts": "2026-12-04T17:00:58.259619+03:00"
-    },
     "1706900": {
       "analysis_points": [
         "160 bağımsız bölümün ekspertiz değeri ve satış durumu soruldu → Şirketin stok yönetimi ve nakit akış projeksiyonları için bu sorulara verilecek yanıtlar takip edilmelidir",
@@ -5961,8 +5922,147 @@
       ],
       "summary": "Q Finans Faktoring A.Ş., nitelikli yatırımcılara satılmak üzere 330.000.000 TL'ye kadar borçlanma aracı ihracı için SPK'ya başvurma kararı almıştır. İhraç edilecek araçlar 2 yıla kadar vadeli olup, piyasa koşullarına göre finansman bonosu veya tahvil şeklinde yapılandırılabilecektir. Bu işlem, şirketin kısa vadeli likidite ihtiyacını yönetmek ve operasyonel finansman kaynağı yaratmak amacıyla gerçekleştirilmektedir.",
       "ts": "2026-12-18T16:00:57.682511+03:00"
+    },
+    "1713769": {
+      "analysis_points": [
+        "Genel kurul tescili tamamlandı → rutin idari işlem, operasyonel veya finansal etki yok"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "3275c82e500e9ae0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ata Varlık Kiralama A.Ş.'nin 11.12.2026 tarihinde gerçekleştirilen Olağan Genel Kurul Toplantısı kararları tescil edilerek 18 Aralık 2026 tarihli Türkiye Ticaret Sicil Gazetesi'nde ilan edilmiştir. Bu bildirim rutin bir idari ve yasal süreç olup, şirketin finansal yapısı veya kredi profili üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713772": {
+      "analysis_points": [
+        "Genel kurul tescil tarihi belirtilmedi → kararların ticaret sicilde tescili takip edilmeli",
+        "Ana sözleşme veya sermaye maddelerinde değişiklik olup olmadığı tutanaktan kontrol edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "3567597b3e513144",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "BNP PARİBAS FİNANSAL KİRALAMA A.Ş., 14.12.2026 tarihinde Olağanüstü Genel Kurul Toplantısı gerçekleştirmiştir. Toplantı sonucuna ve tescil durumuna ilişkin belgede detay yer almamaktadır.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713773": {
+      "analysis_points": [
+        "Sözleşme tutarı açıklanmadı → etki hesaplanamıyor, KAP ekine veya gelecek mali tablolara bakılmalı",
+        "Kamu kurumu ile yapılan anlaşma → tahsilat riskinin düşük ancak fiyat baskısı potansiyelinin yüksek olduğu izlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "d0b803c2d7341afa",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarının açıklanmaması nedeniyle finansal etki belirsiz",
+        "Kamu kurumuna bağımlılık ve müşteri konsantrasyonu riski"
+      ],
+      "summary": "Pasifik Teknoloji A.Ş., bağlı ortaklığı Proline Bilişim Sistemleri ile birlikte stratejik bir kamu kurumuyla güvenli ve değerli kâğıt tedarikine ilişkin sözleşme imzalamıştır. Bildirimde sözleşme bedeli veya süresine ilişkin herhangi bir finansal tutar açıklanmamıştır. Bu durum, sözleşmenin şirketin cirosuna ve nakit akışına yapacağı katkının doğrudan hesaplanmasını engellemektedir.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713775": {
+      "analysis_points": [
+        "3 aylık geçici mühlet verildi → mali yükümlülüklerin ödenmesinde temerrüt riski yüksek",
+        "Tahsisli sermaye artırımı iptal oldu → özkaynak güçlendirme planı sekteye uğradı, finansal yeniden yapılandırma süreci izlenmeli"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "8659a04acfb4ccd6",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Konkordato ve 3 aylık geçici mühlet kararı",
+        "Tahsisli sermaye artırım başvurusunun SPK tarafından işlemden kaldırılması",
+        "Şirketin likidite ve borç servisi kapasitesinde ciddi bozulma"
+      ],
+      "summary": "Tuğçelikh Alüminyum ve Metal Mamülleri Sanayi ve Ticaret A.Ş.'nin 360.000.000 TL olan çıkarılmış sermayesinin Nersan Holding A.Ş.'ye tahsisli olarak 460.883.764 TL satış hasılatı yaratacak şekilde artırılması için yapılan SPK başvurusu, şirkete konkordato kapsamında 3 aylık geçici mühlet verilmiş olması nedeniyle işlemden kaldırılmıştır. Bu durum, şirketin finansal sıkıntı içinde olduğunu, borç yapılandırma sürecine girdiğini ve sermaye artırımı yoluyla likidite sağlama girişiminin askıya alındığını göstermektedir.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713792": {
+      "analysis_points": [
+        "Sermaye tutarı 3.000.000,00 TL → kuruluş aşaması için standart bir tutar, operasyonel etki sınırlı",
+        "Varlık kiralama şirketi kuruldu → şirketin gelecek dönemdeki borçlanma araçları ihrac hacmi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "696e608405b6c0ce",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Garanti Yatırım Menkul Kıymetler A.Ş., III-61.1 sayılı Kira Sertifikaları Tebliği kapsamında işlem yapmak üzere %100 bağlı ortaklığı olarak 3.000.000,00 TL sermayeli 'Yalın Varlık Kiralama A.Ş.' unvanlı varlık kiralama şirketinin kurulmasına karar vermiştir. Bu hamle, şirketin ilerleyen dönemde sukuk ve kira sertifikası ihracı yoluyla fonlama alternatiflerini çeşitlendireceğini göstermektedir.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713795": {
+      "analysis_points": [
+        "Fitch notu C'den CCC'ye yükseldi → temerrüt riski bir kademe geriledi ancak spekülatif bölgede kalmaya devam ediyor",
+        "Görünüm belirtilmedi → refinansman maliyetleri ve döviz likiditesi yakından izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "162c5fa2e4b667fc",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Not CCC seviyesinde kalmaya devam etmektedir ve yüksek kredi riski taşır"
+      ],
+      "summary": "Fitch Ratings, VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.'nin kredi derecelendirme notunu C seviyesinden CCC seviyesine yükseltmiştir. Not artırımı şirketin kredi profilindeki stresi azaltmakla birlikte, CCC seviyesi hâlâ yüksek kredi riskine işaret etmektedir.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713796": {
+      "analysis_points": [
+        "Başvuru tutarı ve türü açıklanmadı → SPK onay bülteni beklenmeli",
+        "Onay sonrası ihraç gerçekleşirse kısa vadeli borçlanma maliyetleri ve vade yapısı güncellenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "998b997483395b16",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Q YATIRIM HOLDİNG A.Ş. ihraç tavanına ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirmiştir. İşlem, şirketin sermaye piyasalarından finansman sağlama hazırlığı niteliğindedir.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713799": {
+      "analysis_points": [
+        "Tutar belirtilmedi → ihraç limiti ve maliyet KAP ekindeki SPK onaylı ihraç belgesinden kontrol edilmeli",
+        "Vade 1 yıl → 2027 sonuna kadar vadesi gelecek sukuk ihraç takvimi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "08a7b0b6cc973587",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı belgede yer almamaktadır"
+      ],
+      "summary": "EMLAK VARLIK KİRALAMA A.Ş. tarafından 1 yıl süreli kira sertifikası ihraç tavanına ilişkin onay alınmıştır. Belgede tutar belirtilmemiş olup, bu durum şirketin borçlanma limitlerinin yenilendiğini göstermektedir.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713809": {
+      "analysis_points": [
+        "19 nolu parsel için ruhsat alındı → inşaat maliyetleri ve 2027 bütçesindeki capex kalemi takip edilmeli",
+        "18 nolu parsel için çalışmalar sürüyor → ruhsat onay tarihi ve lansman takvimi izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "b2ec609f35250e75",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Proje maliyeti ve yatırım harcaması (capex) tutarı bildirimde yer almıyor",
+        "Kentsel dönüşüm süreçlerindeki bürokratik ve hukuki gecikme riskleri"
+      ],
+      "summary": "MHR Gayrimenkul Yatırım Ortaklığı A.Ş., İstanbul Çekmeköy Reşadiye'deki kentsel dönüşüm projesinin 598 ada 19 nolu parselindeki villalar için yapı ruhsatı almıştır. 18 nolu parsel için ise projelendirme ve ruhsatlandırma çalışmaları devam etmektedir. Bu gelişme, şirketin portföy geliştirme faaliyetlerinin ilerlediğini ve gelecekteki satış gelirleri için inşaat aşamasına geçildiğini göstermektedir.",
+      "ts": "2026-12-18T18:00:58.469174+03:00"
     }
   },
-  "updated_at": "2026-12-18T16:00:57.682511+03:00",
+  "updated_at": "2026-12-18T18:00:58.469174+03:00",
   "version": 1
 }
