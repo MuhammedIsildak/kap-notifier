@@ -1,43 +1,5 @@
 {
   "items": {
-    "1706486": {
-      "analysis_points": [
-        "İşlem hacmindeki %12'lik düşüş → ana faaliyet kârlılığını ve faiz marjlarını daraltır",
-        "TGA oranında olası kalıcı bozulma → ilave karşılık artışına ve özkaynak erimesine yol açar",
-        "Kredi notunun TR A- seviyesine indirilmesi → şirketin piyasadan borçlanma maliyetini yükseltir ve fonlama vadelerini kısaltır"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "9129c2f8eaca3465",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Ocak-Haziran 2026 döneminde işlem hacminde %12 daralma gerçekleşti",
-        "Tahsili gecikmiş alacak (TGA) artışına karşı müşteri sayısının sınırlandırılmasına odaklanıldı",
-        "Yeniden yapılandırılan kredilerde ödeme güçlüğü yaşanması riski sürüyor"
-      ],
-      "summary": "İstanbul Uluslararası Derecelendirme Hizmetleri A.Ş. (Turkrating), Huzur Faktoring A.Ş. için kredi derecelendirme notunu uzun vadeli ulusalda TR A-, kısa vadeli ulusalda TR A2 ve görünümü Stabil olarak açıklamış, aksiyonu 'Not indirimi' olarak bildirmiştir. Şirketin Ocak-Haziran 2026 döneminde işlem hacmi önceki yılın aynı dönemine göre %12 azalmıştır. Aktif kalitesindeki zayıflama ve büyüme kısıtları mali profili olumsuz etkilemektedir.",
-      "ts": "2026-12-04T11:00:57.445913+03:00"
-    },
-    "1706503": {
-      "analysis_points": [
-        "İşlem hacminde %12 daralma → faktoring gelirlerinde ve komisyonlarda doğrudan düşüş yaratır",
-        "TGA oranında sektör ortalamasının üzerine çıkma riski → karşılık giderlerini artırarak net kârlılığı baskılar",
-        "Kısa vadeli ulusal not TR A2 ve uzun vadeli TR A- → borçlanma maliyetlerini artırır, refinansman koşulları daralır"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "0aff59b4d523e7ee",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Ocak-Haziran 2026 döneminde işlem hacminde bir önceki yılın aynı dönemine göre %12 düşüş yaşandı",
-        "Tahsili gecikmiş alacak (TGA) oranında sektör ve benzer grup ortalamalarının üzerine çıkma riski bulunuyor",
-        "Yeniden yapılandırılan müşterilerde ödeme güçlüğü ve risk yoğunlaşmasında artış gözlendi"
-      ],
-      "summary": "Turkrating, Huzur Faktoring A.Ş.'nin uzun vadeli ulusal kredi notunu TR A- olarak belirlemiş ve kısa vadeli ulusal notunu TR A2, görünümünü ise Stabil olarak açıklamıştır; işlem notu 'Not indirimi' aksiyonu içermektedir. Şirket, Ocak-Haziran 2026 döneminde işlem hacminde %12 daralma yaşamış olup büyümeden ziyade tahsili gecikmiş alacakların sınırlandırılmasına odaklanmıştır. Bu durum likidite ve portföy kalitesi açısından yakından izlenmelidir.",
-      "ts": "2026-12-04T11:00:57.445913+03:00"
-    },
     "1706592": {
       "analysis_points": [
         "Uzun Vadeli Ulusal Kurum Kredi Rating notu 'BBB (tr)' ve görünüm 'Durağan' olarak korundu → Borçlanma maliyetlerinde ani bir değişim beklenmez, mevcut kredi koşulları geçerliliğini korur",
@@ -5993,8 +5955,84 @@
       ],
       "summary": "YEO Teknoloji Enerji ve Endüstri A.Ş., 18.12.2026 tarihinde hisse devir sözleşmesi imzalanması hakkında bir güncelleme açıklaması yapmıştır. Konuya ilişkin daha önceki açıklama 20.02.2026 tarihinde gerçekleştirilmiştir. Bildirim metninde devre konu şirket, hisse oranı veya finansal tutar gibi detaylar yer almamaktadır.",
       "ts": "2026-12-18T10:00:59.622759+03:00"
+    },
+    "1713558": {
+      "analysis_points": [
+        "Genel kurul tescil işlemi tamamlandı → Şirket esas sözleşme değişiklikleri veya yönetim kurulu seçimleri tescil metninden kontrol edilmeli",
+        "Rutin idari süreç → Finansal tablolar üzerinde doğrudan bir etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "745d8fc573ee619e",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Link Bilgisayar Sistemleri Yazılımı ve Donanımı Sanayi ve Ticaret A.Ş., olağan genel kurul kararlarının tescil ve ilan edildiğini bildirdi. Bu açıklama, şirketin olağan kurumsal yönetim faaliyetleri kapsamında gerçekleştirilen idari bir tescil işlemidir. Şirketin finansal yapısına veya nakit akışına doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-18T12:00:54.054132+03:00"
+    },
+    "1713562": {
+      "analysis_points": [
+        "İhraç tavanı tutarı KAP bildirim metninde yer almadı → SPK onay duyurusu beklenmeli, onaylanan limit bankanın kısa vadeli borç servis kapasitesiyle karşılaştırılmalı",
+        "Mevcut borçlanma araçlarının itfa takvimi → Yeni ihraç tavanının ne kadarının rollover (borç çevirme) için kullanılacağı izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "d8496b295ba7a9c0",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Vakıflar Bankası T.A.O., borçlanma aracı ihraç limitine ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirdi. Bu bildirim, bankanın likidite yönetimi ve fonlama çeşitliliği kapsamında yürüttüğü rutin ihraç tavanı yenileme işlemlerinin bir parçasıdır. İşlem, bankanın bilanço büyüklüğü ve fonlama maliyetleri açısından doğrudan olağan dışı bir risk barındırmamaktadır.",
+      "ts": "2026-12-18T12:00:54.054132+03:00"
+    },
+    "1713565": {
+      "analysis_points": [
+        "İhraç tutarı ve vade bilgisi bildirimde yer almadı → Dış borçlanmanın maliyeti ve vadesi netleşmediğinde likiditeye net katkısı hesaplanamıyor",
+        "BDDK onayı alındı → SPK başvuru süreci ve uluslararası piyasalardaki ihraç koşulları takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "a70ed1a36bfa764d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Fibabanka A.Ş., yurt dışı borçlanma aracı ihracı için Bankacılık Düzenleme ve Denetleme Kurulu'ndan (BDDK) onay alındığını duyurdu. Bu gelişme, bankanın uluslararası piyasalardan fon sağlama kapasitesini destekleyen rutin bir regülasyon izni niteliğindedir. İşlemin maliyet ve vade yapısı, bankanın dış borçlanma stratejisi açısından önem taşır.",
+      "ts": "2026-12-18T12:00:54.054132+03:00"
+    },
+    "1713581": {
+      "analysis_points": [
+        "30.09.2026 dönemi net dönem kârı 73.261 bin TL → Özkaynakları %13,87 artırarak 575.056 bin TL'ye taşıdı, kârlılığın sürdürülebilirliği izlenmeli",
+        "Geçmiş yıl zararlarının 580.775.670 TL'lik kısmının sermaye düzeltmesi olumlu farkları ile mahsubu → Toplam özkaynak tutarında nakdi değişiklik yaratmadı, bilanço kalemi içi transfer olarak gerçekleşti"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "ce4be26f1c34657b",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "31.12.2025 itibarıyla geçmiş yıl zararlarının özkaynaklar üzerindeki baskısı",
+        "Pay senedi piyasasından alınan payın %0,84 seviyesine gerilemesi"
+      ],
+      "summary": "Kobirate Uluslararası Kredi Derecelendirme A.Ş., Meksa Yatırım Menkul Değerler A.Ş. için 17.12.2026 tarihli kredi derecelendirme raporunu yayımlamıştır. Raporda şirketin 30.09.2026 itibarıyla özkaynaklarının 575.056 bin TL'ye yükseldiği ve aktif toplamının 3.700 milyon TL olduğu belirtilmiştir. Bildirim, şirketin finansal yapısı ve sektör içindeki konumu hakkında detaylı veri seti sunmaktadır.",
+      "ts": "2026-12-18T12:00:54.054132+03:00"
+    },
+    "1713583": {
+      "analysis_points": [
+        "Mahkeme kararının gerekçesi ve kapsamı → Şirketin faaliyet izni veya müşteri varlıkları üzerinde olası bir kısıt olup olmadığı yasal süreçlerden takip edilmeli",
+        "Genel Müdür atamasının SPK onay süreci → III-39.1 sayılı Tebrik hükümlerine göre SPK'nın vereceği nihai karar beklentide kalmaya devam ediyor"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "726c0b25dd199806",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirkete mahkeme kararıyla kayyım atanması ve yönetimin TMSF'ye devri",
+        "Yönetim yapısında ve üst düzey icrada (Genel Müdür/CEO) ani değişimler"
+      ],
+      "summary": "Alnus Yatırım Menkul Değerler A.Ş.'ye, İstanbul 5. Sulh Ceza Hâkimliğinin 14.11.2026 tarihli kararı doğrultusunda Tasarruf Mevduatı Sigorta Fonu (TMSF) kayyım olarak atanmıştır. Fon Kurulu kararıyla şirket yönetimi yeniden yapılandırılmış, Yönetim Kurulu Başkanlığına Nevzat Avunç ve Genel Müdürlük görevine Nurettin Ellialtıoğlu getirilmiştir. Bu gelişme, aracı kurumun operasyonel sürekliliği, müşteri varlık güvenliği ve kredi profili açısından en yüksek risk kategorisinde değerlendirilmektedir.",
+      "ts": "2026-12-18T12:00:54.054132+03:00"
     }
   },
-  "updated_at": "2026-12-18T10:00:59.622759+03:00",
+  "updated_at": "2026-12-18T12:00:54.054132+03:00",
   "version": 1
 }
