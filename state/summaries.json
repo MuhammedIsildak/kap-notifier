@@ -6218,8 +6218,42 @@
       ],
       "summary": "Verusaturk Girişim Sermayesi Yatırım Ortaklığı A.Ş. hakkında uygulanan yönetim kayyımlığı tedbiri İstanbul 3. Asliye Ceza Mahkemesi'nin 04.12.2026 ve 07.12.2026 tarihli ara kararlarıyla kaldırılmıştır. Aynı tarihlerde şirketine TMSF mahkeme kararıyla denetim kayyımı olarak atanmış ve yönetim kurulu 13.11.2025 tarihinden önceki yapısına dönmüştür. Yönetim yapısındaki bu değişim şirketin operasyonel ve karar alma süreçlerinde dönüm noktası oluşturmaktadır.",
       "ts": "2026-12-18T20:01:16.488595+03:00"
+    },
+    "1713917": {
+      "analysis_points": [
+        "Ata Temiz Enerji'nin Nuclean ve BA Steel'e ödediği yatırım tutarı → ATP Yazılım'ın konsolide nakit akışına ve yatırım harcamalarına etkisi incelenmelidir",
+        "Nuclean ve BA Steel'in finansal tabloları → ATP Yazılım'ın konsolidasyonuna girecek olan yeni varlıkların borç/özkaynak yapısı ve kârlılık katkısı takip edilmelidir",
+        "İştirak yapısı → %45,10 dolaylı ortaklık üzerinden %51 kontrol gücü, ATP Yazılım'ın risk iştahı ve büyüme stratejisi açısından değerlendirilmelidir"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "7c81ef16bf6eb04e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "ATP Yazılım ve Teknoloji A.Ş.'nin bağlı ortaklığı ATP Capital Girişim Sermayesi Y.O. A.Ş.'nin %45,10 pay sahibi olduğu Ata Temiz Enerji, Nuclean ve BA Steel şirketlerinin sermayelerinde %51 oranında pay sahibi oldu. Bu işlemle birlikte ATP Yazılım, dolaylı olarak temiz enerji ve endüstriyel çelik sektörlerinde kontrol gücüne sahip şirketlere yatırım yapmış oldu. İşlem, 18.11.2026 tarihli açıklamanın tamamlanması niteliğindedir.",
+      "ts": "2026-12-18T21:00:58.774770+03:00"
+    },
+    "1713922": {
+      "analysis_points": [
+        "TCMB repo faizinin %15 eşiğinin altında kalması → Şirketin operasyonel giderlerinde (lisans/hizmet bedelleri) ani artış ve nakit çıkışı riski doğar",
+        "2027-2028 döneminde feragat edilen tutarların toplam ciroya oranı → Şirketin FAVÖK marjı üzerindeki doğrudan iyileştirici etkisi hesaplanmalıdır",
+        "Finansal borçların vadesi ve hedging maliyetleri → 2029'da destek sona erdiğinde şirketin özkaynak kârlılığı üzerindeki baskı izlenmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "72a618d7ea10635a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Operasyonel ve finansman maliyetlerinin halen yüksek seyretmesi",
+        "Piyasa oynaklığının devam etmesi ve hedging maliyetlerinin baskısı",
+        "Feragatlerin 2029 itibarıyla sona erecek olması ve kazanılmış hak teşkil etmemesi"
+      ],
+      "summary": "Türk Prysmian Kablo ve Sistemleri A.Ş., ana ortağı Prysmian Group ile olan lisans ve hizmet sözleşmelerinden doğan alacak feragat desteğini 2027 ve 2028 yıllarını kapsayacak şekilde 2 yıl daha uzattı. TCMB 1 hafta repo faizinin çeyrek bazlı ortalamasının %15 ve üzerinde gerçekleşmesi durumunda, şirket ilgili dönemlerdeki sözleşme bedellerini ödemeyecek. Bu destek, şirketin yüksek finansman maliyetleri ve döviz riski kaynaklı operasyonel yükünü hafifletmeyi amaçlamaktadır.",
+      "ts": "2026-12-18T21:00:58.774770+03:00"
     }
   },
-  "updated_at": "2026-12-18T20:01:16.488595+03:00",
+  "updated_at": "2026-12-18T21:00:58.774770+03:00",
   "version": 1
 }
