@@ -5914,8 +5914,55 @@
       "red_flags": [],
       "summary": "Dünya Holding A.Ş., 18.12.2026 tarihli yönetim kurulu kararıyla komite üyeliklerinde değişiklik yapmıştır. Yönetim kurulu üyesi Alişan Şengül'ün Kurumsal Yönetim ve Riskin Erken Saptanması komitelerindeki görevleri sona ermiş, Bağımsız Yönetim Kurulu Üyesi Mehmet Cem Engin ise Denetim, Kurumsal Yönetim ve Riskin Erken Saptanması komitelerine üye olarak atanmıştır. Bu idari atama, şirketin operasyonel veya finansal yapısını doğrudan değiştiren maddi bir unsur içermemektedir.",
       "ts": "2026-12-18T15:01:02.811921+03:00"
+    },
+    "1713676": {
+      "analysis_points": [
+        "Genel Kurul tutanağı → Yönetim kurulu ibra durumu ve kâr dağıtım kararı (varsa) finansal raporlar ile birlikte değerlendirilmeli",
+        "Katılım nisabı → Şirket üzerindeki hakim ortaklık yapısının ve yönetim kontrolünün sürekliliği teyit edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "d623dfc1e9c47f83",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Casa Emtia Petrol Kimyevi ve Türevleri Sanayi ve Ticaret A.Ş.'nin 18.12.2026 tarihli Olağan Genel Kurul toplantısı gerçekleştirilmiştir. Toplantı, şirket yönetiminin rutin kurumsal süreçlerini tamamlamasına yönelik olup finansal veya operasyonel yapıda doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-18T16:00:57.682511+03:00"
+    },
+    "1713695": {
+      "analysis_points": [
+        "İskan alımı → Satışların hasılat olarak muhasebeleştirilmesi ve nakit girişlerinin hızlanması beklenir",
+        "Emlak Konut GYO ile gelir paylaşımı → Proje toplam hasılatı ve şirketin payı, 2026 sonu veya 2027 başı finansal sonuçlarında ciro artışı olarak izlenmeli",
+        "Stokların nakde dönüşümü → Şirketin işletme sermayesi döngüsünde iyileşme ve net borç pozisyonunda azalma potansiyeli takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "148d7328de98463a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "DAP Gayrimenkul Geliştirme A.Ş., Yeni Levent projesinin 2. etabında yer alan H, I, J, K, L, M, N, O, P blokları ile ticari üniteler (KİOSK) ve diğer sosyal donatı alanları için yapı kullanma izin belgesini (iskan) almıştır. Bu gelişme, projenin teslim aşamasına geldiğini ve satış gelirlerinin finansal tablolara yansıtılmaya başlanacağını göstermektedir.",
+      "ts": "2026-12-18T16:00:57.682511+03:00"
+    },
+    "1713711": {
+      "analysis_points": [
+        "330 mn TL ihraç tavanı → Şirketin mevcut kısa vadeli borç çevirme kapasitesi ve faiz yükü ile karşılaştırılmalı",
+        "2 yıla kadar vade → Şirketin aktif-pasif vade uyumu (ALM) açısından nakit akış projeksiyonları ile uyumu kontrol edilmeli",
+        "Nitelikli yatırımcı satışı → Halka arz maliyetlerinden kaçınıldığını ancak borçlanma maliyetinin piyasa faizlerine duyarlılığını gösterir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "ed497704d68d415b",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç tutarının şirketin mevcut özkaynak büyüklüğüne oranı ve borçluluk üzerindeki etkisi izlenmelidir",
+        "Değişken faizli ihraç tercih edilmesi durumunda faiz gideri riski artabilir"
+      ],
+      "summary": "Q Finans Faktoring A.Ş., nitelikli yatırımcılara satılmak üzere 330.000.000 TL'ye kadar borçlanma aracı ihracı için SPK'ya başvurma kararı almıştır. İhraç edilecek araçlar 2 yıla kadar vadeli olup, piyasa koşullarına göre finansman bonosu veya tahvil şeklinde yapılandırılabilecektir. Bu işlem, şirketin kısa vadeli likidite ihtiyacını yönetmek ve operasyonel finansman kaynağı yaratmak amacıyla gerçekleştirilmektedir.",
+      "ts": "2026-12-18T16:00:57.682511+03:00"
     }
   },
-  "updated_at": "2026-12-18T15:01:02.811921+03:00",
+  "updated_at": "2026-12-18T16:00:57.682511+03:00",
   "version": 1
 }
