@@ -1,31 +1,5 @@
 {
   "items": {
-    "1706403": {
-      "analysis_points": [
-        "Sigorta poliçesi tutarı sermayenin %25'ini aşıyor (net rakam verilmedi) → kesin prim maliyeti bilinmediği için nakit çıkışı etkisi hesaplanamıyor, maliyetler genel idari giderler içinde izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "0efd1a966f276913",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Smart Güneş Enerjisi Teknolojileri Araştırma Geliştirme Üretim Sanayi ve Ticaret A.Ş., Yönetim Kurulu Üyeleri ve Üst Düzey Yöneticileri için düzenlenen Yönetici Sorumluluk Sigortası poliçesini şirket sermayesinin %25'ini aşan tutar üzerinden 1 yıl süreyle yenilemiştir. Bu bildirim rutin bir kurumsal yönetim ve idari işlemdir; şirketin finansal yapısı, nakit akışı veya kredi profili üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-03T21:00:59.675978+03:00"
-    },
-    "1706436": {
-      "analysis_points": [
-        "Rutin genel kurul süreci → şirket operasyonlarına veya nakit akışına doğrudan maddi bir etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "d3595530c7e87b39",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Borlease Otomotiv A.Ş., 03.12.2026 tarihinde 2025 yılı Olağan Genel Kurul Daveti ve Bilgilendirme Dokümanı'na ilişkin bildirim yayımlamıştır. Bu bildirim rutin bir genel kurul hazırlığı olup şirketin finansal yapısında veya kredi profilinde doğrudan bir değişikliğe yol açmamaktadır.",
-      "ts": "2026-12-03T23:00:58.177259+03:00"
-    },
     "1706446": {
       "analysis_points": [
         "144.799.536 nominal pay satışı dava konusu → mahkeme kararı ortaklık yapısını ve geçmiş işlemleri etkileyebilir",
@@ -6008,8 +5982,24 @@
       "red_flags": [],
       "summary": "GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.'de 18.12.2026 tarihinden itibaren geçerli olmak üzere Bülent Çobanoğlu'nun yerine Ayhan Salih Kuşakçı Genel Müdür olarak atanmıştır. Atanan yöneticinin sermaye piyasaları ve finans alanındaki geçmiş deneyimleri şirketin stratejik yönelimi açısından önem taşımaktadır. Rutin bir üst düzey yönetici ataması olup doğrudan finansal risk barındırmamaktadır.",
       "ts": "2026-12-17T21:00:54.783505+03:00"
+    },
+    "1713418": {
+      "analysis_points": [
+        "İhraç tavanı ve faiz oranı bildirilmedi → borçlanma maliyeti ve refinansman yükü hesaplanamıyor, detaylar incelenmeli",
+        "Borçlanma aracı ihracı → kısa vadeli borç stokunu ve faiz giderlerini artırır, nakit akışı projeksiyonları güncellenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "d76c2ededb2ff8db",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı ve vadesi açıklanmadı"
+      ],
+      "summary": "BAYRAK EBT TABAN SANAYİ VE TİCARET A.Ş., borçlanma aracı (tahvil ve/veya finansman bonosu) ihracı kapsamında ihraç tavanına ilişkin bildirimde bulunmuştur. İşlemin tutarı, faizi ve vadesi KAP özetinde açıklanmamıştır. Bu durum şirketin yakın vadeli likidite ihtiyacını ve borçlanma maliyeti yapısını doğrudan etkileyecektir.",
+      "ts": "2026-12-18T08:00:54.737406+03:00"
     }
   },
-  "updated_at": "2026-12-17T21:00:54.783505+03:00",
+  "updated_at": "2026-12-18T08:00:54.737406+03:00",
   "version": 1
 }
