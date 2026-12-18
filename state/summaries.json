@@ -5998,8 +5998,22 @@
       ],
       "summary": "BAYRAK EBT TABAN SANAYİ VE TİCARET A.Ş., borçlanma aracı (tahvil ve/veya finansman bonosu) ihracı kapsamında ihraç tavanına ilişkin bildirimde bulunmuştur. İşlemin tutarı, faizi ve vadesi KAP özetinde açıklanmamıştır. Bu durum şirketin yakın vadeli likidite ihtiyacını ve borçlanma maliyeti yapısını doğrudan etkileyecektir.",
       "ts": "2026-12-18T08:00:54.737406+03:00"
+    },
+    "1713423": {
+      "analysis_points": [
+        "Birleşme tutarı ve ITC'nin finansal büyüklükleri KAP bildiriminde açıklanmadı → etki hesaplanamıyor, detaylı finansal tablolar incelenmeli",
+        "Rekabet Kurulu onayı süreci tamamlandı → devir işlemlerinin resmi kapanış tarihi ve konsolidasyon dönemi netleşmeli"
+      ],
+      "category": "M&A",
+      "has_document": false,
+      "hash": "70cb1f959bf23d2d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş., Kantur-Akdaş İnşaat Gıda Pazarlama Sanayi ve Ticaret A.Ş. (ITC) unvanlı şirketi devralması suretiyle gerçekleştirilecek birleşme işlemleri için Rekabet Kurulu onayı hakkında bildirimde bulunmuştur. Bu birleşme, şirket portföyünün ve operasyonel büyüklüğünün inorganik olarak genişlemesi açısından önem taşımaktadır. İşlemin finansal ve borç yapısına etkileri, devir sonrasında yayımlanacak mali tablolarda takip edilecektir.",
+      "ts": "2026-12-18T09:00:56.955786+03:00"
     }
   },
-  "updated_at": "2026-12-18T08:00:54.737406+03:00",
+  "updated_at": "2026-12-18T09:00:56.955786+03:00",
   "version": 1
 }
