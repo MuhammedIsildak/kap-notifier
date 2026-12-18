@@ -1,40 +1,5 @@
 {
   "items": {
-    "1706446": {
-      "analysis_points": [
-        "144.799.536 nominal pay satışı dava konusu → mahkeme kararı ortaklık yapısını ve geçmiş işlemleri etkileyebilir",
-        "Dava dilekçesindeki tazminat veya mali talep tutarı belirsiz → hukuki riskin şirkete nakit çıkışı yaratıp yaratmayacağı dava dosyasından incelenmeli"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "f438a337ced5b9ff",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "144.799.536 nominal bedelli pay satış kararının geçersizliğinin istenmesi",
-        "Dava değerinin ve olası mali yükümlülüklerin açıklanmamış olması"
-      ],
-      "summary": "Net Holding A.Ş. aleyhine, şirketin 24.12.2021 tarihli 144.799.536 nominal bedelli pay satışına ilişkin yönetim kurulu kararının geçersizliğinin tespiti istemiyle dava açılmıştır. Dava süreci şirket tarafından takip edilmekte olup, geçmiş tarihli sermaye ve pay tasarruflarının hukuki geçerliliğini hedef alması nedeniyle kurumsal yönetim ve ortaklık yapısı açısından önem arz etmektedir. Açıklamada dava değeri veya olası mali etki konusunda bir tutar belirtilmemiştir.",
-      "ts": "2026-12-04T09:00:57.696904+03:00"
-    },
-    "1706469": {
-      "analysis_points": [
-        "Sözleşme bedeli açıklanmadı → kısa vadeli ciro ve kârlılık etkisi hesaplanamıyor, KAP ekine veya gelecek mali tablolara bakılmalı",
-        "Tripy Mobility Türkiye'de tek yetkili kılındı → otonom filo kiralama ve Robotaxi projelerinden elde edilecek gelirler operasyonel kârlılığı destekleyebilir",
-        "3,8 milyon saat mühendislik ve 100 bin saat yol testi tamamlandı → Ar-Ge harcamalarının ticarileşme aşamasına geçişi nakit çıkışlarını yavaşlatıp nakit girişine dönüştürebilir"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "8369309662f720d4",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sözleşme bedeli veya finansal büyüklüğü açıklanmadı",
-        "L4 otonom sürüş teknolojilerinin ticarileşme ve gelir yaratma takvimi belirtilmedi"
-      ],
-      "summary": "MİA Teknoloji A.Ş.'nin bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., yapay zekâ ve otonom sürüş teknolojileri geliştiricisi CalmCar ile Türkiye'de münhasırlık sözleşmesi imzalamıştır. Anlaşma kapsamında CalmCar'ın L4 otonom sürüş sistemleri, Robotaxi çözümleri ve yazılım/donanım altyapılarının Türkiye'de ticarileştirilmesi ve dağıtımı konusunda Tripy Mobility tek yetkili iş ortağı olmuştur. Bu stratejik ortaklık, şirketin teknoloji portföyünü genişletmesi ve yeni operasyonel gelir kalemleri yaratması açısından önem taşımaktadır.",
-      "ts": "2026-12-04T10:00:55.846534+03:00"
-    },
     "1706486": {
       "analysis_points": [
         "İşlem hacmindeki %12'lik düşüş → ana faaliyet kârlılığını ve faiz marjlarını daraltır",
@@ -6012,8 +5977,24 @@
       "red_flags": [],
       "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş., Kantur-Akdaş İnşaat Gıda Pazarlama Sanayi ve Ticaret A.Ş. (ITC) unvanlı şirketi devralması suretiyle gerçekleştirilecek birleşme işlemleri için Rekabet Kurulu onayı hakkında bildirimde bulunmuştur. Bu birleşme, şirket portföyünün ve operasyonel büyüklüğünün inorganik olarak genişlemesi açısından önem taşımaktadır. İşlemin finansal ve borç yapısına etkileri, devir sonrasında yayımlanacak mali tablolarda takip edilecektir.",
       "ts": "2026-12-18T09:00:56.955786+03:00"
+    },
+    "1713452": {
+      "analysis_points": [
+        "Hisse devir bedeli ve devredilen pay oranı belirtilmedi → etki hesaplanamıyor, KAP ekindeki sözleşme incelenmeli",
+        "Önceki açıklama tarihi 20.02.2026 → sürecin uzun sürmesi operasyonel veya hukuki gecikmelere işaret edebilir"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "4f3aa64d38551c01",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Hisse devrine ilişkin finansal büyüklük ve oranlar açıklanmadı"
+      ],
+      "summary": "YEO Teknoloji Enerji ve Endüstri A.Ş., 18.12.2026 tarihinde hisse devir sözleşmesi imzalanması hakkında bir güncelleme açıklaması yapmıştır. Konuya ilişkin daha önceki açıklama 20.02.2026 tarihinde gerçekleştirilmiştir. Bildirim metninde devre konu şirket, hisse oranı veya finansal tutar gibi detaylar yer almamaktadır.",
+      "ts": "2026-12-18T10:00:59.622759+03:00"
     }
   },
-  "updated_at": "2026-12-18T09:00:56.955786+03:00",
+  "updated_at": "2026-12-18T10:00:59.622759+03:00",
   "version": 1
 }
