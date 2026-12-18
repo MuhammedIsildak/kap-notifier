@@ -324,8 +324,50 @@
         "source": ""
       },
       "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713848": {
+      "hash": "c871d9f78272b4d3",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da1fcbb9e01a28918ce232f49"
+        ],
+        "current": "A (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1 (tr) / (Durağan)"
+        ],
+        "entity": "TUKAŞ GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "AA- (tr)",
+        "red_flags": [],
+        "source": "TUKAŞ GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713859": {
+      "hash": "264cf81612c526f2",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca1fcb99501a2899e576639a3"
+        ],
+        "current": "A (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1 (tr) / (Durağan)"
+        ],
+        "entity": "TUKAŞ GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "AA- (tr)",
+        "red_flags": [],
+        "source": "RATING BILDIRIM FORMU.pdf"
+      },
+      "ts": "2026-12-18T19:01:01.067413+03:00"
     }
   },
-  "updated_at": "2026-12-18T18:00:58.469174+03:00",
+  "updated_at": "2026-12-18T19:01:01.067413+03:00",
   "version": 1
 }

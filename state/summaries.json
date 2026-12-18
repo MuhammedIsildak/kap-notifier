@@ -1,37 +1,5 @@
 {
   "items": {
-    "1706900": {
-      "analysis_points": [
-        "160 bağımsız bölümün ekspertiz değeri ve satış durumu soruldu → Şirketin stok yönetimi ve nakit akış projeksiyonları için bu sorulara verilecek yanıtlar takip edilmelidir",
-        "Genel kurulda 1 ret oyu kullanıldı → Yönetim kararlarına karşı azınlık pay sahiplerinin tutumu ve kurumsal yönetim uygulamaları izlenmelidir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "3aae0b04aea958cf",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Pay sahiplerinden gelen gayrimenkul projelerine ilişkin şeffaflık eleştirisi"
-      ],
-      "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş.'nin 2025 yılı olağan genel kurul toplantısı 4 Aralık 2026 tarihinde gerçekleştirilmiştir. Toplantıda faaliyet raporu ve bağımsız denetim raporu okunmuş sayılmış, yönetim kurulu üyeleri ve bağımsız denetçi hazır bulunmuştur.",
-      "ts": "2026-12-04T18:01:09.037818+03:00"
-    },
-    "1706903": {
-      "analysis_points": [
-        "İhraç tavanı tutarı açıklanmadı → İhraç belgesi yayınlandığında borçlanma maliyeti ve vade yapısı şirketin likidite yönetimi açısından incelenmelidir",
-        "Borçlanma aracı türü (tahvil/bono) belirtilmedi → Şirketin mevcut borçluluk rasyoları üzerindeki etkisi, ihraç sonrası net borç/FAVÖK değişimine göre değerlendirilmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "b5e83ebc16cbeaaf",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "İhraç tutarı ve vadesi açıklanmadı"
-      ],
-      "summary": "Yapı Kredi Yatırım Menkul Değerler A.Ş., borçlanma aracı ihracına yönelik yönetim kurulu kararı alındığını duyurmuştur. İhraç tavanı ve detayları bildirimde yer almamaktadır.",
-      "ts": "2026-12-04T18:01:09.037818+03:00"
-    },
     "1706937": {
       "analysis_points": [
         "Sermaye benzeri tahvil ihracı → Bankanın sermaye yeterlilik rasyosuna (SYR) doğrudan katkısı ve ihraç maliyeti takip edilmeli",
@@ -6061,8 +6029,288 @@
       ],
       "summary": "MHR Gayrimenkul Yatırım Ortaklığı A.Ş., İstanbul Çekmeköy Reşadiye'deki kentsel dönüşüm projesinin 598 ada 19 nolu parselindeki villalar için yapı ruhsatı almıştır. 18 nolu parsel için ise projelendirme ve ruhsatlandırma çalışmaları devam etmektedir. Bu gelişme, şirketin portföy geliştirme faaliyetlerinin ilerlediğini ve gelecekteki satış gelirleri için inşaat aşamasına geçildiğini göstermektedir.",
       "ts": "2026-12-18T18:00:58.469174+03:00"
+    },
+    "1713829": {
+      "analysis_points": [
+        "Dava sonucu → İştirakin varlık yapısını ve nakit akışını doğrudan etkileyebilir",
+        "11.02.2027 duruşma tarihi → Hukuki sürecin nihayete erme hızı açısından takip edilmeli"
+      ],
+      "category": "İflas/hukuki",
+      "has_document": true,
+      "hash": "17d06b49dd7a7d90",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Uzun süredir devam eden hukuki belirsizlik",
+        "Bilirkişi raporuna dayalı dava süreci"
+      ],
+      "summary": "Kervansaray Yatırım Holding A.Ş.'nin iştiraki SİS Sayılgan Dokuma Boya İplik San. ve Tic. A.Ş. ile Danış Otelcilik arasındaki gayrimenkul satış vaadi sözleşmesine ilişkin hukuki süreç devam etmektedir. Bilirkişi ek raporu taraflara tebliğ edilmiş olup, bir sonraki duruşma 11.02.2027 tarihine ertelenmiştir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713830": {
+      "analysis_points": [
+        "Ruhsat alımı → inşaat faaliyetlerinin başlaması ve projenin nakit akış projeksiyonuna dahil edilmesi süreci tetiklenir",
+        "Proje maliyeti ve finansman kaynağı açıklanmadı → şirketin özkaynak/borç dengesi üzerindeki etkisi için yatırım bütçesi incelenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": false,
+      "hash": "1d22d66071d0a60a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., Sinpaş Kasaba Thermal Wellness Resort projesi için yapı ruhsatlarını aldığını duyurmuştur. Ruhsat alımı, projenin inşaat aşamasına geçişi ve operasyonel takvimin başlaması için kritik bir yasal eşiktir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713844": {
+      "analysis_points": [
+        "Temettü tutarı ve ödeme tarihi açıklanmadı → nakit çıkış takvimi ve temettü verimi hesaplanamıyor, genel kurul tutanağı beklenmeli"
+      ],
+      "category": "Temettü",
+      "has_document": false,
+      "hash": "8a3ff33ded1ac3b5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "NET HOLDİNG A.Ş. kâr payı ödemelerine ilişkin genel bir açıklama yapmıştır. Şirketin nakit akış yönetimi ve temettü dağıtım politikası açısından bu bildirim, hissedar getirisi ve nakit çıkışı planlaması açısından önem arz etmektedir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713846": {
+      "analysis_points": [
+        "Dava değeri 100.000 TL → Şirket finansalları üzerinde doğrudan maddi bir risk oluşturmuyor",
+        "Dava süreci → Yönetim kurulu üzerindeki hukuki baskı ve olası itibar riskleri açısından izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "91ee0dc876a30d11",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Yönetim kurulu üyelerine yönelik sorumluluk davası"
+      ],
+      "summary": "Ege Gübre Sanayii A.Ş. yönetim kurulu üyelerine karşı, 100.000 TL dava değerli bir sorumluluk davası açıldığı bildirilmiştir. Dava, şirket sermayesinin %0,000159'una sahip bir pay sahibi tarafından açılmış olup, olası tazminatın şirkete ödenmesi talep edilmektedir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713848": {
+      "analysis_points": [
+        "Not indirimi → kredi risk priminin (CDS veya benzeri) artması ve yeni borçlanmalarda faiz yükünün yükselmesi muhtemeldir",
+        "Görünümün 'Stabil' olması → kısa vadede ek bir not indirimi beklenmediğini ancak mevcut finansal rasyoların baskı altında olduğunu gösterir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "c871d9f78272b4d3",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Not indirimi (AA- -> A)"
+      ],
+      "summary": "JCR Avrasya, TUKAŞ GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ için gerçekleştirdiği derecelendirme sonucunda notu 'AA- (tr)'den 'A (tr)'ye düşürmüştür. Şirketin kredi kalitesindeki bu değişim, borçlanma piyasalarındaki algısını ve finansal esnekliğini doğrudan etkilemektedir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713849": {
+      "analysis_points": [
+        "Geçici işletme sözleşmesi 31 Aralık 2026'ya kadar geçerli → 1 Ocak 2027 itibarıyla marka değişiminin operasyonel hacme etkisi takip edilmeli",
+        "Bağlı ortaklık cirosundaki payı açıklanmadı → konsolide finansal tablolar üzerindeki olası daralma analizi için KAP ekleri incelenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "7c7019c88e08ce0d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Franchise sözleşmesinin sona ermesi bağlı ortaklığın faaliyet modelini ve operasyonel gelirlerini değiştirecektir"
+      ],
+      "summary": "Borlease Otomotiv A.Ş.'nin %100 bağlı ortaklığı Artı Seyahat ile Sixt GmbH arasındaki franchise sözleşmesi sona ermiştir. Taraflar arasında 31 Aralık 2026 tarihine kadar geçerli geçici işletme sözleşmesi imzalanmış olup, bu tarihten itibaren Sixt markası kullanılmayacaktır.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713851": {
+      "analysis_points": [
+        "Tutar veya adet belirtilmemiş → varlık büyüklüğü ve likidite etkisi hesaplanamıyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "d8677d706611c863",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Çitlekçi Mağazacılık Gıda A.Ş., tasfiyesine karar verilen fonlardan geri alınan payların yakın vadede satışa konu edilmemesine karar vermiştir. Bildirim metninde güncelleme veya düzeltme yapılmadığı belirtilmiş olup rutin idari niteliktedir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713853": {
+      "analysis_points": [
+        "Yatırım bedeli 32 milyon ABD Doları ve kapasite artışı %9 → capex harcamasının aktif büyüklüğüne oranı ve geri dönüş süresi izlenmeli",
+        "Hindistan pazarındaki ilk kaplamalı cam hattı devreye alındı → bölgesel gelir çeşitliliğine ve ihracat/yerel satış dengesine katkısı takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "f6cb354062e9522e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Şişe ve Cam Fabrikaları A.Ş., Hindistan'da yıllık 4,5 milyon m2 brüt üretim kapasiteli kaplamalı cam hattı yatırımını 32 milyon ABD Doları bedelle tamamlayarak devreye almıştır. Bu yatırım ile şirketin küresel kaplamalı cam üretim kapasitesi %9 artarak 52,6 milyon m2'ye ulaşmıştır.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713855": {
+      "analysis_points": [
+        "1. Oturum sonucu açıklandı → İhale teklif tutarları ve proje büyüklüğü netleştiğinde şirketin gelecek dönem ciro potansiyeli hesaplanabilir"
+      ],
+      "category": "Sözleşme",
+      "has_document": false,
+      "hash": "7a30da68107580ba",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut Gayrimenkul Yatırım Ortaklığı A.Ş., İstanbul Esenler Atışalanı Kuzey 1. Etap 1. Oturum Sonucu'nu açıklamıştır. İhale veya arsa satışı karşılığı gelir paylaşımı projelerinde ilk oturum sonuçları şirketin gelecekteki proje portföyü ve hasılat potansiyeli açısından önem arz etmektedir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713859": {
+      "analysis_points": [
+        "Not indirimi → mevcut kredi sözleşmelerindeki 'covenant' maddeleri tetiklenebilir, finansman maliyetleri artabilir",
+        "Kısa vadeli ulusal notun J1 (tr) seviyesinde olması → likidite riskinin yönetilebilir olduğunu gösterir ancak borç çevirme maliyeti izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "264cf81612c526f2",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Not indirimi (AA- -> A)",
+        "Uzun vadeli uluslararası notun BB seviyesinde kalması"
+      ],
+      "summary": "JCR Avrasya, TUKAŞ GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ'nin uzun vadeli ulusal kredi notunu 'AA- (tr)' seviyesinden 'A (tr)' seviyesine indirmiştir. Görünüm 'Stabil' olarak korunmuş olup, bu not indirimi şirketin borçlanma maliyetleri ve kredi risk profili üzerinde doğrudan etkilidir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713864": {
+      "analysis_points": [
+        "İFM Katılımcı Belgesi alındı → Şirketin operasyonel maliyetlerinde olası vergi ve regülasyon avantajları takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "26e12b2c45eff1d5",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Anadolu Anonim Türk Sigorta Şirketi tarafından İstanbul Finans Merkezi (İFM) Katılımcı Belgesi alınmıştır. Bu gelişme idari ve kurumsal nitelikte bir adımdır.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713866": {
+      "analysis_points": [
+        "Fesih bedeli veya tazminat tutarı açıklanmadı → finansal tablolara olası etkisi belirsiz",
+        "Alternatif sponsorluk anlaşması yapılıp yapılmadığı belirtilmedi → gelir kaybının kalıcılığı takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "0ec23b7d68783511",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sponsorluk gelirlerinin sona ermesi ticari gelirleri olumsuz etkileyebilir"
+      ],
+      "summary": "Trabzonspor Sportif Yatırım ve Futbol İşletmeciliği Ticaret A.Ş., Papara Elektronik Para A.Ş. ile olan Sponsorluk ve Reklam sözleşmesini karşılıklı mutabakatla feshetmiştir. Bu fesih, şirketin ticari gelir kalemlerinde ve gelecekteki sponsorluk gelir projeksiyonlarında değişiklik yaratabilecektir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713873": {
+      "analysis_points": [
+        "Genel Müdür ataması yapıldı → Şirketin stratejik yönetiminde değişiklik olabilir, operasyonel hedefler izlenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": false,
+      "hash": "2ec72acb70b606ab",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kuzugrup Gayrimenkul Yatırım Ortaklığı A.Ş. tarafından Genel Müdür ataması gerçekleştirildiği bildirilmiştir. Bu bildirim rutin bir üst düzey yönetici ataması niteliğindedir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713876": {
+      "analysis_points": [
+        "9.950.000,00 TL nakit çıkışı gerçekleştirildi → Şirketin kısa vadeli serbest nakit akışı ve likiditesi bu tutarda azaldı",
+        "Sermaye taahhüdünün tamamı ödendi → Bağlı ortaklığa yönelik gelecekte ek sermaye taahhüt yükümlülüğü kalmadı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "baa49e647ee18d07",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kuzugrup Gayrimenkul Yatırım Ortaklığı A.Ş., %100 bağlı ortaklığı Kuzu Otel İşletmeciliği ve Gayrimenkul Yatırımları A.Ş.'nin sermaye artırımı kapsamında 19.950.000,00 TL tutarındaki toplam sermaye taahhüdünün kalan 9.950.000,00 TL'lik kısmını ödeyerek taahhüdünü tamamlamıştır. Bu nakit çıkışı, ana ortaklığın bağlı ortaklığın finansman ihtiyacını karşıladığını ve sermaye taahhüt yükümlülüğünün kapandığını göstermektedir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713878": {
+      "analysis_points": [
+        "İzmir Şubesi'nin kapatılması → Bölgesel operasyonel maliyetler düşer ancak coğrafi gelir tabanı daralır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c3f2eb0940490a61",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şube kapatılması operasyonel daralma sinyali verebilir"
+      ],
+      "summary": "Freedom Bank A.Ş., Yönetim Kurulu kararı doğrultusunda İzmir Şubesi'ni 18.12.2026 tarihi itibarıyla kapatmıştır. Şube kapanışı, bankanın operasyonel ağındaki daralmayı göstermesi bakımından şube bazlı maliyet ve verimlilik odaklı stratejik bir adımdır.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713884": {
+      "analysis_points": [
+        "İştirak oranı %4,76 → Bankanın sermaye yeterlilik rasyoları üzerinde sınırlı etki",
+        "Stratejik uyum → İştirakin bankanın kredi garanti mekanizmalarına sağlayacağı operasyonel katkı izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "d5b16bb3bca71479",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Dünya Katılım Bankası A.Ş., katılım finans ekosistemini desteklemek amacıyla Katılım Finans Kefalet A.Ş.'nin sermayesine %4,76 oranında iştirak etmiştir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713885": {
+      "analysis_points": [
+        "Toplam kredi tutarı 1,62 milyar RMB ve vadesi 10 yıl → ilk 3 yıl anapara geri ödemesiz dönem nakit akışını destekler",
+        "Yıllık sabit faiz oranı %3,20 → finansman maliyeti ve kur riski açısından nakit projeksiyonlarına dahil edilmeli",
+        "Anapara geri ödemeleri Nisan ve Ekim aylarında yılda iki kez yapılacak → ilgili dönemlerdeki likidite planlaması bu takvime göre yapılmalı"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "f9d8f5a7a40ee80d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Turkcell İletişim Hizmetleri A.Ş., China Development Bank ile altyapı yatırımlarının finansmanı amacıyla toplam 1,62 milyar RMB tutarında uzun vadeli kredi sözleşmesi imzalamıştır. Kredi 3'er dilimden oluşmakta olup 10 yıl vadeli, ilk 3 yılı anapara geri ödemesizdir ve yıllık %3,20 sabit faiz oranına sahiptir.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713889": {
+      "analysis_points": [
+        "Yönetim yapısı değişikliği → Şirketin operasyonel karar alma mekanizmalarındaki olası değişimler izlenmeli",
+        "Denetim kayyımlığı → Şirketin finansal raporlama ve iç kontrol süreçleri üzerindeki TMSF denetiminin kapsamı takip edilmeli"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "019684a2be8ad585",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "TMSF'nin denetim kayyımı olarak atanması",
+        "Şirket üzerindeki hukuki/idari belirsizlik"
+      ],
+      "summary": "Acıselsan Acıpayam Selüloz Sanayi ve Ticaret A.Ş. üzerindeki yönetim kayyımlığı tedbiri kaldırılmış, yerine Tasarruf Mevduatı Sigorta Fonu (TMSF) denetim kayyımı olarak atanmıştır. Şirket yönetimi, 13.11.2025 öncesindeki yapısına geri dönmüştür.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713894": {
+      "analysis_points": [
+        "4 milyar TL ihraç tavanı → Şirketin kısa ve orta vadeli borç çevirme kapasitesini artırır",
+        "JCR Eurasia Rating notu (A+ TR) → İhraç edilecek borçlanma araçlarının maliyetini ve piyasa talebini belirleyen temel gösterge olarak izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "d91b1c6ebec21789",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Adel Kalemcilik Ticaret ve Sanayi A.Ş., 4.000.000.000 TL tutarına kadar yurt içinde halka arz edilmeksizin borçlanma aracı ihracı için SPK onayı almıştır. İhraç edilecek araçlar 3 yıla kadar vadeli olup, elde edilecek fon finansman kaynaklarını çeşitlendirmek ve faaliyet ihtiyaçlarını karşılamak amacıyla kullanılacaktır.",
+      "ts": "2026-12-18T19:01:01.067413+03:00"
     }
   },
-  "updated_at": "2026-12-18T18:00:58.469174+03:00",
+  "updated_at": "2026-12-18T19:01:01.067413+03:00",
   "version": 1
 }
