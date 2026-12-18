@@ -1,196 +1,5 @@
 {
   "items": {
-    "1706937": {
-      "analysis_points": [
-        "Sermaye benzeri tahvil ihracı → Bankanın sermaye yeterlilik rasyosuna (SYR) doğrudan katkısı ve ihraç maliyeti takip edilmeli",
-        "SPK onayı → İhracın piyasa koşullarına göre ne zaman gerçekleştirileceği ve talep düzeyi izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "455d9cc3d7049e14",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Türkiye İş Bankası A.Ş., yurtiçinde sermaye benzeri tahvil ihracına ilişkin Sermaye Piyasası Kurulu (SPK) onayını almıştır. Söz konusu ihraç, bankanın özkaynak yapısını güçlendirmeye yönelik bir finansman adımıdır.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1706947": {
-      "analysis_points": [
-        "Şube kapatma maliyeti ve operasyonel verimlilik → Şirketin genel giderleri üzerindeki etkisi 2026 sonu finansallarında gözlemlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "188ece68e8eb639a",
-      "materiality": "low",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Mondi Turkey'nin bağlı ortaklığı Doğal Kağıt Hammaddeleri'ne ait Adana Şubesi, 04.12.2026 tarihi itibarıyla kapatılarak ticaret sicilinden terkin edilmiştir. Söz konusu işlem, şirketin operasyonel yapısındaki idari bir küçülme veya yeniden düzenleme adımıdır.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1706948": {
-      "analysis_points": [
-        "Uzun vadeli ulusal not 'AA- (tr)' teyidi → Şirketin borç ödeme kapasitesinin mevcut seviyede korunduğu görülüyor",
-        "Uluslararası not 'BB' → Şirketin döviz cinsi borçlanma maliyetleri ve ülke riski üzerindeki baskı izlenmeli"
-      ],
-      "category": "Kredi notu",
-      "has_document": false,
-      "hash": "2f81ddd513767f9e",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "JCR Avrasya Derecelendirme A.Ş., Tekfen Holding A.Ş.'nin uzun vadeli ulusal kredi notunu 'AA- (tr)' olarak teyit etmiş ve görünümü 'Stabil' olarak belirlemiştir. Uluslararası uzun vadeli not 'BB' (Durağan) ve kısa vadeli ulusal not 'J1+ (tr)' (Durağan) olarak korunmuştur.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1706960": {
-      "analysis_points": [
-        "Kalan 14.950.000 TL'lik taahhüt → Şirketin nakit çıkış planı ve likidite yönetimi açısından izlenmeli",
-        "Bağlı ortaklığın sermaye ihtiyacı → Otel projesinin finansal performansı ve yatırım geri dönüşü (ROI) takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "0bb908ee770098bf",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Kuzugrup GYO, %100 bağlı ortaklığı Kuzu Otel İşletmeciliği'nin sermaye artırımına iştirak kapsamında taahhüt ettiği 19.950.000 TL'lik sermaye taahhüdünün 5.000.000 TL'lik kısmını ödemiştir. Bu işlem, bağlı ortaklığın sermaye yapısını güçlendirmeye yönelik rutin bir sermaye aktarımıdır.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1706967": {
-      "analysis_points": [
-        "Esas faaliyet zararı 392,1 milyon TL → Şirketin operasyonel nakit yaratma kapasitesinin bulunmadığı teyit edilmeli",
-        "Kısa vadeli karşılıklar 410 milyon TL → Bu tutarın nakit çıkışına dönüşme vadesi ve likidite üzerindeki baskısı incelenmeli",
-        "Özkaynaklar 2,16 milyar TL → Zararın devam etmesi durumunda sermaye kaybı eşikleri ve olası sermaye artırımı ihtiyacı takip edilmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "d7f1b8f30bd0c316",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Süregelen esas faaliyet zararı (392,1 milyon TL)",
-        "Yüksek kısa vadeli karşılık yükü (410 milyon TL)",
-        "Özkaynaklarda bir önceki yıla göre erime"
-      ],
-      "summary": "UMPAŞ Holding A.Ş.'nin 31 Aralık 2025 tarihli konsolide finansal tablolarına göre şirket 245,3 milyon TL net dönem zararı açıklamıştır. Esas faaliyetlerden 392,1 milyon TL zarar kaydedilmiş olup, şirketin özkaynakları 2,16 milyar TL seviyesine gerilemiştir. Şirketin 410 milyon TL tutarındaki kısa vadeli karşılıkları ve devam eden faaliyet zararları, finansal sürdürülebilirlik açısından ciddi risk teşkil etmektedir.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1706968": {
-      "analysis_points": [
-        "Nakit/Kısa Vadeli Borç oranı ~0.004x → Şirketin borç çevirme kabiliyetinin kalmadığı ve temerrüt riskinin çok yüksek olduğu görülmeli",
-        "Maddi duran varlıkların (3.22 milyar TL) toplam varlıklar içindeki ağırlığı → Varlıkların likiditeye dönüştürülme kabiliyeti ve değerleme raporlarının gerçekçiliği sorgulanmalı"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "8cf7ed5b2805107e",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Grup genelinde personel sayısının 2'ye düşmesi (operasyonel faaliyetin durma noktasına gelmesi)",
-        "Kısa vadeli borçların (51.197.107 TL) nakit ve nakit benzerlerine (231.483 TL) oranla çok yüksek olması",
-        "Şirketin SPK Kurumsal Yönetim İlkeleri'nden muaf olması"
-      ],
-      "summary": "Umpaş Holding'in 2025 yılı konsolide faaliyet raporu, şirketin ciddi bir operasyonel daralma ve finansal kırılganlık içinde olduğunu göstermektedir. 31.12.2025 itibarıyla grup bünyesinde sadece 2 personel istihdam edilmekte olup, finansal verilerin uygun olmaması nedeniyle kâr payı dağıtımı yapılmamıştır.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1707001": {
-      "analysis_points": [
-        "Satış bedeli → İştirak payı üzerinden Egeplast'ın konsolide finansallarına yansıyacak nakit girişi takip edilmeli",
-        "İhale sonrası Güçyapı İnşaat'ın faaliyet durumu → Şirketin operasyonel sürekliliği üzerindeki etkisi değerlendirilmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "2c3e0ccc6476745b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Satıştan elde edilecek net nakit girişi tutarı belirtilmemiş",
-        "İştirak değerlemesi üzerindeki olası zarar veya kâr etkisi belirsiz"
-      ],
-      "summary": "Egeplast Ege Plastik'in iştiraki Güçyapı İnşaat'ın taraf olduğu 'Ege Dünya Ticaret Merkezi Ticari ve İktisadi Bütünlüğü' ihalesi, 03.12.2026 tarihli TMSF Fon Kurulu kararı ile onaylanmıştır. Bu gelişme, şirketin iştirak yapısındaki varlıkların elden çıkarılması ve Basmane Projesi'ne dair hukuki sürecin nihayete erdirilmesi açısından önem arz etmektedir.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1707002": {
-      "analysis_points": [
-        "Satış bedeli ve ödeme takvimi açıklanmalı → Şirketin nakit akışına ve borç ödeme kapasitesine doğrudan etkisi hesaplanmalı",
-        "İhale onayı sonrası Basmane Projesi'ne ilişkin yükümlülüklerin bilançodan çıkışı → Özkaynak üzerindeki olası etkiler izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "819be32cf469bd43",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "İhale bedeli ve satışın şirketin net borç pozisyonuna etkisi açıklanmadı",
-        "Basmane Projesi'ne ilişkin geçmiş hukuki ihtilafların tam olarak sona erip ermediği belirsiz"
-      ],
-      "summary": "Mazhar Zorlu Holding iştiraki Güçyapı İnşaat'ın dahil olduğu 'Ege Dünya Ticaret Merkezi Ticari ve İktisadi Bütünlüğü'nün TMSF tarafından gerçekleştirilen ihalesi, TMSF Fon Kurulu tarafından 03.12.2026 tarihinde onaylanmıştır. Söz konusu satış, Basmane Projesi kapsamındaki uzun süreli ihtilafların çözümü ve varlıkların tasfiyesi sürecinde kritik bir aşamayı temsil etmektedir.",
-      "ts": "2026-12-04T19:01:02.809813+03:00"
-    },
-    "1707018": {
-      "analysis_points": [
-        "İhraç tavanı ve vadesi açıklanmadı → SPK onay belgesi ve ihraç detayları takip edilmeli",
-        "Mevcut net borç seviyesi → İhracın refinancing mi yeni yatırımmı olduğu incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "5453753e76e4d002",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tavanı ve faiz oranı metinde belirtilmemiş",
-        "Mevcut borç yükü ve faiz ödeme kapasitesi belirsiz"
-      ],
-      "summary": "Dardanel Önentaş Gıda Sanayi A.Ş. yurtiçinde borçlanma aracı ihracına ilişkin SPK'ya başvuru yapmıştır. İhracın onaylanması durumunda şirket yeni finansman sağlama imkanı elde edecektir. Borçlanma maliyetleri ve vade yapısı şirketin nakit akışını etkileyecektir.",
-      "ts": "2026-12-04T20:01:01.041804+03:00"
-    },
-    "1707019": {
-      "analysis_points": [
-        "130 milyon TL anapara portföy → Satın alma bedeli ve iskonto oranı açıklanmadı, sözleşme tutarı beklenmeli",
-        "10 varlık yönetimi şirketi arasında en yüksek teklif → Rekabetçi fiyatlama nedeniyle marjlar incelenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "953b89e2ab8e36ca",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhale bedeli ve iskonto oranı açıklanmadı"
-      ],
-      "summary": "GSD Holding A.Ş. bağlı ortaklığı GSD Varlık Yönetimi A.Ş., Burgan Bank A.Ş.'nin 4 Aralık 2026'da satışa çıkardığı 130 milyon TL anaparaya sahip perakende alacak portföyü ihalesinde en yüksek teklifi vermiştir. İhale, Burgan Bank A.Ş. Yönetim Kurulu onayı ile kesinleşecektir. Bu işlem şirketin varlık yönetimi portföyünü ve tahsilat potansiyelini artıracaktır.",
-      "ts": "2026-12-04T20:01:01.041804+03:00"
-    },
-    "1707022": {
-      "analysis_points": [
-        "5.000.000 ABD Doları nominal tahvil 100,85 fiyattan geri alındı → Toplam 5.060.937,50 ABD Doları nakit çıkışı yarattı",
-        "2029 vadeli Eurobond geri alımı → Gelecek dönemsel faiz giderlerinde nominal azalma sağlar"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "5777f486ef0cea16",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Döviz cinsi borçlanmada kur riski ve nakit çıkışı gerçekleşti"
-      ],
-      "summary": "Türk Telekomünikasyon A.Ş., 4 Aralık 2026 tarihinde 5.000.000 ABD Doları nominal değerindeki XS2820499619 ISIN kodlu 2029 vadeli Eurobond'unu 100,85 fiyatla satın almıştır. Kupon tahakkuku dahil toplam ödenen tutar 5.060.937,50 ABD Doları olmuştur. Bu işlem şirketin borç azaltma ve likidite yönetimi hamlesidir.",
-      "ts": "2026-12-04T20:01:01.041804+03:00"
-    },
-    "1707024": {
-      "analysis_points": [
-        "250.000.000 TL sermayenin 189.576.605 TL'si toplantıda temsil edildi → Yeterli nisap sağlandı",
-        "160 bağımsız bölüm konut stoku → Güncel ekspertiz değeri ve satış gelirleri belirsiz, faaliyet raporu incelenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "ef7207df02de175c",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Şirketin 160 bağımsız bölüm konut projesine ilişkin satış ve maliyet detayları belirsiz kalmıştır"
-      ],
-      "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş., 4 Aralık 2026 tarihinde 2025 yılı olağan genel kurul toplantısını gerçekleştirmiştir. Toplantıda toplam 250.000.000 TL sermayenin 189.576.605 TL'lik kısmının temsil edildiği görülmüştür. Yönetim kurulu üyeleri ve bağımsız üyeler seçilmiştir.",
-      "ts": "2026-12-04T20:01:01.041804+03:00"
-    },
     "1707036": {
       "analysis_points": [
         "Google Cloud bölgesi yatırımı 2028-2029 yıllarında faaliyete geçecek → 2026-2028 döneminde yüksek capex çıkışı yaratır, nakit akışı ve serbest nakit akışı daralır",
@@ -6309,8 +6118,108 @@
       "red_flags": [],
       "summary": "Adel Kalemcilik Ticaret ve Sanayi A.Ş., 4.000.000.000 TL tutarına kadar yurt içinde halka arz edilmeksizin borçlanma aracı ihracı için SPK onayı almıştır. İhraç edilecek araçlar 3 yıla kadar vadeli olup, elde edilecek fon finansman kaynaklarını çeşitlendirmek ve faaliyet ihtiyaçlarını karşılamak amacıyla kullanılacaktır.",
       "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1713901": {
+      "analysis_points": [
+        "Yönetim kayyımlığının kaldırılması → Şirketin operasyonel bağımsızlığının yeniden kazanılıp kazanılmadığı izlenmeli",
+        "TMSF'nin denetim kayyımı olarak atanması → Şirketin finansal raporlama ve borç ödeme süreçlerinde TMSF denetiminin etkisi 2027 mali tablolarında gözlemlenmeli",
+        "Yönetim kurulu yapısının 13.11.2025 öncesine dönmesi → Şirketin stratejik karar alma mekanizmalarında geçmiş dönem yönetim politikalarının devam edip etmeyeceği takip edilmeli"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "5ab1c518413ca59d",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "TMSF'nin denetim kayyımı olarak atanması",
+        "Hukuki süreçlerin devam etmesi",
+        "Yönetim yapısındaki belirsizlik riski"
+      ],
+      "summary": "İnnosa Teknoloji A.Ş. üzerindeki yönetim kayyımlığı tedbiri, İstanbul 3. Asliye Ceza Mahkemesi'nin 04.12.2026 ve 07.12.2026 tarihli kararlarıyla kaldırılmıştır. Şirkete Tasarruf Mevduatı Sigorta Fonu (TMSF) denetim kayyımı olarak atanmış ve yönetim kurulu 13.11.2025 öncesindeki yapısına geri dönmüştür. Bu durum, şirketin hukuki statüsünde ve yönetim kontrolünde köklü bir değişikliğe işaret etmektedir.",
+      "ts": "2026-12-18T20:01:16.488595+03:00"
+    },
+    "1713904": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri sorumluluğuna lisanslı personel atandı → Kurumsal yönetim tebliği uyumu sağlanır"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "3f8e5f842b7e0ea0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Marmara Holding A.Ş.'de Yatırımcı İlişkileri Bölüm Sorumlusu değişikliğine gidilmiştir. 18.12.2026 tarihli yönetim kurulu kararıyla Cem Değirmenci'nin yerine Sibel Ahioğlu Arısan atanmış ve Kurumsal Yönetim Komitesi'nde görevlendirilmiştir. Bu atama rutin bir idari ve kurumsal yönetim uyum sürecidir.",
+      "ts": "2026-12-18T20:01:16.488595+03:00"
+    },
+    "1713905": {
+      "analysis_points": [
+        "Yönetim kayyımlığı kalktı, denetim kayyımı (TMSF) atandı → Holding yönetiminde denetim odaklı yeni bir döneme geçildi",
+        "Yönetim kurulu 04.11.2025 önceki yapısına döndü → Karar alıcı mercii eski yönetim kadrosu oldu"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "8af5dc35cd724f5b",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İstanbul 3. Asliye Ceza Mahkemesi 2026/712 E. dosyası kapsamındaki adli tedbirler",
+        "TMSF'nin denetim kayyımı sıfatıyla devreye girmesi"
+      ],
+      "summary": "Investco Holding A.Ş. hakkında uygulanan yönetim kayyımlığı tedbiri İstanbul 3. Asliye Ceza Mahkemesi'nin 04.12.2026 ve 07.12.2026 tarihli ara kararlarıyla kaldırılmıştır. Mahkeme kararıyla TMSF şirkete denetim kayyımı olarak atanmış ve yönetim kurulu 04.11.2025 tarihinden önceki yapısına göre yeniden teşekkül ettirilmiştir. Bu karar holdingin üst yönetim ve denetim mekanizmalarında doğrudan etkilidir.",
+      "ts": "2026-12-18T20:01:16.488595+03:00"
+    },
+    "1713908": {
+      "analysis_points": [
+        "Yönetim kayyımlığı sonlandırıldı, TMSF denetim kayyımı atandı → Şirketin kurumsal yönetim risk profili güncellendi",
+        "Yönetim kurulu 13.11.2025 öncesi kadroya geçti → Üretim ve yatırımlarda eski yönetim politikalarına dönülür"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "e8b5fd54fd76b8db",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Devam eden ceza davası ve mahkeme kararları",
+        "TMSF denetim kayyımlığı altında faaliyetlerin sürdürülmesi"
+      ],
+      "summary": "Pamel Yenilenebilir Elektrik Üretim A.Ş. nezdindeki yönetim kayyımlığı tedbiri İstanbul 3. Asliye Ceza Mahkemesi'nin 04.12.2026 ve 07.12.2026 tarihli ara kararlarıyla kaldırılmıştır. Şirkete aynı tarihte TMSF denetim kayyımı olarak atanmış ve yönetim kurulu 13.11.2025 öncesi yapısına geri dönmüştür. Enerji üretimi yapan şirketin yönetimindeki bu hukuki statü değişikliği yakın takibi gerektirir.",
+      "ts": "2026-12-18T20:01:16.488595+03:00"
+    },
+    "1713910": {
+      "analysis_points": [
+        "Yönetim kayyımlığı kalktı, TMSF denetim kayyımı oldu → Holding seviyesinde operasyonel denetim mekanizması değişti",
+        "Yönetim kurulu 13.11.2025 öncesi haline döndü → Grup içi iştirak yönetimlerinde eski ekiple devam edilecek"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "d66c134c81085932",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İstanbul 3. Asliye Ceza Mahkemesi'nin 2026/712 E. sayılı dava dosyası ve adli süreç",
+        "TMSF'nin denetim kayyımı olarak atanması"
+      ],
+      "summary": "Verusa Holding A.Ş. hakkında uygulanan yönetim kayyımlığı tedbiri İstanbul 3. Asliye Ceza Mahkemesi'nin 04.12.2026 ve 07.12.2026 tarihli ara kararları ile kaldırılmıştır. Aynı tarihte TMSF mahkeme tarafından denetim kayyımı olarak atanmış olup, şirket yönetim kurulu 13.11.2025 tarihinden önceki yapısıyla yeniden oluşturulmuştur. Bu durum holdingin yönetim kontrol yapısında yapısal bir değişikliğe işaret etmektedir.",
+      "ts": "2026-12-18T20:01:16.488595+03:00"
+    },
+    "1713911": {
+      "analysis_points": [
+        "Yönetim kayyımlığı kaldırıldı, TMSF denetim kayyımı oldu → Şirket yönetiminde idari kontrol normalleşiyor ancak adli süreç devam ediyor",
+        "Yönetim kurulu 13.11.2025 öncesi yapıya döndü → Eski stratejik kararların ve yönetim dinamiklerinin yeniden geçerli olması beklenir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "4566ba536e912dc9",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirket hakkında devam eden yargı süreci ve TMSF'nin denetim kayyımı olarak atanması",
+        "Yönetim yapısının geçmiş döneme (13.11.2025 öncesi) döndürülmesi"
+      ],
+      "summary": "Verusaturk Girişim Sermayesi Yatırım Ortaklığı A.Ş. hakkında uygulanan yönetim kayyımlığı tedbiri İstanbul 3. Asliye Ceza Mahkemesi'nin 04.12.2026 ve 07.12.2026 tarihli ara kararlarıyla kaldırılmıştır. Aynı tarihlerde şirketine TMSF mahkeme kararıyla denetim kayyımı olarak atanmış ve yönetim kurulu 13.11.2025 tarihinden önceki yapısına dönmüştür. Yönetim yapısındaki bu değişim şirketin operasyonel ve karar alma süreçlerinde dönüm noktası oluşturmaktadır.",
+      "ts": "2026-12-18T20:01:16.488595+03:00"
     }
   },
-  "updated_at": "2026-12-18T19:01:01.067413+03:00",
+  "updated_at": "2026-12-18T20:01:16.488595+03:00",
   "version": 1
 }
