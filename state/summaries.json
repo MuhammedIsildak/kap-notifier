@@ -1,35 +1,5 @@
 {
   "items": {
-    "1707036": {
-      "analysis_points": [
-        "Google Cloud bölgesi yatırımı 2028-2029 yıllarında faaliyete geçecek → 2026-2028 döneminde yüksek capex çıkışı yaratır, nakit akışı ve serbest nakit akışı daralır",
-        "Yatırımın toplam maliyeti ve Turkcell'in sermaye taahhüdü belirtilmedi → kaldıraç oranları ve borçlanma ihtiyacı üzerindeki net etkisi hesaplanamıyor, detaylar KAP ekinden incelenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "d9237cd968874065",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırımın toplam tutarı ve finansman yöntemi açıklanmadı"
-      ],
-      "summary": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş., Google Cloud ile daha önce 12.11.2025 tarihinde duyurulan stratejik iş birliği kapsamında Türkiye'de kurulacak Google Cloud bölgesinin 2028-2029 yıllarında faaliyete geçmesinin planlandığını açıklamıştır. Proje en az üç erişilebilirlik alanından (zone) oluşacaktır. Bu yatırım, şirketin bulut bilişim altyapısını ve uzun vadeli teknoloji harcamalarını (capex) doğrudan etkileyecektir.",
-      "ts": "2026-12-04T22:01:01.430567+03:00"
-    },
-    "1707040": {
-      "analysis_points": [
-        "Toplantıda 460.313.898,20 TL nominal değerli pay temsil edildi → Asgari toplantı nisabı sağlandı",
-        "Bağımsız denetçi Güçbir Bağımsız Denetim A.Ş. temsilcisi Erdoğan Yüceer hazır bulundu → Raporlar usulüne uygun şekilde ele alındı"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "9795a16a802569c5",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Ulusoy Un Sanayi ve Ticaret A.Ş., 2025 faaliyet yılına ait Olağan Genel Kurul Toplantısı'nı 04 Aralık 2026 tarihinde şirket merkezinde ve elektronik ortamda gerçekleştirmiştir. Toplantıda, şirketin 750.000.000 TL toplam sermayesinin 460.313.898,20 TL'lik kısmının temsil edildiği ve asgari toplantı nisabının sağlandığı tespit edilmiştir. Açıklanan metin rutin genel kurul açılış ve usul işlemlerini içermekte olup şirketin kredi profilini veya finansal yapısını doğrudan değiştiren kritik bir karar unsuru barındırmamaktadır.",
-      "ts": "2026-12-04T23:00:56.816179+03:00"
-    },
     "1707050": {
       "analysis_points": [
         "İlk toplantıda çoğunluk sağlanamadı → 30 Aralık 2026 tarihindeki 2. toplantıda nisap aranmaksızın karar alınacak",
@@ -6269,8 +6239,36 @@
       ],
       "summary": "Europap Tezol Kağıt Sanayi ve Ticaret A.Ş. adına 2021 hesap dönemi indirimli kurumlar vergisi incelemesi sonucunda toplam 74.260.838,22 TL vergi/ceza ihbarnamesi tebliğ edilmiştir. Tutarın 25.865.157,42 TL'si kurumlar vergisi aslı, 48.395.680,80 TL'si vergi ziyaı cezasından oluşmaktadır. Şirket vergi aslı için dava açacağını, cezalar için uzlaşma talep edeceğini bildirmiştir.",
       "ts": "2026-12-18T22:00:59.268540+03:00"
+    },
+    "1713938": {
+      "analysis_points": [
+        "Genel kurul gündem detayları metinde yer almıyor → Kararların finansal etkileri için genel kurul tutanağı incelenmeli",
+        "Tescil süreci tamamlandı → Alınan olağanüstü kararlar yasal olarak yürürlüğe girdi"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "de57b248d3d18085",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Beyaz Filo Oto Kiralama A.Ş., 18.12.2026 tarihinde Olağanüstü Genel Kurul Tescili işleminin tamamlandığını bildirmiştir. Açıklanan işlem idari ve tescil niteliğinde olup, şirketin borç yapısı, kârlılık veya nakit akışına doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-18T23:00:58.669722+03:00"
+    },
+    "1713939": {
+      "analysis_points": [
+        "İmtiyazlı pay yapısında somut bir değişim oranı verilmedi → KAP ekindeki tescil belgesinden imtiyaz detayları incelenmeli",
+        "Genel kurul tescili gerçekleşti → Şirket ana sözleşmesi değişiklikleri yasalyet kazandı"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "dc9eb8efffefcc16",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Beyaz Filo Oto Kiralama A.Ş., 18.12.2026 tarihinde A Grubu İmtiyazlı Paylar Olağanüstü Özel Kurul Tescili gerçekleştirmiştir. Bu bildirim rutin bir genel kurul ve tescil sürecine ilişkin olup, şirketin operasyonel veya finansal yapısında doğrudan maddi bir değişikliğe işaret etmemektedir.",
+      "ts": "2026-12-18T23:00:58.669722+03:00"
     }
   },
-  "updated_at": "2026-12-18T22:00:59.268540+03:00",
+  "updated_at": "2026-12-18T23:00:58.669722+03:00",
   "version": 1
 }
