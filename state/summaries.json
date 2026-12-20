@@ -1,67 +1,5 @@
 {
   "items": {
-    "1707050": {
-      "analysis_points": [
-        "İlk toplantıda çoğunluk sağlanamadı → 30 Aralık 2026 tarihindeki 2. toplantıda nisap aranmaksızın karar alınacak",
-        "Çıkarılmış sermaye 543.595.733,23 TL, A grubu imtiyazlı paylar 2.561.724,90 TL → Genel kurulda imtiyazlı pay sahiplerinin oy dağılımı ve yönetim seçimi izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "8c904a160f8f6188",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Işıklar Enerji ve Yapı Holding A.Ş., 4 Aralık 2026 tarihinde çoğunluk sağlanamadığı için ertelenen 2025 yılı Olağan Genel Kurul 2. Toplantısının 30 Aralık 2026 Çarşamba günü saat 11.00'de yapılacağını bildirdi. Şirketin çıkarılmış sermayesi 543.595.733,23 TL olup, toplantı ve gündem maddelerine ilişkin bilgilendirme dokümanları yatırımcıların bilgisine sunuldu. Bu bildirim rutin bir idari ve genel kurul süreç duyurusu niteliğindedir.",
-      "ts": "2026-12-05T14:00:58.381435+03:00"
-    },
-    "1707055": {
-      "analysis_points": [
-        "Hakim ortak Mehmet Aldıkaçtı'nın vefatı → paylar yasal mirasçılara intikal etti ve pay sahipliği kayıtları güncellendi, yönetim kontrolünün kimde kalacağı izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "fb6e291d61482131",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Berkosan Yalıtım ve Tecrit Maddeleri Üretim ve Ticaret A.Ş. hakim ortağı Mehmet Aldıkaçtı'nın vefatı sonrasında payların yasal mirasçılara intikali ve paylaştırılması tamamlanmıştır. Gerçekleşen işlemler sonucunda şirketin pay sahipliği yapısına ilişkin kayıtlar güncellenmiştir. Bu durum, olağan bir miras intikal süreci olup şirketin operasyonel veya finansal yapısını doğrudan etkileyen bir unsur içermemektedir.",
-      "ts": "2026-12-05T23:00:59.190091+03:00"
-    },
-    "1707060": {
-      "analysis_points": [
-        "TRFSUMFA2614 ISIN kodlu bononun yeni itfa tarihi 04.12.2028 olarak uzatıldı → Yakın vadeli anapara çıkışı ertelendi, nakit akışı baskısı azaldı",
-        "Kupon ödemeleri BIST TLREF + 10 baz puan ve 3 ayda bir olarak belirlendi → Faiz oranlarındaki artış finansman giderlerini doğrudan yükseltir",
-        "Yeniden yapılandırma kararı alındı → Şirketin kısa vadeli borç ödeme kapasitesi ve aktif kalitesi detaylı incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "2e280058bc7badb2",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Finansman bonosunun yeniden yapılandırılması likidite baskısına işaret eder"
-      ],
-      "summary": "Sümer Faktoring A.Ş., TRFSUMFA2614 ISIN kodlu finansman bonosunun vadesini ve ödeme koşullarını yeniden yapılandırmıştır. Değişken faizli bononun yeni itfa tarihi 04.12.2028 olarak belirlenmiş olup, kupon ödemeleri 3 ayda bir BIST TLREF Endeks Değişimi + 10 baz puan olarak güncellenmiştir. Bu yapılandırma, şirketin yakın vadeli likidite sıkışıklığını hafifletirken borcun vadesini uzatmaktadır.",
-      "ts": "2026-12-06T16:00:55.025705+03:00"
-    },
-    "1707062": {
-      "analysis_points": [
-        "Mutabakat zaptı bağlayıcı finansal taahhüt içermiyor → somut finansal etki için bağlayıcı sözleşmeler ve capex bütçesi beklenmeli",
-        "Orta Koridor BTK hattındaki sefer sıklığı ve kapasite artışı hedefleri → gerçekleştiği takdirde orta vadeli lojistik segment gelirlerini artırır",
-        "Ortak altyapı yatırımları planı → şirket bilançosunda nakit çıkışı yaratacak yatırım harcaması (capex) kalemlerini tetikleyebilir"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "de99a1ca7441ce86",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırımların finansman maliyeti ve özkaynak/borç dağılımı belirtilmedi",
-        "Ortak yatırım planlarına ilişkin bütçe veya tutar açıklanmadı"
-      ],
-      "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş., 13 Kasım 2026 tarihli açıklamasını güncelleyerek Çin'in Xi'an şehrinde faaliyet gösteren Xi'an Free Trade Port Construction and Operation Co., Ltd. ile imzalanan stratejik iş birliği Mutabakat Zaptı'nın (MoU) kapsamını yineledi. İş birliği; Orta Koridor BTK Hattı üzerindeki tren sefer sıklığı ve taşıma kapasitelerinin artırılması, yeni blok tren hatlarının oluşturulması ve ortak altyapı yatırımlarının geliştirilmesini hedefliyor. Bu mutabakat, şirketin uluslararası demiryolu taşımacılığı hacmini ve operasyonel kapasitesini doğrudan etkileyecek potansiyel yatırım kararları barındırması nedeniyle önem arz etmektedir.",
-      "ts": "2026-12-06T16:36:27.482459+03:00"
-    },
     "1707068": {
       "analysis_points": [
         "Brüt prim üretimi 39.746.261.003,84 TL, yıllık artış %3,6 → Enflasyon oranının altında kalan bu artış reel bazda daralma anlamına gelir, teknik kârlılığa etkisi izlenmeli",
@@ -6267,8 +6205,25 @@
       "red_flags": [],
       "summary": "Beyaz Filo Oto Kiralama A.Ş., 18.12.2026 tarihinde A Grubu İmtiyazlı Paylar Olağanüstü Özel Kurul Tescili gerçekleştirmiştir. Bu bildirim rutin bir genel kurul ve tescil sürecine ilişkin olup, şirketin operasyonel veya finansal yapısında doğrudan maddi bir değişikliğe işaret etmemektedir.",
       "ts": "2026-12-18T23:00:58.669722+03:00"
+    },
+    "1713977": {
+      "analysis_points": [
+        "Endekslerden çıkarılma kararı → BIST 30/50/100 bazlı endeks fonlarının ve pasif portföylerin zorunlu pay satışını tetikler",
+        "04.01.2027 tarihi itibarıyla Ana Pazar'a geçiş → İşlem hacminde ve derinlikte daralma yaratır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "2da1ab86f2144296",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirket paylarının BIST 30, BIST 50 ve BIST 100 ana endekslerinden çıkarılması",
+        "Payların Ana Pazar'a geçiş yapması"
+      ],
+      "summary": "ASTOR ENERJİ A.Ş. paylarının 01.01.2027 – 31.03.2027 dönemi BIST 30, BIST 50, BIST 100 ve BIST Banka Dışı Likit 10 endekslerinden çıkarılmasına karar verilmiştir. Ayrıca payların 04.01.2027 tarihinden itibaren Ana Pazar'da işlem göreceği duyurulmuştur. Endeks değişiklikleri ve pazar düşüşü, şirketin hisse likiditesini, pasif fon girişlerini ve kurumsal yatırımcı ağırlığını doğrudan etkiler.",
+      "ts": "2026-12-20T21:00:55.850151+03:00"
     }
   },
-  "updated_at": "2026-12-18T23:00:58.669722+03:00",
+  "updated_at": "2026-12-20T21:00:55.850151+03:00",
   "version": 1
 }
