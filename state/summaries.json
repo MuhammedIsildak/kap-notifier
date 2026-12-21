@@ -6226,8 +6226,73 @@
       "red_flags": [],
       "summary": "REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., 24.03.2025 tarihinde inşaat süreci başladığını duyurduğu Kocaeli Gebze 2 Depo projesi için iskan sürecine ilişkin güncelleme açıklamıştır. Projenin tamamlanması ve iskan alınması, şirketin portföy değerini ve kira gelirlerini doğrudan etkileyecektir. Belge metninde projenin güncel değeri veya beklenen kira getirisi tutarı yer almamaktadır.",
       "ts": "2026-12-21T15:01:04.043207+03:00"
+    },
+    "1714302": {
+      "analysis_points": [
+        "Münhasır satış haklarının ciroya katkısı → 2027 satış hedefleri ve pazar payı projeksiyonları güncellenmeli",
+        "Batarya yatırım görüşmeleri → Yatırım tutarı ve finansman kaynağı netleştiğinde nakit akışı üzerindeki etkisi hesaplanmalı",
+        "Katar ve Azerbaycan pazarları → Bölgesel operasyonel riskler ve lojistik maliyetler takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "91faa92a00b60964",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Batarya yatırımı için tutar ve finansman modeli belirsiz",
+        "Münhasırlık kapsamındaki pazarlarda operasyonel maliyet riski"
+      ],
+      "summary": "MİA Teknoloji'nin bağlı ortaklığı Tripy Mobility, DynaLion ile mevcut iş birliğini genişleterek Türkiye, Avrupa, Azerbaycan ve Katar'da münhasır satış ve dağıtım hakları almıştır. Ayrıca Türkiye'de batarya teknolojileri yatırımı için görüşmelerin devam ettiği belirtilmiştir. Bu anlaşma, şirketin mikromobilite alanındaki operasyonel coğrafyasını genişletirken, batarya yatırımı potansiyeli sermaye harcaması (capex) ihtiyacını artırabilir.",
+      "ts": "2026-12-21T16:00:59.466952+03:00"
+    },
+    "1714303": {
+      "analysis_points": [
+        "Sermaye artırımı → Çıkarılacak pay adedi ve mevcut ortaklık yapısındaki seyreltme etkisi hesaplanmalı",
+        "Opsiyon fiyatlama modeli → 2028-2029 enflasyon tahminleri ile gerçekleşen enflasyon arasındaki sapma, şirketin özkaynak maliyeti üzerindeki etkisini belirler"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "3096c274633e1107",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Opsiyon kullanım fiyatlarının enflasyon revizyonuna tabi olması",
+        "Sermaye artırımı gerekliliği"
+      ],
+      "summary": "Osmanlı Yatırım Menkul Değerler A.Ş., 335 çalışanına yönelik hisse alım opsiyonu programı başlatmıştır. Program kapsamında 2028 ve 2029 yılları için belirlenen opsiyon kullanım fiyatları, enflasyon beklentileri ve %10 reel getiri hedefi baz alınarak hesaplanmıştır.",
+      "ts": "2026-12-21T16:00:59.466952+03:00"
+    },
+    "1714331": {
+      "analysis_points": [
+        "Kâr dağıtım teklifi → Şirketin nakit pozisyonu ve yatırım ihtiyaçları doğrultusunda temettü verimi (dividend yield) hesaplanmalı",
+        "Bağımsız üye ataması → Kurumsal yönetim ilkeleri ve yönetim kurulu bağımsızlığı açısından değerlendirilmeli"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "6809113fb323405a",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "BAGFAŞ Bandırma Gübre Fabrikaları A.Ş., 5 Mart 2027 tarihinde 56. Olağan Genel Kurul toplantısını gerçekleştireceğini duyurmuştur. Gündem maddeleri arasında 2025 yılı kâr dağıtım teklifi ve bağımsız yönetim kurulu üyesi ataması yer almaktadır.",
+      "ts": "2026-12-21T16:00:59.466952+03:00"
+    },
+    "1714336": {
+      "analysis_points": [
+        "İhraç tavanı tutarı → SPK bülteni veya ek açıklama ile netleştiğinde bankanın likidite pozisyonu üzerindeki etkisi incelenmeli",
+        "Yurtdışı borçlanma maliyeti → Mevcut piyasa koşullarında ihraç faiz oranı bankanın net faiz marjı (NIM) üzerindeki baskısı açısından izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "8dd4b06580a43ed4",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı belirsiz"
+      ],
+      "summary": "Pasha Yatırım Bankası A.Ş. tarafından yurtdışı borçlanma aracı ihracına ilişkin SPK onaylı ihraç belgesi yayınlanmıştır. Belge metninde ihraç tavanı veya vadesine ilişkin somut bir tutar bilgisi yer almamaktadır.",
+      "ts": "2026-12-21T16:00:59.466952+03:00"
     }
   },
-  "updated_at": "2026-12-21T15:01:04.043207+03:00",
+  "updated_at": "2026-12-21T16:00:59.466952+03:00",
   "version": 1
 }
