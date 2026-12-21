@@ -1,39 +1,5 @@
 {
   "items": {
-    "1707611": {
-      "analysis_points": [
-        "İhraç tavanı 80 mn TL → şirketin brüt borç stokuna ve net borç/FAVÖK oranına doğrudan etki edecek, ihraç edilen tutar ve vade dağılımı belli olunca yeniden hesaplanmalı",
-        "Kredi notu AA (tr) Durağan (JCR, 26.06.2026) → not ve görünüm ihraç fiyatlandırmasını ve talep gücünü belirleyecek, not indirimi riski varsa maliyet artar",
-        "Fon kullanımı 'yatırım ve işletme sermayesi' olarak geniş tanımlandı → capex planları ve serbest nakit akışı (FCF) profiline bakılarak borç ödeme kapasitesi test edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "ff04861e7ed70f64",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [
-        "İhraççının taahhütleri (finansal oranlar, kontrol değişikliği, M&A, ESG) henüz tanımlanmamış, KAP'ta ayrı duyurulacak → sözleşme koşulları belirsiz",
-        "Vade yapısı 7 yıla kadar esnek, faiz yapısı (iskontolu/kuponlu, sabit/değişken, referans endeksler) piyasa koşullarına bırakılmış → maliyet ve nakit akışı etkisi ihraç anına kadar netleşmeyecek",
-        "Borçlanma araçları sahipleri kurulu toplama yetkileri ve tetikleyiciler belge metninde kesinleşmemiş → yönetim esnekliği ve borçlunun elindeki seçenekler (erken itfa vb.) izlenmeli"
-      ],
-      "summary": "Enerjisa Enerji A.Ş., 15.10.2026 tarihli ve 184 sayılı Yönetim Kurulu kararı ile 80.000.000.000 TL (seksen milyar TL) tutarında, yurtiçinde halka arz edilmeksizin nitelikli yatırımcılara satılmak üzere tahvil/finansman bonosu ihraç tavanı (İhraç Belgesi) SPK onayına sunulmuştur. Belge geçerlilik süresi onay tarihinden itibaren bir yıldır. Fon kullanım amacı yatırım ve işletme sermayesi ihtiyacı ile finansman kaynaklarının çeşitlendirilmesi belirtilmiştir. JCR Eurasia Rating tarafından 26.06.2026 tarihinde AA (tr) Durağan uzun vadeli ulusal kredi notu atanmıştır. Garanti ve garantör yoktur.",
-      "ts": "2026-12-07T16:01:09.290860+03:00"
-    },
-    "1707615": {
-      "analysis_points": [
-        "Şube kapanışı 11.12.2026 → kapanış maliyeti (tazminat, kira cezası, varlık devri) ve yıllık operasyonel tasarruf tutarı açıklanmamış → kâr/zarar ve nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı",
-        "İzmir şubesinin portföy büyüklüğü ve hasılat payı bildirilmemiş → gelir kaybı riski ve varlık kalitesi üzerindeki net etki ölçülemiyor",
-        "Genel yönetim giderleri (OPEX) üzerindeki etkisi ve personel sayısı verilmedi → marj iyileşme hızı ve ROE katkısı netleştirilemiyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "950308885abd9266",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Atılım Faktoring A.Ş., İzmir'de Çınar Mahallesi, 5003 Sokak, Gümüş Metro Plaza adresinde bulunan şubesini 11.12.2026 tarihi itibarıyla kapatmaya karar vermiştir. Bu, operasyonel bir iyileştirme/yeniden yapılandırma kararı niteliğindedir.",
-      "ts": "2026-12-07T16:01:09.290860+03:00"
-    },
     "1707644": {
       "analysis_points": [
         "Personel değişikliği 07.12.2026 tarihinde gerçekleşti → Şirketin operasyonel veya finansal yapısına doğrudan etkisi bulunmuyor"
@@ -6293,6 +6259,6 @@
       "ts": "2026-12-21T16:00:59.466952+03:00"
     }
   },
-  "updated_at": "2026-12-21T16:00:59.466952+03:00",
+  "updated_at": "2026-12-21T17:01:00.904091+03:00",
   "version": 1
 }
