@@ -450,8 +450,29 @@
         "source": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET ANONİM ŞİRKETİ.pdf"
       },
       "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714601": {
+      "hash": "61a3fc9c45b104f9",
+      "info": {
+        "action": "—",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da290077701a299a471252df5"
+        ],
+        "current": "B- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: CCC / (Negatif)",
+          "Kısa vadeli ulusal: J4 (tr) / (Negatif)"
+        ],
+        "entity": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "",
+        "red_flags": [],
+        "source": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-21T21:00:59.984812+03:00"
     }
   },
-  "updated_at": "2026-12-21T20:01:07.301906+03:00",
+  "updated_at": "2026-12-21T21:00:59.984812+03:00",
   "version": 1
 }

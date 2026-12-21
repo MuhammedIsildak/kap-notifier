@@ -1,19 +1,5 @@
 {
   "items": {
-    "1708081": {
-      "analysis_points": [
-        "Sermaye 750.000.000,00 TL, toplantıda temsil edilen pay 460.313.898,20 TL → Asgari toplantı nisabı sağlanmıştır",
-        "Bağımsız denetçi Güçbir Bağımsız Denetim A.Ş. temsilcisi Erdoğan Yüceer toplantıda hazır bulunmuştur → Denetim raporları usulüne uygun şekilde genel kurulun bilgisine sunulmuştur"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "0fac5ec18ecefa82",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Ulusoy Un Sanayi ve Ticaret A.Ş.'nin 04.12.2026 tarihinde gerçekleştirilen 2025 yılı Olağan Genel Kurul Toplantı tutanağı tescil edilmiştir. Toplantıda 750.000.000,00 TL nominal sermayenin 460.313.898,20 TL'lik kısmı temsil edilmiş ve gündem maddeleri müzakere edilmiştir. Bu bildirim rutin bir genel kurul tescil süreci olup şirketin finansal yapısını veya operasyonlarını doğrudan değiştiren kritik bir unsur içermemektedir.",
-      "ts": "2026-12-07T21:00:58.365739+03:00"
-    },
     "1708093": {
       "analysis_points": [
         "2025 yılı kâr dağıtımı yapılmaması kararlaştırıldı → şirketin nakit temettü yaratma veya dağıtma politikası mevcut dönemde uygulanmıyor",
@@ -6250,8 +6236,68 @@
       "red_flags": [],
       "summary": "Atlantis Yatırım Holding A.Ş., gerçekleştirilen Genel Kurul toplantısının Ticaret Sicil Gazetesi'nde tescil edildiğini duyurmuştur. Bu işlem, şirket yönetim süreçlerine ilişkin rutin bir idari prosedürdür.",
       "ts": "2026-12-21T20:01:07.301906+03:00"
+    },
+    "1714595": {
+      "analysis_points": [
+        "Yatırımcı ilişkileri yöneticisi atandı → kurumsal iletişim süreçleri devam eder, finansal tabloya etkisi yoktur",
+        "Ek mali veya operasyonel veri bulunmuyor → takip gerektiren bir risk unsuru barındırmaz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "b0835c75ebcf9eb5",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ekos Teknoloji ve Elektrik A.Ş., 21.12.2026 tarihli yönetim kurulu kararıyla Yatırımcı İlişkileri Bölüm Yöneticisi ataması gerçekleştirdiğini duyurdu. Yapılan bu açıklama olağan idari ve kurumsal yönetim süreçleri kapsamında yer almaktadır. Şirketin finansal yapısına veya operasyonlarına doğrudan maddi bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-21T21:00:59.984812+03:00"
+    },
+    "1714601": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not B- (tr) ve görünüm Negatif → finansman maliyetleri yükselir, yeni kredi temin etmek zorlaşır",
+        "Uluslararası not CCC ve kısa vadeli not J4 (tr) → yakın vadeli borç servis riskleri yüksek, likidite tamponları yakından izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "61a3fc9c45b104f9",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Uzun vadeli ulusal not B- (tr) seviyesinde ve görünüm Negatif",
+        "Uzun vadeli uluslararası not CCC seviyesinde",
+        "Kısa vadeli ulusal not J4 (tr) ile zayıf likidite ve borç ödeme kapasitesine işaret ediyor"
+      ],
+      "summary": "Anel Elektrik Proje Taahhüt ve Ticaret A.Ş. için JCR Avrasya tarafından yayımlanan kredi derecelendirme notunda uzun vadeli ulusal not B- (tr) ve görünüm Negatif olarak belirlenirken, uzun vadeli uluslararası not CCC (Negatif) ve kısa vadeli ulusal not J4 (tr) (Negatif) olarak açıklandı. Notun B- (tr) seviyesinde kalması ve görünümün Negatif olması, şirketin borç servis kapasitesinde ve finansal esnekliğinde ciddi risklere işaret eder. Negatif görünüm, yakın vadede not indirimi baskısının devam ettiğini ve borçlanma maliyetlerinin artabileceğini gösterir.",
+      "ts": "2026-12-21T21:00:59.984812+03:00"
+    },
+    "1714602": {
+      "analysis_points": [
+        "İşlem iç kaynaklardan bedelsiz sermaye artırımı → şirkete doğrudan nakit girişi olmaz, özkaynak yapısı değişmez",
+        "Tutar detayları KAP ekinde yer alıyor → bedelsiz oranına göre hisse başına potansiyel fiyat düzeltmeleri hesaplanmalı"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "f192f70ca37798d1",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Vanet Gıda Sanayi İç ve Dış Ticaret A.Ş., iç kaynaklardan bedelsiz sermaye artırımı ve düzeltme işlemlerine ilişkin bildirimde bulundu. Sermaye artırımı iç kaynaklar kullanılarak gerçekleştirilmekte olup şirket kasasına doğrudan yeni nakit girişi sağlamaz. Özkaynak kalemleri arasındaki muhasebeleşme niteliğindeki bu işlem, ödenmiş sermayeyi artırırken hisse başına düşen kâr ve defter değeri hesaplamalarını etkiler.",
+      "ts": "2026-12-21T21:00:59.984812+03:00"
+    },
+    "1714606": {
+      "analysis_points": [
+        "Başvuru SPK'dan geri çekildi → esas sözleşme değişiklikleri bu aşamada yapılmayacak, kâr dağıtım politikası mevcut haliyle kalır",
+        "Tutar veya oran belirtilmedi → finansal tablolara doğrudan etkisi hesaplanamıyor, yeni başvuru tarihi takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "b58a64b4d282f0d7",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kartonosan Karton Sanayi ve Ticaret A.Ş., esas sözleşmenin amaç ve konu ile kârın dağıtılması maddelerinde yapılması planlanan değişiklik için Sermaye Piyasası Kurulu'na yaptığı başvuruyu 21.12.2026 tarihli yönetim kurulu kararıyla bu aşamada geri çektiğini bildirdi. Başvurunun geri çekilmesiyle birlikte söz konusu esas sözleşme değişiklikleri askıya alınmış oldu. Bu durum, şirketin operasyonel veya finansal yapısında doğrudan bir değişikliğe yol açmamakla birlikte, planlanan ana faaliyet veya kâr dağıtım politikasındaki güncellemelerin ertelendiğini gösterir.",
+      "ts": "2026-12-21T21:00:59.984812+03:00"
     }
   },
-  "updated_at": "2026-12-21T20:01:07.301906+03:00",
+  "updated_at": "2026-12-21T21:00:59.984812+03:00",
   "version": 1
 }
