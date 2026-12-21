@@ -1,40 +1,5 @@
 {
   "items": {
-    "1707143": {
-      "analysis_points": [
-        "Sözleşme bedeli ~35 milyon ABD Doları (16 milyar Kazak Tengesi) → 30 Kasım 2027 tarihine kadar şirketin taahhüt segmenti cirosuna kademeli katkı sağlar",
-        "Tamamlama tarihi 30 Kasım 2027 → Nakit akışı ve hak ediş süreçleri 2026-2027 yıllarına yayılarak izlenmelidir"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "01c27a53ecc293f3",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Proje bedelinin döviz cinsi yerine Kazak Tengesi cinsinden belirlenmesi kur riskine yol açabilir"
-      ],
-      "summary": "Tekfen Holding A.Ş.'nin bağlı ortaklığı Tekfen İnşaat ve Tesisat A.Ş., Kazakistan'daki Tekfen Gate Şubesi aracılığıyla CCIC S.A.L. idaresi ile Atyrau bölgesi Tengiz sahasındaki Gaz Ayırma Kompleksi Projesi'nin boru imalat ve boyama işleri için sözleşme imzaladı. Proje bedeli 16 milyar Kazak Tengesi (yaklaşık 35 milyon ABD Doları) olup, tamamlama tarihi 30 Kasım 2027 olarak belirlendi. Bu büyük ölçekli taahhüt sözleşmesi, şirketin bakiye sipariş miktarını ve uluslararası proje gelirlerini desteklemesi açısından önem taşımaktadır.",
-      "ts": "2026-12-07T11:00:55.515412+03:00"
-    },
-    "1707170": {
-      "analysis_points": [
-        "Kapasite kullanım oranı %10 (1.378 adet üretim / 15.000 kapasite) → Esas faaliyet kârlılığında baskı yaratmaya devam eder, operasyonel verimlilik planları incelenmelidir",
-        "Yatırım amaçlı gayrimenkuller 11,1 milyar TL (önceki 141 milyon TL) → Değerleme yöntemleri ve bu varlıkların nakde çevrilebilirlik koşulları denetlenmelidir",
-        "Personel sayısı 635'ten 529'a geriledi → Küçülmenin hangi birimlerde olduğu ve işten çıkarma/doğrul devir kırılımı takip edilmelidir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "3c25d319751ebc46",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Tek vardiyada 15.000 adetlik kapasiteye karşın 2025'te sadece 1.378 adet traktör üretilmesi kapasite kullanımının %10'a düşmesi ve esas faaliyet zararının artması",
-        "Yatırım amaçlı gayrimenkullerin bir yılda 141 milyon TL'den 11,1 milyar TL'ye sıçraması ve net kârın esas faaliyetlerden ziyade değerleme gelirlerine dayanması",
-        "Çalışan sayısının 635'ten 529'a gerilemesi ve hasılatta önemli düşüş yaşanması"
-      ],
-      "summary": "Tümosan Motor ve Traktör Sanayi A.Ş.'nin 26.11.2026 tarihli olağan genel kurulunda pay sahipleri tarafından şirketin operasyonel ve finansal yapısına ilişkin ciddi soru işaretleri dile getirildi. Çalışan sayısının 635'ten 529'a gerilemesi, kapasite kullanım oranının %10 seviyesine düşerek traktör üretiminin 1.378 adete gerilemesi ve esas faaliyet zararındaki artış dikkat çekmektedir. Ayrıca, yatırım amaçlı gayrimenkullerin 141 milyon TL'den 11,1 milyar TL'ye çıkması ve net kârın esas faaliyetler dışındaki değerleme gelirlerinden kaynaklanması sürdürülebilirlik risklerini artırmaktadır.",
-      "ts": "2026-12-07T11:00:55.515412+03:00"
-    },
     "1707278": {
       "analysis_points": [
         "Mali - İdari Genel Müdür Yardımcılığı pozisyonuna atama yapılmadı → boşluğun kimin tarafından doldurulacağı ve olası görev dağılımı izlenmeli",
@@ -6268,8 +6233,35 @@
       ],
       "summary": "Margün Enerji ve hâkim ortağının aracı kurum kredilerinin ödemesi için verilen rehinli paylar, aracı kurum tarafından talimat olmaksızın satışa konu edildi ve MKK'ya borsada işlem görme başvurusu yapıldı. Şirket temerrüt oluşmadığını savunarak sözleşmeye aykırılık iddia ederken, İstanbul Asliye Ticaret Mahkemesi 09.12.2026'da rehinli paylar üzerinde ihtiyati tedbir kararı aldı. Uyuşmazlığın şirketin finansal durumuna etkisi şu aşamada öngörülememektedir.",
       "ts": "2026-12-21T10:00:57.470982+03:00"
+    },
+    "1714082": {
+      "analysis_points": [
+        "Genel kurul toplantı tutanağı ve hazır bulunanlar listesi paylaşıldı → rutin idari işlem, şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmaz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "2ba4db091ac56b76",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Odaş Elektrik Üretim Sanayi Ticaret A.Ş.'nin 16.12.2026 tarihinde gerçekleştirilen Olağan Genel Kurul Toplantısı'na ilişkin hazır bulunanlar listesi yayımlandı. Pay sahipleri ve temsilcilerinin katılımıyla toplantı nisabı sağlanarak tescil süreci yürütüldü. Bu bildirim rutin kurumsal yönetim ve genel kurul prosedürlerinden ibarettir.",
+      "ts": "2026-12-21T11:00:59.977202+03:00"
+    },
+    "1714088": {
+      "analysis_points": [
+        "30.000 ton kapasiteli tesis faaliyete başladı → depolama gelirlerine katkı başlar, doluluk oranı takip edilmeli",
+        "Yatırım tutarı belgede belirtilmemiş →capex ve geri dönüş süresi hesaplanamıyor, finansal rapordaki nakit çıkışlarına bakılmalı"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "30663e0b41c7d0b3",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ofis Yem Gıda Sanayi Ticaret A.Ş.'nin %100 bağlı ortaklığı Ofis Yem Lidaş Tarım Ürünleri Lisanslı Depoculuk A.Ş.'nin Adana Sarıçam'daki depo tesisi tamamlandı. T.C. Ticaret Bakanlığı'ndan 30.000 ton kapasiteli lisanslı depo işletme lisansı alınarak tesis faaliyete geçti. Bu yatırım, şirketin depolama kapasitesini artırarak operasyonel ve coğrafi çeşitliliğini destekler.",
+      "ts": "2026-12-21T11:00:59.977202+03:00"
     }
   },
-  "updated_at": "2026-12-21T10:00:57.470982+03:00",
+  "updated_at": "2026-12-21T11:00:59.977202+03:00",
   "version": 1
 }
