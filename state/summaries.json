@@ -6332,8 +6332,24 @@
       ],
       "summary": "Karsan Otomotiv Sanayii ve Ticaret A.Ş. yurtdışı borçlanma aracı ihracına ilişkin yönetim kurulu kararı alarak SPK'ya ihraç tavanı başvurusunda bulundu. Bu adım, şirketin önümüzdeki dönemde uluslararası borçlanma enstrümanları yoluyla likidite sağlamasına ve finansman kaynaklarını çeşitlendirmesine imkan tanıyacak. İhraç tutarı ve koşulları başvuru onay süreci neticesinde kesinleşecektir.",
       "ts": "2026-12-21T22:01:00.868323+03:00"
+    },
+    "1714618": {
+      "analysis_points": [
+        "Yönetim kurulu üye sayısı 5'ten 3'e indirildi → Yönetimde karar alma mekanizması merkezileşir, kontrol yapısı değişir",
+        "Mustafa Duman ve Sadettin Emecan istifa etti → Şirket yönetiminde eski döneme ait kilit isimlerin ayrılması stratejik yönelimde değişim potansiyeli taşır"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "202e51e25aa98a0f",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim kurulu üye sayısının 5'ten 3'e düşürülmesi ile kontrol ve denetim mekanizmalarında daralma riski doğabilir"
+      ],
+      "summary": "HST Tarım A.Ş., 14.12.2026 tarihinde gerçekleştirdiği Olağan Genel Kurul toplantısında 2025 yılı finansal tablolarını onaylayarak yönetim kurulu üyelerini ibra etmiş ve yönetim kurulu üye sayısını 5'ten 3'e düşürmüştür. Yeni dönem için Hakan Ek, Kamil Kılıç (Letven Capital Girişim Sermayesi Portföy Yönetimi A.Ş. temsilen) ve Mehmet Emre Çamıbel 3 yıl süreyle yönetime seçilmiştir. Bu değişiklik şirketin yönetim yapısında ve temsil yetkilerinde daralmaya gidildiğini göstermektedir.",
+      "ts": "2026-12-21T23:01:05.479488+03:00"
     }
   },
-  "updated_at": "2026-12-21T22:01:00.868323+03:00",
+  "updated_at": "2026-12-21T23:01:05.479488+03:00",
   "version": 1
 }
