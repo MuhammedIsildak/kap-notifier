@@ -6193,8 +6193,65 @@
       "red_flags": [],
       "summary": "Türker Vangölü Enerji Yatırım A.Ş., %100 oranında pay sahibi olduğu bağlı ortaklıkları Vangölü Elektrik Dağıtım A.Ş., Lina Kara ve Hava Taşımacılık A.Ş. ve Türkerler Vangölü Elektrik Perakende Satış A.Ş.'nin olağanüstü genel kurul kararları çerçevesinde toplam net 3.273.461.312,27 TL kâr payı dağıtım işlemlerini tamamlamıştır. Şirketin ana ortaklık seviyesindeki nakit pozisyonunu ve ana nakit akış kaynağını doğrudan güçlendiren büyük ölçekli bir nakit girişidir. Dağıtım süreci tamamlanarak şirket kasasına nakden girmiştir.",
       "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714576": {
+      "analysis_points": [
+        "İhraç tutarı açıklanmadı → SPK onaylı ihraç tavanı netleştiğinde şirketin borç çevirme kapasitesi yeniden değerlendirilmelidir",
+        "Borçlanma maliyeti belirsiz → İhraç gerçekleştiğinde faiz yükünün FAVÖK marjı üzerindeki etkisi hesaplanmalıdır"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "ce79d4762ecc26c5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "İhraç tutarı ve maliyetine dair bilgi verilmedi"
+      ],
+      "summary": "Tiryaki Agro Gıda Sanayi ve Ticaret A.Ş., yurt içinde borçlanma aracı ihracı gerçekleştirmek amacıyla Sermaye Piyasası Kurulu'na (SPK) başvuru yapmıştır. İhraç tavanı ve vadesine ilişkin detaylar bildirimde yer almamaktadır.",
+      "ts": "2026-12-21T20:01:07.301906+03:00"
+    },
+    "1714577": {
+      "analysis_points": [
+        "100,80 fiyatla geri alım → Piyasa değerinin nominal değerin üzerinde olması, şirketin borçluluk seviyesini azaltma stratejisi izlediğini gösterir",
+        "1 milyon USD nominal tutar → Şirketin toplam borç stoku içerisinde oldukça küçük bir paya sahip olup, finansal kaldıraç üzerinde sınırlı etkiye sahiptir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "745423dad7a5b7f8",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Telekomünikasyon A.Ş., 2029 vadeli Eurobond'larından 1 milyon ABD Doları nominal değerindeki kısmını 100,80 fiyatla geri almıştır. İşlem için kupon tahakkuku dahil toplam 1.014.760,42 ABD Doları ödeme yapılmıştır.",
+      "ts": "2026-12-21T20:01:07.301906+03:00"
+    },
+    "1714590": {
+      "analysis_points": [
+        "91 milyon TL nakit çıkışı → Şirketin kısa vadeli likidite rasyoları ve serbest nakit akışı üzerinde baskı oluşturabilir",
+        "İştirak sermayesinin 11 katına çıkarılması → Ela Hospitality'nin yeni yatırım veya borç ödeme ihtiyacının büyüklüğünü gösterir, finansal tablolarında özkaynak verimliliği izlenmelidir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "75deb3f987ec4f67",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Özak Gayrimenkul Yatırım Ortaklığı A.Ş., %100 bağlı ortaklığı Ela Hospitality Turizm ve Otelcilik A.Ş.'nin sermayesini 9 milyon TL'den 100 milyon TL'ye çıkaracak bedelli sermaye artırımına iştirak etme kararı almıştır. Şirket, bu işlem kapsamında 91 milyon TL nakit çıkışı gerçekleştirecektir.",
+      "ts": "2026-12-21T20:01:07.301906+03:00"
+    },
+    "1714593": {
+      "analysis_points": [
+        "Tescil işlemi rutin bir süreçtir → Şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "661db7a2c57ac965",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Atlantis Yatırım Holding A.Ş., gerçekleştirilen Genel Kurul toplantısının Ticaret Sicil Gazetesi'nde tescil edildiğini duyurmuştur. Bu işlem, şirket yönetim süreçlerine ilişkin rutin bir idari prosedürdür.",
+      "ts": "2026-12-21T20:01:07.301906+03:00"
     }
   },
-  "updated_at": "2026-12-21T19:01:01.424153+03:00",
+  "updated_at": "2026-12-21T20:01:07.301906+03:00",
   "version": 1
 }
