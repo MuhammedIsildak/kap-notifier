@@ -1,19 +1,5 @@
 {
   "items": {
-    "1708093": {
-      "analysis_points": [
-        "2025 yılı kâr dağıtımı yapılmaması kararlaştırıldı → şirketin nakit temettü yaratma veya dağıtma politikası mevcut dönemde uygulanmıyor",
-        "Yönetim kurulu üyelerine aylık net 15.000 TL ücret belirlendi → genel idari giderler üzerinde sınırlı ve öngörülebilir bir etkisi bulunur"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "9e4463bb95f8e106",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Yeşil Yapı Endüstrisi A.Ş., 21.09.2026 tarihinde gerçekleştirilen 2025 yılı hesap dönemine ilişkin Olağan Genel Kurul Toplantı sonuçlarını tescil ve ilan etmiştir. Toplantıda 2025 yılı finansal tabloları onaylanmış, yönetim kurulu üyeleri ibra edilmiş ve kâr dağıtımı yapılmaması kararlaştırılmıştır. Ayrıca 2026 yılı için bağımsız denetim kuruluşu olarak PKF Aday Bağımsız Denetim A.Ş. seçilmiş ve bağış üst sınırı 25 milyon TL olarak belirlenmiştir.",
-      "ts": "2026-12-07T22:00:58.017777+03:00"
-    },
     "1708096": {
       "analysis_points": [
         "Kasım 2026 mağaza sayısı belgede belirtilmemiştir → operasyonel büyüme hızı ve ciro etkisi hesaplanamamaktadır, tam metin veya ekler incelenmelidir",
@@ -6296,8 +6282,58 @@
       "red_flags": [],
       "summary": "Kartonosan Karton Sanayi ve Ticaret A.Ş., esas sözleşmenin amaç ve konu ile kârın dağıtılması maddelerinde yapılması planlanan değişiklik için Sermaye Piyasası Kurulu'na yaptığı başvuruyu 21.12.2026 tarihli yönetim kurulu kararıyla bu aşamada geri çektiğini bildirdi. Başvurunun geri çekilmesiyle birlikte söz konusu esas sözleşme değişiklikleri askıya alınmış oldu. Bu durum, şirketin operasyonel veya finansal yapısında doğrudan bir değişikliğe yol açmamakla birlikte, planlanan ana faaliyet veya kâr dağıtım politikasındaki güncellemelerin ertelendiğini gösterir.",
       "ts": "2026-12-21T21:00:59.984812+03:00"
+    },
+    "1714609": {
+      "analysis_points": [
+        "Net dönem zararı 4.256.350.877 TL → özkaynak büyüklüğünü (44.778.721.877 TL) aşındırıcı etki yaratıyor, kârlılığın toparlanması izlenmeli",
+        "Kısa vadeli borçlanmalar 14.026.432.123 TL ve nakit 778.657.991 TL → likidite açığı borç çevirme riskini artırıyor, refinansman koşulları incelenmeli",
+        "Ticari alacaklar 9.322.180.768 TL ve stoklar 11.472.666.585 TL → işletme sermayesi kalemlerinin nakde dönüştürme süresi ve tahsilat performansı takip edilmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "69ef74d85b2a68ca",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Cari dönemde 4.256.350.877 TL net zarar kaydedildi",
+        "Nakit ve nakit benzerleri 1.572.622.019 TL'den 778.657.991 TL'ye geriledi",
+        "Kısa vadeli borçlanmalar 14.026.432.123 TL ile kısa vadeli likidite baskısı yaratıyor"
+      ],
+      "summary": "Kayseri Şeker Fabrikası A.Ş. ve bağlı ortaklıklarının 31 Ekim 2026 sona eren 6 aylık ara döneme ait konsolide finansal tabloları açıklandı. Şirket, cari dönemde 4.256.350.877 TL net dönem zararı kaydederken, özkaynakları 44.778.721.877 TL seviyesine geriledi. Kısa vadeli borçlanmalar 14.026.432.123 TL olarak gerçekleşti.",
+      "ts": "2026-12-21T22:01:00.868323+03:00"
+    },
+    "1714610": {
+      "analysis_points": [
+        "Özel hesap dönemi (01.05.2026-31.10.2026) faaliyet raporu yayımlandı → operasyonel gelişmeler ve tarımsal hammadde tedarik süreci finansal tablolarla birlikte okunmalı",
+        "Üretim tesisleri ve bölge müdürlükleri ağı geniş → coğrafi dağılımın lojistik ve işletme sermayesi üzerindeki maliyet etkisi incelenmeli"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "b555992205eaa06a",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kayseri Şeker Fabrikası A.Ş., 01.05.2026-31.10.2026 ara dönemine ait faaliyet raporunu yayımladı. Rapor, şirketin entegre şeker üretimi, tarımsal faaliyetleri, üretim tesisleri, bölge müdürlükleri ve yönetim organı haklarına ilişkin genel bilgileri içermektedir. Dönem içerisindeki operasyonel ve idari gelişmeler yatırımcılara sunulmuştur.",
+      "ts": "2026-12-21T22:01:00.868323+03:00"
+    },
+    "1714617": {
+      "analysis_points": [
+        "SPK onay süreci ve ihraç tavanı tutarı açıklanmadı → onay sonrası borçlanma maliyeti ve vade yapısı takip edilmeli",
+        "Yurtdışı borçlanma enstrümanları → şirketin mevcut döviz pozisyonu ve kısa vadeli borç servis yükü ile birlikte değerlendirilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "dcde6f67c8e72474",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı ve vadesi henüz SPK onay aşamasında olduğu için maliyet ve vade yapısı belirsiz",
+        "Yurtdışı borçlanmanın döviz cinsinden yapılması kur riskini artırabilir"
+      ],
+      "summary": "Karsan Otomotiv Sanayii ve Ticaret A.Ş. yurtdışı borçlanma aracı ihracına ilişkin yönetim kurulu kararı alarak SPK'ya ihraç tavanı başvurusunda bulundu. Bu adım, şirketin önümüzdeki dönemde uluslararası borçlanma enstrümanları yoluyla likidite sağlamasına ve finansman kaynaklarını çeşitlendirmesine imkan tanıyacak. İhraç tutarı ve koşulları başvuru onay süreci neticesinde kesinleşecektir.",
+      "ts": "2026-12-21T22:01:00.868323+03:00"
     }
   },
-  "updated_at": "2026-12-21T21:00:59.984812+03:00",
+  "updated_at": "2026-12-21T22:01:00.868323+03:00",
   "version": 1
 }
