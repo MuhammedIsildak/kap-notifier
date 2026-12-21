@@ -1,19 +1,5 @@
 {
   "items": {
-    "1707278": {
-      "analysis_points": [
-        "Mali - İdari Genel Müdür Yardımcılığı pozisyonuna atama yapılmadı → boşluğun kimin tarafından doldurulacağı ve olası görev dağılımı izlenmeli",
-        "Ayrılış nedeni KAP bildiriminde belirtilmedi → operasyonel bir aksama olup olmadığı sonraki açıklamalardan teyit edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "a8f039d62d202903",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Bursa Çimento Fabrikası A.Ş. Mali - İdari Genel Müdür Yardımcısı Ferruh Şentepe 04.12.2026 tarihi mesai bitimi itibarıyla görevinden ayrılmıştır. Söz konusu ayrılış rutindir ve doğrudan bir finansal ya da operasyonel risk sinyali içermemektedir.",
-      "ts": "2026-12-07T12:00:58.603938+03:00"
-    },
     "1707346": {
       "analysis_points": [
         "Arazi 100.000 m2, tesis yatırımı 2027 yılında yapılacak → yatırımın toplam sermaye harcaması (capex) tutarı ve özkaynak/borç finansman oranı KAP ekinden teyit edilmeli",
@@ -6260,8 +6246,25 @@
       "red_flags": [],
       "summary": "Ofis Yem Gıda Sanayi Ticaret A.Ş.'nin %100 bağlı ortaklığı Ofis Yem Lidaş Tarım Ürünleri Lisanslı Depoculuk A.Ş.'nin Adana Sarıçam'daki depo tesisi tamamlandı. T.C. Ticaret Bakanlığı'ndan 30.000 ton kapasiteli lisanslı depo işletme lisansı alınarak tesis faaliyete geçti. Bu yatırım, şirketin depolama kapasitesini artırarak operasyonel ve coğrafi çeşitliliğini destekler.",
       "ts": "2026-12-21T11:00:59.977202+03:00"
+    },
+    "1714162": {
+      "analysis_points": [
+        "Sözleşme bedeli açıklanmadı → yatırımın toplam capex tutarı ve şirketin borçlanma ihtiyacına etkisi hesaplanamıyor, KAP ekine bakılmalı",
+        "Projenin devreye alma tarihi Ekim 2027 olarak belirlendi → nakit akışına ve FAVÖK katkısına 2027 sonundan önce etki etmeyecek",
+        "120 MW kurulu güç ve 115,7 MWs depolama kapasitesi → şirketin yenilenebilir enerji portföy payı ve kaynak çeşitliliği artacak"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "1118a9d2568108e8",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarı ve yatırımın toplam maliyeti açıklanmadı"
+      ],
+      "summary": "Aksa Enerji Üretim A.Ş.'nin %100 bağlı ortaklığı Aksa Yenilenebilir Enerji Üretim A.Ş., Goldwind firmaları ile Afyon Karahisar Depolamalı Rüzgar Enerji Santrali Projesi için türbin tedarik sözleşmesi imzalamıştır. Proje 120 MW kurulu güç ve 115,7 MWs depolama kapasitesine sahip olup, Ekim 2027'de devreye alınması planlanmaktadır. Bu yatırım, şirketin yenilenebilir enerji portföyünü genişletme ve 2030 hedefleri doğrultusunda sermaye harcaması (capex) yapacağını göstermektedir.",
+      "ts": "2026-12-21T12:01:00.893996+03:00"
     }
   },
-  "updated_at": "2026-12-21T11:00:59.977202+03:00",
+  "updated_at": "2026-12-21T12:01:00.893996+03:00",
   "version": 1
 }
