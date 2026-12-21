@@ -1,64 +1,5 @@
 {
   "items": {
-    "1707068": {
-      "analysis_points": [
-        "Brüt prim üretimi 39.746.261.003,84 TL, yıllık artış %3,6 → Enflasyon oranının altında kalan bu artış reel bazda daralma anlamına gelir, teknik kârlılığa etkisi izlenmeli",
-        "11 aylık veri açıklandı → Yıl sonu toplam prim üretimi ~43-44 milyar TL bandında kapanacak, bu seviye pazar payı değişimi ile birlikte 2026 finansal tablolarında değerlendirilmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "1e0b938acee912e4",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Ocak-Kasım döneminde prim üretimindeki yıllık artış oranının %3,6 ile sınırlı kalması büyüme hızında yavaşlamaya işaret ediyor"
-      ],
-      "summary": "Ray Sigorta A.Ş., 2026 yılı Ocak-Kasım dönemine ait denetlenmemiş brüt prim üretimini 39.746.261.003,84 TL olarak açıklamıştır. Prim üretimi bir önceki yılın aynı dönemine göre %3,6 oranında artış göstermiştir. Bu veri, şirketin faaliyet hacminin gelişimini ve prim büyüme hızını izlemek açısından önem taşımaktadır.",
-      "ts": "2026-12-07T09:00:56.946093+03:00"
-    },
-    "1707085": {
-      "analysis_points": [
-        "Rekabet Kurulu'na başvuru yapıldı → Onay süreci takip edilerek birleşmenin yasal takvimi netleştirilmeli",
-        "ITC'nin devralınması süreci başlatıldı → Şirketin konsolide finansallarına ve borç/aktif büyüklüğüne olası etkileri finansal raporlarda izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": false,
-      "hash": "238e4589f6b635eb",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş., Kantur ? Akdaş İnşaat Gıda Pazarlama Sanayi ve Ticaret A.Ş.'nin (ITC) devralınması suretiyle gerçekleştirilecek birleşme işlemleri için Rekabet Kurulu'na başvurdu. Bu birleşme, şirketin operasyonel ölçeğini ve konsolide borç/aktif yapısını doğrudan etkileyecek stratejik bir satın alma hamlesidir. İşlemin tamamlanması regülasyon onaylarına bağlı olarak ilerlemektedir.",
-      "ts": "2026-12-07T10:00:53.980587+03:00"
-    },
-    "1707097": {
-      "analysis_points": [
-        "Çıkarılmış sermaye 23.850.000 TL'den 310.050.000 TL'ye çıktı → Hisse başına nominal değer ve likidite yapısı tamamen yenilendi",
-        "Kayıtlı sermaye tavanı 99.000.000 TL sabit kaldı → Şirket mevcut tavan sınırına ulaştığı için ilerleyen dönemde yeni tavan artırımı zorunlu hale gelecek",
-        "A Grubu paylar 51.740.000 adet, B Grubu paylar 258.310.000 adet oldu → İmtiyazlı payların yönetim kurulu ve oy haklarındaki oranı korunarak dağılım yansıdı"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "96ac4f81d6b68593",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Oncosem Onkolojik Sistemler Sanayi ve Ticaret A.Ş., çıkarılmış sermayesini 23.850.000 TL'den 310.050.000 TL'ye artırarak esas sözleşmesinin 6. maddesini güncellemiştir. Bu işlem kapsamında A Grubu nama yazılı paylar 3.980.000 adetten 51.740.000 adete, B Grubu hamiline yazılı paylar ise 19.870.000 adetten 258.310.000 adete çıkarılmıştır. Şirketin kayıtlı sermaye tavanı 99.000.000 TL olarak korunurken, bu devasa bedelsiz sermaye artırımı özkaynak kalemlerinin yapı taşlarını ve hisse başına nominal değeri doğrudan değiştirmektedir.",
-      "ts": "2026-12-07T10:00:53.980587+03:00"
-    },
-    "1707098": {
-      "analysis_points": [
-        "Sermayenin %42,03'üne denk gelen 4.539.130,25 TL nominal pay borsa dışında satılacak → Hakim ortaklık yapısı ve yönetim kontrolü değişebilir",
-        "SPK onayı 03.12.2026 tarihinde çıktı → Satış işleminin fiilen gerçekleşme tarihi ve nihai alıcı yapısı izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "c9637d992da1cc21",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Alarko Carrier Sanayi ve Ticaret A.Ş. payları ile ilgili olarak, Carrier HVACR Investments B.V.'nin sahip olduğu şirketin çıkarılmış sermayesinin %42,03'üne tekabül eden 4.539.130,25 TL nominal değerli payların borsa dışında satılması amacıyla hazırlanan Pay Satış Bilgi Formu Sermaye Piyasası Kurulu'nun 03.12.2026 tarihli toplantısında onaylanmıştır. Bu gelişme, şirketin ortaklık yapısında ve hakim ortak dağılımında büyük bir değişim potansiyeli taşımaktadır. İşlem borsa dışında gerçekleştirilecektir.",
-      "ts": "2026-12-07T10:00:53.980587+03:00"
-    },
     "1707143": {
       "analysis_points": [
         "Sözleşme bedeli ~35 milyon ABD Doları (16 milyar Kazak Tengesi) → 30 Kasım 2027 tarihine kadar şirketin taahhüt segmenti cirosuna kademeli katkı sağlar",
@@ -6222,8 +6163,113 @@
       ],
       "summary": "ASTOR ENERJİ A.Ş. paylarının 01.01.2027 – 31.03.2027 dönemi BIST 30, BIST 50, BIST 100 ve BIST Banka Dışı Likit 10 endekslerinden çıkarılmasına karar verilmiştir. Ayrıca payların 04.01.2027 tarihinden itibaren Ana Pazar'da işlem göreceği duyurulmuştur. Endeks değişiklikleri ve pazar düşüşü, şirketin hisse likiditesini, pasif fon girişlerini ve kurumsal yatırımcı ağırlığını doğrudan etkiler.",
       "ts": "2026-12-20T21:00:55.850151+03:00"
+    },
+    "1713988": {
+      "analysis_points": [
+        "İşlemin toplam bedeli yaklaşık 1,1 milyon ABD Doları → şirket büyüklüğüne kıyasla yönetilebilir bir capex yükü oluşturuyor",
+        "Ana üretim hattı Hamkorbank ile akdedilen finansal kiralama kapsamında 15.10.2030'a kadar aylık yaklaşık 16.286 ABD Doları kira bedeliyle kullanılacak → düzenli döviz cinsinden nakit çıkışı yaratacak"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "524b2a9b50a68363",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Orzaks İlaç, Özbekistan'da %70 pay sahibi olduğu Orzax Biolabs bünyesinde gummy üretim tesisi yatırımı için sözleşmeler imzaladı. 2.000.000 ABD Doları sermayeli şirketin 525.000 ABD Doları tutarındaki ilk ödemesi 27.11.2026'da yapıldı. Ekipman tedariki, finansal kiralama ve diğer unsurlarla birlikte işlemin toplam bedeli yaklaşık 1,1 milyon ABD Doları'dır.",
+      "ts": "2026-12-21T10:00:57.470982+03:00"
+    },
+    "1714006": {
+      "analysis_points": [
+        "Sözleşme bedeli 2.000.000.000 TL + KDV → dönemsel ciro büyümesini destekleyecek büyüklükte",
+        "Sözleşme süreleri boyunca tahsilat koşulları ve maliyet artışlarının yansıtılma mekanizmaları netilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "c1728a6bfedf4fd1",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Gür-Sel Turizm, Bursa, Yalova, Aksaray ve Kocaeli illerinde personel taşımacılığı hizmet ihalelerini kazanarak yaklaşık 2.000.000.000 TL + KDV bedelli sözleşmeler imzaladı. En yüksek bedelli iş ilişkisi Bursa'daki bir otomotiv şirketiyle kuruldu. Bu yeni iş ilişkilerinin şirketin büyüme hedeflerine ve finansal performansına katkı sağlaması bekleniyor.",
+      "ts": "2026-12-21T10:00:57.470982+03:00"
+    },
+    "1714009": {
+      "analysis_points": [
+        "Sözleşme bedeli yaklaşık 2.000.000.000 TL + KDV → şirketin yıllık cirosuna ve dönemsel nakit akışına doğrudan pozitif katkı sağlayacak",
+        "En büyük sözleşme Bursa'daki otomotiv şirketiyle imzalandı → müşteri yoğunlaşması ve kârlılık marjları takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "236976ed907a3fb6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Gür-Sel Turizm, Bursa, Yalova, Aksaray ve Kocaeli illerinde personel taşımacılığı hizmet ihalelerini kazanarak toplamda yaklaşık 2.000.000.000 TL + KDV bedelli sözleşmeler imzaladı. En büyük sözleşme Bursa'da faaliyet gösteren önde gelen bir otomotiv şirketiyle yapıldı. Bu tutarın sözleşme süreleri boyunca şirketin cirosuna katkı sağlaması bekleniyor.",
+      "ts": "2026-12-21T10:00:57.470982+03:00"
+    },
+    "1714012": {
+      "analysis_points": [
+        "Tutar ve finansman modeli açıklanmadı → yatırımın capex boyutu ve şirketin özkaynak/borç dengesine etkisi belirsiz, ek protokoller takip edilmeli",
+        "Münhasır iş ortaklığı çerçevesi kuruldu → Türkiye'deki veri merkezi pazarından pay alınması hedefleniyor ancak nakit akışı yaratması ileri dönük protokollerin imzalanmasına bağlı"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "1c9288a1d4a588db",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Proje bazlı ticari koşullar, gelir paylaşımı ve finansman detayları henüz netleşmedi",
+        "Yatırım tutarı ve şirkete sağlayacağı finansal katkı belgede belirtilmedi"
+      ],
+      "summary": "MİA Teknoloji'nin bağlı ortaklığı Tripy Mobility, ABD'li bir teknoloji şirketi ile Türkiye'de veri merkezi yatırımlarının geliştirilmesi için münhasır iş ortaklığı anlaşması imzaladı. Anlaşma belirli bir lokasyonla sınırlı olmayıp, modüler veri merkezi projelerini kapsayan bir çerçeve oluşturmaktadır. Proje bazlı ticari koşullar ve mali haklar ayrıca imzalanacak protokollerle belirlenecektir.",
+      "ts": "2026-12-21T10:00:57.470982+03:00"
+    },
+    "1714014": {
+      "analysis_points": [
+        "Kira bedeli ve yatırım tutarı belgede belirtilmemiş → Şirketin kısa vadeli nakit çıkışı ve kira yükü üzerindeki etkisi KAP ekindeki maliyet kalemlerinden incelenmeli",
+        "Merkezde doğrudan satış yapılmayacağı, satışların dijital kanallardan devam edeceği belirtildi → Yatırımın dijital satış cirosuna artış oranı izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "534f79fafb7bd07e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Yonga Mobilya Sanayi ve Ticaret A.Ş., doğrudan tüketiciye yönelik So-Mass markası için İstanbul Şişli'deki Addresİstanbul Ev Dekorasyon Merkezi'nde 421 m²'lik alan için 3 yıllık kira sözleşmesi imzalamıştır. Deneyim merkezinin 21-31 Aralık 2026 tarihleri arasında faaliyete geçmesi planlanmakta olup, merkezde doğrudan satış yapılmayarak satışlar dijital kanallar üzerinden sürdürülecektir. Söz konusu adım, markanın dijital satışlarını desteklemek ve marka görünürlüğünü artırmak amacıyla atılmış operasyonel bir yatırımdır.",
+      "ts": "2026-12-21T10:00:57.470982+03:00"
+    },
+    "1714017": {
+      "analysis_points": [
+        "Endeks katılımı somut bir finansal veri veya nakit akışı içermez → Şirketin borç yapısı, kârlılığı veya likiditesine doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "594f774597cba6ce",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Odaş Elektrik Üretim Sanayi Ticaret A.Ş. paylarının 01.01.2027 tarihi itibarıyla BIST Sürdürülebilirlik Endeksi'ne dahil edilmesine karar verilmiştir. Bu gelişme şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamakla birlikte, kurumsal sürdürülebilirlik ve kurumsal yönetim standartları açısından rutin bir endeks katılımıdır.",
+      "ts": "2026-12-21T10:00:57.470982+03:00"
+    },
+    "1714024": {
+      "analysis_points": [
+        "Aracı kurum ile kredi sözleşmesi ve rehinli payların satışı konusunda hukuki uyuşmazlık çıktı → mahkeme ihtiyati tedbir kararı verdi, dava sonuçları şirketin sermaye yapısını doğrudan etkileyebilir",
+        "Şirket temerrüt koşullarının oluşmadığını belirtiyor → ancak payların satılması veya tasfiye edilmesi durumunda hâkim ortaklık yapısı ve piyasa değeri zedelenebilir",
+        "Tazminat talepleri ve dava süreci izlenmeli → aracı kurum ile olan finansman sözleşmesinin feshi veya borcun muacceliyet kazanma riski takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "6258dbdcefc53668",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Rehinli payların şirketin ve hâkim ortağın talimatı olmaksızın aracı kurumca satılması ve borsada işlem görme başvurusunda bulunulması",
+        "Hâkim ortak ve şirket payları üzerinde mülkiyet ve kontrol riski bulunması",
+        "Uyuşmazlığın şirketin finansal durumuna etkisinin şu aşamada öngörülememesi"
+      ],
+      "summary": "Margün Enerji ve hâkim ortağının aracı kurum kredilerinin ödemesi için verilen rehinli paylar, aracı kurum tarafından talimat olmaksızın satışa konu edildi ve MKK'ya borsada işlem görme başvurusu yapıldı. Şirket temerrüt oluşmadığını savunarak sözleşmeye aykırılık iddia ederken, İstanbul Asliye Ticaret Mahkemesi 09.12.2026'da rehinli paylar üzerinde ihtiyati tedbir kararı aldı. Uyuşmazlığın şirketin finansal durumuna etkisi şu aşamada öngörülememektedir.",
+      "ts": "2026-12-21T10:00:57.470982+03:00"
     }
   },
-  "updated_at": "2026-12-20T21:00:55.850151+03:00",
+  "updated_at": "2026-12-21T10:00:57.470982+03:00",
   "version": 1
 }
