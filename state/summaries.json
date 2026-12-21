@@ -1,64 +1,5 @@
 {
   "items": {
-    "1708015": {
-      "analysis_points": [
-        "4 üye istifa + 1 yeni atama → yönetimde anlamlı kompozisyon değişimi, strateji/denetim yapısı etkilenebilir",
-        "Yeni kurul tam listesi ve görev süreleri belgede eksik → yönetişim riski değerlendirmesi için tam kayıt beklenmeli, KAP ekine bakılmalı",
-        "Genel kurul quorum %74.1 (357.049.030 / 481.612.950) → karar meşruiyeti güçlü"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "99b938594c03bd9e",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "QUİCK SİGORTA A.Ş., 02.12.2026 tarihli olağanüstü genel kurulda Levent Uluçeçen'in ayrılığına bağlı olarak Mustafa Necat Özdemir'i yönetim kurulu üyesine atadı (357.049.005 oy lehine). Mevcut üyelerden Mustafa Necat Özdemir, Nurettin Karaca, Ali Emrah Çalık ve Şenol Küni istifa etmiş; yeni kurul kompozisyonu ve görev süreleri belge metninin devamında yer alıyor ancak sağlanan kısımda tam listelenmemiş.",
-      "ts": "2026-12-07T19:00:57.877717+03:00"
-    },
-    "1708032": {
-      "analysis_points": [
-        "50 mn EUR Hazine garantili kaynak → gider maliyeti piyasa altı olabilir, marj katkısı pozitif",
-        "Vade/faiz/çekme takvimi belirtilmemiş → nakit akışı planlaması ve borç maturité profili etkisi hesaplanamıyor, KAP ekine bakılmalı",
-        "Döviz cinsinden uzun vadeli kaynak → TL kur riski ve likidite tamponu üzerindeki etkisi izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "e24bec4b072e45cc",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "TÜRKİYE HALK BANKASI A.Ş., Karadeniz Ticaret ve Kalkınma Bankası (BSTDB) ile Hazine ve Maliye Bakanlığı garantisi altında 50 milyon Avro tutarında kredi anlaşması imzaladı. Vade, faiz, kullanım takvimi ve garanti kapsamı belge metninde yer almıyor.",
-      "ts": "2026-12-07T19:00:57.877717+03:00"
-    },
-    "1708033": {
-      "analysis_points": [
-        "Atanan isim/sayı ve görevler belirtilmemiş → organizasyonel etki ve maliyet etkisi ölçülemez, KAP ekine bakılmalı",
-        "Rutin idari düzenleme → bilanço/nakit akışı üzerinde doğrudan etkisi yok"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "7c9a81d914242084",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "TÜRKİYE HALK BANKASI A.Ş., teşkilat şemasında değişiklik yapmış ve genel müdür yardımcısı atamaları gerçekleştirmiş. Belge metninde atanan isimler, sayıları ve görev dağılımı yer almıyor.",
-      "ts": "2026-12-07T19:00:57.877717+03:00"
-    },
-    "1708049": {
-      "analysis_points": [
-        "Şirket payı 7.2 mn TL → nakit çıkışı bu tutarla sınırlı kalır, likidite baskısı düşük",
-        "Diğer 4 ortaklıkta iştirak tutarı ve ödeme tarihi belirtilmemiş → tam nakit etki hesaplanamıyor, KAP ekine bakılmalı",
-        "GGY1 sermayesi 38.5→91.5 mn TL (%138 artış) → gayrimenkul portföy büyümesi sinyali, konsolide etki izlenmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "6f9f98d8d8e3aa6c",
-      "materiality": "normal",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "GLOBAL YATIRIM HOLDİNG A.Ş., 5 bağlı ortaklığın (GGY1, GGY3, Global Sigorta Aracılık, Global Gemicilik, Naturelgaz) planlanan sermaye artırımlarına iştirak etmeye karar verdi. Şirketin payına düşen toplam ek ödeme 7.200.000 TL olarak belirtildi; diğer iştirak tutarları ve ödeme takvimi açıklanmadı.",
-      "ts": "2026-12-07T19:00:57.877717+03:00"
-    },
     "1708081": {
       "analysis_points": [
         "Sermaye 750.000.000,00 TL, toplantıda temsil edilen pay 460.313.898,20 TL → Asgari toplantı nisabı sağlanmıştır",
@@ -6121,8 +6062,139 @@
       "red_flags": [],
       "summary": "HAYAT VARLIK KİRALAMA A.Ş., 21.12.2026 tarihinde ihraç tavanına ilişkin yönetim kurulu kararı alındığını bildirmiştir. İşlem, şirketin borçlanma araçları ihracı için yasal tavan başvuru sürecini başlatmaktadır. Tutar ve vade detayları henüz açıklanmamıştır.",
       "ts": "2026-12-21T18:01:06.369886+03:00"
+    },
+    "1714527": {
+      "analysis_points": [
+        "SPK ihraç tavanı başvurusu → Onaylanan limit tutarı bankanın 2027 yılı dış finansman kapasitesini belirler",
+        "Yurtdışı borçlanma → Vadesi gelen dış borçların refinansmanında kullanılacak hacim izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "89dbdaed4ff58e04",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Tutar açıklanmadı → Borçlanma tavanının büyüklüğü ve faiz koşulları belirsiz"
+      ],
+      "summary": "Yapı ve Kredi Bankası A.Ş., yurtdışı borçlanma aracı ihraç limitine ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru gerçekleştirmiştir. Yapılan bu başvuru, bankanın yurtdışı piyasalarda borçlanma tavanını yenilemesi ve refinansman imkanlarını artırması amacıyla yapılmaktadır. İşlemin nihai tutarı ve koşulları SPK onayının ardından netleşecektir.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714531": {
+      "analysis_points": [
+        "SPK başvuru tarihi 21.12.2026 → Kurul onayının çıkış tarihi ve onaylanan ihraç tavanı tutarı takip edilmeli",
+        "Yurtdışı sürdürülebilir/yeşil/sosyal borçlanma → İhracın gerçekleşmesi durumunda bankanın pasif vadesi uzar ve fonlama maliyeti optimize edilir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "20303c666eeedaf2",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Tutar açıklanmadı → İhraç tavanı ve maliyeti belirsiz olduğu için bilanço etkisi hesaplanamıyor"
+      ],
+      "summary": "Yapı ve Kredi Bankası A.Ş., yurtdışında sürdürülebilir, yeşil veya sosyal borçlanma aracı ihraç limitine ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapmıştır. Bu işlem, bankanın uluslararası piyasalardan uzun vadeli ve tematik fon sağlaması açısından likidite yapısını doğrudan etkilemektedir. İhraç limiti ve vadesi henüz SPK onay aşamasındadır.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714533": {
+      "analysis_points": [
+        "Muhammen bedel 14.260.000 TL → Satış bedelinin iştirak borçlarını kapatıp kapatmadığı finansal tablolardan izlenmeli",
+        "İhale tarihi 06.01.2027 → İhale sonucuna göre 2027 Q1 döneminde olası iştirak satış zararı veya nakit girişi kaydedilir"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "cd7411b7414bc9e7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "TMSF eliyle gerçekleştirilen varlık satışı grup içindeki likidite baskısını ve yasal süreçleri teyit eder",
+        "İştirak varlıklarının satılması ana ortaklığın varlık tabanını daraltır"
+      ],
+      "summary": "Egeplast Ege Plastik Ticaret ve Sanayi A.Ş.'nin grup şirketlerinden Ege Yıldız Plastik'in iştiraki Güçbirliği Tekstil A.Ş.'ye ait Tire/İbni Melek OSB'deki 26.000 iğ kapasiteli iplik fabrikası makine ve ekipmanları TMSF tarafından ihaleye çıkarılmıştır. İhale için belirlenen muhammen bedel 14.260.000 TL olup, son teklif tarihi 05.01.2027, ihale tarihi 06.01.2027 olarak belirlenmiştir. Bu durum, bağlı iştirak varlıklarının haciz veya tasfiye yoluyla elden çıkarılması sürecini göstermesi bakımından risklidir.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714534": {
+      "analysis_points": [
+        "Not A+ (tr)'den A (tr)'ye indirildi → şirketin borçlanma maliyetlerinde artış meydana gelir",
+        "Kısa nakit dönüşüm süresi likiditeyi destekliyor → işletme sermayesi yönetimi mevcut seviyede izlenmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "0895c7e8e272f4e1",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi notu A+ (tr)'den A (tr)'ye düşürüldü",
+        "Paketli gıda kategorilerinde pazarda yer edinmeye ilişkin belirsizlikler ve yeni ürün maliyetleri var"
+      ],
+      "summary": "JCR Avrasya, YAYLA AGRO GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ'nin ulusal kredi notunu A+ (tr) seviyesinden A (tr) seviyesine indirdi, görünümü Stabil tuttu. Uzun vadeli uluslararası notu BB / (Durağan) olarak belirlenirken, paketli gıda kategorilerindeki pazar belirsizlikleri ve giriş maliyetleri risk unsuru olarak vurgulandı.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714535": {
+      "analysis_points": [
+        "Not AA (tr)'den A+ (tr)'ye düşürüldü ve görünüm Negatif → önümüzdeki dönemde yeni bir not indirimi riski bulunur",
+        "2026 ilk 9 ayda serbest nakit akışı negatif oldu → likidite baskısı artar, finansman maliyetleri yükselebilir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "05b70a6f5c1e386b",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2026 9 aylıkta faaliyetlerden serbest nakit akışı negatif gerçekleşti",
+        "Görünüm Negatif olarak açıklandı",
+        "Uzun vadeli uluslararası not BB seviyesinde"
+      ],
+      "summary": "JCR Avrasya, ARÇELİK ANONİM ŞİRKETİ'nin ulusal kredi notunu AA (tr)'den A+ (tr)'ye indirirken görünümü Negatif olarak belirledi ve uzun vadeli uluslararası notu BB / (Durağan) olarak açıkladı. 2026'nın ilk 9 ayında faaliyetlerden kaynaklanan serbest nakit akışının negatif gerçekleşmesi not indiriminin temel gerekçesi oldu.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714537": {
+      "analysis_points": [
+        "Kredi notu AA (tr) seviyesinden A+ (tr) seviyesine indi → borçlanma maliyetleri artar",
+        "Görünüm Stabil → kısa vadede ek not indirimi beklenmiyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "a0c6cd0c8cec3dce",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi notu bir kademe düşürüldü"
+      ],
+      "summary": "JCR Avrasya, ARÇELİK A.Ş.'nin kredi notunu AA (tr) seviyesinden A+ (tr) seviyesine indirdi, görünümü Stabil olarak belirledi. Bu not indirimi şirketin borçlanma maliyetlerini ve kredi profilini doğrudan etkiler.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714539": {
+      "analysis_points": [
+        "Muhammen bedel 14.260.000 TL → Satışın gerçekleşmesi durumunda elde edilecek tutar konsolide borç ödemelerinde kullanılır",
+        "Son teklif verme tarihi 05.01.2027 ve ihale tarihi 06.01.2027 → 2027 ilk çeyrek finansal tablolarında varlık çıkışı ve olası nakit girişi takip edilmeli"
+      ],
+      "category": "TMSF/devir",
+      "has_document": true,
+      "hash": "d24474466321ad35",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "TMSF tarafından grup iştiraki varlıklarının satış ihalesinin açılması varlık kaybına işaret eder",
+        "Üretim kapasitesini temsil eden 26.000 iğlik makine parkının elden çıkarılması faaliyetleri kısıtlar"
+      ],
+      "summary": "Mazhar Zorlu Holding A.Ş.'nin grup şirketi Ege Yıldız Plastik'in iştiraki Güçbirliği Tekstil A.Ş.'ye ait Tire/İbni Melek OSB'deki iplik üretim fabrikasının makine ve ekipmanları TMSF tarafından satışa çıkarılmıştır. 26.000 iğ kapasiteli park için 14.260.000 TL muhammen bedel belirlenmiş olup, son teklif verme tarihi 05.01.2027, ihale tarihi 06.01.2027'dir. Bu gelişme, grup varlıklarının tasfiyesi ve operasyonel varlıkların elden çıkarılması açısından finansal yapı ve nakit akışı yönünden önem taşımaktadır.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714549": {
+      "analysis_points": [
+        "Dağıtılan net kâr payı 3.273.461.312,27 TL → Holding solo nakit pozisyonunu ve ana ortaklık likiditesini doğrudan artırır",
+        "İşlemin tamamlandığı tarihi 21.12.2026 → Yıl sonu finansal tablolarında nakit ve nakit benzerleri kaleminde tam tutarlı artış olarak yansır"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "9413e9b0c1e54bd4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türker Vangölü Enerji Yatırım A.Ş., %100 oranında pay sahibi olduğu bağlı ortaklıkları Vangölü Elektrik Dağıtım A.Ş., Lina Kara ve Hava Taşımacılık A.Ş. ve Türkerler Vangölü Elektrik Perakende Satış A.Ş.'nin olağanüstü genel kurul kararları çerçevesinde toplam net 3.273.461.312,27 TL kâr payı dağıtım işlemlerini tamamlamıştır. Şirketin ana ortaklık seviyesindeki nakit pozisyonunu ve ana nakit akış kaynağını doğrudan güçlendiren büyük ölçekli bir nakit girişidir. Dağıtım süreci tamamlanarak şirket kasasına nakden girmiştir.",
+      "ts": "2026-12-21T19:01:01.424153+03:00"
     }
   },
-  "updated_at": "2026-12-21T18:01:06.369886+03:00",
+  "updated_at": "2026-12-21T19:01:01.424153+03:00",
   "version": 1
 }

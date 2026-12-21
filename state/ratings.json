@@ -345,8 +345,113 @@
         "source": "RATING BILDIRIM FORMU.pdf"
       },
       "ts": "2026-12-18T19:01:01.067413+03:00"
+    },
+    "1714534": {
+      "hash": "0895c7e8e272f4e1",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2986438720ee7"
+        ],
+        "current": "A (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1 (tr) / (Durağan)"
+        ],
+        "entity": "YAYLA AGRO GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "A+ (tr)",
+        "red_flags": [
+          "Paketli gıda kategorilerinde pazarda yer edinmeye ilişkin belirsizlikler ve yeni ürünlerin pazara giriş maliyetleri.",
+          "Kısa nakit dönüşüm süresinin likidite ve işletme sermayesi yönetimini desteklemesi."
+        ],
+        "source": "YAYLA AGRO GIDA SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714535": {
+      "hash": "05b70a6f5c1e386b",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2992a53d821cd"
+        ],
+        "current": "A+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1 (tr) / (Durağan)"
+        ],
+        "entity": "ARÇELİK ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "AA (tr)",
+        "red_flags": [
+          "2025 yılı sonunda pozitif seviyelerde gerçekleşmesine rağmen 2026 yılının ilk 9 ayında faaliyetlerden kaynaklanan nakit akışı ve faaliyetlerden serbest nakit akışının negatif gerçekleşmesinin yanı sıra önceki yılın aynı dönemine kıyasla bel"
+        ],
+        "source": "ARÇELİK ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714537": {
+      "hash": "a0c6cd0c8cec3dce",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [],
+        "current": "A+ (tr)",
+        "details": [],
+        "entity": "ARÇELİK A.Ş.",
+        "outlook": "Stabil",
+        "previous": "AA (tr)",
+        "red_flags": [],
+        "source": ""
+      },
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714538": {
+      "hash": "30c70c8c1d96f2af",
+      "info": {
+        "action": "—",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a298789e2e0f79"
+        ],
+        "current": "CC (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: C / (Durağan)",
+          "Kısa vadeli ulusal: J5 (tr) / (Durağan)"
+        ],
+        "entity": "TURK İLAÇ VE SERUM SANAYİ ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [],
+        "source": "TURK İLAÇ VE SERUM SANAYİ ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-21T19:01:01.424153+03:00"
+    },
+    "1714540": {
+      "hash": "314b12f6687f2052",
+      "info": {
+        "action": "—",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2987b32770ffa"
+        ],
+        "current": "B- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: CCC / (Negatif)",
+          "Kısa vadeli ulusal: J4 (tr) / (Negatif)"
+        ],
+        "entity": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "",
+        "red_flags": [],
+        "source": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-21T19:01:01.424153+03:00"
     }
   },
-  "updated_at": "2026-12-21T18:01:06.369886+03:00",
+  "updated_at": "2026-12-21T19:01:01.424153+03:00",
   "version": 1
 }
