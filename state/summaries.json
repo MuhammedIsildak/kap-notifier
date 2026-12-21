@@ -6263,8 +6263,25 @@
       ],
       "summary": "Aksa Enerji Üretim A.Ş.'nin %100 bağlı ortaklığı Aksa Yenilenebilir Enerji Üretim A.Ş., Goldwind firmaları ile Afyon Karahisar Depolamalı Rüzgar Enerji Santrali Projesi için türbin tedarik sözleşmesi imzalamıştır. Proje 120 MW kurulu güç ve 115,7 MWs depolama kapasitesine sahip olup, Ekim 2027'de devreye alınması planlanmaktadır. Bu yatırım, şirketin yenilenebilir enerji portföyünü genişletme ve 2030 hedefleri doğrultusunda sermaye harcaması (capex) yapacağını göstermektedir.",
       "ts": "2026-12-21T12:01:00.893996+03:00"
+    },
+    "1714174": {
+      "analysis_points": [
+        "Sermaye artırım tutarı 2.125.000 GBp → ana ortaklığın serbest nakit akışından ve döviz pozisyonundan çıkış yaratır",
+        "Fonun hangi projede veya borç kapatmada kullanılacağı belgede açıklanmamıştır → bağlı ortaklığın finansal tablolarındaki borç yükü incelenmelidir",
+        "İştirakin sermayesi 10.750.000 GBp'den 12.875.000 GBp'ye çıkmaktadır (~%19.7 artış) → konsolide varlık büyüklüğüne etkisi raporda takip edilmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "b105ba72c2fbaef9",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yurtdışı bağlı ortaklığa yapılacak 2.125.000 GBp'lik nakit sermaye artırımı ana ortaklığın likiditesini doğrudan etkiler"
+      ],
+      "summary": "ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., 21 Aralık 2026 tarihli yönetim kurulu kararıyla %100 bağlı ortaklığı İngiltere kurulu REIT Property Limited'in 10.750.000 GBp olan sermayesini nakit olarak 2.125.000 GBp artırarak 12.875.000 GBp'ye çıkarılmasına karar vermiştir. Bu sermaye artırımı, şirketin yurt dışı iştirakine nakit çıkışı yaratacak olup bağlı ortaklığın varlık yapısını ve projelerini doğrudan destekleyecektir. Bağlı ortaklığın faaliyet alanı ve fonun kullanılacağı projeler belgede belirtilmemiştir.",
+      "ts": "2026-12-21T13:00:59.743876+03:00"
     }
   },
-  "updated_at": "2026-12-21T12:01:00.893996+03:00",
+  "updated_at": "2026-12-21T13:00:59.743876+03:00",
   "version": 1
 }
