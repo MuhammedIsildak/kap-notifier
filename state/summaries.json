@@ -6292,8 +6292,36 @@
       ],
       "summary": "Oyak Çimento Fabrikaları A.Ş., 02.12.2026 tarihli Olağanüstü Genel Kurul toplantısında 2.430.827.892 TL brüt kâr dağıtımı yapılmasını onaylamıştır. Pay sahiplerine 2.163.498.324 TL net nakit kâr payı 07.12.2026 tarihinde ödenmiştir.",
       "ts": "2026-12-22T14:01:03.335750+03:00"
+    },
+    "1714969": {
+      "analysis_points": [
+        "İhale tutarı açıklanmadı → sözleşme bedeli netleşmeden ciroya ve FAVÖK'e katkısı hesaplanamıyor, KAP ekine bakılmalı",
+        "İhale kesinleşme ve sözleşme imza tarihi bildirilmedi → nakit akışı öngörülemiyor, resmi sözleşme beklenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "57181816a15b3e24",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ekos Teknoloji ve Elektrik A.Ş., Uludağ Elektrik Dağıtım A.Ş. (UEDAŞ) tarafından düzenlenen 2026 Yılı 3. Etap Yatırım Malzemeleri Alım İhalelerinde (26-175 ve 26-177 numaralı) en avantajlı teklifi vererek birinci sırada yer aldı. 10.12.2026 tarihinde duyurulan bu durumun güncellendiği bildirildi. Bu ihale, şirketin 2026 yılındaki satış potansiyeli ve operasyonel gelirleri açısından izlenmesi gereken bir gelişmedir.",
+      "ts": "2026-12-22T15:01:02.367631+03:00"
+    },
+    "1714999": {
+      "analysis_points": [
+        "Mutabakat Zaptı (MoU) aşamasında finansal büyüklük ve taahhüt yer almıyor → somut bir ciro etkisi henüz oluşmadı, bağlayıcı sözleşmeler beklenmeli",
+        "Gelir paylaşımı ve maliyetler ayrıca düzenlenecek → kârlılığa yansıması yeni sözleşmelerin imza koşullarına bağlı olarak izlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "eb30acd3a6faabea",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "MİA Teknoloji A.Ş., Suudi Arabistan merkezli Bareq Information Technology ile Suudi Arabistan ve bölgesel pazarlarda teknoloji ve dijital dönüşüm alanlarında iş birliği fırsatlarını geliştirmek üzere Mutabakat Zaptı (MoU) imzaladı. Suudi Arabistan'ın Vision 2030 hedefleri doğrultusunda imzalanan bu mutabakat, şirketin uluslararası büyüme ve teknoloji ihracatı stratejisini desteklemektedir. Ticari koşullar, maliyetler ve gelir paylaşımı ileride yapılacak yazılı anlaşmalarla belirlenecektir.",
+      "ts": "2026-12-22T15:01:02.367631+03:00"
     }
   },
-  "updated_at": "2026-12-22T14:01:03.335750+03:00",
+  "updated_at": "2026-12-22T15:01:02.367631+03:00",
   "version": 1
 }
