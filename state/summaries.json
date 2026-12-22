@@ -1,23 +1,5 @@
 {
   "items": {
-    "1708408": {
-      "analysis_points": [
-        "Ocak-Kasım 2026 toplam yolcu sayısı 108,1 milyon (%+2) → Havacılık gelirlerinde yıllık bazda sınırlı miktar artışı destekler",
-        "Antalya dış hat yolcularında kasım ayında %22 daralma → Dış hat gelirlerinde ivme kaybı yaratabilir, operasyonel kârlılık izlenmelidir",
-        "Almatı dış hat yolcu trafiği %12 artış kaydetti → Yurtdışı operasyonların portföy içindeki dengeleyici ağırlığı artmaktadır"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "e63386b0ae88df43",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Antalya dış hat yolcu sayısında ocak-kasım döneminde %6, kasım ayında ise %22 düşüş gerçekleşti",
-        "Jeopolitik gelişmeler ve artan jet yakıtı fiyatları hava yolculuğunu olumsuz etkiliyor"
-      ],
-      "summary": "TAV Havalimanları Holding A.Ş., Kasım 2026 yatırımcı bültenini ve trafik verilerini yayımladı. Ocak-Kasım 2026 döneminde hizmet verilen toplam yolcu sayısı 2025'in aynı dönemine göre %2 artışla 108,1 milyona ulaştı. Bu operasyonel veri, şirketin havacılık gelirlerinin seyri ve nakit akışı potansiyelinin izlenmesi açısından önem taşımaktadır.",
-      "ts": "2026-12-08T14:01:02.086664+03:00"
-    },
     "1708501": {
       "analysis_points": [
         "Bedelsiz pay alma hakkı kullanım başlama tarihi açıklandı → hissedarların portföyündeki pay adedi artarken hisse başına piyasa fiyatı teorik olarak bölünür"
@@ -6268,8 +6250,50 @@
       "red_flags": [],
       "summary": "Halk Gayrimenkul Yatırım Ortaklığı A.Ş., JCR Avrasya Derecelendirme A.Ş. ile mevcut kredi derecelendirme sözleşmesini 22.12.2026 tarihinden itibaren 1 yıl süreyle yenilemiştir. Bu bildirim rutin bir idari işlem olup şirketin kredi profilinde veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-22T13:01:04.724873+03:00"
+    },
+    "1714925": {
+      "analysis_points": [
+        "İşlem tutarı ve yöntemi açıklanmadı → KAP ekindeki SPK onay belgesi incelenerek sermaye yapısındaki değişim ve rüçhan hakları netleştirilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "c39f2336b8d38cb3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Tuğçelik Alüminyum ve Metal Mamülleri Sanayi ve Ticaret A.Ş. tarafından sermaye artırımı/azaltımı işlemlerine ilişkin SPK başvuru sonucu bildirilmiştir. Bildirim içeriğinde detaylı finansal veri veya işlem tutarı yer almamaktadır.",
+      "ts": "2026-12-22T14:01:03.335750+03:00"
+    },
+    "1714927": {
+      "analysis_points": [
+        "Toplantı tutanağında stratejik bir karar değişikliği belirtilmedi → Rutin idari süreç olarak değerlendirilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "1e2bf2f246438849",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş.'nin 11.12.2026 tarihli Olağanüstü Genel Kurul toplantısına ilişkin hazır bulunanlar listesi ve toplantı tutanağı yayımlanmıştır. Şirketin sermayesi 75.000.000 TL olarak belirtilmiştir.",
+      "ts": "2026-12-22T14:01:03.335750+03:00"
+    },
+    "1714958": {
+      "analysis_points": [
+        "2.163.498.324 TL net nakit çıkışı → Şirketin nakit pozisyonu ve işletme sermayesi üzerindeki etkisi 2026 yıl sonu bilançosunda izlenmeli",
+        "243.082.789 TL genel kanuni yedek akçe ayrıldı → Özkaynak yapısının güçlendirilmesi açısından olumlu, ancak temettü verimi beklentileri karşılamadı"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "e36d8c3006fdf241",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Yatırımcılar tarafından dağıtılan kâr payının düşük kaldığına dair eleştiriler yapıldı"
+      ],
+      "summary": "Oyak Çimento Fabrikaları A.Ş., 02.12.2026 tarihli Olağanüstü Genel Kurul toplantısında 2.430.827.892 TL brüt kâr dağıtımı yapılmasını onaylamıştır. Pay sahiplerine 2.163.498.324 TL net nakit kâr payı 07.12.2026 tarihinde ödenmiştir.",
+      "ts": "2026-12-22T14:01:03.335750+03:00"
     }
   },
-  "updated_at": "2026-12-22T13:01:04.724873+03:00",
+  "updated_at": "2026-12-22T14:01:03.335750+03:00",
   "version": 1
 }
