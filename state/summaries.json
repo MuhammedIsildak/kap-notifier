@@ -1,65 +1,5 @@
 {
   "items": {
-    "1708501": {
-      "analysis_points": [
-        "Bedelsiz pay alma hakkı kullanım başlama tarihi açıklandı → hissedarların portföyündeki pay adedi artarken hisse başına piyasa fiyatı teorik olarak bölünür"
-      ],
-      "category": "Temettü",
-      "has_document": false,
-      "hash": "6b6ad5b95d43aaed",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Pergamon Status Dış Ticaret, bedelsiz pay alma hakkı kullanım başlangıç tarihine ilişkin bildirimde bulundu. Bu işlem sermaye artırımı niteliği taşımakta olup, şirketin özkaynak yapısını ve hisse dağılımını etkilemektedir. Analistler için sermaye ve kâr payı politikalarının izlenmesi açısından önem arz eder.",
-      "ts": "2026-12-08T15:01:04.466294+03:00"
-    },
-    "1708513": {
-      "analysis_points": [
-        "Aralık 2025–Kasım 2026 döneminde maaş ödemeleri 3,52 milyon TL'den 0,50 milyon TL'ye geriledi → yıllık 36,21 milyon TL maaş gideri tasarrufu FAVÖK marjına doğrudan yansır",
-        "Net operasyonel nakit katkısı potansiyeli yıllık 54,53 milyon TL → şirketin operasyonel nakit akışı ve serbest nakit yaratma kapasitesi artar",
-        "Arama kapasitesinde %109 artış potansiyeli hesaplandı → otomasyon verimliliğinin operasyonel hacme etkisi sonraki dönem finansal raporlarında izlenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "9efb73a98c87b7f6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Açıklanan tutarlar senaryo değerleridir ve gerçekleşme taahhüdü içermez"
-      ],
-      "summary": "Reeder Teknoloji, Ar-Ge ve yapay zekâ tabanlı CRM otomasyon sistemini devreye alarak müşteri hizmetleri kadrosunu 115'ten 25'e düşürdü ve yıllıklandırılmış maaş gideri farkını 36,21 milyon TL olarak açıkladı. Personel yan giderleri ve işletim maliyetleri dahil net operasyonel nakit katkısı potansiyeli aylık 4,54 milyon TL, yıllık 54,53 milyon TL hesaplandı. Bu gelişme, operasyonel maliyetlerin azaltılması ve kârlılığın desteklenmesi açısından önem taşımaktadır.",
-      "ts": "2026-12-08T15:01:04.466294+03:00"
-    },
-    "1708514": {
-      "analysis_points": [
-        "Bilgi Güvenliği Sorumlusu ataması yapıldı → SPK bilgi sistemleri uyum yükümlülükleri yerine getirilmiştir, finansal etkisi yoktur"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "34e84a7f549a1110",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Çitlekçi Mağazacılık Gıda, SPK'nın VII-128.10 sayılı tebliği ve Bilgi Güvenliği Politikası uyarınca Nur Doğan Gürhan ve Ramazan Ayata'yı Bilgi Güvenliği Sorumlusu olarak atadı. Bu atama rutin bir idari ve regülasyon uyum işlemidir. Şirketin finansal görünümü veya borç yapısı üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-08T15:01:04.466294+03:00"
-    },
-    "1708516": {
-      "analysis_points": [
-        "Tektaş Saatçilik'in %100 payının olası satın alımı görüşülüyor → işlem bedeli ve finansman yapısı (özkaynak vs. borç) henüz açıklanmadı, net borç/FAVÖK etkisinin görülebilmesi için sözleşme detayları beklenmeli",
-        "06.11.2026 tarihinden bu yana içsel bilgi ertelendi → süreç olumlu ilerliyor ancak nihai imza atılana kadar anlaşmazlık riski taşır"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "afa9a7b193424208",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İşlemin esaslı ticari, hukuki ve finansal koşulları üzerinde henüz mutabakat sağlanmadı",
-        "Pay Alım Sözleşmesi imzalanmadı ve işlemin gerçekleşip gerçekleşmeyeceği kesin değil"
-      ],
-      "summary": "Saat ve Saat Sanayi, lüks saat sektöründe faaliyet gösteren Tektaş Saatçilik'in sermayesinin %100'üne yönelik olası satın alım görüşmelerini yürütmektedir. İçsel bilginin açıklanması 06.11.2026 tarihli yönetim kurulu kararıyla ertelenmiş olup, görüşmeler olumlu devam etmekle birlikte henüz Pay Alım Sözleşmesi imzalanmamıştır. Bu olası birleşme ve satın alma işlemi şirketin pazar payını ve konsolide finansal yapısını doğrudan etkileyebilir.",
-      "ts": "2026-12-08T15:01:04.466294+03:00"
-    },
     "1708598": {
       "analysis_points": [
         "Genel zararlar branşındaki %47'lik artış → Şirketin teknik kârlılığı üzerindeki hasar/prim dengesi (loss ratio) 2026 yıl sonu bilançosunda incelenmeli",
@@ -6320,8 +6260,26 @@
       "red_flags": [],
       "summary": "MİA Teknoloji A.Ş., Suudi Arabistan merkezli Bareq Information Technology ile Suudi Arabistan ve bölgesel pazarlarda teknoloji ve dijital dönüşüm alanlarında iş birliği fırsatlarını geliştirmek üzere Mutabakat Zaptı (MoU) imzaladı. Suudi Arabistan'ın Vision 2030 hedefleri doğrultusunda imzalanan bu mutabakat, şirketin uluslararası büyüme ve teknoloji ihracatı stratejisini desteklemektedir. Ticari koşullar, maliyetler ve gelir paylaşımı ileride yapılacak yazılı anlaşmalarla belirlenecektir.",
       "ts": "2026-12-22T15:01:02.367631+03:00"
+    },
+    "1715046": {
+      "analysis_points": [
+        "Sözleşme tutarı veya finansal büyüklük açıklanmadı → etki hesaplanamıyor, KAP ekine veya yönetim açıklamalarına bakılmalı",
+        "Sözleşme bitiş tarihi 24 Kasım 2027 → bu tarihe kadar filmaşin satış hacmi ve komisyon gelirleri çeyreklik finansallarda izlenmeli",
+        "Filmaşin dışındaki ürünlerde sınırlama yok → ek ürün satış hacimleri ciroya ne kadar katkı yapacak, 2027/Q1 bilançosunda takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "29536088691e2069",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarı veya beklenen satış hacmi açıklanmadı → finansal etki belirsiz",
+        "Etkinin piyasa koşullarına bağlı olduğu belirtildi → gelir dalgalanması riski var"
+      ],
+      "summary": "Özyaşar Tel ve Galvanizleme Sanayi A.Ş., Çinli demir-çelik üreticisi Shagang International (Singapore) PTE. LTD. ile uzun mamullerinin Türkiye pazarındaki satışına yönelik 24 Kasım 2027 tarihine kadar geçerli bir Acentelik Sözleşmesi imzalamıştır. Şirket, filmaşin ürünleri için Türkiye'deki tek yetkili acente ve distribütör olarak yetkilendirilmiştir. Sözleşmenin faaliyet sonuçlarına etkisi satış hacmine ve piyasa koşullarına bağlı olup belgede tutar belirtilmemiştir.",
+      "ts": "2026-12-22T16:01:02.217370+03:00"
     }
   },
-  "updated_at": "2026-12-22T15:01:02.367631+03:00",
+  "updated_at": "2026-12-22T16:01:02.217370+03:00",
   "version": 1
 }
