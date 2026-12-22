@@ -6217,8 +6217,25 @@
       ],
       "summary": "Emiş Ambalaj Sanayi ve Ticaret A.Ş., Gebze Ticaret Asliye Mahkemesi tarafından 22 Haziran 2020'de tasdik edilen konkordato projesi kapsamında 61. taksit ödemesine ilişkin güncelleme yapmıştır. Borçlar 1.5 yıl geri ödemesiz, 72 ay eşit taksitlerle yeniden yapılandırılmış olup süreç tüm borçlar ödenene kadar devam etmektedir. Bu durum, şirketin uzun vadeli likidite baskısı altında olduğunu ve mali bünyesini mahkeme denetimindeki ödeme planıyla sürdürmeye çalıştığını göstermektedir.",
       "ts": "2026-12-22T17:01:04.491179+03:00"
+    },
+    "1715294": {
+      "analysis_points": [
+        "İhraç tutarı ve vadesi belirsiz → SPK onayından sonra netleşecek ihraç limiti takip edilmeli",
+        "Faiz maliyeti ve piyasa koşulları belirtilmemiş → Şirketin fonlama maliyeti onay belgesinden sonra görülecek"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "2d166caff6c7e41d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı veya vadesi açıklanmadı",
+        "Mevcut likidite ve borç yapısına etkisi belirsiz"
+      ],
+      "summary": "ALLBATROSS YATIRIM MENKUL DEĞERLER A.Ş., ihraç tavanına ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirdi. Belgede ihraç tutarı, vadesi veya türüne ilişkin detaylı rakamsal bilgi yer almadı. Bu başvuru, şirketin ilerleyen dönemde borçlanma aracı ihraç ederek likidite sağlaması açısından izlenmelidir.",
+      "ts": "2026-12-22T18:01:04.009062+03:00"
     }
   },
-  "updated_at": "2026-12-22T17:01:04.491179+03:00",
+  "updated_at": "2026-12-22T18:01:04.009062+03:00",
   "version": 1
 }
