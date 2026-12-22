@@ -1,79 +1,5 @@
 {
   "items": {
-    "1708291": {
-      "analysis_points": [
-        "Vadeler 367 gün, 734 gün ve 1.101 gün olarak çeşitlendirildi → orta vadeli dış kaynak maliyeti yıllık SOFR+%1,25-%2,00 ve Euribor+%1,00-%1,70 aralığında fonlanıyor",
-        "Sürdürülebilirlik bağlantılı toplam sendikasyon temin edildi → bankanın dış borç çevirme oranı ve döviz likiditesi destekleniyor"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "130c4636e8f6eb8c",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "QNB BANK A.Ş., 7 Aralık 2026 tarihinde uluslararası finansal kurumlarla toplam 6 dilimden oluşan sürdürülebilirlik bağlantılı sendikasyon kredisi anlaşması imzalamıştır. Kredi; 367 gün, 734 gün ve 1.101 gün vadelerle toplamda yaklaşık 350+ milyon ABD Doları ve Avro karşılığı döviz likiditesi sağlamaktadır.",
-      "ts": "2026-12-08T12:00:58.187090+03:00"
-    },
-    "1708308": {
-      "analysis_points": [
-        "Fon tutarı açıklanmadı → fonun bilanço üzerindeki somut etkisi hesaplanamıyor, raporun tam metni incelenmeli"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "93d3ee66d40dc8b8",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Belgede fon kullanım tutarlarına ve detaylarına yer verilmemiştir"
-      ],
-      "summary": "TÜRKER PROJE GAYRİMENKUL VE YATIRIM GELİŞTİRME A.Ş., bedelli sermaye artırımından elde edilen fonun kullanımının tamamlandığına dair raporu açıklamıştır. Bildirim metninde fon tutarına veya kullanım kalemlerine ilişkin finansal detay yer almamaktadır.",
-      "ts": "2026-12-08T12:00:58.187090+03:00"
-    },
-    "1708357": {
-      "analysis_points": [
-        "İşlem adres değişikliğinden ibaret → finansal tablolar veya kredi profili üzerinde doğrudan bir etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "c900aaabb88161ce",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "HUZUR FAKTORİNG A.Ş., İzmit Şubesi'nin adres değişikliğinin 03/12/2026 tarihli yönetim kurulu kararıyla yapıldığını ve 04/12/2026 tarihli TTSG'de tescil edildiğini bildirmiştir. Bu işlem rutin idari bir operasyondur.",
-      "ts": "2026-12-08T12:00:58.187090+03:00"
-    },
-    "1708372": {
-      "analysis_points": [
-        "Toplam sipariş tutarı 783.000.000 TL seviyesinde → sevkiyat takvimi ve tahsilat vade yapısına bağlı olarak işletme sermayesi ihtiyacını ve dönemsel ciroyu doğrudan destekler",
-        "Siparişlerin 675.000.000 TL'lik ana kısmı üst yapı boru ürünlerinden oluşuyor → ürün kırılımında üst yapı segmentinin ciro içindeki ağırlığı geçici olarak artar",
-        "Bayi bağlantı sözleşmeleri kapsamında sipariş alındı → teslimatların gerçekleşme hızı ve tahsilat riskleri cari oranlar üzerinden izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "9fae39c35e27d0e1",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Sanıca Isı Sanayi A.Ş., Türkiye'deki mevcut bayileriyle yapılan bağlantı sözleşmeleri kapsamında toplam 783.000.000 TL tutarında ürün siparişi almıştır. Alınan siparişlerin 675.000.000 TL'si üst yapı boru, 57.000.000 TL'si alt yapı boru, 31.000.000 TL'si radyatör, 12.000.000 TL'si kombi ve 8.000.000 TL'si tarımsal boru ürünlerinden oluşmaktadır. Bu büyüklükteki sipariş akışı, şirketin üretim hacmi ve dönemsel cirosuna doğrudan katkı sağlayacaktır.",
-      "ts": "2026-12-08T13:00:59.459131+03:00"
-    },
-    "1708401": {
-      "analysis_points": [
-        "Yönetim Kurulu Başkanı ve Başkan Yardımcısının yargı süreci devam ediyor → 29.04.2027 tarihindeki duruşma sonucuna kadar üst yönetimde hukuki belirsizlik sürer",
-        "Şirket faaliyetleri ve ihracatın olağan devam ettiği belirtildi → operasyonel nakit akışında anlık kesinti görünmüyor ancak adli kontrol tedbirleri yönetimin iş seyahatleri ve karar süreçlerini kısıtlayabilir"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "a2705461f13b8f31",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yönetim Kurulu Başkanı ve Başkan Yardımcısının yargılandığı devam eden bir ceza davası bulunmaktadır",
-        "Sanıklar hakkında adli kontrol şartı uygulanmaktadır"
-      ],
-      "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş. Yönetim Kurulu Başkanı Nazım Torbaoğlu ve Başkan Yardımcısı Burak Kızak hakkında İstanbul 3. Asliye Ceza Mahkemesi'nin 2026/1901 Esas sayılı davasında 04.12.2026 tarihinde adli kontrol şartıyla tahliye kararı verilmiştir. Bir sonraki duruşma 29.04.2027 tarihine ertelenmiştir. Şirket faaliyetleri ve ihracatın olağan şekilde devam ettiği belirtilse de üst yönetim üzerindeki hukuki riskler kurumsal yönetim ve karar alma süreçleri açısından yakından izlenmelidir.",
-      "ts": "2026-12-08T13:00:59.459131+03:00"
-    },
     "1708408": {
       "analysis_points": [
         "Ocak-Kasım 2026 toplam yolcu sayısı 108,1 milyon (%+2) → Havacılık gelirlerinde yıllık bazda sınırlı miktar artışı destekler",
@@ -6271,8 +6197,79 @@
       ],
       "summary": "Atakey Patates Gıda Sanayi ve Ticaret A.Ş., Ege Bölgesi'nde yaklaşık 4.000.000 Euro tutarında patates tohumluğu üretimine yönelik doku kültürü laboratuvarı ve sera yatırımı yapılmasına karar vermiştir. 2028 yılının ilk çeyreğinde tamamlanması planlanan bu yatırım, hammadde tedarik güvenliğini güçlendirmeyi ve yerli üretime katkı sağlamayı amaçlamaktadır. Şirketin yıllık 70 bin tonluk dondurulmuş patates üretimi için kritik olan hammadde maliyetlerini ve tedarik risklerini uzun vadede etkileyecek önemli bir sermaye harcamasıdır.",
       "ts": "2026-12-22T12:00:56.217620+03:00"
+    },
+    "1714882": {
+      "analysis_points": [
+        "Genel kurul tarihi 30 Aralık 2026 → Toplantı sonucunda yönetim yapısı ve olası strateji değişiklikleri netleşecek",
+        "Deniz Aksu'nun görevden alınması → Bankanın kredi komitesi ve operasyonel yönetiminde görev dağılımı yeniden şekillenecek"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "8e829c8c8fa322b0",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yönetim kurulu üyesinin ani görevden alma gündemi ile olağanüstü genel kurula gidilmesi iç yönetim belirsizliğine işaret edebilir"
+      ],
+      "summary": "Aytemiz Yatırım Bankası A.Ş., 30 Aralık 2026 tarihinde olağanüstü genel kurul toplama kararı almıştır. Gündem maddeleri arasında Yönetim Kurulu üyesi Deniz Aksu'nun görevden alınması ve yeni yönetim kurulu üye sayısının belirlenerek seçimi yer almaktadır. Bu durum bankanın üst yönetiminde ve stratejik karar alma mekanizmasında değişikliğe gidildiğini göstermektedir.",
+      "ts": "2026-12-22T13:01:04.724873+03:00"
+    },
+    "1714891": {
+      "analysis_points": [
+        "Belgede tutar belirtilmemiş → Etki hesaplanamıyor, KAP ekindeki başvuru belgesi incelenmeli",
+        "İhraç limit başvurusu → Onaylanması durumunda şirketin borçlanma maliyetleri ve vade yapısı piyasa koşullarına göre şekillenecek"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "72ac06c595ce659a",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Parafinas Faktoring A.Ş. tarafından ihraç tavanına ilişkin bir bildirim yapılmış olup, belgede herhangi bir tutar veya oran yer almamaktadır. İhraç limit başvurusu şirketin borçlanma araçları yoluyla fon sağlama esnekliğini artırmayı amaçlamaktadır.",
+      "ts": "2026-12-22T13:01:04.724873+03:00"
+    },
+    "1714894": {
+      "analysis_points": [
+        "Dağıtılacak toplam kâr 2.100.000.000 TL → Şirketin özkaynak büyüklüğü ve dağıtılabilir kâr rezervleri bu tutar kadar azalacak",
+        "Ödeme tarihi 25 Aralık 2026 → Belirtilen tarihte ortakların hesaplarına nakit çıkışı gerçekleştirilecek"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "70ed8141f5a297ec",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Shell & Turcas Petrol A.Ş.'nin 22.12.2026 tarihli olağanüstü genel kurulunda, 2025 faaliyet yılı kârından 2.100.000.000 TL kârın hissedarlara payları oranında dağıtılmasına ve 25 Aralık 2026 tarihinde ödenmesine karar verilmiştir. Toplantıda Turcas Holding A.Ş.'nin 158.435.298,00 TL nominal değerli pay ile temsil edildiği görülmüştür. Bu karar, şirketin ortaklarına nakit temettü aktaracağını ve serbest nakit akışı yarattığını göstermektedir.",
+      "ts": "2026-12-22T13:01:04.724873+03:00"
+    },
+    "1714895": {
+      "analysis_points": [
+        "İştirak temettü tutarı 630.000.000,00 TL → 25 Aralık 2026'da nakit olarak hesaplara geçecek, solo likiditeyi artıracak",
+        "Ödeme tarihi 25 Aralık 2026 → 2026 son çeyrek nakit akım tablosunda finansal yatırımlardan elde edilen nakit girişini büyütecek"
+      ],
+      "category": "Temettü",
+      "has_document": true,
+      "hash": "884201cc0b0608a8",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "%30 oranındaki iştirak Shell & Turcas Petrol A.Ş., 22.12.2026 tarihli olağanüstü genel kurulunda 2025 yılı kârından 2.100.000.000,00 TL nakit kâr dağıtımı kararı almıştır. Turcas Holding A.Ş.'nin bu dağıtımda alacağı 630.000.000,00 TL payın 25 Aralık 2026 tarihinde hesaplara geçmesi beklenmektedir. Bu yüksek tutarlı nakit girişi, holdingin solo likiditesini ve kısa vadeli nakit akışını doğrudan destekleyecektir.",
+      "ts": "2026-12-22T13:01:04.724873+03:00"
+    },
+    "1714914": {
+      "analysis_points": [
+        "Sözleşme süresi 1 yıl uzatıldı → JCR Avrasya derecelendirme süreçleri devam edecek, yeni not güncelleme raporları izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "183a0697148d8475",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Halk Gayrimenkul Yatırım Ortaklığı A.Ş., JCR Avrasya Derecelendirme A.Ş. ile mevcut kredi derecelendirme sözleşmesini 22.12.2026 tarihinden itibaren 1 yıl süreyle yenilemiştir. Bu bildirim rutin bir idari işlem olup şirketin kredi profilinde veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-22T13:01:04.724873+03:00"
     }
   },
-  "updated_at": "2026-12-22T12:00:56.217620+03:00",
+  "updated_at": "2026-12-22T13:01:04.724873+03:00",
   "version": 1
 }
