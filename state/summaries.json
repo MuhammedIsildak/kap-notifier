@@ -6209,8 +6209,34 @@
       "red_flags": [],
       "summary": "Osmanlı Portföy BIST 30 Kaldıraçlı 2X Endeksi Hisse Senedi Yoğun (TL) Borsa Yatırım Fonu'nun 22.12.2026 tarihli gün sonu değerlemesi sonucunda birim pay değeri 40,453336 TL olarak belirlenmiştir. Bu fiyat, fonun Borsa İstanbul'daki ilk işlem günü olan 23.12.2026 tarihinde baz fiyat olarak kullanılacaktır.",
       "ts": "2026-12-22T20:01:08.152103+03:00"
+    },
+    "1715433": {
+      "analysis_points": [
+        "İdari atama → şirket operasyonlarına veya finansal tablolarına doğrudan etkisi yok, lisans şartı karşılanmış"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "da0087438b0749e6",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "SMART GÜNEŞ ENERJİSİ TEKNOLOJİLERİ ARAŞTIRMA GELİŞTİRME ÜRETİM SANAYİ VE TİCARET A.Ş., SPK II-17.1 sayılı Kurumsal Yönetim Tebliği gereğince Mücahit Arif Kaya'yı Yatırımcı İlişkileri Yöneticisi ve Kurumsal Yönetim Komitesi Üyesi olarak görevlendirmiştir. İlgili atama sermaye piyasası faaliyetleri ileri düzey ve kurumsal yönetim derecelendirme uzmanlığı lisanslarına dayanmaktadır. Bu bildirim operasyonel ve idari bir değişiklik olup şirketin finansal veya borç yapısı üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-22T21:00:57.777749+03:00"
+    },
+    "1715437": {
+      "analysis_points": [
+        "Başvuru 20.12.2026 tarihinde yapıldı → Borsa İstanbul'un vereceği karar endeks ağırlıklarını ve hisse likiditesini etkiler"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "88ade968b0159913",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "ASTOR ENERJİ A.Ş., paylarının Yıldız Pazar'da işlem görmeye devam etmesi ve BIST 30, BIST 50, BIST 100 ile BIST Banka Dışı Likit 10 endekslerinde yer alması amacıyla 20.12.2026 tarihinde Borsa İstanbul A.Ş.'ye yeniden değerlendirme başvurusunda bulunmuştur. Konu daha önce 20.12.2026 tarihinde de kamuya duyurulmuştur. Endeks kapsamı kurumsal yatırımcıların fon dağılımını etkileyebileceğinden likidite açısından izlenmektedir.",
+      "ts": "2026-12-22T21:00:57.777749+03:00"
     }
   },
-  "updated_at": "2026-12-22T20:01:08.152103+03:00",
+  "updated_at": "2026-12-22T21:00:57.777749+03:00",
   "version": 1
 }
