@@ -1,111 +1,5 @@
 {
   "items": {
-    "1708598": {
-      "analysis_points": [
-        "Genel zararlar branşındaki %47'lik artış → Şirketin teknik kârlılığı üzerindeki hasar/prim dengesi (loss ratio) 2026 yıl sonu bilançosunda incelenmeli",
-        "Kefalet ve hukuksal koruma branşlarındaki daralma → Şirketin risk iştahındaki değişim veya pazar payı kaybı olarak değerlendirilmeli",
-        "Toplam prim üretimindeki %27'lik artış → Şirketin yıl sonu net kâr beklentisi ve özkaynak kârlılığı (ROE) projeksiyonları ile kıyaslanmalı"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "02dfb4451e32b556",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Su araçları branşında %25, hukuksal korumada %46 ve kefalet branşında %66 oranında sert daralma",
-        "Enflasyonist ortamda prim üretim artışının (%27) reel büyüme üzerindeki etkisi"
-      ],
-      "summary": "Türkiye Sigorta A.Ş., 2026 yılının ilk 11 ayında toplam brüt prim üretimini geçen yılın aynı dönemine göre %27 artırarak 163,7 milyar TL seviyesine ulaştırdı. En yüksek büyüme %68 ile kredi ve %64 ile nakliyat branşlarında kaydedilirken, genel zararlar branşı 53,8 milyar TL ile toplam üretimin en büyük kalemini oluşturmaya devam etti. Bu veriler, şirketin pazar payı ve prim büyüme stratejisinin operasyonel seyrini yansıtmaktadır.",
-      "ts": "2026-12-08T16:01:13.151601+03:00"
-    },
-    "1708642": {
-      "analysis_points": [
-        "264,8 milyon TL anapara tutarı → Şirketin mevcut toplam yönetilen alacak portföyüne oranı ve operasyonel kapasite üzerindeki yükü hesaplanmalı",
-        "İhale bedeli açıklanmadı → Satın alma maliyeti ve beklenen tahsilat oranı (IRR) netleştiğinde şirketin nakit akış projeksiyonları güncellenmeli",
-        "Sözleşme imza süreci → Devir işleminin tamamlanması ile şirketin 2027 yılı tahsilat gelirlerine katkısı izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "b2c3bfc3a98f82b6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "İhale sonucunun kaynak kuruluşun yönetim kurulu onayına bağlı olması (belirsizlik)",
-        "Portföyün tahsilat kalitesi ve yaşlanma süresi hakkında detaylı bilgi verilmemesi"
-      ],
-      "summary": "Doğru Varlık Yönetim A.Ş., QNB Bank A.Ş.'nin satışa çıkardığı 264,8 milyon TL anapara büyüklüğündeki bireysel alacak portföyünün ihalesini kazandı. İşlem, kaynak kuruluşun yönetim kurulu onayına tabi olup, onay sonrası devir süreci başlayacaktır. Şirketin portföy büyüklüğünü ve nakit akışını doğrudan etkileyecek bir satın almadır.",
-      "ts": "2026-12-08T16:01:13.151601+03:00"
-    },
-    "1708648": {
-      "analysis_points": [
-        "Bildirim metninde fon büyüklüğü veya finansal etki yer almıyor → Doğrudan finansal analiz yapılması mümkün değil",
-        "İşlem rutin fon tüzük güncellemesidir → Şirketin ana bilançosuna etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "39efa349327e7063",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Pasha Yatırım Bankası A.Ş. tarafından Varlık Finansman Fonları iç tüzük değişiklikleri hakkında bildirim yapılmıştır. İlgili bildirim teknik ve idari nitelikte olup SPK doküman doğrulama kodlarını içermektedir.",
-      "ts": "2026-12-08T17:00:58.766764+03:00"
-    },
-    "1708687": {
-      "analysis_points": [
-        "Kredi tutarı 77 milyon Dolar, vade 12 yıl ve ilk 2 yıl geri ödemesiz → Proje finansmanı nakit akışı 2028'e kadar anapara yükü getirmeden desteklenecek",
-        "88 MW kurulu güç için 77 milyon Dolar finansman sağlandı → MW başına maliyet ve projenin 2030 yenilenebilir enerji hedeflerine etkisi yatırım bütçesinden izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "d7dcc69a0e76f14e",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Aksa Enerji Üretim A.Ş., Manisa ilindeki 88 MW kurulu güce sahip Manisa Depolamalı RES projesinde kullanılmak üzere Türkiye Kalkınma ve Yatırım Bankası A.Ş. (TKYB) ile toplam 77 milyon Dolar tutarında kredi sözleşmesi imzalamıştır. Kredi, ilk 2 yılı geri ödemesiz olmak üzere toplam 12 yıl vadelidir.",
-      "ts": "2026-12-08T17:00:58.766764+03:00"
-    },
-    "1708700": {
-      "analysis_points": [
-        "Tutar 1.936.080,07 TL ve 07.02.2020'den itibaren avans faizi söz konusu → Temyiz süreci tamamlandığında şirketin nakit akışına tahsilat girişi gerçekleşecek",
-        "Karar henüz kesinleşmedi → Temyiz aşamasındaki gelişmeler hukuki risk olarak takip edilmeli"
-      ],
-      "category": "İflas/hukuki",
-      "has_document": true,
-      "hash": "30eba278d81c1587",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Tatlıpınar Enerji Üretim A.Ş.'nin bağlı ortaklığı Bakır Enerji Elektrik Üretim A.Ş. tarafından açılan 2019 yılı RES katkı payı davasında, Bölge Adliye Mahkemesi TEİAŞ'ın istinaf başvurusunu şirket lehine reddetmiştir. Karar neticesinde 1.936.080,07 TL'nin 07.02.2020 tarihinden itibaren işleyecek avans faiziyle tahsili yönündeki yerel mahkeme kararı şirket lehine korunmuş olup temyiz yolu açıktır.",
-      "ts": "2026-12-08T17:00:58.766764+03:00"
-    },
-    "1708731": {
-      "analysis_points": [
-        "Atanan yönetici Sermaye Piyasası Faaliyetleri Düzey 3 ve Kurumsal Yönetim Derecelendirme lisanslarına sahip → Mevzuata tam uyum sağlandığı teyit edildi",
-        "Rutin bir yönetim ataması → Şirketin operasyonel veya finansal yapısı üzerinde doğrudan bir etkisi bulunmuyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "afc5f94facd55981",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Teknosa İç ve Dış Ticaret A.Ş. Yönetim Kurulu'nun 08.12.2026 tarihli kararı ile Sayın Burcu Hilal Kaplan Yıldırım, Yatırımcı İlişkileri Bölüm Yöneticisi ve Kurumsal Yönetim Komitesi üyesi olarak atanmıştır. İlgili atama SPK düzenlemeleri uyumlu olarak gerçekleştirilmiş olup rutin bir kurumsal yönetim işlemidir.",
-      "ts": "2026-12-08T17:00:58.766764+03:00"
-    },
-    "1708732": {
-      "analysis_points": [
-        "Hat 08.12.2026 tarihinde devreye alındı → 2026 son çeyrek ve 2027 finansallarına üretim ve satış hacmi katkısı izlenmeli",
-        "Yatırımın toplam maliyeti ve finansman kaynağı belgede belirtilmemiş → KAP ekindeki finansal raporlardan nakit çıkışı kontrol edilmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "3b403adc86c694ef",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.'nin Adana ili Yüreğir ilçesindeki Çelemli Fabrikası bünyesindeki mikronize kireç öğütme hattı 08.12.2026 tarihi itibarıyla devreye alınmış ve mikronize kireç üretimine başlanmıştır. Bu yatırım, şirketin üretim kapasitesini ve ürün çeşitliliğini artırarak operasyonel sonuçlarına doğrudan katkı sağlayacaktır.",
-      "ts": "2026-12-08T17:00:58.766764+03:00"
-    },
     "1708751": {
       "analysis_points": [
         "Kasım 2026'da yolcu sayısı 7,4 milyondan 7,2 milyona geriledi (%-3,1) → aylık birim gelirlerde baskı yaratabilir",
@@ -6278,8 +6172,53 @@
       ],
       "summary": "Özyaşar Tel ve Galvanizleme Sanayi A.Ş., Çinli demir-çelik üreticisi Shagang International (Singapore) PTE. LTD. ile uzun mamullerinin Türkiye pazarındaki satışına yönelik 24 Kasım 2027 tarihine kadar geçerli bir Acentelik Sözleşmesi imzalamıştır. Şirket, filmaşin ürünleri için Türkiye'deki tek yetkili acente ve distribütör olarak yetkilendirilmiştir. Sözleşmenin faaliyet sonuçlarına etkisi satış hacmine ve piyasa koşullarına bağlı olup belgede tutar belirtilmemiştir.",
       "ts": "2026-12-22T16:01:02.217370+03:00"
+    },
+    "1715135": {
+      "analysis_points": [
+        "Genel kurul ertelendi → Yeni tarih açıklandığında gündem maddeleri kontrol edilmeli",
+        "Belge metni yok ve tutar belirtilmemiş → Finansal tabloya etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "45a1609a1b6d5a0a",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş., 2025 yılı Olağan Genel Kurul Toplantısı'nın ertelendiğini açıklamıştır. Bu bildirim idari ve usule ilişkin bir gelişme olup şirketin borçluluk, kârlılık veya nakit akışını doğrudan etkilememektedir. Rutin bir süreç olarak değerlendirilmektedir.",
+      "ts": "2026-12-22T17:01:04.491179+03:00"
+    },
+    "1715167": {
+      "analysis_points": [
+        "Genel kurul ertelendi → Yeni toplantı tarihi duyurusu takip edilmeli",
+        "İmtiyazlı pay sahipleri toplantısı → Şirketin ana sözleşme veya yönetim yapısı değişiklikleri yeni tarihte netleşir"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "ee642d72f3ac454f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "A.V.O.D. Kurutulmuş Gıda ve Tarım Ürünleri Sanayi Ticaret A.Ş., 2025 yılı A Grubu İmtiyazlı Pay Sahipleri Olağan Genel Kurul Toplantısı'nın ertelendiğini bildirmiştir. Açıklama rutin bir kurumsal yönetim ve idari işlem niteliğindedir. Şirketin operasyonel veya finansal yapısı üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-22T17:01:04.491179+03:00"
+    },
+    "1715183": {
+      "analysis_points": [
+        "61. taksit ödemesi yapıldı → 72 aylık toplam planın son 11 taksitine girildi, kalan borç tutarı netleşmeli",
+        "Ödemeler aksarsa konkordato feshi gündeme gelir → Mahkeme kararları ve nakit akış tablosu izlenmeli"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "1887f1f3fb8a4908",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirket uzun süredir konkordato sürecinde ve borç ödemeleri taksitler halinde yapılandırılmış durumdadır",
+        "Süreç konkordato öncesi borçların tamamı bitene kadar sürecek olup finansal esneklik kısıtlıdır"
+      ],
+      "summary": "Emiş Ambalaj Sanayi ve Ticaret A.Ş., Gebze Ticaret Asliye Mahkemesi tarafından 22 Haziran 2020'de tasdik edilen konkordato projesi kapsamında 61. taksit ödemesine ilişkin güncelleme yapmıştır. Borçlar 1.5 yıl geri ödemesiz, 72 ay eşit taksitlerle yeniden yapılandırılmış olup süreç tüm borçlar ödenene kadar devam etmektedir. Bu durum, şirketin uzun vadeli likidite baskısı altında olduğunu ve mali bünyesini mahkeme denetimindeki ödeme planıyla sürdürmeye çalıştığını göstermektedir.",
+      "ts": "2026-12-22T17:01:04.491179+03:00"
     }
   },
-  "updated_at": "2026-12-22T16:01:02.217370+03:00",
+  "updated_at": "2026-12-22T17:01:04.491179+03:00",
   "version": 1
 }
