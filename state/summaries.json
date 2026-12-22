@@ -1,33 +1,5 @@
 {
   "items": {
-    "1708096": {
-      "analysis_points": [
-        "Kasım 2026 mağaza sayısı belgede belirtilmemiştir → operasyonel büyüme hızı ve ciro etkisi hesaplanamamaktadır, tam metin veya ekler incelenmelidir",
-        "Operasyonel verilerde rakamsal detay bulunmuyor → dönemsel satış hacmi ve karlılık üzerindeki yansıması doğrudan izlenememektedir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "21f36dd75c999633",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "EBEBEK MAĞAZACILIK A.Ş., Kasım 2026 dönemi operasyonel verilerine ve mağaza sayısındaki değişimlere ilişkin açıklama yapmıştır. Belge metninde mağaza sayısına ilişkin sayısal veri veya detay yer almamıştır.",
-      "ts": "2026-12-07T23:01:09.140126+03:00"
-    },
-    "1708097": {
-      "analysis_points": [
-        "İhraç tutarı, faiz oranı veya vade belirsizdir → borçlanma maliyeti ve nakit akışı üzerindeki net yükü hesaplanamamaktadır, ihraç tavanı ve koşulları beklenmelidir",
-        "Nitelikli yatırımcılara bono ihracı planlanıyor → vadesi gelen borçların refinansmanı veya kısa vadeli işletme sermayesi ihtiyacı için kullanılacak tutar izlenmelidir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "9300ec8839143238",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "MARKA MAĞAZACILIK A.Ş., yurt içinde halka arz edilmeksizin nitelikli yatırımcılara ve/veya tahsisli satılmak üzere bono ihracına yönelik başvurunun 25.11.2026 tarihli ve 88/2078 sayılı SPK kararıyla onaylandığını bildirdi. Bu onay, şirkete borçlanma aracı ihraç etme yetkisi verirken kısa vadeli likidite yönetimi açısından finansman alternatiflerini genişletmektedir.",
-      "ts": "2026-12-07T23:01:09.140126+03:00"
-    },
     "1708129": {
       "analysis_points": [
         "Çıkarılmış sermaye 23.850.000 TL'den 310.050.000 TL'ye ulaştı → Hisse başına kâr ve özkaynak kârlılığı oranları (EPS/ROE) seyrelecektir",
@@ -6348,8 +6320,24 @@
       ],
       "summary": "HST Tarım A.Ş., 14.12.2026 tarihinde gerçekleştirdiği Olağan Genel Kurul toplantısında 2025 yılı finansal tablolarını onaylayarak yönetim kurulu üyelerini ibra etmiş ve yönetim kurulu üye sayısını 5'ten 3'e düşürmüştür. Yeni dönem için Hakan Ek, Kamil Kılıç (Letven Capital Girişim Sermayesi Portföy Yönetimi A.Ş. temsilen) ve Mehmet Emre Çamıbel 3 yıl süreyle yönetime seçilmiştir. Bu değişiklik şirketin yönetim yapısında ve temsil yetkilerinde daralmaya gidildiğini göstermektedir.",
       "ts": "2026-12-21T23:01:05.479488+03:00"
+    },
+    "1714620": {
+      "analysis_points": [
+        "Yatırım tutarı yaklaşık 4.000.000 Euro → 2026-2028 dönemindeki capex bütçesine ve nakit çıkışlarına yansıtılmalı",
+        "Tamamlanma tarihi 2028 ilk çeyrek → hammadde maliyetlerinde ve tedarik güvenliğinde iyileşme 2028 sonrasında görülecek"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9278057ba523ffca",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yatırımın finansman kaynağı ve döviz cinsi borçlanma etkisi belirsizdir"
+      ],
+      "summary": "Atakey Patates Gıda Sanayi ve Ticaret A.Ş., Ege Bölgesi'nde patates tohumluğu üretimine yönelik yaklaşık 4.000.000 Euro tutarında doku kültürü laboratuvarı ve sera yatırımı yapılmasına karar vermiştir. 21.12.2026 tarihli yönetim kurulu kararıyla başlatılan yatırımın 2028 yılının ilk çeyreğinde tamamlanması planlanmaktadır. Bu gelişme, şirketin dondurulmuş patates üretimindeki temel hammadde tedarik güvenliğini güçlendirmesi açısından önem taşımaktadır.",
+      "ts": "2026-12-22T08:01:21.435497+03:00"
     }
   },
-  "updated_at": "2026-12-21T23:01:05.479488+03:00",
+  "updated_at": "2026-12-22T08:01:21.435497+03:00",
   "version": 1
 }
