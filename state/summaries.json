@@ -1,66 +1,5 @@
 {
   "items": {
-    "1708967": {
-      "analysis_points": [
-        "Belge metni sağlanmadı → genel kurul tutanağında sermaye veya esas sözleşme değişikliği olup olmadığı KAP tutanağından kontrol edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "00be7bb0112ced25",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ATLANTİS YATIRIM HOLDİNG A.Ş., 2025 yılı II. Olağan Genel Kurul toplantı sonuçlarının açıklandığını bildirmiştir. Bildirim metninde genel kurulda alınan kararlara veya kâr dağıtımına ilişkin detaylar yer almamaktadır. İşlem rutin idari niteliktedir.",
-      "ts": "2026-12-08T21:00:58.347273+03:00"
-    },
-    "1708969": {
-      "analysis_points": [
-        "25.000 m² alan riskli yapı olarak ilan edildi → bina yıkım süreci ve yeniden inşa capex harcamaları nakit çıkışı yaratır",
-        "Dönüşüm projesi hastane kapasite artışı sağlayacak → 2027/2028 dönemi faaliyet gelirlerine katkısı projenin tamamlama süresine bağlı"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "72b7c55b12485942",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yıkım ve yeniden inşa maliyetine ilişkin bütçe verilmemiş"
-      ],
-      "summary": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş., İzmir Balçova'daki yaklaşık 25.000 m² büyüklüğündeki AVM ve otel kompleksinin tam teşekküllü hastaneye dönüştürülmesi amacıyla 6306 sayılı Kanun kapsamında yaptığı başvuru sonucunda taşınmazın riskli yapı olarak tespiti ilan edilmiştir. Bu durum, şirketin gayrimenkul varlık yapısını ve hastane dönüşüm projesi takvimini doğrudan etkilemektedir.",
-      "ts": "2026-12-08T21:00:58.347273+03:00"
-    },
-    "1708970": {
-      "analysis_points": [
-        "Yatırım teşvik belgesi onaylandı → vergi avantajları ve hibe/destek unsurları mali tabloların efektif vergi oranını düşürür",
-        "Yatırım tutarı metinde geçmiyor → halka arz gelirlerinden ayrılacak pay ve özkaynak kullanım oranı KAP ekindeki teşvik belgesinden teyit edilmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "8c0f845f4e8d77c4",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırımın toplam bütçesi ve teşvik unsurları metinde yer almıyor"
-      ],
-      "summary": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş., İzmir Urla'da planlanan Yaşlı ve Engelli Bakım, Rehabilitasyon Hizmetleri Merkezi yatırımı için T.C. Sanayi ve Teknoloji Bakanlığı'ndan yatırım teşvik belgesi almıştır. Bu yatırım, şirketin faaliyet çeşitliliğini artırma ve halka arz gelirlerini kullanım hedefleri doğrultusunda planlanmıştır. Projenin finansman modeli ve capex tutarı şirket bilançosu için önem arz etmektedir.",
-      "ts": "2026-12-08T21:00:58.347273+03:00"
-    },
-    "1708973": {
-      "analysis_points": [
-        "İhraç tutarı ve vade yapısı açıklanmadı → borç servis maliyeti ve nakit akışı etkisi hesaplanamıyor, KAP ekine bakılmalı",
-        "Yönetim kurulu kararının onaylanması durumunda kısa vadeli borç/özkaynak oranı yeniden hesaplanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "f788488e6897aa84",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tutarı ve koşulları belgede belirtilmemiş"
-      ],
-      "summary": "METGÜN ENERJİ YATIRIMLARI A.Ş., 08.12.2026 tarihinde borçlanma aracı ihracına ilişkin yönetim kurulu kararı alındığını açıklamıştır. Belge metninde ihraç tutarı, vade veya faiz oranına ilişkin detaylar yer almamaktadır. Bu karar, şirketin yakın dönemdeki borçlanma maliyetlerini ve likidite yönetimini doğrudan etkileyecektir.",
-      "ts": "2026-12-08T21:00:58.347273+03:00"
-    },
     "1708981": {
       "analysis_points": [
         "Brüt 9.400.000 TL kar payı dağıtımı 16.02.2027'de başlayacak → Şirketin bu tarihteki likidite ve serbest nakit akışı pozisyonu ödeme için yeterli seviyede incelenmeli",
@@ -6235,8 +6174,34 @@
       "red_flags": [],
       "summary": "ASTOR ENERJİ A.Ş., paylarının Yıldız Pazar'da işlem görmeye devam etmesi ve BIST 30, BIST 50, BIST 100 ile BIST Banka Dışı Likit 10 endekslerinde yer alması amacıyla 20.12.2026 tarihinde Borsa İstanbul A.Ş.'ye yeniden değerlendirme başvurusunda bulunmuştur. Konu daha önce 20.12.2026 tarihinde de kamuya duyurulmuştur. Endeks kapsamı kurumsal yatırımcıların fon dağılımını etkileyebileceğinden likidite açısından izlenmektedir.",
       "ts": "2026-12-22T21:00:57.777749+03:00"
+    },
+    "1715456": {
+      "analysis_points": [
+        "Olağanüstü genel kurul tescil edildi → Gündemde sermaye artırımı, esas sözleşme değişikliği veya önemli bir yönetim kararı olup olmadığı tescil ilanından teyit edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "3a9f09786365e52d",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.'nin Olağanüstü Genel Kurul tescili tamamlanmıştır. Bildirim idari ve tescil niteliğinde bir süreç olup doğrudan bilanço, nakit akışı veya borç yapısı üzerinde finansal bir etki yaratmamaktadır.",
+      "ts": "2026-12-22T22:01:03.417876+03:00"
+    },
+    "1715457": {
+      "analysis_points": [
+        "A Grubu imtiyazlı paylar tescil edildi → Yönetim veya oy hakkı imtiyazlarında değişiklik olup olmadığı ana sözleşme tadil metninden kontrol edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "90195e730051ef75",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş. tarafından A Grubu İmtiyazlı Paylar Olağanüstü Özel Kurul Tescili gerçekleştirilmiştir. Bu bildirim rutin bir genel kurul ve tescil sürecini içermekte olup şirketin operasyonel veya finansal yapısını doğrudan etkileyen kritik bir unsur barındırmamaktadır.",
+      "ts": "2026-12-22T22:01:03.417876+03:00"
     }
   },
-  "updated_at": "2026-12-22T21:00:57.777749+03:00",
+  "updated_at": "2026-12-22T22:01:03.417876+03:00",
   "version": 1
 }
