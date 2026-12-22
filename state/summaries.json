@@ -6200,8 +6200,25 @@
       "red_flags": [],
       "summary": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş. tarafından A Grubu İmtiyazlı Paylar Olağanüstü Özel Kurul Tescili gerçekleştirilmiştir. Bu bildirim rutin bir genel kurul ve tescil sürecini içermekte olup şirketin operasyonel veya finansal yapısını doğrudan etkileyen kritik bir unsur barındırmamaktadır.",
       "ts": "2026-12-22T22:01:03.417876+03:00"
+    },
+    "1715464": {
+      "analysis_points": [
+        "Soruşturma tutarı veya olası ceza oranı belirsiz → etki hesaplanamıyor, sürecin sonucu beklenmeli",
+        "4054 sayılı Kanun ihlali iddiası → cironun %10'una kadar yasal para cezası riski doğurabilir, yasal süreç izlenmeli"
+      ],
+      "category": "Dava, ceza veya soruşturma",
+      "has_document": true,
+      "hash": "7ade0bbbbfde885d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Rekabet Kurulu tarafından iş gücü piyasasına yönelik soruşturma başlatılması",
+        "Olası idari para cezası riski"
+      ],
+      "summary": "Ford Otomotiv Sanayi A.Ş., Rekabet Kurulu tarafından iş gücü piyasasında 4054 sayılı Rekabetin Korunması Hakkında Kanun'un 4'üncü maddesinin ihlal edilip edilmediğinin tespiti amacıyla şirket hakkında soruşturma açıldığını bildirmiştir. Soruşturmanın açılmış olması, şirketin kanunu ihlal ettiği veya ceza yaptırımı ile karşılaşacağı anlamına gelmemektedir. Bu tür soruşturmalar, olası idari para cezası riski barındırması nedeniyle şirket profili ve hukuki riskler açısından takip edilmelidir.",
+      "ts": "2026-12-22T23:01:17.599508+03:00"
     }
   },
-  "updated_at": "2026-12-22T22:01:03.417876+03:00",
+  "updated_at": "2026-12-22T23:01:17.599508+03:00",
   "version": 1
 }
