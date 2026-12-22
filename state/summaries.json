@@ -1,204 +1,5 @@
 {
   "items": {
-    "1708751": {
-      "analysis_points": [
-        "Kasım 2026'da yolcu sayısı 7,4 milyondan 7,2 milyona geriledi (%-3,1) → aylık birim gelirlerde baskı yaratabilir",
-        "Ocak-Kasım 2026 kümülatif yolcu sayısı 85,3 milyondan 88,7 milyona çıktı (%+3,9) → yıllık bazda ana faaliyet gelirlerindeki büyüme trendi korunuyor",
-        "Kasım ayında filo büyüklüğü 513'ten 576'ya yükseldi (%+12,3) → artan kapasiteye rağmen yolcu sayısının düşmesi birim maliyetleri (CASK) olumsuz etkileyebilir"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "363d05969812ab3d",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Kasım ayında toplam yolcu sayısının %3,1 oranında yıllık bazda gerilemesi",
-        "Orta Doğu hattındaki yolcu sayısında yaşanan %24,9'luk sert düşüş"
-      ],
-      "summary": "Türk Hava Yolları A.O.'nun Kasım 2026 trafik sonuçlarına göre, toplam yolcu sayısı geçen yılın aynı ayına göre %3,1 azalarak 7,2 milyon olarak gerçekleşirken, yolcu doluluk oranı 1,3 puan artışla %85,9 olmuştur. Ocak-Kasım 2026 kümülatif döneminde ise toplam yolcu sayısı %3,9 artışla 88,7 milyon kişiye ulaşmıştır. Aylık bazda yolcu sayısındaki daralma dikkat çekse de kümülatif büyüme ve yüksek doluluk oranları operasyonel kârlılığı desteklemeye devam etmektedir.",
-      "ts": "2026-12-08T18:01:05.869322+03:00"
-    },
-    "1708776": {
-      "analysis_points": [
-        "Yönetim kurulu başkanı Sn. Mustafa Saim Birpınar oldu → holding yönetim kademesindeki bu değişiklik olağan idari süreçler kapsamındadır",
-        "Doğrudan finansal tablo etkisi yok → bilanço veya borç yapısında bir değişiklik yaratmaz"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "55fc5729c4a2502e",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "1000 Yatırımlar Holding A.Ş. yönetim kurulu kararıyla yönetim kurulu başkanlığına Sn. Mustafa Saim Birpınar'ın, başkan vekilliğine ise Sn. Haris Pojata'nın atanmasına karar vermiştir. Gerçekleşen bu atama idari nitelikte bir yönetim değişikliği olup şirketin finansal verilerini doğrudan etkilememektedir.",
-      "ts": "2026-12-08T18:01:05.869322+03:00"
-    },
-    "1708782": {
-      "analysis_points": [
-        "Yönetim kurulu başkanı ve vekili değişti → şirket operasyonlarında stratejik bir yön değişikliği olup olmadığı izlenecek",
-        "Rutin bir atama → doğrudan finansal tablo ve nakit akışı etkisi bulunmuyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "73975c95858f1d82",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Bin Ulaşım ve Akıllı Şehir Teknolojileri A.Ş. yönetim kurulu başkanlığına Sn. Mustafa Saim Birpınar'ın, başkan vekilliğine ise Sn. Haris Pojata'nın atanmasına karar vermiştir. Bu atama rutin bir kurumsal yönetim gelişmesi olup, şirketin operasyonel ve finansal yapısı üzerinde doğrudan bir etki yaratmamaktadır.",
-      "ts": "2026-12-08T18:01:05.869322+03:00"
-    },
-    "1708840": {
-      "analysis_points": [
-        "Sermaye 2.875.000.000 TL'den 3.875.000.000 TL'ye çıkıyor → 1.000.000.000 TL'lik nominal artış özkaynak tabanını güçlendirir, kaldıraç oranını (borç/özkaynak) aşağı çeker",
-        "İşlem için BDDK ve Ticaret Bakanlığı izni gerekiyor → onay süreçleri tamamlanmadan tescil gerçekleşmez, yasal süreçler takip edilmelidir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "41f22e404254b7d4",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Tam Finans Faktoring A.Ş. 27 Kasım 2026 tarihli yönetim kurulu kararıyla esas sermayesini 2.875.000.000 TL'den 3.875.000.000 TL'ye çıkarma kararı almıştır. Bu kapsamda Esas Sözleşme'nin 6. maddesinin tadili için BDDK ve Ticaret Bakanlığı'na başvurulacaktır. Bu sermaye artırımı, şirketin kredi limitlerini ve faktoring hacmini büyütebilmesi için özkaynak tabanını güçlendirmesi açısından önem arz etmektedir.",
-      "ts": "2026-12-08T18:01:05.869322+03:00"
-    },
-    "1708860": {
-      "analysis_points": [
-        "Toplam 135 mn USD ve 160 mn EUR uzun vadeli finansman sağlandı → bankanın yabancı para likiditesi ve vade yapısı güçlenir",
-        "Vadeler 1858 ve 2497 gün olarak belirlendi → uzun vadeli borçlanma maliyeti ve faiz gideri P&L üzerinden izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "9711d8e6a8210e76",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türkiye Garanti Bankası A.Ş., yurt dışı borçlanma programı kapsamında havale akımlarına dayalı (Diversified Payment Rights – DPR) 1858 ve 2497 gün vadelerde toplam 135.000.000 USD ve 160.000.000 EUR tutarında finansman sağlamıştır. Bu işlem bankanın uzun vadeli dış kaynak erişimini ve likidite yapısını desteklemektedir.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708862": {
-      "analysis_points": [
-        "Portföy anapara büyüklüğü 1.268 milyon TL → Ödenen ihale bedeli ve fonlama maliyeti (özkaynak vs. borçlanma) bilançodaki kaldıraç oranlarını etkiler",
-        "Portföyün ticari segment içermesi (3 bireysel, 1 ticari) → Ticari alacakların tahsil süreci bireysellere göre daha uzun ve karmaşık olabilir, tahsilat performans eğrisi izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "0e75a2f4ec1757c9",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Gelecek Varlık Yönetimi A.Ş., QNB Bank A.Ş.'nin 08.12.2026 tarihli tahsili gecikmiş alacak ihalesinde 1.268 milyon TL anapara büyüklüğündeki 3 bireysel ve 1 ticari portföyün ihalesini kazandı. 13 varlık yönetim şirketinin katıldığı ihalede kazanılan portföyler şirketin varlık tabanını önemli ölçüde büyütüyor. Yüksek anapara büyüklüğü, şirket için ciddi bir nakit çıkışı ve buna karşılık uzun vadeli tahsilat potansiyeli yaratıyor.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708863": {
-      "analysis_points": [
-        "Portföy anapara büyüklüğü 346,5 milyon TL → Alış bedeli ve iskonto oranı açıklanmadıysa, nakit çıkışı ve özkaynak kârlılığına etkisi mali tablolardan izlenmeli",
-        "İhaleye 13 şirket katıldı → Sektörel rekabetin yoğunluğu portföy maliyetlerini yukarı çekebilir"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "14ae335b4c4e252d",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Gelecek Varlık Yönetimi A.Ş., Enpara Bank A.Ş.'nin 08.12.2026 tarihinde düzenlediği tahsili gecikmiş alacak ihalesinde 346,5 milyon TL anapara büyüklüğündeki 1 bireysel portföyün ihalesini kazandı. Toplam 13 varlık yönetim şirketinin katıldığı ihalede portföyün alış bedeli açıklanmadı. Bu portföy alımı şirketin aktif büyümesini ve orta vadeli tahsilat performansını doğrudan etkileyecek.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708868": {
-      "analysis_points": [
-        "Ruhsat süresi 25.11.2034'e uzatıldı → 2034'e kadar ilgili sahada üretim ve satış gelirleri güvence altında",
-        "Mevcut rezerv ve günlük üretim miktarı metinde açıklanmadı → Şirketin operasyonel raporlarından sahanın kârlılık katkısı teyit edilmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "0dbbb98bf32a4477",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TR Doğal Enerji Kaynakları Araştırma ve Üretim A.Ş.'nin Batman ilindeki petrol işletme ruhsatının süresi Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG) tarafından 25.11.2034 tarihine kadar uzatıldı. Bu karar, şirketin ana faaliyet konusunu oluşturan arama ve üretim operasyonlarının uzun vadeli devamlılığı açısından kritik önem taşıyor. Üretim varlığının ömrünün uzatılması gelecek dönem nakit akışları için teminat teşkil ediyor.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708869": {
-      "analysis_points": [
-        "Net temettü tutarı 250.000.000 TL → Şirketin son bilançosundaki nakit ve benzerleri kalemi oranlanarak likidite yeterliliği kontrol edilmeli",
-        "Ödeme sonrası net nakit/borç pozisyonu → Şirketin operasyonel sermaye ihtiyacı için ilave borçlanmaya gidip gitmeyeceği takip edilmeli"
-      ],
-      "category": "Temettü",
-      "has_document": true,
-      "hash": "a553ea32d1abe95f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Çelik Motor Ticaret A.Ş., 08.12.2026 tarihinde gerçekleşen olağanüstü genel kurul toplantısında nakden net 250.000.000 TL kâr payı dağıtılmasına karar verdi. Bu nakit çıkışı şirketin likidite pozisyonunu ve serbest nakit akımını doğrudan etkileyecek. Yüksek tutarlı temettü ödemesi ana ortaklığın nakit ihtiyacına işaret ederken şirketin net nakit pozisyonunu daraltabilir.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708884": {
-      "analysis_points": [
-        "Bağımsız denetçi olarak Birleşik Uzmanlar YMM ve Bağımsız Denetim A.Ş. 1 yıl süreyle seçildi → Rutin denetim süreci işleyecektir",
-        "Maddi finansal etki bulunmuyor → Operasyonel veya finansal yapıya doğrudan bir yansıması yoktur"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "1a427ff11cff1ac8",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "K2 Faktoring A.Ş.'nin 04.12.2026 tarihinde gerçekleştirilen olağanüstü genel kurul toplantısında alınan kararlar 08.12.2026 tarihinde tescil edildi. Toplantıda 2026 yılı için bağımsız denetçi seçimi gerçekleştirildi. Bu bildirim rutin idari ve kurumsal yönetim işlemlerini kapsamaktadır.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708912": {
-      "analysis_points": [
-        "Somut yatırım tutarı veya finansman yöntemi açıklanmadı → etki hesaplanamıyor, gelecek dönem açıklamaları izlenmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "e20f4a049fdb84d3",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Çelik Halat ve Tel Sanayii A.Ş., uluslararası büyüme stratejisi ve stratejik yatırım fırsatları hakkında genel nitelikli bir açıklama yapmıştır. Bildirimde somut bir yatırım kararı, tutar veya takvim yer almamaktadır.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708914": {
-      "analysis_points": [
-        "Portföy anapara büyüklüğü 346,5 milyon TL → alım bedeli ve iskonto oranı açıklandığında GSD Varlık'ın nakit çıkışı ve portföy karlılığı hesaplanmalı",
-        "13 varlık yönetim şirketinin katıldığı ihalede en yüksek teklif verildi → portföy maliyetinin tahsilat performansına oranı izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "4799e460d15cf779",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "GSD Holding A.Ş.'nin bağlı ortaklığı GSD Varlık Yönetim A.Ş., Enpara Bank A.Ş.'nin satışa çıkardığı 346,5 milyon TL anaparaya sahip perakende alacak portföyü ihalesinde en yüksek teklifi vererek alım hakkı kazanmıştır. Satış işlemi Enpara Bank A.Ş. Yönetim Kurulu'nun onayının ardından sözleşme aşamasına geçecektir.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708920": {
-      "analysis_points": [
-        "Sermaye 3.840 mn TL'den 6.000 mn TL'ye çıktı (%56,25 bedelsiz) → pay başına defter değeri ve borsa fiyatı teorik olarak bölünür",
-        "Artışın tamamı geçmiş yıl karlarından karşılandı → şirketin özkaynak yapısında nakit çıkışı yaratmayan içsel büyüme gerçekleşti"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "86b769b95fd085a3",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Halk Gayrimenkul Yatırım Ortaklığı A.Ş., çıkarılmış sermayesini 3.840.000.000 TL'den 6.000.000.000 TL'ye artırmıştır. Artırılan 2.160.000.000 TL'nin tamamı geçmiş yıl karlarından (iç kaynaklardan) karşılanmış olup, ortaklar %56,25 oranında bedelsiz pay alma hakkına sahiptir.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
-    "1708926": {
-      "analysis_points": [
-        "Laska Teknoloji A.Ş. pay devri için yetkilendirme yapıldı → olası satış fiyatı ve değerleme raporu netleştiğinde şirket kârlılığına etkisi incelenmeli",
-        "Steinberger Sanayi ve Regency Private Equity ile müzakereler başladı → bağlayıcı sözleşme imzalanana kadar işlem risk barındırır"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "7b46a35991090253",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş., iştiraki Laska Teknoloji A.Ş. sermayesindeki payların devri için Steinberger Sanayi Yatırımları Geliştirme A.Ş. ve Regency Private Equity Partners LP ile müzakerelere başlamak üzere Genel Müdür'ü yetkilendirmiştir. Süreç kapsamında bağımsız değerleme yapılması ve potansiyel pay devir sözleşmelerinin imzalanması planlanmaktadır.",
-      "ts": "2026-12-08T19:01:01.451341+03:00"
-    },
     "1708931": {
       "analysis_points": [
         "Belgede brüt prim tutarı belirtilmemiş → prim üretimindeki değişim yönü ve büyüklüğü hesaplanamıyor, KAP ekindeki tabloya bakılmalı",
@@ -6234,8 +6035,230 @@
       ],
       "summary": "ALLBATROSS YATIRIM MENKUL DEĞERLER A.Ş., ihraç tavanına ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirdi. Belgede ihraç tutarı, vadesi veya türüne ilişkin detaylı rakamsal bilgi yer almadı. Bu başvuru, şirketin ilerleyen dönemde borçlanma aracı ihraç ederek likidite sağlaması açısından izlenmelidir.",
       "ts": "2026-12-22T18:01:04.009062+03:00"
+    },
+    "1715306": {
+      "analysis_points": [
+        "Toplam bedel 3.650.000 ABD doları ve 10.709.042,07 TL nakit çıkışı yarattı → Şirketin kısa vadeli likidite ve nakit pozisyonu üzerindeki etkisi finansal tablolardan izlenmelidir",
+        "Futurance Kripto Varlık Alım Satım Platformu'nun %100 payı devralındı → Konsolide finansallara olası operasyonel katkı veya yeni faaliyet alanının risk profili tescil sonrası izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "a3db8ffd11a2e7a1",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İş Yatırım Menkul Değerler A.Ş., Futurance Kripto Varlık Alım Satım Platformu A.Ş. sermayesinin %100 payının satın alınması kapsamında Sermaye Piyasası Kurulu onayına istinaden 22 Aralık 2026 tarihi itibarıyla kapanış işlemini tamamlamıştır. İşlem karşılığında toplam 3.650.000 ABD doları ve 10.709.042,07 TL nakit bedel ödenmiştir. Pay devrinin tescil aşamasına geçilmiştir.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715310": {
+      "analysis_points": [
+        "2025 yılı olağan genel kurul sonuçları tescil edildi → Şirketin yasal tescil süreçleri tamamlandı, operasyonel etki yaratmaz"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "eef1e23337343725",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Albayrak Hazır Beton Sanayi ve Ticaret A.Ş. 2025 yılı olağan genel kurul toplantı sonuçlarının tescil edildiğini bildirmiştir. İşlem hukuki ve idari bir zorunluluğun yerine getirilmesidir. Şirketin finansal yapısına veya kredi profiline doğrudan etkisi bulunmamaktadır.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715317": {
+      "analysis_points": [
+        "Genel Müdür vekâleten görevi asaleten devraldı → Şirketin stratejik yönetiminde istikrar sağlanmış oldu, operasyonel değişiklik beklenmiyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "c15be5174820d780",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Pardus Girişim Sermayesi Yatırım Ortaklığı A.Ş. merkezinde yapılan Yönetim Kurulu toplantısında, 19.11.2026 tarihinden beri vekâleten görev yapan Sn. Muhammet Çelik asaleten Genel Müdür olarak atanmıştır. Bu atama III-48.3 sayılı GSYO Tebliği 18'inci maddesi uyarınca gerçekleştirilmiştir. Şirketin operasyonel ve yönetsel sürekliliği açısından rutin bir idari işlemdir.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715322": {
+      "analysis_points": [
+        "Doğrudan finansal etki yok → Şirketin operasyonel kârlılığına veya borç servisine doğrudan yansıması bulunmamaktadır",
+        "ÇSY uyum süreci başladı → Uzun vadeli uluslararası fonlama maliyetleri ve ESG skorlamaları açısından olumlu değerlendirilebilir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "f413ed0a2a0bbe5f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Altın İşletmeleri A.Ş., kurumsal sürdürülebilirlik vizyonu doğrultusunda Birleşmiş Milletler Küresel İlkeler Sözleşmesi'ne (UN Global Compact) imza atmış ve UN Global Compact Türkiye Sürdürülebilir Tedarik Zinciri Programı'na katılmıştır. Bu adım, şirketin kurumsal yönetim ve ÇSY (Çevresel, Sosyal, Yönetişim) standartlarını uluslararası normlara taşıma amacını taşımaktadır. Şirketin operasyonel veya finansal yapısı üzerinde doğrudan ve anlık bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715325": {
+      "analysis_points": [
+        "Tutar ve portföy büyüklüğü açıklanmadı → Etki büyüklüğü belirsizdir, detaylar ilk finansal rapordan takip edilmelidir",
+        "İşlem tamamlandı → Tahsilat performansının şirket nakit akışına yansıması izlenmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "f9b2ca77abe72bb0",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhale tutarı ve portföy büyüklüğü belgede belirtilmemiş → İşlemin bilançoya net etkisi hesaplanamıyor, KAP ekine bakılmalı"
+      ],
+      "summary": "Gelecek Varlık Yönetimi A.Ş., 08.12.2026 tarihinde duyurduğu ihale sonrası devir ve temlik işlemlerinin tamamlandığına ilişkin güncelleme açıklaması yapmıştır. İşlem, varlık yönetim şirketinin portföy büyüklüğünü ve alacak tahsilat süreçlerini doğrudan ilgilendirmektedir. Bildirim metninde ek finansal detay veya ihale tutarı yer almamaktadır.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715329": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not AA+ (tr) ve görünüm Stabil teyit edildi → Borçlanma maliyetlerinde ve finansmana erişimde olumsuz bir değişim beklenmez",
+        "Kısa vadeli ulusal not J1+ (tr) seviyesinde korundu → Şirketin kısa vadeli borç servis kapasitesi ve likidite gücü yüksek kalmaya devam ediyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "60b5beede83dc367",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Avrasya, Koç Sistem Bilgi ve İletişim Hizmetleri A.Ş.'nin kredi derecelendirmesini güncellemiştir. Uzun vadeli ulusal not AA+ (tr), kısa vadeli ulusal not J1+ (tr) olarak teyit edilmiş ve görünüm Stabil (Durağan) bırakılmıştır. Sağlam nakit akışı yönetimi ve güçlü likidite profili değerlendirmeyi desteklemiştir.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715332": {
+      "analysis_points": [
+        "Yönetim kurulu ihraç tavanı kararı aldı → Şirketin banka dışı borçlanma kanallarını aktif tutma stratejisi izleniyor",
+        "Tutar ve vade açıklanmadı → SPK onayı sonrası netleşecek ihraç limitleri finansal borç yapısı üzerinden değerlendirilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "7958bec4fc4f3ae4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı limiti metinde yer almıyor → Şirketin borçlanma kapasitesinin üst sınırı belirsiz"
+      ],
+      "summary": "Ofis Yem Gıda Sanayi Ticaret A.Ş., borçlanma aracı ihraç tavanına ilişkin yönetim kurulu kararı aldı. Şirket bu karar ile iç piyasada tahvil veya bono ihraç etmek suretiyle finansman alternatiflerini genişletmeyi amaçlamaktadır. İhraç tavanı tutarı ve vadesi, şirketin kısa vadeli borç ödeme profili ve işletme sermayesi yönetimi açısından önem arz etmektedir.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715336": {
+      "analysis_points": [
+        "Borçlanma aracı ihracı yetkisi → Bankanın iç ve dış piyasalardaki borçlanma limitlerinin güncel tutulması sağlanıyor",
+        "Tutar belirtilmedi → Piyasa koşullarına göre yapılacak olası ihraçlar fonlama maliyetleri açısından takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "922dee3cf75cc15e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Sınai Kalkınma Bankası A.Ş., borçlanma aracı ihracı için Genel Müdürlüğe yetki verilmesine karar verdi. Alınan bu karar, bankanın standart fonlama tavanı işlemlerinin bir parçasını oluşturmaktadır. Piyasa koşullarına göre yapılacak ihraçlar bankanın likidite yönetimine esneklik sağlayacaktır.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715338": {
+      "analysis_points": [
+        "Genel Müdürlüğe verilen yeşil/sürdürülebilir borçlanma yetkisi → Bankanın ESG odaklı uluslararası fonlamalara erişimi kolaylaşacak",
+        "Tutar açıklanmadı → İhracın gerçekleşmesi durumunda bilanço büyüklüğüne ve faiz marjlarına katkısı netleşecek"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "69f259877851d2f7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Sınai Kalkınma Bankası A.Ş., yurt dışında yeşil ve/veya sürdürülebilir tahvil, bono ve borçlanma aracı ihracı için Genel Müdürlüğe yetki verdi. Bu yetkilendirme, bankanın uluslararası sürdürülebilir finansman kaynaklarına erişimini artırmayı hedeflemektedir. İhraç edilecek araçların tutarı ve maliyeti bankanın bilanço vade uyumunu ve dış kaynak maliyetini doğrudan etkileyecektir.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715372": {
+      "analysis_points": [
+        "Kurulu güç 8 MW artarak 32.7 MW'a ulaştı → Şirketin öz tüketim veya satış amaçlı enerji üretim kapasitesi yaklaşık %32 oranında genişlemiştir",
+        "Geçici kabul tamamlandı ve üretime başlandı → 2027 mali döneminden itibaren nakit akışına ve FAVÖK'e pozitif katkı beklenmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "0e07c18b709d7e34",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kardemir Çelik Sanayi A.Ş., Muş Bulanık'taki Cankurtaran GES-1, GES-2, GES-3 ve GES-4 santrallerinin geçici kabulünü tamamlayarak elektrik üretime ve şebekeye enerji vermeye başlamıştır. Toplam 8 MW kurulu güce sahip bu santrallerle birlikte şirketin yenilenebilir enerji kurulu gücü 32.7 MW'a ulaşmıştır. Bu yatırım, şirketin enerji maliyetlerini düşürmesi ve operasyonel verimliliğini artırması açısından önem arz etmektedir.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715376": {
+      "analysis_points": [
+        "Esas sermaye 735.000.000 TL'den 1.010.625.000 TL'ye çıkıyor → Nominal olarak 275.625.000 TL artış sağlanarak özkaynak tabanı güçlendirilecek",
+        "Halka arz edilecek paylar ve elde edilecek fonun kullanım yeri → Şirketin finansal borç ödemeleri veya capex finansmanında nasıl kullanılacağı izlenmeli",
+        "Aracı kurum QNB Yatırım → Sürecin yönetimi ve halka arz maliyetleri finansal tablolara yansıtılacak"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "46754ebb6a6bc721",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bedelli sermaye artırımı mevcut ortaklar için hisse başına seyreltici etki yaratabilir",
+        "İşlem onay aşamasında olup piyasa koşullarına bağlı olarak zamanlama riski içermektedir"
+      ],
+      "summary": "Alkim Kağıt Sanayi ve Ticaret A.Ş., esas sermayesini 735.000.000 TL'den 1.010.625.000 TL'ye çıkarmak amacıyla 275.625.000 TL nominal değerli payların halka arzı için SPK'ya başvurdu. QNB Yatırım Menkul Değerler A.Ş. liderliğinde gerçekleştirilecek bu bedelli sermaye artırımı, şirketin fon kaynaklarını ve özkaynak yapısını doğrudan etkileyecektir. Analistler için bu süreç, halka arz gelirinin kullanım yerlerini ve mevcut ortaklar üzerindeki seyreltici etkiyi izlemek açısından önem taşımaktadır.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715380": {
+      "analysis_points": [
+        "Yurt dışında borçlanma aracı ihracı kararı → Şirketin döviz cinsi borçlanma yoluyla likidite yaratma hamlesi izlenmeli",
+        "Tutar ve vade bilgisi verilmedi → İhraç tavanı detayları ve faiz oranları netleştiğinde net borç/FAVÖK etkisi yeniden hesaplanmalı"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "3aaa00990a458611",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tutarı ve vadesi açıklanmadı → Borçlanma maliyeti ve kur riski henüz hesaplanamıyor",
+        "Yurt dışı borçlanma döviz bazlı yükümlülükleri artırabilir"
+      ],
+      "summary": "Efor Yatırım Sanayi Ticaret A.Ş., yurt dışında borçlanma aracı ihracına ilişkin yönetim kurulu kararı aldı. Alınan bu karar, şirketin uluslararası sermaye piyasalarından fon temin etme stratejisinin bir parçasıdır. İhracın tutarı ve koşulları henüz açıklanmamış olup, şirketin yabancı para cinsinden borç stokunu ve finansman maliyetini etkileyecektir.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715385": {
+      "analysis_points": [
+        "Net fon tutarı 272.471.708 TL → Şirketin kısa vadeli finansal borçları ve ticari borç yükü bu tutar kadar azaltılacaktır",
+        "Fonun tamamı borç kapatmada kullanılacak → Finansal giderlerde düşüş sağlanarak net kârlılık marjları desteklenecektir"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "4193f655de6de106",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Elde edilecek net fonun %100'ü doğrudan işletme sermayesi ve borç kapatmaya ayrılıyor → Şirketin mevcut nakit yaratma kapasitesinde yapısal sıkışma sinyali olabilir"
+      ],
+      "summary": "Alkim Kağıt Sanayi ve Ticaret A.Ş., 735.000.000 TL olan esas sermayesini %37,5 oranında (275.625.000 TL nakden) artırarak 1.010.625.000 TL'ye çıkarma kararı kapsamında fon kullanım raporunu yayımlamıştır. Yeni pay alma haklarının kısıtlanmadığı bedelli sermaye artırımından 272.471.708 TL net fon elde edilmesi planlanmaktadır. Elde edilecek fonun tamamı şirketin ticari borçlarının ödenmesi ve işletme sermayesi ile ilişkili finansal borçların kapatılması amacıyla kullanılacaktır.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715398": {
+      "analysis_points": [
+        "Toplam arsa yüzölçümü 112.229,26 m2, Emsal 0,15 → İnşaat alanı kısıtlı kalacaktır, proje hasılat potansiyeli bu sınırlamaya göre modellenmelidir",
+        "Yüklenici hakkı pazar değeri 860.885.000 TL (16.735.000 USD) → Şirketin özkaynak değerlemesine ve aktif büyüklüğüne doğrudan katkı sağlar"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "1e3bf67d850158ac",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İmar durumu Emsal (E): 0,15 ve Hmaks: 6,50 m olarak oldukça düşük yoğunlukludur"
+      ],
+      "summary": "Nurol Gayrimenkul Yatırım Ortaklığı A.Ş., Büyükçekmece Karaağaç Mahallesi'ndeki 186 ada 1, 2, 3 ve 4 numaralı parseller üzerinde yeni proje geliştirmek amacıyla arsa payı karşılığı inşaat sözleşmesi imzalamıştır. Toplam 112.229,26 m2 yüzölçümüne sahip taşınmazların toplam pazar değeri 990.355.000 TL (19.252.000 USD), yüklenici Nurol GYO için sözleşmeden doğan hakkın değeri ise 860.885.000 TL (16.735.000 USD) olarak değerlenmiştir. Bu gelişme, şirketin portföy büyüklüğü ve gelecek dönem gayrimenkul geliştirme gelirleri açısından yüksek önem taşımaktadır.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1715400": {
+      "analysis_points": [
+        "Genel Kurul toplantısı yapıldı → Şirketin olağan kurumsal süreçleri tamamlandı, finansal yapıya doğrudan etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "ed91db76087896e3",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Cosmos Yatırım Holding A.Ş. tarafından genel kurul toplantısının yapıldığı bildirilmiştir. Bildirim içeriğinde ek detay veya kritik bir karar yer almamaktadır. Rutin şirket içi kurumsal yönetim prosedürüdür.",
+      "ts": "2026-12-22T19:01:06.066229+03:00"
     }
   },
-  "updated_at": "2026-12-22T18:01:04.009062+03:00",
+  "updated_at": "2026-12-22T19:01:06.066229+03:00",
   "version": 1
 }
