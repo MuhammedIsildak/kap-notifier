@@ -6555,8 +6555,36 @@
       "red_flags": [],
       "summary": "Sarkuysan Elektrolitik Bakır Sanayi ve Ticaret A.Ş., 01.01.2026 - 30.09.2026 ara hesap dönemine ait revize konsolide finansal tablolarını açıklamıştır. Rapor, şirketin söz konusu dönemdeki varlık, borç, özkaynak ve karlılık değişimlerinin detaylı analizine imkan tanımaktadır.",
       "ts": "2026-12-23T21:01:01.130792+03:00"
+    },
+    "1716241": {
+      "analysis_points": [
+        "Yabancı para uzun vadeli not \"BB-\", yerel para uzun vadeli not \"BB\" seviyesinde teyit edildi → Borçlanma maliyetlerinde mevcut spread seviyeleri korunur, ani maliyet artışı beklenmez",
+        "Görünüm \"Durağan\" olarak bırakıldı → Kısa vadeli bir not indirimi veya artırımı öngörülmüyor, mevcut refinansman planları geçerliliğini koruyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "a456952a28bbba19",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, Türk Telekomünikasyon A.Ş.'nin yabancı para cinsinden uzun vadeli kredi notunu \"BB-\" ve yerel para cinsinden uzun vadeli kredi notunu \"BB\" olarak teyit ederken görünümlerini \"Durağan\" olarak korudu. Mevcut notların ve durağan görünümün korunması, şirketin dış borçlanma maliyetlerinde ani bir değişim yaratmayacağını gösterir. Bu durum mevcut borç servisi ve refinansman koşullarının baz senaryo ile uyumlu seyrettiğine işaret eder.",
+      "ts": "2026-12-23T22:00:58.205390+03:00"
+    },
+    "1716244": {
+      "analysis_points": [
+        "Atanan kişi Düzey 3 ve Kurumsal Yönetim lisanslarına sahip → SPK mevzuatına uyum sağlanıyor, operasyonel risk bulunmuyor",
+        "İşlem rutin bir personel/görevlendirme → Şirketin borç yapısı, nakit akışı veya kârlılığı üzerinde finansal etkisi yok"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "8005dc08ccd39db0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Jantsa Jant Sanayi ve Ticaret A.Ş., Yatırımcı İlişkileri Müdürü ve Kurumsal Yönetim Komitesi Üyeliğine Neslihan Birim'in atandığını bildirdi. Atanan kişinin Sermaye Piyasası Faaliyetleri Düzey 3 ve Kurumsal Yönetim Derecelendirme Lisanslarına sahip olduğu belirtildi. Bu atama operasyonel bir idari işlem olup şirketin finansal veya kredi profilinde doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-23T22:00:58.205390+03:00"
     }
   },
-  "updated_at": "2026-12-23T21:01:01.130792+03:00",
+  "updated_at": "2026-12-23T22:00:58.205390+03:00",
   "version": 1
 }
