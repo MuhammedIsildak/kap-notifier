@@ -6542,8 +6542,22 @@
       "red_flags": [],
       "summary": "BOR ŞEKER A.Ş. İcra Kurulu Başkanı Emir Haktan Dişli, 23.12.2026 tarihinde 4,47 - 4,57 TL fiyat aralığından 121.000 TL nominal tutarlı pay alım işlemi gerçekleştirmiştir. Bu işlem sonucunda pay sahipliği oranları sermayede %4,68'den %4,69'a, oy haklarında ise %6,00'dan %6,01'e yükselmiştir.",
       "ts": "2026-12-23T19:01:10.288802+03:00"
+    },
+    "1716199": {
+      "analysis_points": [
+        "Ulusal not AA+ (Tr) ve J1+ (Tr) seviyesinde → Yerel piyasada borçlanma maliyetlerini düşürücü etki yaratır",
+        "Uluslararası not BB (Durağan) → Ülke notu tavanına bağlı olarak dış borçlanmada maliyet avantajını sınırlandırır"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "f2bab36387d04c6e",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "JCR Eurasia Rating, TOFAŞ Türk Otomobil Fabrikası A.Ş.'nin uzun vadeli ulusal notunu \"AA+ (Tr)\", kısa vadeli ulusal notunu \"J1+ (Tr)\" ve görünümlerini \"Durağan\" olarak belirlemiştir. Uluslararası uzun vadeli yabancı ve yerel para cinsinden notlar ise \"BB\" ve görünümleri \"Durağan\" olarak teyit edilmiştir. Bu derecelendirme, şirketin borç servis kapasitesinin ulusal düzeyde çok yüksek seviyede olduğunu göstermektedir.",
+      "ts": "2026-12-23T20:01:00.237161+03:00"
     }
   },
-  "updated_at": "2026-12-23T19:01:10.288802+03:00",
+  "updated_at": "2026-12-23T20:01:00.237161+03:00",
   "version": 1
 }
