@@ -1,36 +1,5 @@
 {
   "items": {
-    "1709020": {
-      "analysis_points": [
-        "İşlem bedeli ve devir oranı açıklanmadı → nakit çıkışı ve sermaye maliyeti hesaplanamıyor, KAP ek açıklamaları takip edilmeli",
-        "Karçimsa'daki sahiplik yapısının artması → konsolide finansallarda kasıtlı pay artışı veya operasyonel sinerji yaratıp yaratmayacağı netleşmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "5b880ede4e67bc70",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İşlem tutarı ve devralınacak pay oranı açıklanmadı",
-        "Görüşme aşamasında olup bağlayıcı bir sözleşme bulunmuyor"
-      ],
-      "summary": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., iştiraki Karçimsa Çimento Sanayi ve Ticaret A.Ş.'de Beyçim Beton Sanayi ve Ticaret Ltd. Şti.'nin sahip olduğu payların devralınması için görüşmelere başlamıştır. Bildirimde pay oranına veya işlem tutarına ilişkin herhangi bir bilgi verilmemiştir. Bu hamle, şirketin iştirak yapısını konsolide etme potansiyeli taşırken, nakit çıkışı ve finansal etkileri açısından detayların açıklanması gerekmektedir.",
-      "ts": "2026-12-09T10:00:54.278827+03:00"
-    },
-    "1709021": {
-      "analysis_points": [
-        "İhraç tavanı ve tutarı belirtilmedi → fonlama maliyeti ve vade yapısı bilinmiyor, ihraç belgesi onayı beklenmeli",
-        "Kira sertifikası ihraç kararı → ZKB'nin borçlanma limitlerinin güncellenmesi ve piyasa koşullarına göre borç çevirme oranları izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "be00fe75287ecc61",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "ZKB Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı almıştır. Bildirimde ihraç tavanı, tutar veya vade gibi detaylar yer almamaktadır. Rutin bir borçlanma aracı ihracı hazırlığı olup, şirketin likidite ve fonlama yapısını doğrudan etkileyecek bir kesinleşme içermez.",
-      "ts": "2026-12-09T10:00:54.278827+03:00"
-    },
     "1709064": {
       "analysis_points": [
         "Atama idari nitelikte ve mevcut görevine ek olarak yapıldı → şirketin finansal yapısında veya borç servisinde doğrudan bir değişiklik yaratmaz",
@@ -6217,8 +6186,65 @@
       "red_flags": [],
       "summary": "Polisan Holding A.Ş.'de hâkim ortak CoreX Ports and Terminals Dilovası Liman İşletmeleri A.Ş. tarafından 09.12.2026–22.12.2026 tarihleri arasında yürütülen zorunlu pay alım teklifi süreci tamamlanmıştır. Bu süreç sonucunda CoreX'in şirket sermayesindeki pay oranı %77,73'ten %93,2'ye yükselmiştir. Artan pay oranı, şirketin mülkiyet yapısında hâkimiyetin belirgin şekilde konsolide olduğunu ve azınlık paylarının azaldığını göstermektedir.",
       "ts": "2026-12-23T09:01:00.891700+03:00"
+    },
+    "1715487": {
+      "analysis_points": [
+        "Patentli teknolojinin ticari ölçekte üretime geçiş süresi → Birim üretim maliyetlerinde beklenen düşüş oranı ve FAVÖK marjına katkısı hesaplanmalı",
+        "Ar-Ge faaliyetlerinin sermayeleştirme oranı → Şirketin Ar-Ge harcamalarının nakit akışı üzerindeki baskısı takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "c69a4b8f5195322d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "CW Enerji Mühendislik Ticaret ve Sanayi A.Ş., yeni nesil yüksek verimli güneş hücresi teknolojisi için 2025/011336 tescil numarası ile patent almıştır. Söz konusu patent, üretim maliyetlerini düşürmeyi ve hücre verimliliğini artırmayı hedeflemektedir.",
+      "ts": "2026-12-23T10:01:24.316058+03:00"
+    },
+    "1715496": {
+      "analysis_points": [
+        "Tahsisli sermaye artırım tutarı ve ihraç fiyatı → Şirketin özkaynak yapısı ve mevcut pay sahiplerinin seyreltilme oranı hesaplanmalı",
+        "Artırılan sermayenin kullanım amacı → Şirketin işletme sermayesi ihtiyacı veya borç ödeme kapasitesi üzerindeki etkisi izlenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "cefbba629779c0f5",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Otokar Otomotiv ve Savunma Sanayi A.Ş., tahsisli sermaye artırımına ilişkin SPK onayını almıştır. Şirketin sermaye yapısını ve nakit pozisyonunu doğrudan etkileyecek olan bu işlem, sermaye piyasası araçlarının arzı kapsamında değerlendirilmelidir.",
+      "ts": "2026-12-23T10:01:24.316058+03:00"
+    },
+    "1715515": {
+      "analysis_points": [
+        "28.828.400,00 TL tutarındaki tahsilatın nakit akış tablosuna girişi → Şirketin işletme sermayesi ve kısa vadeli borç ödeme gücü üzerindeki etkisi izlenmeli",
+        "Proje tamamlama süreci → Sözleşme kapsamında kalan herhangi bir garanti veya bakım yükümlülüğü olup olmadığı kontrol edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "0abeb2b88e0c26c1",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Link Bilgisayar Sistemleri Yazılımı ve Donanımı Sanayi ve Ticaret A.Ş., İçişleri Bakanlığı Emniyet Genel Müdürlüğü ile yürütülen 28.828.400,00 TL bedelli KGYS Genişleme Projesi'ni başarıyla tamamlamıştır. Projenin tamamlanması, şirketin nakit akış döngüsünün ilgili sözleşme özelinde nihayete erdiğini göstermektedir.",
+      "ts": "2026-12-23T10:01:24.316058+03:00"
+    },
+    "1715518": {
+      "analysis_points": [
+        "Başvurunun reddedilme gerekçeleri → Borsa İstanbul'un değerlendirme kriterleri ile şirketin mevcut finansal/operasyonel verileri karşılaştırılmalı"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "87310dff191670da",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Pazar değişikliği başvurusunun reddedilmesi kurumsal algı açısından negatif sinyaldir"
+      ],
+      "summary": "Mia Teknoloji A.Ş.'nin paylarının Yıldız Pazar'a alınması ve ilgili endekslere dahil edilmesi yönündeki başvurusu Borsa İstanbul A.Ş. tarafından uygun bulunmamıştır. Şirketin pazar statüsünde bir değişiklik gerçekleşmemiştir.",
+      "ts": "2026-12-23T10:01:24.316058+03:00"
     }
   },
-  "updated_at": "2026-12-23T09:01:00.891700+03:00",
+  "updated_at": "2026-12-23T10:01:24.316058+03:00",
   "version": 1
 }
