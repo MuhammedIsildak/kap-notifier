@@ -1,35 +1,5 @@
 {
   "items": {
-    "1709323": {
-      "analysis_points": [
-        "Ödül finansal metrikleri (ciro, marj, nakit akışı) doğrudan etkilemez → model/görünüm değişikliği yok",
-        "Marka gücü perakende satışlarını destekleyebilir ancak nicel etki (ör. AVM kira pazarlık gücü, trafik artışı) bildirimde sayısallaştırılmamış → takip için somut veri yok",
-        "Rutin marka iletişim bildirimi → analist takip listesi dışında kalabilir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "fe0f41c74940554c",
-      "materiality": "low",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Koton Mağazacılık, AYD ve Akademetre Research iş birliğiyle yapılan araştırmada 13. kez \"En Beğenilen Kadın Giyim Markası\" ödülünü almıştır. Bildirim marka algısı ve pazarlama iletişimi kapsamında bir duyurudur; finansal tablolara, nakit akışına, borç yapısına veya operasyonel performansa doğrudan etkisi yoktur.",
-      "ts": "2026-12-09T16:01:03.063018+03:00"
-    },
-    "1709328": {
-      "analysis_points": [
-        "YTAK maliyeti: politika faizi %70 + max 30 bp → mevcut politika faizi bilindiğinde etkin maliyet hesaplanabilir, ticari kredilere göre ~200-400 bp avantaj beklenir",
-        "Yatırım tutarı ve vade belirtilmemiş → nakit akışı etkisi ve borçlanma hacmi KAP ek bildirimlerinde (yönetim kurulu kararı/finansman anlaşması) izlenmeli",
-        "Avantajlı finansman erişimi → 2026-2027 capex planındaki borçlanma maliyeti düşerse Net Borç/FAVÖK ve faiz kapsama oranları iyileşebilir, gerçekleşen çekim tutarlarıyla doğrulanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "03bc86fa98c82790",
-      "materiality": "high",
-      "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-      "red_flags": [],
-      "summary": "Kiraç Galvaniz, Sanayi ve Teknoloji Bakanlığı'ndan Öncelikli Finansman Belgesi alarak TCMB YTAK programı kapsamında politika faizinin %70'i oranında (her halükarda 30 baz puanı geçmeyecek) avantajlı finansman erişimi sağlamıştır. Belge, devam eden ve planlanan yatırımların finansmanında alternatif kaynak kullanımını, maliyet yönetimini ve kaynak çeşitlendirmesini destekleyecek stratejik bir avantaj olarak tanımlanmıştır. Yatırım tutarı, vade ve başvuru yapılacak banka henüz açıklanmamıştır.",
-      "ts": "2026-12-09T16:01:03.063018+03:00"
-    },
     "1709342": {
       "analysis_points": [
         "Sermaye artırım tutarı 90.000 TL → Ana ortaklık için nakit çıkışı yarattı ancak tutar ana faaliyet büyüklüğüne göre yansımayacak kadar küçük"
@@ -6418,8 +6388,55 @@
       "red_flags": [],
       "summary": "Mavi Giyim Sanayi ve Ticaret A.Ş., çıkarılmış sermayesini 794.512.000 TL'den 780.000.000 TL'ye azaltmıştır. Esas sözleşmenin 6 numaralı maddesindeki bu değişiklik SPK onayıyla tescil edilmiştir. Şirketin A ve B grubu pay dağılımı güncellenmiştir.",
       "ts": "2026-12-23T16:01:00.321912+03:00"
+    },
+    "1715870": {
+      "analysis_points": [
+        "300.000.000 TL anapara ve 31.260.330 TL faiz ödenemedi → yatırımcılar nezdinde yasal takip ve temerrüt süreçleri başlatılabilir",
+        "TR BBB notuna sahip şirketin itfayı gerçekleştirememesi → kredi kalitesinde ani bozulma ve not indirimi riski doğurur",
+        "Şirketin diğer borçlanma araçlarında çapraz temerrüt (cross-default) riskleri incelenmeli"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "c4c69716e2b72abe",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "300.000.000 TL anapara ve 31.260.330 TL kupon ödemesi yapılamadı → temerrüt durumu",
+        "Mevcut finansal koşullar gerekçesiyle ödeme yapılamaması → likidite sıkıntısı ve nakit akışı bozulması"
+      ],
+      "summary": "Fair Finansman A.Ş., 23.06.2026 tarihinde ihraç ettiği 300.000.000 TL nominal tutarlı TRFFAIRA2615 ISIN kodlu finansman bonosunun 18.12.2026 tarihli 31.260.330 TL tutarındaki kupon ödemesini ve 300.000.000 TL anapara itfasını mevcut finansal koşullar sebebiyle gerçekleştirememiştir. Şirketin İstanbul Uluslararası Derecelendirme Hizmetleri A.Ş. tarafından verilen TR BBB notu bulunmaktadır.",
+      "ts": "2026-12-23T17:01:02.051238+03:00"
+    },
+    "1715903": {
+      "analysis_points": [
+        "Sipariş tutarı belirtilmedi → KAP ekine veya şirkete başvuru yapılarak sözleşme bedeli öğrenilmeli",
+        "Teslimat tarihi 2027 ilk çeyrek → nakit akışı ve gelir tahakkuku 2027 Q1 finansallarına yansır"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "d22b95b735e2dfbb",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Sözleşme tutarı açıklanmadı → ciroya ve kârlılığa katkısı belirsiz"
+      ],
+      "summary": "İntetra Teknoloji ve Bilişim Hizmetleri A.Ş., Ar-Ge çalışmalarıyla geliştirdiği PRIMUS Trafik Sinyal Denetleyicisi ve trafik yönetim yazılımı için yurt içi bir müşteriden sipariş onayı almıştır. Teslimatların 2027 yılının ilk çeyreğinde tamamlanması planlanmaktadır. Bildirimde sözleşme tutarı açıklanmamıştır, bu nedenle finansal büyüklüğe etkisi belirsizdir.",
+      "ts": "2026-12-23T17:01:02.051238+03:00"
+    },
+    "1715927": {
+      "analysis_points": [
+        "Belgede tutar belirtilmedi → etki hesaplanamıyor, ihraç tavanı limiti için KAP açıklamasının devamı incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "d6c0719bb83c0684",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ak Yatırım Menkul Değerler A.Ş. tarafından ihraç tavanına ilişkin yönetim kurulu kararı alınmıştır. Bildirim metninde detaylı tutar ve koşullar yer almamaktadır.",
+      "ts": "2026-12-23T17:01:02.051238+03:00"
     }
   },
-  "updated_at": "2026-12-23T16:01:00.321912+03:00",
+  "updated_at": "2026-12-23T17:01:02.051238+03:00",
   "version": 1
 }
