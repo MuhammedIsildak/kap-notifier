@@ -6377,8 +6377,49 @@
       "red_flags": [],
       "summary": "Europower Enerji'nin %60 bağlı ortaklığı Euromek Elektrik, ABD'de yerleşik bir firmadan 2.500.000 Euro (yaklaşık 137.975.000 TL) tutarında ölçü transformatörü siparişi almıştır. Teslimatların 2027 yılının ilk yarısında tamamlanması planlanmaktadır.",
       "ts": "2026-12-23T15:01:19.629632+03:00"
+    },
+    "1715808": {
+      "analysis_points": [
+        "Sermaye artış tutarı 781.339,80 Euro → Holding'in konsolide nakit pozisyonundan çıkış yaratır, operasyonel büyüklüğe göre etkisi sınırlıdır"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "799e53e23fc8311f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Işıklar Enerji ve Yapı Holding A.Ş.'nin dolaylı iştiraki Işıklar Elen Hunting EOOD'nun 2.504.307,63 Euro olan ödenmiş sermayesi, 22.12.2026 tarihinde 781.339,80 Euro artırılarak 3.285.647,43 Euro'ya çıkarılmıştır. Işıklar Turizm ve Filo İşletmeciliği A.Ş.'nin katıldığı bu sermaye artırımında iştirak oranı %100 olarak korunmuştur. Grup içi sıradan bir sermaye tamamlama ve iştirak finansman işlemidir.",
+      "ts": "2026-12-23T16:01:00.321912+03:00"
+    },
+    "1715810": {
+      "analysis_points": [
+        "İlave iş bedeli 85.687.940,60 TL (1.559.000 Avro), 2025 hasılatının %3,7'si → 2027 cirosuna ve FAVÖK'e sınırlı ancak pozitif katkı sağlar",
+        "İşlerin 2027 içinde tamamlanması planlanıyor → Nakit akışı ve hak edişler 2027 malî yıllarında tahsil edilecektir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "bd65f37302a8239f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İntetra Teknoloji ve Bilişim Hizmetleri A.Ş., Ankara-Kırıkkale-Delice Otoyolu Projesi kapsamındaki ilave işler teklifinin işveren tarafından onaylandığını bildirmiştir. Onaylanan teklif bedeli KDV hariç 1.559.000 Avro (22.12.2026 TCMB kuruyla 85.687.940,60 TL) olup, 2025 yılı hasılatının yaklaşık %3,7'sine denk gelmektedir. İşlerin 2027 yılında tamamlanması planlanmaktadır.",
+      "ts": "2026-12-23T16:01:00.321912+03:00"
+    },
+    "1715828": {
+      "analysis_points": [
+        "Sermaye 794.512.000 TL'den 780.000.000 TL'ye indi (14.512.000 TL azalma) → Pay başına kâr (EPS) hesaplamalarında hisse sayısı tabanı daralır",
+        "A grubu paylar 1.732.688 TL'de sabit kalırken B grubu paylar 792.779.312 TL'den 778.267.312 TL'ye düştü → Pay gruplarının sermayedeki oranları korunmuştur"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "231e57c9051bdec3",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Mavi Giyim Sanayi ve Ticaret A.Ş., çıkarılmış sermayesini 794.512.000 TL'den 780.000.000 TL'ye azaltmıştır. Esas sözleşmenin 6 numaralı maddesindeki bu değişiklik SPK onayıyla tescil edilmiştir. Şirketin A ve B grubu pay dağılımı güncellenmiştir.",
+      "ts": "2026-12-23T16:01:00.321912+03:00"
     }
   },
-  "updated_at": "2026-12-23T15:01:19.629632+03:00",
+  "updated_at": "2026-12-23T16:01:00.321912+03:00",
   "version": 1
 }
