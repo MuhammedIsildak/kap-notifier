@@ -6296,8 +6296,21 @@
       "red_flags": [],
       "summary": "EGE SERAMİK SANAYİ VE TİCARET A.Ş., Türkiye Çimse-İş Sendikası ile 01/01/2027 - 31/12/2028 dönemini kapsayan 2 yıllık Toplu İş Sözleşmesi görüşmelerinin ilk toplantısını 23.12.2026 tarihinde gerçekleştirmiştir. İkinci toplantının 08.01.2027 tarihinde saat 10:00'da yapılması kararlaştırılmıştır. Bu süreç, şirketin gelecek iki yıllık iş gücü maliyetlerini doğrudan etkileyecektir.",
       "ts": "2026-12-23T13:00:59.569623+03:00"
+    },
+    "1715763": {
+      "analysis_points": [
+        "Yönetim kurulu üyelik atamaları ve KGK uyumlu sürdürülebilirlik denetçisi seçimi tamamlandı → Şirket operasyonel ve yasal uyumluluk süreçlerini standart şekilde yürütmektedir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "d5a5eb48605f9763",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "PASHA Yatırım Bankası A.Ş.'nin 23 Aralık 2026 tarihli Olağanüstü Genel Kurul Toplantısı'nda, 2026 yılı sürdürülebilirlik güvence denetimi için KPMG Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş. seçilmiş ve yıl içinde gerçekleşen yönetim kurulu üyesi değişiklikleri onaylanmıştır. Jalal Gasimov, Rovshan Allahverdiyev ve Furkan Evranos'un istifaları sonrası atanan Farid Mammadov, Ilya Arkhipov ve Khalid Karim'in üyelikleri oy birliğiyle kesinleşmiştir. Bu bildirim idari ve rutin kurumsal yönetim işlemlerini içermekte olup şirketin kredi profilinde veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-23T14:01:02.366227+03:00"
     }
   },
-  "updated_at": "2026-12-23T13:00:59.569623+03:00",
+  "updated_at": "2026-12-23T14:01:02.366227+03:00",
   "version": 1
 }
