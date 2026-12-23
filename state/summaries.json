@@ -1,64 +1,5 @@
 {
   "items": {
-    "1709342": {
-      "analysis_points": [
-        "Sermaye artırım tutarı 90.000 TL → Ana ortaklık için nakit çıkışı yarattı ancak tutar ana faaliyet büyüklüğüne göre yansımayacak kadar küçük"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "92a08bc997348fea",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Hareket Proje Taşımacılığı ve Yük Mühendisliği A.Ş., %100 pay sahibi olduğu bağlı ortaklığı Gürmaksan Makina San. Tic. Ltd. Şti.'nin sermayesini 10.000 TL'den 100.000 TL'ye yükseltmiştir. 90.000 TL tutarındaki bedelli sermaye artırımı nakden ödenmiş ve tescil edilmiştir. Bu işlem ana ortaklığın nakit çıkışı yaratırken, bağlı ortaklığın sermaye yapısını güçlendirmektedir.",
-      "ts": "2026-12-09T17:01:06.302887+03:00"
-    },
-    "1709449": {
-      "analysis_points": [
-        "Lisans genişletme başvurusu → EPDK onay süreci ve yatırım maliyeti takip edilmeli",
-        "Yeni bölgelerin hane halkı sayısı ve potansiyel abone sayısı → Şirketin uzun vadeli nakit akış projeksiyonlarına etkisi değerlendirilmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "9a1ea1cea36f219c",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Enerya Enerji A.Ş., bağlı ortaklığı Enerya Kapadokya Gaz Dağıtım A.Ş. aracılığıyla Niğde'nin dört beldesinde doğal gaz dağıtım lisansını genişletmek için EPDK'ya başvurduğunu duyurmuştur. Söz konusu genişleme, şirketin bölgesel pazar payını artırma hedefiyle uyumludur.",
-      "ts": "2026-12-09T18:01:02.474169+03:00"
-    },
-    "1709450": {
-      "analysis_points": [
-        "Lisans genişletme başvurusu → EPDK onay süreci ve yatırım maliyeti takip edilmeli",
-        "Yeni bölgelerin hane halkı sayısı ve potansiyel abone sayısı → Şirketin uzun vadeli nakit akış projeksiyonlarına etkisi değerlendirilmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "4b33be4e9239ad97",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [],
-      "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş.'nin bağlı ortaklığı Enerya Kapadokya Gaz Dağıtım A.Ş., Niğde ilindeki dört beldeyi kapsayacak şekilde lisans genişletme başvurusu yapmıştır. Bu adım, şirketin operasyonel faaliyet alanını genişletmeye yönelik rutin bir büyüme stratejisi niteliğindedir.",
-      "ts": "2026-12-09T18:01:02.474169+03:00"
-    },
-    "1709462": {
-      "analysis_points": [
-        "1 milyar TL ihraç tavanı → Şeker Finansal Kiralama'nın borçlanma maliyeti ve likidite yönetimi açısından izlenmeli",
-        "Tahsisli/nitelikli yatırımcı satışı → Halka arz edilmemesi nedeniyle ikincil piyasa likiditesi sınırlı kalacaktır",
-        "Dayanak varlıkların inançlı mülkiyet devri → Temerrüt durumunda varlıkların geri devir taahhüdü ve hukuki süreçler takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "b04becfc85c63818",
-      "materiality": "high",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "red_flags": [
-        "Kira sertifikası sahiplerinin varlık portföyü dışındaki malvarlıkları üzerinde doğrudan talep hakkı bulunmaması",
-        "Borçların ifasında temerrüt durumunda icra sürecinin zaman alıcı ve maliyetli olması"
-      ],
-      "summary": "Emlak Varlık Kiralama A.Ş., Şeker Finansal Kiralama A.Ş.'nin kaynak kuruluş olduğu 1.000.000.000 TL tutarına kadar kira sertifikası ihracı için hukuki değerlendirme raporunu yayımlamıştır. İhraç, tahsisli ve/veya nitelikli yatırımcılara satış yöntemiyle tertipler halinde gerçekleştirilecektir.",
-      "ts": "2026-12-09T18:01:02.474169+03:00"
-    },
     "1709489": {
       "analysis_points": [
         "Ek süre talebinin onaylanıp onaylanmadığı metinde açıklanmadı → SPK bülteni veya şirketin ilgili döneme ait finansal rapor açıklama tarihi takip edilmeli",
@@ -6435,8 +6376,121 @@
       "red_flags": [],
       "summary": "Ak Yatırım Menkul Değerler A.Ş. tarafından ihraç tavanına ilişkin yönetim kurulu kararı alınmıştır. Bildirim metninde detaylı tutar ve koşullar yer almamaktadır.",
       "ts": "2026-12-23T17:01:02.051238+03:00"
+    },
+    "1715939": {
+      "analysis_points": [
+        "264,8 milyon TL anapara tutarı → Şirketin toplam yönetilen portföy büyüklüğüne oranı üzerinden tahsilat projeksiyonları güncellenmeli",
+        "Devir tamamlandı → Alacakların tahsilat süreci 2027 nakit akış tablolarında 'tahsili gecikmiş alacaklardan elde edilen gelirler' kaleminde izlenmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "ac03b4f7a54145cf",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Doğru Varlık Yönetim A.Ş., 08.12.2026 tarihinde ihalesini kazandığı QNB Bank A.Ş.'ye ait 264,8 milyon TL anapara büyüklüğündeki tahsili gecikmiş alacak portföyünün devir ve sözleşme sürecini tamamlamıştır. Bu işlem, şirketin portföy büyüklüğünü ve nakit akış beklentisini doğrudan etkileyen bir satın almadır.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
+    },
+    "1715953": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → İhraç belgesi içeriği incelenerek toplam limit ve vade yapısı belirlenmeli",
+        "Fon kullanımı → Elde edilecek kaynağın vadesi ve maliyeti, şirketin net faiz marjı üzerindeki etkisi açısından takip edilmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "4af0a6126a43fff6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Kent Finans Faktoring A.Ş., ihraç tavanına ilişkin SPK onaylı ihraç belgesini almıştır. Şirketin borçlanma aracı ihracı yoluyla fonlama yapısını çeşitlendirmesi ve likidite ihtiyacını karşılaması beklenmektedir.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
+    },
+    "1715964": {
+      "analysis_points": [
+        "Yeni şube açılışı → Şube bazlı operasyonel giderlerin (kira, personel, enerji) 2027 faaliyet giderlerine etkisi izlenmeli",
+        "Satış hedefi → Şubenin yıllık ciroya katkısı, toplam satışlar içindeki payı üzerinden 2027 finansal tablolarında takip edilmeli"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "12b49735241af85f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Tureks Turunç Madencilik, Afyonkarahisar'da doğal taş plaka teşhiri ve satışı için yeni bir şube açılmasına karar vermiştir. Şube tescil işlemleri tamamlanmış olup, operasyonel genişleme kapsamında yurtiçi satış hacminin artırılması hedeflenmektedir.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
+    },
+    "1715970": {
+      "analysis_points": [
+        "Satış bedeli 571.200 TL → Şirketin toplam varlıkları içinde önemsiz bir tutar, finansal tablolarda kayda değer bir etki yaratmaz",
+        "Bağlı ortaklık elden çıkarma → Şirketin ana faaliyet konusu dışındaki iştiraklerden çıkış stratejisi olup olmadığı değerlendirilmelidir"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "2560ec843212ce31",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Ayes Çelik Hasır ve Çit Sanayi A.Ş., %70 oranında bağlı ortaklığı olan Gentafi Dış Ticaret A.Ş.'deki paylarını 571.200 TL + KDV bedelle Uspar Tekstil Sanayi ve Ticaret A.Ş.'ye devretmiştir. Pay devri 23.12.2026 tarihi itibarıyla tamamlanmıştır.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
+    },
+    "1715987": {
+      "analysis_points": [
+        "İç kaynaklardan 510,5 mn TL sermaye aktarımı → Özkaynak kalemleri arasında transfer gerçekleşir, toplam özkaynak büyüklüğü değişmez ancak sermaye yeterlilik rasyoları üzerindeki baskı azalır",
+        "Sermaye artırımı sonrası ödenmiş sermaye 1,01 milyar TL → Bankanın kredi verme kapasitesi ve risk ağırlıklı varlık limitleri yeniden hesaplanmalıdır"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "4400c9cfb4f450f6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Pasha Yatırım Bankası A.Ş., 500.000.000 TL olan ödenmiş sermayesini, iç kaynaklardan karşılanmak üzere 510.536.281 TL artırarak 1.010.536.281 TL'ye çıkarma kararı almıştır. Bu işlem, bankanın özkaynak yapısını güçlendirme ve yasal sermaye yeterlilik rasyolarını destekleme amacı taşımaktadır.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
+    },
+    "1715989": {
+      "analysis_points": [
+        "İstifa gerekçesi belirtilmedi → Yerlerine yapılacak atamaların stratejik bir yön değişikliği içerip içermediği takip edilmelidir",
+        "Yönetim kadrosundaki boşalma → Bankanın operasyonel sürekliliği ve karar alma mekanizmaları üzerindeki etkisi izlenmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "b610f2683d4f0ffe",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [
+        "Aynı anda iki üst düzey yöneticinin ayrılması"
+      ],
+      "summary": "Pasha Yatırım Bankası A.Ş. Genel Müdür Yardımcıları Ender Sözer ve Özlem Oğuz'un görevlerinden ayrıldığını duyurmuştur. Üst yönetimdeki bu ani ayrılıklar, bankanın organizasyonel yapısında bir değişikliğe işaret etmektedir.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
+    },
+    "1715991": {
+      "analysis_points": [
+        "Şube kapatma kararı → Şubenin toplam ciro veya operasyonel giderler içindeki payı açıklanmadı, finansal tablolarda anlamlı bir sapma beklenmemelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "87ec8c4917a1c608",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Yiğit Akü Malzemeleri Nakliyat Turizm İnşaat Sanayi ve Ticaret A.Ş., operasyonel verimlilik gerekçesiyle Tuzla, İstanbul'daki şubesini kapatma kararı almıştır. Kapanış işlemi 22.12.2026 tarihinde ticaret sicilinde tescil edilmiştir.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
+    },
+    "1716038": {
+      "analysis_points": [
+        "İhraç tavanı tutarı açıklanmadı → İhraç belgesi veya ihraç belgesi ekleri incelenerek borçlanma maliyeti ve vadesi takip edilmelidir",
+        "Yeşil/Sürdürülebilir tahvil ihracı → Bankanın fonlama maliyetlerinde geleneksel borçlanmaya göre avantaj sağlayıp sağlamadığı izlenmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "13c6b7cceffcd0ac",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "T.C. Ziraat Bankası A.Ş., yurtdışında ihraç edilecek Yeşil/Sürdürülebilir/Sosyal borçlanma araçlarına ilişkin SPK onayını almıştır. Bu ihraç, bankanın ESG (Çevresel, Sosyal ve Yönetişim) odaklı finansman kaynaklarını çeşitlendirme stratejisinin bir parçasıdır.",
+      "ts": "2026-12-23T18:01:07.190389+03:00"
     }
   },
-  "updated_at": "2026-12-23T17:01:02.051238+03:00",
+  "updated_at": "2026-12-23T18:01:07.190389+03:00",
   "version": 1
 }
