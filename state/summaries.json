@@ -1,18 +1,5 @@
 {
   "items": {
-    "1709233": {
-      "analysis_points": [
-        "İhraç tavanı ve vadesi açıklanmadı → fonlama maliyeti ve vade yapısı netleşmediği için borç servisine etkisi hesaplanamıyor, KAP ekindeki yönetim kurulu kararı incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "16acdf8e43b983e6",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Nurol Varlık Kiralama A.Ş., kira sertifikası ihracına ilişkin yönetim kurulu kararı alındığını 09.12.2026 tarihinde bildirmiştir. İlgili bildirimde ihraç tavanı veya tutarına ilişkin detaylı bir rakam yer almamıştır. Bu durum şirketin borçlanma araçları yoluyla likidite temin etme sürecinde rutin bir ihraç hazırlığında olduğunu göstermektedir.",
-      "ts": "2026-12-09T15:01:01.078125+03:00"
-    },
     "1709323": {
       "analysis_points": [
         "Ödül finansal metrikleri (ciro, marj, nakit akışı) doğrudan etkilemez → model/görünüm değişikliği yok",
@@ -6309,8 +6296,89 @@
       "red_flags": [],
       "summary": "PASHA Yatırım Bankası A.Ş.'nin 23 Aralık 2026 tarihli Olağanüstü Genel Kurul Toplantısı'nda, 2026 yılı sürdürülebilirlik güvence denetimi için KPMG Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş. seçilmiş ve yıl içinde gerçekleşen yönetim kurulu üyesi değişiklikleri onaylanmıştır. Jalal Gasimov, Rovshan Allahverdiyev ve Furkan Evranos'un istifaları sonrası atanan Farid Mammadov, Ilya Arkhipov ve Khalid Karim'in üyelikleri oy birliğiyle kesinleşmiştir. Bu bildirim idari ve rutin kurumsal yönetim işlemlerini içermekte olup şirketin kredi profilinde veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-23T14:01:02.366227+03:00"
+    },
+    "1715781": {
+      "analysis_points": [
+        "Taşınma maliyeti ve makine nakliye giderleri açıklanmadı → 2027 ilk çeyrek operasyonel kârlılığına yansıması bilançodan takip edilmeli",
+        "Üretim faaliyetlerinin merkezde birleştirilmesi → 01.01.2027 sonrası kapasite kullanım oranları ve sabit maliyet tasarrufu izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "8344f4edc550ebb4",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kaplamin Ambalaj Sanayi ve Ticaret A.Ş., operasyonel verimlilik ve sadeleşme kapsamında Bursa şubesinin adresini değiştirerek 01.01.2027 tarihi itibarıyla depo ve satış ofisi olarak faaliyet göstermesine karar vermiştir. Bu karar doğrultusunda üretim faaliyetleri şirket merkezinde toplanacak, üretimde kullanılan makine ve ekipmanlar da aynı tarihte şirket merkezine nakledilerek üretime dahil edilecektir. Taşınma ve transfer sürecinin ticari ve operasyonel düzeni aksatmadan yürütülmesi amaçlanmaktadır.",
+      "ts": "2026-12-23T15:01:19.629632+03:00"
+    },
+    "1715785": {
+      "analysis_points": [
+        "Pay oranının %11,0963'e çıkması → Hissedar yapısındaki konsolidasyonun yönetim üzerindeki etkisinin izlenmesi gerekir",
+        "1.000.037 TL tutarında alım → Şirketin piyasa değerine ve hisse likiditesine sınırlı etkisi mevcuttur"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "45ab9dc0515378c6",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "GÜRİŞ İnşaat ve Mühendislik A.Ş., MOGAN Enerji'de 6,89 TL ortalama fiyattan 145.242 TL nominal değerli pay alımı gerçekleştirmiştir. Bu işlemle GÜRİŞ'in MOGAN sermayesindeki payı %11,0963 seviyesine ulaşmıştır.",
+      "ts": "2026-12-23T15:01:19.629632+03:00"
+    },
+    "1715800": {
+      "analysis_points": [
+        "Endeks kapsamındaki hisse değişimleri → Fonun ağırlıklandırma stratejisinin piyasa hareketlerine etkisinin izlenmesi gerekir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "d23928e300a824de",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Ak Portföy BIST 100 Endeksi Model Portföy Hisse Senedi Yoğun Borsa Yatırım Fonu kapsamında dönemsel endeks değişiklikleri gerçekleştirilmiştir. İşlem, fonun endeks takip stratejisi doğrultusunda yapılan rutin bir güncellemedir.",
+      "ts": "2026-12-23T15:01:19.629632+03:00"
+    },
+    "1715801": {
+      "analysis_points": [
+        "Portföye giren/çıkan hisseler → Fonun likidite ve getiri profilindeki değişimlerin gözlemlenmesi gerekir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "8001dcde80cb090e",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Ak Portföy BIST Banka Dışı Likit 10 Endeksi Hisse Senedi Yoğun Borsa Yatırım Fonu'nun endeks kapsamındaki paylarında dönemsel değişiklik yapılmıştır. Bu işlem fonun yatırım stratejisi gereği yapılan rutin bir portföy güncellemesidir.",
+      "ts": "2026-12-23T15:01:19.629632+03:00"
+    },
+    "1715802": {
+      "analysis_points": [
+        "Fon portföyündeki hisse ağırlıklarının değişimi → Fonun takip ettiği endeks performansına etkisinin izlenmesi gerekir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "8e2f3686675129a0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Ak Portföy BIST 30 Endeksi Hisse Senedi Yoğun Borsa Yatırım Fonu'nun endeks kapsamındaki paylarında dönemsel değişiklik yapılmıştır. Söz konusu değişiklik fonun portföy kompozisyonunu güncelleyen rutin bir idari işlemdir.",
+      "ts": "2026-12-23T15:01:19.629632+03:00"
+    },
+    "1715805": {
+      "analysis_points": [
+        "Sözleşme bedeli 2,5 mn Euro → Şirketin 2027 yılı ihracat gelirlerine ve döviz bazlı nakit akışına doğrudan katkı sağlar",
+        "Teslimat takvimi 2027 ilk yarısı → Gelirlerin finansal tablolara yansıma döneminin 2027 H1 olarak öngörülmesi gerekir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "a0e393111d01be19",
+      "materiality": "high",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "red_flags": [],
+      "summary": "Europower Enerji'nin %60 bağlı ortaklığı Euromek Elektrik, ABD'de yerleşik bir firmadan 2.500.000 Euro (yaklaşık 137.975.000 TL) tutarında ölçü transformatörü siparişi almıştır. Teslimatların 2027 yılının ilk yarısında tamamlanması planlanmaktadır.",
+      "ts": "2026-12-23T15:01:19.629632+03:00"
     }
   },
-  "updated_at": "2026-12-23T14:01:02.366227+03:00",
+  "updated_at": "2026-12-23T15:01:19.629632+03:00",
   "version": 1
 }
