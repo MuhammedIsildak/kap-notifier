@@ -518,8 +518,141 @@
         "source": "KOÇ SİSTEM BİLGİ VE İLETİŞİM HİZMETLERİ ANONİM ŞİRKETİ.pdf"
       },
       "ts": "2026-12-22T19:01:06.066229+03:00"
+    },
+    "1716108": {
+      "hash": "bb8d63f332b1e3b5",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2a2736fc57219"
+        ],
+        "current": "A- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
+        ],
+        "entity": "TAT GIDA SANAYİ ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [
+          "Analiz edilen dönemler boyunca kısa vade ağırlıklı fonlama yapısı ve faaliyetlerden sağlanan fonların borç servisini karşılama oranının zayıf olmasının likidite yönetimi üzerinde baskı oluşturması."
+        ],
+        "source": "TAT GIDA SANAYİ ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-23T19:01:10.288802+03:00"
+    },
+    "1716113": {
+      "hash": "5fd0172c04e35e19",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2a2704e016945"
+        ],
+        "current": "BBB (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
+        ],
+        "entity": "BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "",
+        "red_flags": [
+          "2026 yılının ilk dokuz ayında likidite profilini baskılayan negatif faaliyetlerden serbest nakit akışı."
+        ],
+        "source": "BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-23T19:01:10.288802+03:00"
+    },
+    "1716114": {
+      "hash": "ba1e0b98b8714a7d",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2a26d76397199"
+        ],
+        "current": "BB- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: B / (Durağan)",
+          "Kısa vadeli ulusal: J4 (tr) / (Durağan)"
+        ],
+        "entity": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "BB (tr)",
+        "red_flags": [
+          "Tamamlanan projelerin satışlarının beklenenden yavaş seyretmesi nedeniyle stok elde tutma sürelerinin uzamasından ve satılmayan stokların yatırım amaçlı gayrimenkullere sınıflandırılmasından kaynaklı yüksek borçluluk ve likidite baskısı."
+        ],
+        "source": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-23T19:01:10.288802+03:00"
+    },
+    "1716116": {
+      "hash": "85da5977d4dbd34f",
+      "info": {
+        "action": "Not indirimi",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da290077701a2a1ef474866ae"
+        ],
+        "current": "AA+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "TOFAŞ TÜRK OTOMOBİL FABRİKASI ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "AAA (tr)",
+        "red_flags": [
+          "Yeni modellerin üretim altyapısı ve kapasite artırımına yönelik yatırım harcamalarının etkisiyle incelenen dönemlerde faaliyetlerden serbest nakit akışının negatif gerçekleşmesi ve bu durumun yakın zamanda açıklanan yeni yatırımlar nedeniyl",
+          "Çeyreğinde bozulan kaldıraç metrikleri.",
+          "Çeyreği itibarıyla artan stok alımlarına rağmen, incelenen dönemlerde makul düzeydeki nakit bakiyesi ve kısa nakit çevrim döngüsünün likiditeyi kısmen destekliyor olması."
+        ],
+        "source": "TOFAŞ TÜRK OTOMOBİL FABRİKASI ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-23T19:01:10.288802+03:00"
+    },
+    "1716118": {
+      "hash": "a5ecfd8bf95f0276",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da290077701a2a1ecd7af6664"
+        ],
+        "current": "A- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
+        ],
+        "entity": "BAK AMBALAJ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "",
+        "red_flags": [
+          "Çeyrek dönemindeki önemli toparlanmaya rağmen, 2025 yılında faaliyetlerden kaynaklanan nakit akışında belirgin daralma ile birlikte serbest nakit akışının negatife dönmesi."
+        ],
+        "source": "BAK AMBALAJ SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-23T19:01:10.288802+03:00"
+    },
+    "1716121": {
+      "hash": "ec394d9f08d4c2e1",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [],
+        "current": "A- (tr)",
+        "details": [],
+        "entity": "BAK AMBALAJ SANAYİ VE TİCARET A.Ş.",
+        "outlook": "—",
+        "previous": "",
+        "red_flags": [],
+        "source": ""
+      },
+      "ts": "2026-12-23T19:01:10.288802+03:00"
     }
   },
-  "updated_at": "2026-12-23T18:01:07.190389+03:00",
+  "updated_at": "2026-12-23T19:01:10.288802+03:00",
   "version": 1
 }
