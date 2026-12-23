@@ -1,68 +1,5 @@
 {
   "items": {
-    "1709064": {
-      "analysis_points": [
-        "Atama idari nitelikte ve mevcut görevine ek olarak yapıldı → şirketin finansal yapısında veya borç servisinde doğrudan bir değişiklik yaratmaz",
-        "Finansal raporlama süreçlerinde ve borçlanma vadelerinde yeni yöneticinin etkisi belirsiz → sonraki mali tablolar ve operasyonel sonuçlar izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "c634d5fa85384b72",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Bursa Çimento Fabrikası A.Ş., bağlı ortaklığı Çemtaş Çelik Makina Sanayi ve Ticaret A.Ş.'de Mali Genel Müdür Yardımcısı olan Mehmet Fikret Pamuk'un 09.12.2026 tarihi itibarıyla mevcut görevi saklı kalmak kaydıyla Grup Finans ve Mali İşler Müdürü olarak atandığını bildirmiştir. Bu atama operasyonel veya finansal yapıyı doğrudan değiştirmeyen idari bir maddedir. Şirketin kredi veya sermaye yapısına herhangi bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-09T11:00:59.739995+03:00"
-    },
-    "1709111": {
-      "analysis_points": [
-        "Sermayenin %10'una denk gelen 100.000.000 TL nominal pay satışı SPK tarafından reddedildi → Ortak düzeyindeki hisse el değiştirme planı askıya alındı",
-        "Toptan Alış Satış İşlemleri talebi olumsuz sonuçlandı → Hisselerin borsada serbest dolaşım oranında kısa vadede değişim beklenmiyor"
-      ],
-      "category": "Sermaye artırımı/Pay satışı",
-      "has_document": true,
-      "hash": "12df04bc362f462b",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "SPK'nın 100.000.000 TL nominal değerli pay satış başvurusunu olumsuz karşılaması ortağın likidite planlarını sınırladı",
-        "Şirket paylarında büyük ortak kaynaklı arz baskısı beklentisi bu aşamada ortadan kalktı"
-      ],
-      "summary": "Hun Yenilenebilir Enerji Üretim A.Ş. payları ile ilgili olarak Orhun Kartal'ın sermayenin %10'una karşılık gelen 100.000.000 TL nominal değerli B Grubu payının Borsa İstanbul Toptan Alış Satış İşlemleri kapsamında satışı için hazırladığı Pay Satış Bilgi Formu başvurusu SPK tarafından olumsuz karşılandı. 08.12.2026 tarihli 2026/89 sayılı SPK bülteninde duyurulan bu karar neticesinde, büyük ortak düzeyindeki hisse satışı ve bu yolla sağlanması planlanan likidite gerçekleşmedi.",
-      "ts": "2026-12-09T12:00:58.129992+03:00"
-    },
-    "1709154": {
-      "analysis_points": [
-        "Genel Müdür Yardımcısı mali unvanına ek olarak Grup Finans ve Mali İşler Müdürlüğü görevi eklendi → Görev ve sorumluluk alanı genişledi",
-        "Rutin yönetsel atama → Şirketin borç yapısı veya nakit akışı üzerinde doğrudan bir etkisi bulunmuyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "29a1c0a44c7a5701",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Çemtaş Çelik Makina Sanayi ve Ticaret A.Ş., Genel Müdür Yardımcısı (Mali) Mehmet Fikret Pamuk'un mevcut görevi uhdesinde kalmak üzere 09.12.2026 tarihi itibarıyla Grup Finans ve Mali İşler Müdürü olarak atandığını duyurdu. Bu atama rutin bir kurumsal unvan ve görev birleştirme işlemi olup şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-12-09T12:00:58.129992+03:00"
-    },
-    "1709177": {
-      "analysis_points": [
-        "Kapasite 51.6 MWe ve yıllık üretim 150 milyon kWs → Tesisin yatırım maliyeti açıklanmadı, özkaynak veya borçlanma oranı netleştirilmeli",
-        "Lisans süreçleri 2027 2. çeyrekte tamamlanacak → Bu tarihe kadar capex nakit çıkışlarının hızı izlenmeli",
-        "Pay devri Infiniwind Yenilenebilir Enerji Üretim Yatırım A.Ş.'ye yapılıyor → Bağlı ortaklıktaki sahiplik oranı ve konsolidasyon etkisi takip edilmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "90e9a522d709d7e6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yatırımın toplam maliyeti ve finansman modeli belirsiz",
-        "EPDK lisans süreçlerinin 2027 2. çeyrekte tamamlanma şartı var"
-      ],
-      "summary": "Onur Yüksek Teknoloji A.Ş., Trakya bölgesinde kurulacak 51.6 MWe kapasiteli enerji depolamalı RES tesisinin bağlı ortaklığı Infiniwind Yenilenebilir Enerji Üretim Yatırım A.Ş.'ye pay devir süreçlerinin yürütüldüğünü açıkladı. 2027 yılının 2. çeyreğinde EPDK lisans süreçlerinin tamamlanması ve inşaata başlanması planlanan tesisin, tamamlandığında yıllık ortalama 150 milyon kWs elektrik üretmesi öngörülüyor. Bu yatırım, şirketin yenilenebilir enerji alanındaki portföy genişlemesi ve orta vadeli nakit akışı çeşitlendirmesi açısından önem taşıyor.",
-      "ts": "2026-12-09T12:00:58.129992+03:00"
-    },
     "1709233": {
       "analysis_points": [
         "İhraç tavanı ve vadesi açıklanmadı → fonlama maliyeti ve vade yapısı netleşmediği için borç servisine etkisi hesaplanamıyor, KAP ekindeki yönetim kurulu kararı incelenmeli"
@@ -6270,8 +6207,55 @@
       "red_flags": [],
       "summary": "Euroes Teknoloji ve Taahhüt A.Ş., TEİAŞ tarafından düzenlenen 400 kV Kocayatak GIS TM Yapımı İşi ihalesinde 1.984.859.163,00 TL baz bedelle en avantajlı teklifi vermiştir. Projede kullanılacak kritik elektrik ekipmanlarının Europower Enerji tarafından üretilmesi planlanmaktadır. Bu gelişme, şirketin üretim hacmine ve konsolide gelirlerine doğrudan katkı sağlayacak büyüklüktedir.",
       "ts": "2026-12-23T11:00:56.966691+03:00"
+    },
+    "1715621": {
+      "analysis_points": [
+        "1.930 m² toplam inşaat alanına sahip proje tamamlandı ve iskan alındı → 2027 ilk çeyrekte portföye operasyonel kira geliri girişi başlar",
+        "Kat mülkiyeti işlemleri devam ediyor ve kiracılar dekorasyon aşamasında → Kira kontrat bedelleri ve doluluk oranları 2027/Q1 finansal raporlarında izlenmeli",
+        "Proje yatırım tutarı ve beklenen yıllık kira getirisinin (NOI) rakamsal büyüklüğü metinde yer almadı → Şirketin portföy değerlemesine ve FAVÖK'e net etkisi finansal rapora bırakıldı"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "517bc34ce03329ef",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ata Gayrimenkul Yatırım Ortaklığı A.Ş. portföyünde yer alan 850 m² arsa üzerindeki 1.930 m² inşaat alanlı Kilis Ata Corner projesinin inşaatı tamamlanmış ve Yapı Kullanma İzin Belgesi alınmıştır. Kat mülkiyetine geçiş işlemleri sürerken, kiracı dekorasyonlarının ardından 2027 yılının ilk çeyreğinde kira geliri elde edilmeye başlanması beklenmektedir. Proje, şirketin finansal performansına ve nakit akışına düzenli katkı sağlayacak yeni bir varlık olarak öne çıkmaktadır.",
+      "ts": "2026-12-23T12:01:00.962987+03:00"
+    },
+    "1715631": {
+      "analysis_points": [
+        "15.12.2026 tarihli Olağan Genel Kurul yapıldı → Toplantı tutanağında kâr dağıtımı veya sermaye kararı bulunmuyorsa rutin idari işlemdir",
+        "Odaş Elektrik ve uluslararası fonların katılımı raporda yer alıyor → Pay dağılımında olağan dışı bir ortaklık değişimi yok",
+        "Finansal tabloya veya borç yapısına doğrudan etkisi bulunmuyor → Ek bir mali risk unsuru barındırmıyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "d8d5b2990d0b2ef0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Çan2 Termik A.Ş.'nin 15.12.2026 tarihinde gerçekleştirilen Olağan Genel Kurul Toplantısı'na ilişkin hazır bulunanlar listesi ve toplantı dökümanları paylaşılmıştır. Açıklama rutin genel kurul süreçlerinin tescil ve belgelendirilmesini içermektedir. Şirketin finansal yapısına veya operasyonlarına doğrudan maddi bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-23T12:01:00.962987+03:00"
+    },
+    "1715683": {
+      "analysis_points": [
+        "Ankara ve Kocaeli şubeleri 31.12.2026 itibarıyla kapanıyor → Şube kapatma maliyetleri ve personel çıkış giderleri dönemsel kârlılığı kısa vadede etkiler",
+        "İş hacminde daralma gerekçe gösterildi → Faktoring alacak hacmi ve faiz gelirlerinde daralma trendinin devamı izlenmeli",
+        "Kapanan şubelerin ciroya ve operasyonel giderlere net katkısı açıklanmadı → Belge veya sonraki finansallarda operasyonel gider tasarrufu takip edilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "f5570a74483a8863",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İş hacminde daralma yaşandığı açıkça belirtilmiştir"
+      ],
+      "summary": "Creditwest Faktoring A.Ş., iş hacmindeki daralma nedeniyle Ankara ve Kocaeli şubelerinin 31.12.2026 tarihi itibarıyla kapatılmasına karar vermiştir. Alınan bu karar, mevcut koşullar altında şube faaliyetlerinin ekonomik olmamasından kaynaklanmaktadır. Şirketin operasyonel küçülme sürecine gittiğini göstermesi açısından operasyonel verimlilik takibinde önem arz etmektedir.",
+      "ts": "2026-12-23T12:01:00.962987+03:00"
     }
   },
-  "updated_at": "2026-12-23T11:00:56.966691+03:00",
+  "updated_at": "2026-12-23T12:01:00.962987+03:00",
   "version": 1
 }
