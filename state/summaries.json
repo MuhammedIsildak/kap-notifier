@@ -6243,8 +6243,35 @@
       ],
       "summary": "Mia Teknoloji A.Ş.'nin paylarının Yıldız Pazar'a alınması ve ilgili endekslere dahil edilmesi yönündeki başvurusu Borsa İstanbul A.Ş. tarafından uygun bulunmamıştır. Şirketin pazar statüsünde bir değişiklik gerçekleşmemiştir.",
       "ts": "2026-12-23T10:01:24.316058+03:00"
+    },
+    "1715583": {
+      "analysis_points": [
+        "İşlem tutarı 893.192 TL nominal → Şirket sermayesine oranı %0,1 seviyesindedir, likidite ve sahiplik yapısında majör bir değişim yaratmaz"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "a3b057d762fd5dae",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bor Şeker A.Ş. İcra Kurulu Başkanı Emir Haktan Dişli, 22.12.2026 tarihinde 4,22 - 4,41 TL fiyat aralığından 893.192 TL nominal tutarlı pay alım işlemi gerçekleştirmiştir. Bu işlem sonucunda yöneticinin sermayedeki payı %4,58'den %4,68'e yükselmiştir. İşlem, rutin pay alımı niteliğinde olup şirketin finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-23T11:00:56.966691+03:00"
+    },
+    "1715599": {
+      "analysis_points": [
+        "İhale baz bedeli 1.984.859.163 TL → Sözleşme imzalanması durumunda 2027 cirosuna dönemsel olarak yansır, ekipman tedarik payı netleştirilmelidir",
+        "İşin ortaklık yapısı (%49 iştirak) → Konsolide finansallara yansıma oranı özkaynak yöntemi veya pay oranına göre takip edilmelidir"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "474755825f4cbb09",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Euroes Teknoloji ve Taahhüt A.Ş., TEİAŞ tarafından düzenlenen 400 kV Kocayatak GIS TM Yapımı İşi ihalesinde 1.984.859.163,00 TL baz bedelle en avantajlı teklifi vermiştir. Projede kullanılacak kritik elektrik ekipmanlarının Europower Enerji tarafından üretilmesi planlanmaktadır. Bu gelişme, şirketin üretim hacmine ve konsolide gelirlerine doğrudan katkı sağlayacak büyüklüktedir.",
+      "ts": "2026-12-23T11:00:56.966691+03:00"
     }
   },
-  "updated_at": "2026-12-23T10:01:24.316058+03:00",
+  "updated_at": "2026-12-23T11:00:56.966691+03:00",
   "version": 1
 }
