@@ -6254,8 +6254,50 @@
       ],
       "summary": "Creditwest Faktoring A.Ş., iş hacmindeki daralma nedeniyle Ankara ve Kocaeli şubelerinin 31.12.2026 tarihi itibarıyla kapatılmasına karar vermiştir. Alınan bu karar, mevcut koşullar altında şube faaliyetlerinin ekonomik olmamasından kaynaklanmaktadır. Şirketin operasyonel küçülme sürecine gittiğini göstermesi açısından operasyonel verimlilik takibinde önem arz etmektedir.",
       "ts": "2026-12-23T12:01:00.962987+03:00"
+    },
+    "1715714": {
+      "analysis_points": [
+        "Belgede tutar ve fiyat belirtilmemiş → Borsa İstanbul ve SPK başvuru detayları açıklandığında pay başına seyreltme etkisi hesaplanmalı",
+        "Tahsisli sermaye artırımı yapılıyor → Fonun kullanılacağı alan ve borç ödeme/yatırım amaçlı olup olmadığı KAP açıklamalarından incelenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "1441cbc3df595458",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş., tahsisli sermaye artırımına ilişkin Borsa İstanbul A.Ş.'ye başvuruda bulunmuştur. Belge metni bulunmadığından ihraç tutarı, fiyatı ve tahsis edilecek taraflar hakkında detay yer almamaktadır. Sermaye artırımı, şirketin özkaynak yapısını ve finansal esnekliğini doğrudan etkileyecektir.",
+      "ts": "2026-12-23T13:00:59.569623+03:00"
+    },
+    "1715716": {
+      "analysis_points": [
+        "Yatırım maliyeti ve üretim kapasitesi belgede belirtilmemiş → Şirketin finansal raporlarında operasyonel gider düşüşü ve enerji satış gelirleri izlenmeli",
+        "Üretim fazlası Yunan elektrik dairesine satılacak → Döviz bazlı (EUR) ek nakit akışı yaratacak ancak miktar ve fiyatlandırma detayları bilançoda görülmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "f5380e3f0dfbf831",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "DCT TRADİNG DIŞ TİCARET A.Ş.'nin bağlı ortaklığı YAKA IKE'nin Yunanistan'da gerçekleştirdiği güneş enerjisi santrali (GES) yatırımı tamamlanmış ve 23.12.2026 tarihinde gerekli idari onaylar alınarak elektrik üretimine başlanmıştır. Kurulan sistemle şirketin enerji tüketiminin tamamının karşılanması ve üretim fazlası enerjinin Yunan elektrik dairesine satılması planlanmaktadır. Bu gelişme, operasyonel giderlerde enerji maliyetini düşürürken ek gelir kalemi yaratacaktır.",
+      "ts": "2026-12-23T13:00:59.569623+03:00"
+    },
+    "1715721": {
+      "analysis_points": [
+        "Sözleşme tutarı ve maliyet artış oranı henüz belli değil → 08.01.2027 tarihli ikinci toplantı ve sonraki tutanaklar takip edilmeli",
+        "2 yıllık dönemi kapsıyor (01/01/2027 - 31/12/2028) → Personel giderlerinin FAVÖK marjı üzerindeki etkisi yeni sözleşme zammı netleştiğinde hesaplanabilir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "020b63af9e247cd7",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "EGE SERAMİK SANAYİ VE TİCARET A.Ş., Türkiye Çimse-İş Sendikası ile 01/01/2027 - 31/12/2028 dönemini kapsayan 2 yıllık Toplu İş Sözleşmesi görüşmelerinin ilk toplantısını 23.12.2026 tarihinde gerçekleştirmiştir. İkinci toplantının 08.01.2027 tarihinde saat 10:00'da yapılması kararlaştırılmıştır. Bu süreç, şirketin gelecek iki yıllık iş gücü maliyetlerini doğrudan etkileyecektir.",
+      "ts": "2026-12-23T13:00:59.569623+03:00"
     }
   },
-  "updated_at": "2026-12-23T12:01:00.962987+03:00",
+  "updated_at": "2026-12-23T13:00:59.569623+03:00",
   "version": 1
 }
