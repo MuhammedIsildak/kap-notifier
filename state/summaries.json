@@ -1,69 +1,5 @@
 {
   "items": {
-    "1709581": {
-      "analysis_points": [
-        "9.000.000 ABD Doları tutarındaki kredi 5 yıl vadeli ve geri ödemeler son iki yılda → kısa vadeli likidite baskısı hafifler, nakit çıkışı 4. ve 5. yıllarda yoğunlaşır",
-        "Faiz oranı SOFR + %3,75 → döviz bazlı borçlanma maliyeti SOFR dalgalanmalarına göre izlenmeli",
-        "Kısa vadeli kredi yükünün azaltılması hedefleniyor → bilanço pasifinde kısa vadeli borçlardan uzun vadeli borçlara geçiş ve net borç vadesi rasyoları güncellenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "cbc5c92707750722",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yabancı para cinsinden uzun vadeli borçlanma kur riski yaratabilir"
-      ],
-      "summary": "TUREKS TURUNÇ MADENCİLİK İÇ VE DIŞ TİCARET A.Ş., yurt dışında yerleşik uluslararası bir bankadan 9.000.000 ABD Doları tutarında, 5 yıl vadeli ve SOFR + %3,75 faiz oranlı uzun vadeli kredi temin etmiştir. Geri ödemelerin vadenin son iki yılında gerçekleşecek olması, şirketin kısa vadeli borç yükünü azaltarak nakit akışını ve borç vadesini optimize etmeyi hedeflemektedir. Sağlanan bu finansman kaynağı şirketin finansal yapısının güçlendirilmesi ve kaynak çeşitliliği açısından önem arz etmektedir.",
-      "ts": "2026-12-09T20:01:15.924536+03:00"
-    },
-    "1709584": {
-      "analysis_points": [
-        "SPK onayı reddedildi → borsa dışında pay devri gerçekleştirilemiyor, mevcut kontrol yapısı devam ediyor",
-        "Hakim ortak değişimi iptal oldu → stratejik ortaklık veya operasyonel dönüşüm beklentileri erteleniyor"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "20178ade026d690f",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "SPK'dan pay devri başvurusunun onaylanmaması",
-        "Hakim ortaklık yapısında belirsizlik ve kilitlenme"
-      ],
-      "summary": "Kervansaray Yatırım Holding A.Ş. hakim hissedarı Zeynep Tümer'in paylarının borsa dışında devrine ilişkin SPK'ya yaptığı başvuru Kurul'un 08.12.2026 tarihli bülteninde onaylanmamıştır. Bu karar, hakim ortak değişimi ve ortaklık yapısındaki yeniden yapılandırma süreçlerini durdurmuştur. Şirketin mülkiyet ve yönetim kontrolü mevcut statüsünde kalmıştır.",
-      "ts": "2026-12-09T21:01:00.916399+03:00"
-    },
-    "1709587": {
-      "analysis_points": [
-        "Nakit 69.525.059 TL seviyesine geriledi → kısa vadeli yükümlülüklerin ödenmesinde likidite baskısı oluşabilir",
-        "Ticari alacaklar 1.167.421.221 TL → tahsilat hızı ve alacak yaşlandırma raporları yakından izlenmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "775794fa74c090a3",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Nakit ve nakit benzerlerinde dönemsel %76 düşüş (293,3 mn TL'den 69,5 mn TL'ye)",
-        "Yüksek ticari alacak büyüklüğü (1.167 mn TL)"
-      ],
-      "summary": "Alves Kablo Sanayi ve Ticaret A.Ş., 01.01.2026 - 30.09.2026 ara dönem konsolide finansal raporunu açıklamıştır. 30.09.2026 itibarıyla nakit ve nakit benzerleri 69.525.059 TL'ye gerilerken (31.12.2025: 293.290.853 TL), ticari alacaklar 1.167.421.221 TL olarak kaydedilmiştir. Bu durum likidite pozisyonunda daralma ve nakit dönüşüm süresinde sıkılaşmaya işaret etmektedir.",
-      "ts": "2026-12-09T21:01:00.916399+03:00"
-    },
-    "1709591": {
-      "analysis_points": [
-        "Faaliyet alanı genişlemesi (kuyumculuk ve kıymetli madenler) → yeni yatırımlar ve ek işletme sermayesi gereksinimi doğurabilir"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "d5c645e4f2abb5e5",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Saat ve Saat Sanayi ve Ticaret A.Ş.'nin bağlı ortaklığı Saat ve Saat Mağazacılık A.Ş.'nin esas sözleşme amacı genişletilmiştir. 03.12.2026 tarihli genel kurul kararı 09.12.2026'da tescil edilmiş olup, mücevherat, kıymetli madenler ve laboratuvar elmasları ticareti faaliyet konularına eklenmiştir. Bu değişiklik şirketin perakende portföyünü çeşitlendirme hamlesi olarak izlenmektedir.",
-      "ts": "2026-12-09T21:01:00.916399+03:00"
-    },
     "1709596": {
       "analysis_points": [
         "Tahsisli sermaye artırımında katılımcı değişti → Yeni yatırımcının finansal gücü ve şirkete taahhüt ettiği fon tutarı KAP'taki detaylı belgeden teyit edilmelidir",
@@ -6556,8 +6492,71 @@
       "red_flags": [],
       "summary": "JCR Eurasia Rating, TOFAŞ Türk Otomobil Fabrikası A.Ş.'nin uzun vadeli ulusal notunu \"AA+ (Tr)\", kısa vadeli ulusal notunu \"J1+ (Tr)\" ve görünümlerini \"Durağan\" olarak belirlemiştir. Uluslararası uzun vadeli yabancı ve yerel para cinsinden notlar ise \"BB\" ve görünümleri \"Durağan\" olarak teyit edilmiştir. Bu derecelendirme, şirketin borç servis kapasitesinin ulusal düzeyde çok yüksek seviyede olduğunu göstermektedir.",
       "ts": "2026-12-23T20:01:00.237161+03:00"
+    },
+    "1716223": {
+      "analysis_points": [
+        "Taşınmaz alım bedeli 38.700.000 TL → Şirketin kısa vadeli nakit çıkışını ve likidite pozisyonunu etkiler",
+        "İlişkili taraf işlemi → Fiyatlama koşullarının emsaline uygunluk (transfer fiyatlandırması) denetiminden geçmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "bb653d8466e987be",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İlişkili taraf (Kebir Gayrimenkul Kiralama A.Ş.) ile gerçekleştirilen gayrimenkul alım işlemi"
+      ],
+      "summary": "Meysu Gıda Sanayi ve Ticaret A.Ş., ilişkili tarafı Kebir Gayrimenkul Kiralama A.Ş.'den Kayseri Melikgazi'deki 117.932,53 m²'lik taşınmazın 90.000 m²'lik kısmını 38.700.000 TL bedelle satın alarak tapu devrini tamamlamıştır. Bu işlem şirketin varlık tabanını genişletirken, ilişkili taraflar arası fon transferi ve gayrimenkul edinimi iç kaynak veya borçlanma yapısını etkileyebilir.",
+      "ts": "2026-12-23T21:01:01.130792+03:00"
+    },
+    "1716224": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not A- (tr) ve görünüm Stabil (teyi t) → Borçlanma maliyetlerinde ani bir değişim beklenmez",
+        "Borç servisini karşılama oranının zayıf olması → Kısa vadeli borç çevirme riskini artırır, nakit akış tablosu yakından izlenmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "81f223dc6497db71",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kısa vade ağırlıklı fonlama yapısı likidite yönetimi üzerinde baskı oluşturuyor",
+        "Faaliyetlerden sağlanan fonların borç servisini karşılama oranı zayıf"
+      ],
+      "summary": "JCR Avrasya, Tat Gıda Sanayi Anonim Şirketi'nin uzun vadeli ulusal kredi notunu 'A- (tr)' olarak teyit etmiş ve görünümü 'Stabil' belirlemiştir. Ajans, kısa vade ağırlıklı fonlama yapısı ve faaliyetlerden sağlanan fonların borç servisini karşılama oranının zayıf olmasının likidite yönetimi üzerinde baskı oluşturduğunu vurgulamıştır.",
+      "ts": "2026-12-23T21:01:01.130792+03:00"
+    },
+    "1716226": {
+      "analysis_points": [
+        "JCR Eurasia kredi derecelendirme raporu → Not seviyesi, görünüm ve olası indirim/artırım baskıları tam metinden incelenmelidir",
+        "Kredi notu detayları açıklanmadı → Finansal borçlanma maliyetleri ve teminat yapılarına olası etkileri rapordan teyit edilmelidir"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "c1f59c486f45e132",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kredi derecelendirme raporu yayımlanmış ancak not detayları KAP özetinde paylaşılmamıştır"
+      ],
+      "summary": "EYG Gayrimenkul Yatırım Ortaklığı A.Ş. için JCR Eurasia tarafından kredi derecelendirme raporu yayımlanmıştır. Bildirim metninde doğrudan not seviyesi veya görünüm detayları yer almamakla birlikte, şirketin borç ödeme kapasitesi ve finansal risk profili derecelendirme kuruluşunun takibine girmiştir.",
+      "ts": "2026-12-23T21:01:01.130792+03:00"
+    },
+    "1716227": {
+      "analysis_points": [
+        "30.09.2026 tarihli revize konsolide finansal tablolar → Dipnot 8'deki finansal borçlar ve Dipnot 6'daki nakit benzerleri incelenmelidir",
+        "Revize tablolardaki değişimler → Önceki dönem raporuna kıyasla esas faaliyet karı ve net kâr kalemlerindeki sapmalar kontrol edilmelidir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "b92ce78c7cae5833",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Sarkuysan Elektrolitik Bakır Sanayi ve Ticaret A.Ş., 01.01.2026 - 30.09.2026 ara hesap dönemine ait revize konsolide finansal tablolarını açıklamıştır. Rapor, şirketin söz konusu dönemdeki varlık, borç, özkaynak ve karlılık değişimlerinin detaylı analizine imkan tanımaktadır.",
+      "ts": "2026-12-23T21:01:01.130792+03:00"
     }
   },
-  "updated_at": "2026-12-23T20:01:00.237161+03:00",
+  "updated_at": "2026-12-23T21:01:01.130792+03:00",
   "version": 1
 }
