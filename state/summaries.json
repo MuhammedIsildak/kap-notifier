@@ -1,68 +1,5 @@
 {
   "items": {
-    "1709633": {
-      "analysis_points": [
-        "Sözleşme bedeli açıklanmadı → konsolide cirosuna ve FAVÖK'e katkısı belirsiz, KAP ekleri veya bilanço dönemi incelenmeli",
-        "2027 sezonu için yenilendi → nakit akışı ve tahsilat vade yapısı 2027 faaliyet sonuçlarında izlenmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "3125501dc803a2b3",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sözleşme tutarı ve finansal büyüklüğü açıklanmadı"
-      ],
-      "summary": "DCT Trading Dış Ticaret A.Ş.'nin bağlı ortaklığı YAKA IKE, OGL Food Trade ile 2027 sezonu için taze meyve-sebze tedarik anlaşmasını yeniledi. Anlaşma kapsamında LIDL ve KAUFLAND gibi uluslararası süpermarket zincirlerine kiraz ve yaban mersini başta olmak üzere ürün tedariki sağlanacak. Sözleşme tutarı açıklanmadı; ancak büyük ölçekli küresel perakendecilere tedarik zinciri sürekliliği sağlaması açısından operasyonel görünüm için önemlidir.",
-      "ts": "2026-12-10T10:01:05.596297+03:00"
-    },
-    "1709635": {
-      "analysis_points": [
-        "Ek süre tarihi 09.01.2027 olarak belirlendi → finansal tablolar bu tarihe kadar açıklanmazsa regülasyon yaptırımları gündeme gelebilir",
-        "Raporlama gecikmesi yaşandı → bilançodaki borçluluk ve likidite metrikleri piyasa tarafından daha geç görülecek"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "2b1be6657c1a43d3",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "30.09.2026 tarihli finansal raporlar için ek süre talep edildi"
-      ],
-      "summary": "Sermaye Piyasası Kurulu (SPK), Tera Yatırım Teknoloji Holding A.Ş.'nin 30.09.2026 tarihli finansal raporlarının KAP'a bildirim süresini 09.01.2027 tarihine kadar (dahil) uzattı. Ek süre verilmesi, şirketin finansal raporlama sürecinde olağan dışı bir durum veya gecikme yaşandığına işaret eder. Finansal tabloların zamanında açıklanamaması piyasa şeffaflığını etkiler.",
-      "ts": "2026-12-10T10:01:05.596297+03:00"
-    },
-    "1709639": {
-      "analysis_points": [
-        "Tedarik anlaşmasının finansal büyüklüğü açıklanmadı → şirketin gelir tablosuna ve yenilenebilir enerji segmenti kârlılığına etkisi hesaplanamıyor",
-        "Uzun vadeli iş birliği kararı alındı → kapasite kullanım oranı ve yatırım harcaması (capex) gereksinimi takip edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "ce6cd655ebfae089",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Sözleşme tutarı, süresi ve hacmi belirsiz"
-      ],
-      "summary": "Pasifik Holding A.Ş.'nin bağlı ortaklığı ADEN Pellet Yenilenebilir Enerji Sanayi ve Ticaret A.Ş., İtalyan bir şirket ile uzun dönemli pellet tedarik anlaşması imzaladı. 2026 yılında başlayan iş birliği uzun vadeli olarak sürdürülecek. Sözleşme kapsamında herhangi bir finansal tutar veya miktar bilgisi paylaşılmadı.",
-      "ts": "2026-12-10T10:01:05.596297+03:00"
-    },
-    "1709711": {
-      "analysis_points": [
-        "İhraç tavanı 3.910.000.000 TL → Şirketin kısa vadeli borçlanma maliyetleri ve likidite yönetimi bu tavanın kullanım hızına göre şekillenir",
-        "Fonun kullanım yeri faktoring işlemleri → Sağlanan likidite doğrudan kredi portföyünün büyümesine ve faiz gelirlerine yansır",
-        "Uzun Vadeli Ulusal Notu AA (SAHA Rating, 10.07.2026) → Borçlanma araçlarının ikincil piyasa getirileri ve nitelikli yatırımcı talebi bu yüksek kredi kalitesinden olumlu etkilenir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "ab13b7ac7cb86219",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "TEB Faktoring A.Ş., 23.11.2026 tarihli yönetim kurulu kararı uyarınca yurtiçinde halka arz edilmeksizin nitelikli yatırımcılara veya tahsisli satış yoluyla 3.910.000.000 TL tutarında borçlanma aracı ihracı için ihraç belgesi onaylanmıştır. İhracattan elde edilecek fon faktoring işlemlerinin gerçekleştirilmesi için finansman sağlanmasında kullanılacaktır. Şirketin SAHA Rating tarafından 10.07.2026 tarihinde belirlenen Uzun Vadeli Ulusal Notu AA'dır.",
-      "ts": "2026-12-10T11:00:54.580070+03:00"
-    },
     "1709725": {
       "analysis_points": [
         "Yıllık yaklaşık 400 milyon TL beklenen yükleme tutarı → Şirketin yıllık işlem hacmi ve komisyon gelirlerine doğrudan katkı sağlar",
@@ -6639,8 +6576,24 @@
       "red_flags": [],
       "summary": "Enda Enerji Holding A.Ş., Kurumsal Yönetim Tebliği uyunca Yönetici Sorumluluk Sigortası'nı 1 yıl süreyle yeniledi. Sigortanın toplam yıllık sorumluluk limiti şirket sermayesinin %25'ini aşmaktadır. Bu durum rutin bir kurumsal yönetim ve risk yönetimi uygulamasıdır.",
       "ts": "2026-12-24T10:01:00.999098+03:00"
+    },
+    "1716364": {
+      "analysis_points": [
+        "Belgede tutar belirtilmemiş → etki hesaplanamıyor, SPK onaylı ihraç belgesi incelenmeli",
+        "Borçlanma aracı türü yapılandırılmış olarak belirtilmiş → vade yapısı ve maliyeti fonlama maliyetlerini etkiler"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "289ffe03e4528fc9",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı veya tutarı belirtilmemiş"
+      ],
+      "summary": "QNB Yatırım Menkul Değerler A.Ş., 24.12.2026 tarihinde Borçlanma Aracı-Yapılandırılmış Borçlanma Aracı İhraç Belgesi hakkında bildirimde bulunmuştur. İlgili belgede ihraç tavanı veya tutarına ilişkin herhangi bir rakamsal detay paylaşılmamıştır. Bu durum, şirketin borçlanma kapasitesinin net olarak ölçülmesini engellemektedir.",
+      "ts": "2026-12-24T11:01:07.783608+03:00"
     }
   },
-  "updated_at": "2026-12-24T10:01:00.999098+03:00",
+  "updated_at": "2026-12-24T11:01:07.783608+03:00",
   "version": 1
 }
