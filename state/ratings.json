@@ -774,8 +774,56 @@
         "source": "JCR-ER Rating Bildirimi (CVKMD).pdf"
       },
       "ts": "2026-12-24T19:01:06.024437+03:00"
+    },
+    "1716922": {
+      "hash": "1c17a73aeeefe5dd",
+      "info": {
+        "action": "Not artırımı",
+        "agency": "Turkrating",
+        "attachments": [
+          "4028328ca29006ab01a2a91e446535fe"
+        ],
+        "current": "TR A-",
+        "details": [
+          "Kısa vadeli ulusal: TR A2"
+        ],
+        "entity": "MNG Faktoring A.Ş. Basın Özeti_2026_Nihai",
+        "outlook": "Pozitif",
+        "previous": "",
+        "red_flags": [
+          "Tahsili gecikmiş alacak (TGA) oranında sektör ve peer grup ortalamalarının belirgin şekilde üzerine çıkacak kalıcı bir bozulma yaşanması, yeniden yapılandırılan müşterilerde ödeme güçlüğü yaşanması / risk yoğunlaşmasında a rtış, Holding’in ",
+          "Bu firmalardan ikisi 15,3 milyon TL alacakla konkordato ilan etmiş, üçü ise finansal yeniden yapılandırma sürecine dahil olmuştur.",
+          "Ancak, fon krizinin yol açtığı likidite sıkışıklığı ve piyasa koşulları nedeniyle, Kasım 20263 itibarıyla alacak büyüklüğü 4,5 milyar TL’ye, aktifler ise 5,0 milyar TL’ye gerilemiştir."
+        ],
+        "source": "MNG Faktoring A.Ş. Basın Özeti_2026_Nihai.pdf"
+      },
+      "ts": "2026-12-24T21:01:00.396773+03:00"
+    },
+    "1716925": {
+      "hash": "0e8335fa5589f898",
+      "info": {
+        "action": "Not artırımı",
+        "agency": "Turkrating",
+        "attachments": [
+          "4028328da290077701a2a93030883214"
+        ],
+        "current": "TR A-",
+        "details": [
+          "Kısa vadeli ulusal: TR A2"
+        ],
+        "entity": "MNG Faktoring A.Ş. Basın Özeti_Nihai_24.12.2026",
+        "outlook": "Pozitif",
+        "previous": "",
+        "red_flags": [
+          "Tahsili gecikmiş alacak (TGA) oranında sektör ve peer grup ortalamalarının belirgin şekilde üzerine çıkacak kalıcı bir bozulma yaşanması, yeniden yapılandırılan müşterilerde ödeme güçlüğü yaşanması / risk yoğunlaşmasında a rtış, Holding’in ",
+          "Bu firmalardan ikisi 15,3 milyon TL alacakla konkordato ilan etmiş, üçü ise finansal yeniden yapılandırma sürecine dahil olmuştur.",
+          "Ancak, fon krizinin yol açtığı likidite sıkışıklığı ve piyasa koşulları nedeniyle, Kasım 20263 itibarıyla alacak büyüklüğü 4,5 milyar TL’ye, aktifler ise 5,0 milyar TL’ye gerilemiştir."
+        ],
+        "source": "MNG Faktoring A.Ş. Basın Özeti_Nihai_24.12.2026.pdf"
+      },
+      "ts": "2026-12-24T21:01:00.396773+03:00"
     }
   },
-  "updated_at": "2026-12-24T20:01:01.061008+03:00",
+  "updated_at": "2026-12-24T21:01:00.396773+03:00",
   "version": 1
 }
