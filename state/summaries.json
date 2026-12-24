@@ -1,19 +1,5 @@
 {
   "items": {
-    "1710060": {
-      "analysis_points": [
-        "İhraç tavanı tutarı ve vadesi KAP'ta belirtilmedi → onay belgesi incelenerek toplam limit öğrenilmeli",
-        "Fonlama maliyeti ve piyasa koşulları net değil → ihraç gerçekleştiğinde faiz/getiri oranları takip edilmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "069189271f0f92b4",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Aktif Bank Sukuk Varlık Kiralama A.Ş. tarafından ihraç tavanına ilişkin başvuru yapılmış ve onaylanmıştır. Bu gelişme, şirketin ilerleyen dönemde sukuk ihraç ederek fonlama yaratma kapasitesini ve likidite yönetim esnekliğini belirler. Şirketin borçlanma araçları piyasasındaki operasyonel altyapısını güncel tutmasını sağlar.",
-      "ts": "2026-12-10T18:01:03.041906+03:00"
-    },
     "1710094": {
       "analysis_points": [
         "İşlem tutarı açıklanmadı → etki hesaplanamıyor, KAP ekine veya ihraç belgesine bakılmalı"
@@ -6737,8 +6723,64 @@
       "red_flags": [],
       "summary": "Derlüks Yatırım Holding A.Ş., Yatırımcı İlişkileri Bölümü Yöneticisi atamasına ilişkin Sermaye Piyasası Kurulu'na ek süre başvurusunda bulunmuştur. Bu idari adım, şirketin kurumsal yönetim tebliğleri uyum sürecinin rutin bir uzantısıdır ve finansal yapıyı etkilemez.",
       "ts": "2026-12-24T17:01:18.099607+03:00"
+    },
+    "1716771": {
+      "analysis_points": [
+        "Atama tarihi 24.12.2026 → Kurumsal iletişim süreçleri yeni müdür üzerinden yürütülecektir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "eb68bc308148a3e3",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Karsan Otomotiv Sanayii ve Ticaret A.Ş.'nin Yatırımcı İlişkileri Bölümü'nde görev yapan İbrahim Onur Baysal'ın yerine, 24.12.2026 tarihi itibarıyla gerekli lisanslara sahip Evren Uçak Yatırımcı İlişkileri Müdürü ve Kurumsal Yönetim Komitesi Üyesi olarak atanmıştır. Bu bildirim rutin bir yönetsel atama olup, şirketin operasyonel veya finansal yapısında doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-24T18:01:17.407722+03:00"
+    },
+    "1716777": {
+      "analysis_points": [
+        "Satış tutarı 2.931.774.980 TL → Takipteki alacaklar (NPL) stoku ve karşılık giderleri azalır",
+        "Alıcılar 6 farklı varlık yönetim şirketi → Alacak portföyü birden fazla şirkete konsorsiyum veya parsel bazlı devredilmiştir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "72da5ca876b32f70",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "QNB Bank A.Ş., takipteki krediler portföyünde yer alan 2.931.774.980 TL tutarındaki kredi kartı, bireysel ve ticari kredilerden oluşan tahsili gecikmiş alacaklarını Doğru, Gelecek, Birleşim, İlke, Hedef ve Efes Varlık Yönetim A.Ş. firmalarına satmıştır. 08.12.2026 tarihli ihale sonuçlarının yönetim kurulu tarafından onaylanmasıyla gerçekleşen bu satış, bankanın takipteki alacak stokunu ve karşılık oranlarını doğrudan etkileyecektir.",
+      "ts": "2026-12-24T18:01:17.407722+03:00"
+    },
+    "1716824": {
+      "analysis_points": [
+        "Sigorta limiti 9.150.000 USD ve şirket sermayesinin %25'ini aşıyor → Kurumsal yönetim tebliği asgari şartları sağlanmıştır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "43e57c6c36f1d966",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "MHR Gayrimenkul Yatırım Ortaklığı A.Ş. yönetim kurulu üyeleri için şirket sermayesinin %25'ini aşacak şekilde toplam 9.150.000 USD limitli yönetici sorumluluk sigortası poliçesi yaptırılmıştır. Kurumsal yönetim ilkeleri uyum çerçevesinde gerçekleştirilen bu işlem standart bir idari uygulamadır.",
+      "ts": "2026-12-24T18:01:17.407722+03:00"
+    },
+    "1716833": {
+      "analysis_points": [
+        "Vekaleten atama tarihi 01.01.2027 → Asil atama yapılana kadar stratejik karar alma süreçleri izlenmelidir",
+        "CFO Şermin Mutlu'nun vekaleti → Maliyet disiplini ve borç yönetimi öncelikli politika olacaktır"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "5c733accd0ab63cb",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Genel Müdürlük pozisyonunun vekaleten yürütülmesi"
+      ],
+      "summary": "Kordsa Teknik Tekstil A.Ş. Genel Müdürü Ergun Hepvar 31 Aralık 2026 tarihi itibarıyla görevinden ayrılacak olup, boşalan Genel Müdürlük görevine mevcut Finans (CFO) Genel Müdür Yardımcısı Şermin Mutlu 1 Ocak 2027 tarihinden itibaren vekaleten atanmıştır. CFO kökenli bir ismin genel müdürlük görevine vekaleten getirilmesi, şirketin önümüzdeki dönemde nakit akışı, maliyet kontrolü ve finansal disipline ağırlık verebileceğini göstermektedir.",
+      "ts": "2026-12-24T18:01:17.407722+03:00"
     }
   },
-  "updated_at": "2026-12-24T17:01:18.099607+03:00",
+  "updated_at": "2026-12-24T18:01:17.407722+03:00",
   "version": 1
 }
