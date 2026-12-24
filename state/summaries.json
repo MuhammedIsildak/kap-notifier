@@ -6555,8 +6555,92 @@
       ],
       "summary": "Kuveyt Türk Katılım Bankası A.Ş., takip hesaplarında izlenen 1.834.458.648 TL anapara tutarındaki kredi ve kredi kartı alacak portföyünü 148.250.000 TL karşılığında Gelecek Varlık Yönetim A.Ş.'ye devretmiştir. Bu işlem, bankanın takipteki alacaklar (NPL) stokunu azaltırken, anapara büyüklüğüne kıyasla düşük tahsilat bedeli portföyün iskonto oranını ve tahsilat riskini yansıtmaktadır. Bankanın bilanço kalitesini temizleme operasyonunun bir parçasıdır.",
       "ts": "2026-12-23T23:01:01.147650+03:00"
+    },
+    "1716280": {
+      "analysis_points": [
+        "SPK başvuru detayları ve ihraç fiyatı açıklanmadı → onay sonrası seyreltme etkisi ve fonun kullanım yeri incelenmeli",
+        "Tahsisli sermaye artırımı tutarı ve katılacak yatırımcılar metinde yer almıyor → SPK onaylı ihraç belgesi beklenmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": false,
+      "hash": "da4be4c82e3c4c01",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Otokar Otomotiv ve Savunma Sanayi A.Ş., tahsisli sermaye artırımında satış fiyatının belirlenmesi ve ihraç belgesinin onaylanması amacıyla SPK'ya başvurdu. Bu işlem şirketin sermaye yapısını ve özkaynak büyüklüğünü doğrudan etkileyecek bir finansal operasyondur. Detaylı tutar ve pay bilgileri SPK başvuru süreciyle netleşecektir.",
+      "ts": "2026-12-24T10:01:00.999098+03:00"
+    },
+    "1716281": {
+      "analysis_points": [
+        "Depo adresi değişikliği aynı site içerisinde yapıldı → operasyonel kapasite veya lojistik maliyetler üzerinde maddi bir etki yaratmaz",
+        "Taşınma maliyeti veya kira farkı belgede belirtilmemiş → finansal tablolara yansıması izlenemiyor"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "574892f5ff000a82",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Meysu Gıda Sanayi ve Ticaret A.Ş.'nin bağlı ortaklığı Meybuz Gıda Enerji Sanayi ve Ticaret A.Ş., Ankara Yenimahalle'deki deposunun adresini 01.01.2027 tarihi itibarıyla aynı site içerisindeki yeni adresine taşıma kararı almıştır. Bu idari ve operasyonel değişiklik şirketin finansal yapısını veya kredi profilini etkileyecek nitelikte değildir.",
+      "ts": "2026-12-24T10:01:00.999098+03:00"
+    },
+    "1716284": {
+      "analysis_points": [
+        "2. oturum 28.12.2026 saat 14:00'te yapılacak → teklifler netleştiğinde maliyet ve hasılat beklentileri güncellenmeli",
+        "Belgede sözleşme bedeli belirtilmemiş → finansal etki için 2. oturum sonuçları takip edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "d8b926574bff7ada",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut GYO A.Ş., İstanbul Esenler Atışalanı Kuzey 1. Etap Kat Karşılığı İnşaat İşi ihalesinin 2. oturumunun 28.12.2026 tarihinde yapılacağını bildirdi. 18.12.2026 tarihinde 1. oturumu gerçekleştirilen projenin ihale süreci ilerlemektedir. Bu süreç, şirketin yeni inşaat projeleri ve taahhüt hacmi açısından izlenmektedir.",
+      "ts": "2026-12-24T10:01:00.999098+03:00"
+    },
+    "1716285": {
+      "analysis_points": [
+        "İhaleye 2 istekli katıldı (Dido-Ray Yapı ve Dka Group Yapı) → rekabet koşulları 2. oturumda netleşecek",
+        "Belgede teklif tutarları yer almıyor → maliyet ve hasılat projeksiyonu yapılamıyor, sonraki oturumlar izlenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "763d942871cdd565",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut GYO A.Ş., Van Edremit Eminpaşa Arsa Satışı Karşılığı Gelir Paylaşımı İşi ihalesinin 1. oturum sonuçlarını açıkladı. İhaleye Dido-Ray Yapı San. Tic. A.Ş. ve Dka Group Yapı İnşaat A.Ş. olmak üzere iki istekli katıldı. Süreç ilk aşamasında olup, teklif tutarları henüz kesinleşmemiştir.",
+      "ts": "2026-12-24T10:01:00.999098+03:00"
+    },
+    "1716286": {
+      "analysis_points": [
+        "İhale teklif tutarları ve gelir paylaşımı oranları 28.12.2026 tarihli 2. oturumda netleşecek → sonrasında projenin portföy büyüklüğüne katkısı hesaplanabilir",
+        "Belgede ihale bedeli açıklanmadı → etki hesaplanamıyor, 2. oturum sonuçları beklenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "7b3b68c7d19b46e3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut GYO A.Ş., Muğla Bodrum Turgutreis Arsa Satışı Karşılığı Gelir Paylaşımı İşi ihalesinin 2. oturumunun 28.12.2026 tarihinde yapılacağını açıkladı. 21.12.2026 tarihinde 1. oturumu yapılan ihale süreci devam etmektedir. Bu ihale, şirketin gelecekseki arsa satışı karşılığı gelir paylaşımı portföyünü ve nakit akışını etkileyecek potansiyel bir adımdır.",
+      "ts": "2026-12-24T10:01:00.999098+03:00"
+    },
+    "1716290": {
+      "analysis_points": [
+        "Sorumluluk limiti sermayenin %25'inden fazla → yönetici riski sigorta havuzuna devredilmiş durumda, finansal risk tablosunda ek yük yaratmaz",
+        "Rutin kurumsal yönetim bildirimi → şirketin operasyonel veya kredi profilinde doğrudan değişiklik yaratmaz"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "e4723a561994e073",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Enda Enerji Holding A.Ş., Kurumsal Yönetim Tebliği uyunca Yönetici Sorumluluk Sigortası'nı 1 yıl süreyle yeniledi. Sigortanın toplam yıllık sorumluluk limiti şirket sermayesinin %25'ini aşmaktadır. Bu durum rutin bir kurumsal yönetim ve risk yönetimi uygulamasıdır.",
+      "ts": "2026-12-24T10:01:00.999098+03:00"
     }
   },
-  "updated_at": "2026-12-23T23:01:01.147650+03:00",
+  "updated_at": "2026-12-24T10:01:00.999098+03:00",
   "version": 1
 }
