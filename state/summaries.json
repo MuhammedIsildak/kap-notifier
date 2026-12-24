@@ -1,50 +1,5 @@
 {
   "items": {
-    "1709831": {
-      "analysis_points": [
-        "Kekliktepe projesindeki tüm villa ve teknik alanlar için Yapı Kullanma İzin Belgesi alındı → Projede inşaat riski kalmadı, teslimat ve tapu devirleri başlayarak şirketin nakit akışını hızlandırır",
-        "Tutar, ciro veya hasılat bilgisi belgede belirtilmedi → Projenin şirketin toplam cirosuna ve net kârına etkisi finansal rapora kaldı, KAP ekindeki değerleme veya satış raporları incelenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "8ca82a693898b56e",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı A.Ş., İzmir ili Urla ilçesi Yenice mahallesindeki 3198 ada 5 ve 8 parsellerde yer alan Ege Yapı Kekliktepe projesi kapsamındaki tüm villa ve teknik alanlar için Yapı Kullanma İzin Belgelerinin alındığını bildirdi. Alınan bu izinler projede inşaat aşamasının tamamlandığını ve mülklerin teslim sürecine hazır olduğunu göstermektedir. Bu gelişme, projeye ilişkin satış gelirlerinin finansal tablolara yansıtılması ve hasılat paylaşımı süreçleri açısından önem taşımaktadır.",
-      "ts": "2026-12-10T15:01:02.988165+03:00"
-    },
-    "1709845": {
-      "analysis_points": [
-        "İlk 5.000 adetlik sevk tarihi 5 Mart 2027 → Bu tarihte sevkiyat gerçekleşmezse 1. yıl 40.000 adetlik satış hedefi sapar",
-        "Üç yıllık toplam net satış hedefi 1.958,1 M TL → Gerçekleşme durumunda şirketin cirosuna yıllık ortalama ~652,7 M TL katkı sağlar",
-        "Başlangıç avansı ödenmeksizin tedarikçi mutabakatı sağlandı → İlk aşamada şirketin işletme sermayesi üzerinde nakit çıkışı yaratmaz"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "dd97dd201e705686",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Brüt kar hesaplamalarına faaliyet, satış komisyonu ve finansman giderleri dahil değildir",
-        "Hedefler gerçekleşme taahhüdü niteliğinde olmayıp teknik doğrulama ve pazar talebine bağlıdır"
-      ],
-      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., phablet segmentinde yer alan reeder W1 Unfold ürün ailesinin geliştirilmesine karar verildiğini ve ilave tesis yatırımı gerektirmeden yeni bir satış geliri alanı oluşturulmasının hedeflendiğini açıkladı. Proje kapsamında başlangıç avansı ödenmeksizin 30 Aralık 2026'da ilk numunenin hazırlanması, 5 Mart 2027'de ise ilk 5.000 adetlik partinin sevk edilmesi öngörülmektedir. Üç yıllık toplam net satış hedefi 1.958,1 M TL, brüt kar hedefi ise 851,0 M TL olarak belirlenmiştir.",
-      "ts": "2026-12-10T15:01:02.988165+03:00"
-    },
-    "1709922": {
-      "analysis_points": [
-        "Yatırımcı ilişkileri yöneticisi ataması → operasyonel veya finansal tablo üzerinde doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "c5dadc8e5fedd097",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Dünya Holding A.Ş., Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komite Üyesi pozisyonuna atama yapıldığını 10.12.2026 tarihinde bildirmiştir. Yapılan bu açıklama güncelleme veya düzeltme niteliğinde olmayıp ertelenmiş bir açıklama da içermemektedir. Bu işlem rutin idari süreçler kapsamında yer almakta olup şirketin finansal yapısında veya operasyonlarında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-12-10T16:01:05.548996+03:00"
-    },
     "1709936": {
       "analysis_points": [
         "İhraç limiti ve öngörülen kupon oranı belirtilmedi → İhraç anındaki piyasa koşulları ve spreadler izlenmeli",
@@ -6756,8 +6711,115 @@
       ],
       "summary": "Ofis Yem Gıda Sanayi Ticaret A.Ş., borçlanma aracı ihracı tavanı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapmıştır. Bu başvuru, şirketin ilerleyen dönemde borçlanma araçları yoluyla finansman sağlama esnekliği elde etmesini amaçlamaktadır. İşlemin tutarı ve onay durumu henüz netleşmemiştir.",
       "ts": "2026-12-24T15:01:02.856255+03:00"
+    },
+    "1716564": {
+      "analysis_points": [
+        "Değerleme şirketi seçimi güncellemesi → Portföy varlıklarının Sermaye Piyasası Kurulu standartlarına uygun bağımsız değerlemesi için rutin idari prosedürdür",
+        "Finansal etki yok → Şirketin borç yapısı, nakit akışı veya kârlılığı üzerinde doğrudan bir etkisi bulunmamaktadır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "df3ac1164a3cdea5",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Peker Gayrimenkul Yatırım Ortaklığı A.Ş., 2026 yılı gayrimenkul değerleme şirketlerinin seçimine ilişkin güncelleme açıklaması yapmıştır. Bildirim rutin bir kurumsal yönetim ve idari süreç olup şirketin finansal yapısında veya borç servisinde doğrudan bir değişiklik yaratmamaktadır.",
+      "ts": "2026-12-24T16:01:20.308194+03:00"
+    },
+    "1716565": {
+      "analysis_points": [
+        "Sermaye artırımı tutarı 909.990.900 TL → Holdingin solo nakit pozisyonundan çıkış yapar, D Yatırım Bankası'nın özkaynak tabanını güçlendirir",
+        "İştirak oranı %90,99909 → Toplam 1.000.000.000 TL'lik nakit artırımın ezici çoğunluğu Doğan Holding tarafından finanse edilmektedir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "a7341607584782d7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bağlı ortaklığa 909,99 mn TL tutarında nakit sermaye çıkışı yaratır"
+      ],
+      "summary": "Doğan Şirketler Grubu Holding A.Ş., %90,99909 oranında iştirak ettiği bağlı ortaklığı D Yatırım Bankası A.Ş.'nin 1.400.000.000 TL tutarındaki sermayesinin 1.000.000.000 TL nakden artırılarak 2.400.000.000 TL'ye çıkarılması işlemine katılmıştır. Holding, yeni pay alma hakkını tamamen kullanarak 909.990.900 TL nakdi sermaye taahhüdünde bulunmuştur. Bu işlem, holdingin finansal iştirakine sağladığı nakit sermaye desteği olup konsolide nakit akışını ve ana ortaklığın likidite pozisyonunu doğrudan etkilemektedir.",
+      "ts": "2026-12-24T16:01:20.308194+03:00"
+    },
+    "1716598": {
+      "analysis_points": [
+        "Belgede ihraç tavanı tutarı yer almıyor → etki hesaplanamıyor, KAP ekindeki SPK onaylı ihraç belgesi incelenmeli",
+        "İhraç tavanı onaylandı → piyasa koşullarına bağlı olarak borçlanma aracı ihracı gerçekleştirilirse bilanço kısa vadeli yükümlülük yapısı güncellenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "8666a3c1c5db583c",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı tutarı belge metninde belirtilmedi → planlanan ihraç büyüklüğü ve maliyeti belirsiz"
+      ],
+      "summary": "Deniz Yatırım Menkul Kıymetler A.Ş. tarafından ihraç tavanına ilişkin SPK onay süreçleri duyurulmuştur. Belge metninde ihraç tavanı tutarına ve vadesine ilişkin somut bir rakam yer almamıştır. Bu durum, şirketin borçlanma araçları ihracı yoluyla likidite temin etme esnekliğine sahip olduğunu gösterir.",
+      "ts": "2026-12-24T16:01:20.308194+03:00"
+    },
+    "1716617": {
+      "analysis_points": [
+        "Fitch Ratings Uzun Vadeli Yabancı Para ve TL notları 'B+', Uzun Vadeli Ulusal Not 'A(tur)', Finansal Kapasite Notu 'b+' ve görünüm 'Durağan' olarak teyit edildi → kredi maliyetleri mevcut seviyede kalır, dış borçlanma spread'lerinde ani bir değişim beklenmez",
+        "Not teyidinde aksiyon alınmadı ve görünüm durağan bırakıldı → bankanın orta vadeli fonlama maliyetlerinde iyileşme için ek sermaye veya kârlılık artışı gerekebilir"
+      ],
+      "category": "Kredi notu",
+      "has_document": true,
+      "hash": "2a3ad904d80c19ee",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, Albaraka Türk Katılım Bankası A.Ş.'nin Uzun Vadeli Yabancı Para ve Türk Lirası Kredi Notlarını 'B+', Uzun Vadeli Ulusal Kredi Notunu 'A(tur)' ve Finansal Kapasite Notunu 'b+' olarak teyit etmiştir. Kredi notu görünüşleri ise tüm kategorilerde 'Durağan' olarak korunmuştur. Mevcut kredi profili ve notlarda bir değişiklik olmaması, bankanın fonlama maliyetleri ve dış borçlanma kapasitesi açısından mevcut risk seviyesinin korunduğunu göstermektedir.",
+      "ts": "2026-12-24T16:01:20.308194+03:00"
+    },
+    "1716618": {
+      "analysis_points": [
+        "Şili'deki Entegre Fındık İşleme Tesisi faaliyete geçti → Şirketin Latin Amerika kaynaklı fındık işleme ve ihracat kapasitesi fiilen başlamıştır",
+        "Yatırım tutarı belirsiz → Tesisin ciroya ve FAVÖK'e katkısı KAP bildiriminde yer almadığından finansal etkileri ilk çeyrek raporlarında izlenmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "e57a5da2115a9bf7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Balsu Gıda Sanayi ve Ticaret A.Ş., Şili'deki Entegre Fındık İşleme Tesisi'nde üretime başladığını bildirdi. 11.09.2026 tarihli önceki açıklamanın devamı niteliğindeki bu gelişme, şirketin uluslararası operasyonel kapasitesini ve coğrafi çeşitliliğini artırmaktadır. Yeni tesisin devreye alınması, dönemsel tarımsal arz risklerini dengeleyerek konsolide gelir yapısına katkı sağlayacaktır.",
+      "ts": "2026-12-24T16:01:20.308194+03:00"
+    },
+    "1716619": {
+      "analysis_points": [
+        "Takipteki portföy büyüklüğü 1.385.840.130,00 TL → Bankanın NPL (tahsil gecikmiş alacak) oranını ve karşılık yükünü azaltır",
+        "Satış alıcıları Gelecek, İlke, Birleşim ve GSD Varlık Yönetim → Portföy dört farklı şirket arasında dilimler halinde paylaştırılmıştır"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "79cf269cfce477c6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "1.38,58 milyar TL büyüklüğünde takipteki kredi portföyü tasfiye edilmiştir"
+      ],
+      "summary": "Enpara Bank A.Ş., 22.11.2026 tarihi itibarıyla 1.385.840.130,00 TL tutarındaki tahsili gecikmiş kredi kartı ve bireysel kredi portföyünü ihale neticesinde varlık yönetim şirketlerine satmıştır. Alacaklar Gelecek Varlık Yönetim A.Ş., İlke Varlık Yönetim A.Ş., Birleşim Varlık Yönetim A.Ş. ve GSD Varlık Yönetim A.Ş. firmalarına devredilmiştir. Bu portföy satışı, bankanın aktif kalitesini ve takipteki alacak oranını doğrudan iyileştiren operasyonel bir hamledir.",
+      "ts": "2026-12-24T16:01:20.308194+03:00"
+    },
+    "1716624": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not A+ (tr) ve görünüm Negatif → Şirketin borçlanma maliyetlerini artırabilecek ve banka limitlerini baskılayabilecek risk sinyali barındırmaktadır",
+        "Negatif FOCF ve avans bağımlılığı → Yatırım harcamalarının özkaynak veya borçlanma yerine müşteri avanslarıyla finanse edilmesi likidite yapısını hassas kılmaktadır"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "abdc7a753c28d946",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Uzun vadeli ulusal not görünümü Negatif olarak teyit edilmiştir",
+        "Yatırım harcamaları kaynaklı negatif serbest faaliyet nakit akışı (FOCF) yaşanmaktadır"
+      ],
+      "summary": "JCR Avrasya Derecelendirme A.Ş., CVK Maden İşletmeleri Sanayi ve Ticaret Anonim Şirketi'nin kredi derecelendirme notunu teyit etmiştir. Şirketin uzun vadeli ulusal notu A+ (tr), görünümü ise Negatif olarak belirlenmiştir. Derecelendirme kuruluşunun raporunda, çeyrek yatırım harcamaları kaynaklı negatif serbest faaliyet nakit akışına (FOCF) dikkat çekilirken, alınan avansların sağladığı likidite desteğiyle işletme faaliyetlerinden nakit akışının (CFO) sürdürüldüğü belirtilmiştir.",
+      "ts": "2026-12-24T16:01:20.308194+03:00"
     }
   },
-  "updated_at": "2026-12-24T15:01:02.856255+03:00",
+  "updated_at": "2026-12-24T16:01:20.308194+03:00",
   "version": 1
 }
