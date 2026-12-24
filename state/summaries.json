@@ -6789,8 +6789,56 @@
       ],
       "summary": "Turkrating, MNG Faktoring A.Ş.'nin kredi notunu 'TR A-' olarak belirlemiş ve görünümü 'Pozitif' olarak açıklamıştır. Kasım 2026 itibarıyla şirketin alacak büyüklüğü 4,5 milyar TL'ye, aktifleri ise 5,0 milyar TL'ye gerilemiştir. Şirket, konkordato ilan eden ve yeniden yapılandırma sürecine giren müşteriler nedeniyle likidite sıkışıklığı yaşamaktadır.",
       "ts": "2026-12-24T21:01:00.396773+03:00"
+    },
+    "1716927": {
+      "analysis_points": [
+        "İhraç tavanı 3 milyar TL ve vade 12 aya kadar → fonlama maliyeti TCMB politika faizi ve piyasa spread'lerine göre şekillenir",
+        "Halka arz edilmeksizin tahsisli satış → fonlama maliyeti standart sukuklara kıyasla bireysel yatırımcı yerine kurumsal/nitelikli yatırımcı koşullarına bağlıdır"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "3bdda32eef456d45",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "3 milyar TL üst sınır finansman maliyetini kısa vadede faiz oranlarına duyarlı kılıyor"
+      ],
+      "summary": "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. Yönetim Kurulu, 3 milyar TL nominal tutarı aşmayacak şekilde, 12 aya kadar vadeli ve halka arz edilmeksizin tahsisli/nitelikli yatırımcıya yönelik kira sertifikası (sukuk) ihracı kararı almıştır. İşlem, şirketin kısa vadeli likidite ve fonlama ihtiyacının borçlanma araçlarıyla karşılanacağını göstermektedir. Belirtilen tavan tutarı şirketin bilanço büyüklüğü çerçevesinde değerlendirilmelidir.",
+      "ts": "2026-12-24T22:00:57.348813+03:00"
+    },
+    "1716928": {
+      "analysis_points": [
+        "İşlem bedeli açıklanmadı → satın almanın özkaynak veya borç finansmanı ile yapıldığı bilinemiyor, finansal tablolardaki nakit çıkışı incelenmeli",
+        "Grey Beton'un konsolidasyona etkisi belirtilmedi → 2027 dönemi varlık ve ciro artış oranı henüz hesaplanamıyor"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "5464675010eb45e7",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Satın alma bedeli açıklanmadı",
+        "Hedef şirketin ciro ve aktif büyüklüğü belirtilmedi"
+      ],
+      "summary": "Batıçim Batı Anadolu Sanayi ve Ticaret A.Ş.'nin %100 bağlı ortaklığı Batıbeton Sanayi A.Ş., Grey Beton Santralleri İnşaat Sanayi Ticaret A.Ş.'nin paylarının tamamını Rekabet Kurulu izninin ardından devralarak işlemleri tamamlamıştır. Satın alma bedeli ve hedef şirketin finansal büyüklükleri bildirimde yer almamaktadır. Bu işlem konsolide yapıdaki üretim kapasitesini doğrudan etkileyecektir.",
+      "ts": "2026-12-24T22:00:57.348813+03:00"
+    },
+    "1716929": {
+      "analysis_points": [
+        "Tutar belirtilmedi → etki hesaplanamıyor, SPK onaylı ihraç tavanı belgesi incelenmeli"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "7827df2f1470b72d",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tutarı ve vadesi açıklanmadı"
+      ],
+      "summary": "Halk Varlık Kiralama A.Ş. tarafından kira sertifikası ihracına ilişkin yönetim kurulu kararı alınmıştır. Bildirimde ihraç tutarı veya vadelerine ilişkin detay verilmemiştir. Bu durum, şirketin borçlanma tavanı ve finansman operasyonlarının rutin bir adımıdır.",
+      "ts": "2026-12-24T22:00:57.348813+03:00"
     }
   },
-  "updated_at": "2026-12-24T21:01:00.396773+03:00",
+  "updated_at": "2026-12-24T22:00:57.348813+03:00",
   "version": 1
 }
