@@ -6842,8 +6842,50 @@
       ],
       "summary": "Global Yatırım Holding A.Ş., %100 pay sahibi olduğu bağlı ortaklığı Consus Energy Europe B.V.'nin sermayesinin 10.000.000 Euro'ya artırılması işlemine iştirak etme kararı almıştır. Consus Energy Europe B.V., Consus Enerji İşletmeciliği ve Hizmetleri A.Ş.'nin %50,99 pay oranıyla hâkim ortağı konumundadır. Bu sermaye artırımı, grubun enerji sektöründeki iştirak yapısının finansmanı ve sermaye ihtiyacının karşılanması açısından önem taşımaktadır.",
       "ts": "2026-12-24T19:01:06.024437+03:00"
+    },
+    "1716908": {
+      "analysis_points": [
+        "6 adet A321neo uçak finansmanı → 2027 capex bütçesini ve finansal kiralama borçlarını artırır, nakit akışı üzerinde dönemsel yük oluşturur",
+        "Finansman koşulları ve kurumlar henüz belirlenmedi → Teklif toplama süreci sonuçlanana kadar borçlanma maliyeti ve vade yapısı öngörülemiyor"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9dbc1e91934de35d",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Finansman tutarı ve koşulları henüz açıklanmadı, borçlanma maliyeti belirsiz"
+      ],
+      "summary": "Pegasus Hava Taşımacılığı, 2012 Airbus Siparişi kapsamında 2027 yılında teslimi planlanan 6 adet Airbus A321neo uçağın finansmanının sağlanmasına karar vermiştir. Finansman yöntem, koşul ve kurumları teklif toplama yöntemiyle belirlenecek olup gelişmeler finansal raporlarda izlenecektir. Bu karar, şirketin uzun vadeli filo genişleme stratejisi ve capex planlamasının bir parçasıdır.",
+      "ts": "2026-12-24T20:01:01.061008+03:00"
+    },
+    "1716909": {
+      "analysis_points": [
+        "İç yönerge ve komite görev dağılımı güncellendi → Şirketin iç kontrol ve denetim mekanizmalarının etkinliği artırılmaktadır, finansal tablolara doğrudan parasal etkisi yoktur"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "01af362e6f0939ae",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ray Sigorta A.Ş., Sermaye Piyasası Kurulu'nun II-17.1 sayılı Kurumsal Yönetim Tebliği ve ilgili iç sistemler yönetmeliği gereğince Denetimden Sorumlu Komite Yönergesi'nde güncelleme yapmıştır. Yapılan düzenleme komitenin görev, yetki ve komiteler arası işlevsel görev dağılımını yeniden tanımlamaktadır. Bu gelişme kurumsal yönetim ve iç kontrol süreçlerine ilişkin idari bir nitelik taşımaktadır.",
+      "ts": "2026-12-24T20:01:01.061008+03:00"
+    },
+    "1716916": {
+      "analysis_points": [
+        "Yönetici değişikliği yapıldı → Fonun operasyonel ve finansal yapısında doğrudan bir değişiklik yaratmaz, etki nötrdür"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "625723256bb1266f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türkiye Menkul Kıymetleştirme Şirketi Fibabanka (1) Nolu Varlık Finansmanı Fonu'nun içtüzüğünde fon kurulu üyeliğinde değişiklik yapılmıştır. Eski üyeler Sinan Sözer ve Ahmet SAY'ın yerine Ozan DİNÇER getirilmiştir. Bu işlem rutin bir idari ve yönetim düzenlemesidir, şirketin finansal veya operasyonel yapısını doğrudan etkilemez.",
+      "ts": "2026-12-24T20:01:01.061008+03:00"
     }
   },
-  "updated_at": "2026-12-24T19:01:06.024437+03:00",
+  "updated_at": "2026-12-24T20:01:01.061008+03:00",
   "version": 1
 }
