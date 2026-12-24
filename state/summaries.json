@@ -6592,8 +6592,47 @@
       ],
       "summary": "QNB Yatırım Menkul Değerler A.Ş., 24.12.2026 tarihinde Borçlanma Aracı-Yapılandırılmış Borçlanma Aracı İhraç Belgesi hakkında bildirimde bulunmuştur. İlgili belgede ihraç tavanı veya tutarına ilişkin herhangi bir rakamsal detay paylaşılmamıştır. Bu durum, şirketin borçlanma kapasitesinin net olarak ölçülmesini engellemektedir.",
       "ts": "2026-12-24T11:01:07.783608+03:00"
+    },
+    "1716410": {
+      "analysis_points": [
+        "Fitch kredi notu b+ ve görünüm Stabil olarak teyit edildi → Bankanın dış borçlanma maliyetlerinde ani bir değişim beklenmez, mevcut fonlama koşulları sürer"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "4fe08995fb03a040",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Fitch Ratings, Türkiye Finans Katılım Bankası A.Ş.'nin kredi derecelendirme notunu b+ olarak teyit etmiş ve görünümü Stabil olarak belirlemiştir. Bu karar bankanın mevcut borç ödeme kapasitesinin ve risk profilinin korunduğunu göstermektedir. Finansman maliyetleri ve borçlanma koşulları açısından mevcut seviyenin korunduğuna işaret eder.",
+      "ts": "2026-12-24T12:01:00.370782+03:00"
+    },
+    "1716412": {
+      "analysis_points": [
+        "Mehmet Kılıçkaya Yönetim Kurulu Başkanı seçildi → Şirketin stratejik yöneliminde ve karar alma süreçlerinde olası değişiklikler izlenmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "7479425646ee641e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Koray Gayrimenkul Yatırım Ortaklığı A.Ş.'de Orhun Kartal'ın Yönetim Kurulu üyeliği 15.12.2026 tarihi itibarıyla sona ermiştir. Boşalan yönetim kurulu başkanlığına Mehmet Kılıçkaya seçilmiştir. Bu değişiklik kurumsal yönetim ve üst düzey yönetim yapısında rutin bir görev değişimidir.",
+      "ts": "2026-12-24T12:01:00.370782+03:00"
+    },
+    "1716433": {
+      "analysis_points": [
+        "Yatırımcı sunumu yayımlandı → 2026 ilk 9 aylık ciro, borç ve nakit akışı verileri sunumdan incelenmelidir"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "76aeafa5d28edb37",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Enda Enerji Holding A.Ş., 2026 yılı ilk 9 aylık dönemine ilişkin yatırımcı sunumunu internet sitesinde yayımlamıştır. Bu bildirim rutin bir bilgilendirme olup şirketin operasyonel ve finansal detaylarına sunum üzerinden erişilmesini sağlar. Doğrudan kritik veya yeni bir finansal taahhüt içermez.",
+      "ts": "2026-12-24T12:01:00.370782+03:00"
     }
   },
-  "updated_at": "2026-12-24T11:01:07.783608+03:00",
+  "updated_at": "2026-12-24T12:01:00.370782+03:00",
   "version": 1
 }

@@ -675,8 +675,24 @@
         "source": "jcrer_Tat Gıda Sanayi Anonim Şirketi_SPK Bildirim Formu_2026.pdf"
       },
       "ts": "2026-12-23T21:01:01.130792+03:00"
+    },
+    "1716410": {
+      "hash": "4fe08995fb03a040",
+      "info": {
+        "action": "Teyit",
+        "agency": "Fitch",
+        "attachments": [],
+        "current": "b+",
+        "details": [],
+        "entity": "TÜRKİYE FİNANS KATILIM BANKASI A.Ş.",
+        "outlook": "Stabil",
+        "previous": "",
+        "red_flags": [],
+        "source": ""
+      },
+      "ts": "2026-12-24T12:01:00.370782+03:00"
     }
   },
-  "updated_at": "2026-12-24T11:01:07.783608+03:00",
+  "updated_at": "2026-12-24T12:01:00.370782+03:00",
   "version": 1
 }
