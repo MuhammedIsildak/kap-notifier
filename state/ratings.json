@@ -714,8 +714,68 @@
         "source": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ.pdf"
       },
       "ts": "2026-12-24T16:01:20.308194+03:00"
+    },
+    "1716859": {
+      "hash": "538cef21ae44d98d",
+      "info": {
+        "action": "Temerrüt",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328da290077701a2a7ce51eb11af"
+        ],
+        "current": "D (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: D D",
+          "Kısa vadeli ulusal: D (tr) D (tr)"
+        ],
+        "entity": "TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu",
+        "outlook": "Temerrüt",
+        "previous": "CCC (tr)",
+        "red_flags": [],
+        "source": "TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu.pdf"
+      },
+      "ts": "2026-12-24T19:01:06.024437+03:00"
+    },
+    "1716866": {
+      "hash": "c9dbefc17d31249d",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [],
+        "current": "A- (tr)",
+        "details": [],
+        "entity": "BAK AMBALAJ SANAYİ VE TİCARET A.Ş.",
+        "outlook": "—",
+        "previous": "",
+        "red_flags": [],
+        "source": ""
+      },
+      "ts": "2026-12-24T19:01:06.024437+03:00"
+    },
+    "1716889": {
+      "hash": "731f1a92c273e92e",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2a8b4348f2a31"
+        ],
+        "current": "A+ (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "",
+        "red_flags": [
+          "Çeyrek yatırım harcamaları kaynaklı negatif serbest faaliyet nakit akışına (FOCF) rağmen, alınan avansların sağladığı likidite desteğiyle birlikte istikrarlı bir şekilde sürdürülen işletme faaliyetlerinden nakit akışı (CFO) ve faaliyetlerde"
+        ],
+        "source": "JCR-ER Rating Bildirimi (CVKMD).pdf"
+      },
+      "ts": "2026-12-24T19:01:06.024437+03:00"
     }
   },
-  "updated_at": "2026-12-24T18:01:17.407722+03:00",
+  "updated_at": "2026-12-24T19:01:06.024437+03:00",
   "version": 1
 }
