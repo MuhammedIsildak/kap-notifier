@@ -1,21 +1,5 @@
 {
   "items": {
-    "1709725": {
-      "analysis_points": [
-        "Yıllık yaklaşık 400 milyon TL beklenen yükleme tutarı → Şirketin yıllık işlem hacmi ve komisyon gelirlerine doğrudan katkı sağlar",
-        "2.500 kart kapasitesi ve değişken yükleme koşulları → Fiili nakit akışı ve gelir gerçekleşmeleri kart kullanım sıklığına bağlı olarak izlenmelidir"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "2c4374515ce6cebc",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Gerçekleşecek tutarın kart yüklemelerine bağlı olarak değişebileceği belirtilmiştir"
-      ],
-      "summary": "Metropal Kurumsal Hizmetler A.Ş., Türkiye'nin önde gelen bir şirketiyle 2.500 kartı kapsayan kurumsal kart hizmeti sözleşmesi imzalamıştır. Yapılan açıklamaya göre sözleşme kapsamında kartlara yapılacak yüklemelerin yıllık toplam tutarının yaklaşık 400 milyon TL olması beklenmektedir. Gerçekleşecek tutarın kartlara yapılacak yüklemelere bağlı olarak değişebileceği belirtilmiştir.",
-      "ts": "2026-12-10T12:01:00.403095+03:00"
-    },
     "1709831": {
       "analysis_points": [
         "Kekliktepe projesindeki tüm villa ve teknik alanlar için Yapı Kullanma İzin Belgesi alındı → Projede inşaat riski kalmadı, teslimat ve tapu devirleri başlayarak şirketin nakit akışını hızlandırır",
@@ -6631,8 +6615,64 @@
       "red_flags": [],
       "summary": "Enda Enerji Holding A.Ş., 2026 yılı ilk 9 aylık dönemine ilişkin yatırımcı sunumunu internet sitesinde yayımlamıştır. Bu bildirim rutin bir bilgilendirme olup şirketin operasyonel ve finansal detaylarına sunum üzerinden erişilmesini sağlar. Doğrudan kritik veya yeni bir finansal taahhüt içermez.",
       "ts": "2026-12-24T12:01:00.370782+03:00"
+    },
+    "1716490": {
+      "analysis_points": [
+        "Gana'da madencilik faaliyeti için yeni şirket kuruldu → Sermaye taahhüdü ve yatırım bütçesi (capex) tutarı açıklanmadı, ana ortaklığın nakit çıkışı ve likidite pozisyonu kontrol edilmeli",
+        "Faaliyet alanı madencilik → Yurtdışı operasyonların yasal, operasyonel ve döviz kuru riskleri 2027 bilançosunda konsolidasyon süreçleriyle izlenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "c0b84f23785b4163",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş.'nin bağlı ortaklığı Vişne Chem İthalat İhracat Sanayi ve Ticaret A.Ş., Gana'da madencilik faaliyetlerinde bulunmak üzere yeni bir şirket kuruluşuna karar verdi. Bu adım, şirketin uluslararası pazarlara açılması ve operasyonel coğrafyasını çeşitlendirmesi bakımından stratejik bir yatırım hamlesidir. Kuruluş sermayesi veya yatırım tutarı belgede belirtilmemiştir.",
+      "ts": "2026-12-24T14:01:00.604163+03:00"
+    },
+    "1716509": {
+      "analysis_points": [
+        "Proje inşaat alanı 1.930 m², arsa 850 m² → Kat mülkiyeti tamamlandı, ticari kiralama veya satış gelirleri realizasyon aşamasına girdi",
+        "Proje büyüklüğü ve portföy içindeki payı açıklanmadı → Şirketin net aktif değerine (NAD) ve 2027 gelirlerine olası katkısı hesaplanamıyor, değerleme raporu incelenmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "68145ec8be6ce61c",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ata Gayrimenkul Yatırım Ortaklığı A.Ş., Kilis'te yer alan 850 m² arsa üzerindeki 1.930 m² inşaat alanına sahip Kilis Ata Corner projesinin kat mülkiyetine geçiş işlemlerini tamamladı. Projenin hukuki ve idari süreçlerinin tamamlanması, portföydeki varlıkların ticari ve operasyonel kullanıma hazır hale gelmesi açısından önem taşımaktadır. Finansal veya nakit akışı etkisine dair detaylı tutar belgede yer almamaktadır.",
+      "ts": "2026-12-24T14:01:00.604163+03:00"
+    },
+    "1716510": {
+      "analysis_points": [
+        "SPK ihraç belgesi onayı alındı → İhracın toplam tavan tutarı, faiz oranları ve vade yapısı açıklanmadı, SPK bülteni veya ihraç belgesi detayından kontrol edilmeli",
+        "Faktoring şirketi borçlanma yapısı → Sağlanacak fonların maliyeti, şirketin net faiz marjını ve borç servis oranlarını (DSCR) doğrudan etkileyecektir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "7d4ad74b299c8267",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kent Finans Faktoring A.Ş., Sermaye Piyasası Kurulu (SPK) onaylı ihraç belgesini aldı. Alınan bu ihraç tavanı onayı, şirketin borçlanma araçları piyasasından fon temin etme kapasitesini artırarak likidite yönetimine esneklik sağlamaktadır. Belgede ihraç tavanı tutarı ve vadesine ilişkin detaylar yer almamaktadır.",
+      "ts": "2026-12-24T14:01:00.604163+03:00"
+    },
+    "1716515": {
+      "analysis_points": [
+        "Genel kurul toplantı sonucu yayımlandı → Toplantıda alınan kâr dağıtımı veya sermaye artırımı kararları varsa finansal tablolar ve dipnotları üzerinden teyit edilmeli",
+        "Rutin idari işlem → Şirketin kredi veya borç servisi kapasitesine doğrudan bir etkisi bulunmuyor"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "6ac1666e76b740c6",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Trend Gayrimenkul Yatırım Ortaklığı A.Ş., 2025 hesap dönemine ilişkin Olağan Genel Kurul toplantı sonucunu açıkladı. Bildirim rutin bir kurumsal yönetim prosedürü olup şirketin mali yapısını veya operasyonel akışını doğrudan değiştiren maddi bir unsur içermemektedir. Genel kurul tutanakları ve gündem maddeleri standart idari işlemler kapsamındadır.",
+      "ts": "2026-12-24T14:01:00.604163+03:00"
     }
   },
-  "updated_at": "2026-12-24T12:01:00.370782+03:00",
+  "updated_at": "2026-12-24T14:01:00.604163+03:00",
   "version": 1
 }
