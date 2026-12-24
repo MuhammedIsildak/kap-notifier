@@ -6671,8 +6671,93 @@
       "red_flags": [],
       "summary": "Trend Gayrimenkul Yatırım Ortaklığı A.Ş., 2025 hesap dönemine ilişkin Olağan Genel Kurul toplantı sonucunu açıkladı. Bildirim rutin bir kurumsal yönetim prosedürü olup şirketin mali yapısını veya operasyonel akışını doğrudan değiştiren maddi bir unsur içermemektedir. Genel kurul tutanakları ve gündem maddeleri standart idari işlemler kapsamındadır.",
       "ts": "2026-12-24T14:01:00.604163+03:00"
+    },
+    "1716528": {
+      "analysis_points": [
+        "Başvuru tarihi 24.12.2026 → Finansal kuruluşların başvuruyu kabul süreci ve borç yapılandırma şartları takip edilmelidir",
+        "Amaç vadelerin nakit akışıyla uyumlu hale getirilmesi → Mevcut kısa vadeli borçların uzun vadeye yayılması durumunda faiz maliyeti ve finansal giderler yeniden hesaplanmalıdır",
+        "Mali yapı ve nakit akışı uyumsuzluğu → Şirketin operasyonel kârlılığının borç servisini karşılama oranı incelenmelidir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "356c2aec9a97f7cd",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Bankalara Finansal Yeniden Yapılandırma başvurusu yapılması likidite sıkışıklığına işaret eder",
+        "Kısa vadeli borçların vade yapısının faaliyet nakit akışıyla uyuşmaması finansal risk oluşturur"
+      ],
+      "summary": "Durukan Şekerleme Sanayi ve Ticaret A.Ş., bankalar nezdindeki kredilerinin geri ödeme vadelerini faaliyet nakit akışıyla uyumlu hale getirmek amacıyla 24.12.2026 tarihinde Finansal Yeniden Yapılandırma başvurusu yapmıştır. Bu adım, kısa vadeli borç yükünün şirketin mevcut likiditesi üzerinde baskı yarattığını ve borç servis kapasitesinin zorlandığını göstermektedir.",
+      "ts": "2026-12-24T15:01:02.856255+03:00"
+    },
+    "1716530": {
+      "analysis_points": [
+        "Geçici mühlet 29.12.2026'dan itibaren 2 ay uzatıldı → Mart 2027 sonuna kadar haciz baskısı kalktı ancak ticari itibar riskleri izlenmelidir",
+        "Borç yapılandırma ve faaliyetlerin devamlılığı süreci mahkeme gözetiminde yürütülüyor → Kesin mühlet kararı çıkıp çıkmayacağı takip edilmelidir",
+        "Şirket borçların yeniden yapılandırıldığını belirtiyor → Yapılandırma protokolünün ana para ve faiz vade yapısına etkisi mali tablolardan incelenmelidir"
+      ],
+      "category": "Konkordato",
+      "has_document": true,
+      "hash": "35a8d05f2dc11348",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Geçici mühlet süresinin uzatılması finansal sıkıntıların devam ettiğini gösterir",
+        "Borçların ödenmesinde yasal koruma kalkanına bağımlılık sürmektedir"
+      ],
+      "summary": "Uşak Seramik Sanayi A.Ş. hakkında yürütülen konkordato sürecinde, Banaz 2. Asliye Hukuk Mahkemesi tarafından 29.12.2026 tarihinden itibaren geçerli olmak üzere geçici mühlet süresi 2 ay daha uzatılmıştır. Şirket bu süreçte ticari faaliyetlerini sürdürmeyi ve borçlarını yeniden yapılandırmayı hedeflemektedir. Bu durum, şirketin nakit akışındaki sıkışıklığın ve borç servis sorunlarının devam ettiğini göstermektedir.",
+      "ts": "2026-12-24T15:01:02.856255+03:00"
+    },
+    "1716538": {
+      "analysis_points": [
+        "Toplantı tarihi 24.12.2026 → Esas sözleşme tadil metni ve yeni sermaye tutarı genel kurul tutanağından incelenmelidir",
+        "Gündem maddesi sermaye artırımı → Artırılacak nominal tutar bankanın sermaye yeterlilik rasyosuna doğrudan katkı sağlayacaktır",
+        "Olağanüstü genel kurul yapıldı → Kararların tescil ve ilan süreçleri takip edilmelidir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "4149664a105f4f08",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "D Yatırım Bankası A.Ş., 24.12.2026 tarihinde Olağanüstü Genel Kurul Toplantısı gerçekleştirmiştir. Toplantıda şirket sermayesinin artırılması ve esas sözleşmenin 'Sermaye' başlıklı 6. maddesinin tadil edilmesi görüşülmüştür. Bu durum bankanın sermaye yapısını güçlendirme veya regülasyon uyum adımlarına işaret etmektedir.",
+      "ts": "2026-12-24T15:01:02.856255+03:00"
+    },
+    "1716539": {
+      "analysis_points": [
+        "Yönetim kurulu borçlanma aracı ihracı kararı aldı → İhracın gerçekleşme tarihi ve nominal tutarı beklenmelidir",
+        "Tutar ve vade bilgisi verilmedi → Şirketin kısa vadeli nakit açığı veya refinansman ihtiyacının boyutu belirsizdir",
+        "Sermaye piyasası araçlarıyla borçlanma → Şirketin bilanço kaldıraç oranına ve finansman giderlerine etkisi ihraç sonrasında görülecektir"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "834a8b916253769c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tutarı ve vadesi açıklanmamıştır"
+      ],
+      "summary": "Türker Proje Gayrimenkul ve Yatırım Geliştirme A.Ş., borçlanma aracı ihracına ilişkin yönetim kurulu kararı almıştır. Bu karar, şirketin sermaye piyasalarından borçlanma yoluyla finansman temin etme niyetini ortaya koymaktadır. İhracın tutarı, vade yapısı ve koşulları hakkında bilgi verilmemiştir.",
+      "ts": "2026-12-24T15:01:02.856255+03:00"
+    },
+    "1716541": {
+      "analysis_points": [
+        "SPK'ya borçlanma aracı tavanı başvurusu yapıldı → Onaylanan ihraç limitinin büyüklüğü şirketin borçlanma kapasitesini belirleyecektir",
+        "Tutar açıklanmadı → SPK bülteninde ilan edilecek limit ve faiz oranları takip edilmelidir",
+        "Borçlanma aracı ihraç edilerek fon sağlanması planlanıyor → Mevcut finansal borçların maliyeti ile ihraç maliyeti karşılaştırılmalıdır"
+      ],
+      "category": "Finansman",
+      "has_document": false,
+      "hash": "4718aa755e28b865",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İhraç tavanı başvuru tutarı KAP özetinde belirtilmemiştir"
+      ],
+      "summary": "Ofis Yem Gıda Sanayi Ticaret A.Ş., borçlanma aracı ihracı tavanı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapmıştır. Bu başvuru, şirketin ilerleyen dönemde borçlanma araçları yoluyla finansman sağlama esnekliği elde etmesini amaçlamaktadır. İşlemin tutarı ve onay durumu henüz netleşmemiştir.",
+      "ts": "2026-12-24T15:01:02.856255+03:00"
     }
   },
-  "updated_at": "2026-12-24T14:01:00.604163+03:00",
+  "updated_at": "2026-12-24T15:01:02.856255+03:00",
   "version": 1
 }
