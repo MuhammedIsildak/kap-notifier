@@ -1,59 +1,5 @@
 {
   "items": {
-    "1710518": {
-      "analysis_points": [
-        "İkinci toplantı tarihi 08.01.2027 → Finansal tabloların onayı ve kâr dağıtım kararları bu tarihe ertelendi"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "01132c2c839bc992",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yetersiz nisap nedeniyle genel kurul ertelendi"
-      ],
-      "summary": "Merko Gıda'nın 01.07.2025-30.06.2026 özel hesap dönemine ilişkin Olağan Genel Kurul Toplantısı gerekli nisabın sağlanamaması nedeniyle ertelenmiştir. İkinci toplantı 08.01.2027 tarihinde asgari toplantı nisabı aranmaksızın gerçekleştirilecektir. Bu durum, finansal tabloların onayı, kâr payı dağıtımı ve yönetim kurulu ibrazı gibi olağan genel kurul gündem maddelerinin karara bağlanmasını ertelemektedir.",
-      "ts": "2026-12-11T17:00:55.483347+03:00"
-    },
-    "1710530": {
-      "analysis_points": [
-        "Zorlu Enerji çıkarılmış sermayesi 5.000.000.000 TL, kayıtlı sermaye tavanı 6.000.000.000 TL → Birleşme sonrası konsolide borç ve varlık yapı değişiklikleri finansal tablolarda izlenmeli"
-      ],
-      "category": "M&A",
-      "has_document": true,
-      "hash": "6df35402d8a89833",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Zorlu Enerji, Zorlu Yenilenebilir Enerji A.Ş.'yi payların %100'üne sahip olması dolayısıyla kolaylaştırılmış usulde birleşme yöntemiyle devralmak üzere taslak birleşme sözleşmesi akdetmiştir. Devralan şirketin çıkarılmış sermayesi 5.000.000.000 TL olup, payları Borsa İstanbul Yıldız Pazar'da ZOREN koduyla işlem görmektedir. Bu birleşme, grup içi enerji varlıklarının konsolide edilerek operasyonel ve finansal yapının sadeleştirilmesini hedeflemektedir.",
-      "ts": "2026-12-11T17:00:55.483347+03:00"
-    },
-    "1710532": {
-      "analysis_points": [
-        "İhale 21.12.2026 tarihinde yapılacak → 1. oturum teklifleri ve katılım düzeyi izlenmeli"
-      ],
-      "category": "Yatırım",
-      "has_document": true,
-      "hash": "511f92a6cc975c59",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Emlak Konut GYO, Muğla Bodrum Turgutreis Arsa Satışı Karşılığı Gelir Paylaşımı İşi ihalesinin 1. oturumunun 21.12.2026 tarihinde yapılacağını duyurmuştur. Bu ihale, şirketin gelecekteki arsa portföyü gelirleri ve yeni proje geliştirme faaliyetleri açısından önem taşımaktadır. İhale sonucunda elde edilecek hasılat paylaşımı taahhütleri şirketin orta vadeli operasyonel performansını etkileyecektir.",
-      "ts": "2026-12-11T17:00:55.483347+03:00"
-    },
-    "1710569": {
-      "analysis_points": [
-        "Üst düzey atamalar gerçekleşti → Operasyonel süreçlerdeki olası stratejik değişimler dönemsel faaliyet raporlarından izlenmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "0424c0c33c3254ad",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. yönetim kurulu kararıyla Yusuf Kayhan Üretim ve Planlama Direktörlüğüne, Barış Sürel ise Satış Pazarlama Direktörlüğüne atanmıştır. Bu atamalar rutin şirket içi üst düzey unvan ve organizasyon güncellemeleridir. Şirketin doğrudan finansal yapısını veya borç profilini etkileyecek bir nitelik taşımamaktadır.",
-      "ts": "2026-12-11T17:00:55.483347+03:00"
-    },
     "1710605": {
       "analysis_points": [
         "Sözleşme tutarı 736.300 USD ve ödeme peşin → Döviz cinsi kısa vadeli likiditeye anında nakit girişi sağlar"
@@ -6804,8 +6750,114 @@
       "red_flags": [],
       "summary": "Yusuf Uçurum, Bossa Ticaret ve Sanayi İşletmeleri T.A.Ş.'ye ait 25.000.000 adet payın Oğuz Tekstil Sanayi ve Ticaret A.Ş.'ye borsa dışı virmanla satışı için 11.08.2026 tarihinde Sermaye Piyasası Kurulu'na yaptığı başvuru geri çekti ve başvuru işlemden kaldırıldı. Bu durum pay devir sürecinin iptal edildiğini gösterir ve şirketin ortaklık yapısında kısa vadeli bir değişiklik yaratmaz.",
       "ts": "2026-12-25T16:01:02.409714+03:00"
+    },
+    "1717323": {
+      "analysis_points": [
+        "Kullanılmayan rüçhan hakkı bakiye kayıtları paylaşıldı → Şirketin sermaye artırımı tamamlama süreci izlenmeli",
+        "Net nakit girişi veya fon tutarı raporda yer almıyor → İlgili fonların şirket özkaynaklarına katkısı finansal tablolardan takip edilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "60e99c4d8e4016e2",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bursa Çimento Fabrikası A.Ş.'nin sermaye artırımı işlemlerine ilişkin kullanılmayan rüçhan hakkı tutarına dair yatırımcı bakiye raporu yayımlanmıştır. Bildirimde yer alan teknik bakiye kayıtları rutin bir sermaye piyasası operasyonunun parçasıdır.",
+      "ts": "2026-12-25T17:00:58.031871+03:00"
+    },
+    "1717326": {
+      "analysis_points": [
+        "İhale 2. oturum tarihi 30.12.2026 → Nihai teklifler ve beklenen hasılat paylaşımı rakamları takip edilmeli",
+        "Tutar açıklanmadı → İhale sonuçlandığında şirket payına düşen asgari şirket kar toplamı ve arsa satışı karşılığı gelirler incelenmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "701b55086c963dcd",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut Gayrimenkul Yatırım Ortaklığı A.Ş., Vandenizi Turizm Tekstil Kültür Tarım Madencilik Tic. Ve San. Yat. A.Ş. ile işbirliği protokolü çerçevesinde yürütülen Van Edremit Eminpaşa Arsa Satışı Karşılığı Gelir Paylaşımı İşi ihalesinin 2. oturumunun 30.12.2026 tarihinde yapılacağını açıkladı. İlk oturumu 23.12.2026'da gerçekleştirilen ihalenin ikinci aşaması, şirketin arsa satışı karşılığı gelir paylaşımı portföyüne yeni bir proje eklemesi açısından önem taşımaktadır.",
+      "ts": "2026-12-25T17:00:58.031871+03:00"
+    },
+    "1717327": {
+      "analysis_points": [
+        "Teminat mektubu tutarı 32.000.000 Euro → Şirketin döviz açık pozisyonu ve gayri nakdi kredi limitleri gözden geçirilmeli",
+        "Katkı payı ödeme yükümlülüğü yerine getirildi → Proje capex planı ve yatırımın geri dönüş süresi netleştirilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "e960577c0214da79",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "32.000.000 Euro tutarındaki teminat mektubu şirketin likidite ve kredi limitlerini doğrudan etkiler"
+      ],
+      "summary": "Metgün Enerji Yatırımları A.Ş., R26-Sivas RES yarışması kapsamında katkı payı yükümlülüğünü yerine getirerek 32.000.000 Euro tutarındaki teminat mektubunu T.C. Enerji ve Tabii Kaynaklar Bakanlığı'na sunmuştur. Bu gelişme, projenin taahhüt sürecinde bağlayıcı bir adımın tamamlandığını ve şirket için önemli bir nakit çıkışı veya kredi limit kullanımını işaret etmektedir. Yatırımın finansman yapısı ve nakit akışı üzerindeki etkileri yakından izlenmelidir.",
+      "ts": "2026-12-25T17:00:58.031871+03:00"
+    },
+    "1717332": {
+      "analysis_points": [
+        "75.000.000 adet payın devir başvurusu geri çekildi → ortaklık yapısı ve pay dağılımı 11.08.2026 öncesindeki haliyle kalır",
+        "İşlemden kaldırılma tarihi 25.12.2026 → grup içi pay geçişine ilişkin stratejik plan askıya alındı veya iptal edildi"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "c105f63db55245f3",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İsrafil Uçurum, Bossa Ticaret ve Sanayi İşletmeleri T.A.Ş.'ye ait 75.000.000 adet payın Oğuz Tekstil Sanayi ve Ticaret A.Ş.'ye borsa dışı virman yoluyla satılması için 11.08.2026 tarihinde yaptığı SPK başvurusunu geri çektiğini bildirdi. Başvuru işlemden kaldırıldı ve pay devri süreci sonlandırıldı. Bu durum şirketin ortaklık yapısında yakın vadede beklenen bir değişimin gerçekleşmeyeceğini gösteriyor.",
+      "ts": "2026-12-25T17:00:58.031871+03:00"
+    },
+    "1717339": {
+      "analysis_points": [
+        "İlk teslimatlar 31.12.2026'ya kadar yapılacak → 2026 yıl sonu finansal tablolarında hasılat ve tahsilat gerçekleşmeleri izlenmeli",
+        "Açılış 2027 Ocak ayına ertelendi → Tesisin operasyonel gelir elde etme başlangıç tarihi 2027 ilk çeyreğine kaydı"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "2068b55634e98adb",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "İşletme testlerinin uzaması nedeniyle açılış 2027 Ocak ayına ertelendi"
+      ],
+      "summary": "Sur Tatil Evleri Gayrimenkul Yatırım Ortaklığı A.Ş., 45.170 metre kare arsa üzerinde inşa edilen Antalya Projesi'nin ilk etabında 15.696 adet devremülk ve sosyal alanların inşaatının tamamlandığını bildirdi. İşletme testlerinin öngörülenden uzun sürmesi nedeniyle ilk etap açılışı 2027 Ocak ayına ertelenirken, ilk teslimatların 31.12.2026 tarihine kadar yapılacağı açıklandı. Bu durum, projenin nakit akışı yaratma ve ciroya yansıma takviminde kısa süreli bir kaymaya işaret etmektedir.",
+      "ts": "2026-12-25T17:00:58.031871+03:00"
+    },
+    "1717341": {
+      "analysis_points": [
+        "UFRS net karı 325.636.452 TL, VUK geçmiş yıllar zararı 67.956.877,55 TL → yasal kayıtlardaki kısıtlar sebebiyle 2025 yılında temettü ödenmeyecek",
+        "Yönetim kurulu başkanına aylık net 150.000 TL, diğer 4 üyeye aylık net 75.000 TL huzur hakkı kararlaştırıldı → yıllık toplam huzur hakkı maliyeti nakit akışına yansıtılacak",
+        "2026 dönemi bağımsız denetimi için Ulusal Bağımsız Denetim ve Yeminli Mali Müşavirlik A.Ş. seçildi → denetim süreçleri bu kurum yürütecek"
+      ],
+      "category": "Genel Kurul / Temettü",
+      "has_document": true,
+      "hash": "e22a2ea5eb83f64a",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "VUK tablolarında 67.956.877,55 TL geçmiş yıllar zararı bulunuyor",
+        "UFRS'de 325.636.452 TL kar olmasına rağmen VUK geçmiş yıl zararları nedeniyle temettü dağıtılmıyor"
+      ],
+      "summary": "Avrupa Yatırım Holding A.Ş., 25.12.2026 tarihli 2025 yılı Olağan Genel Kurul toplantısında UFRS tablolarına göre 325.636.452 TL net dönem karı elde edildiğini, yasal kayıtlarda ise 35.504.610,24 TL net dönem karı yazıldığını açıkladı. VUK tablolarında 67.956.877,55 TL geçmiş yıllar zararı bulunması ve sermaye düzeltmesi olumlu farklarının sermayenin korunması amacıyla dağıtıma konu edilmemesi nedeniyle kar dağıtımı yapılmamasına oy birliğiyle karar verildi. Ayrıca yönetim kurulu üyeliklerinde değişiklikler yapılarak bağımsız üyelere aylık net 75.000 TL, Yönetim Kurulu Başkanına 150.000 TL ve diğer üyelere 75.000 TL huzur hakkı kararlaştırıldı.",
+      "ts": "2026-12-25T17:00:58.031871+03:00"
+    },
+    "1717366": {
+      "analysis_points": [
+        "İşlem tutarı 1.000.008 TL → Şirket için finansal büyüklük olarak sınırlı etkiye sahip",
+        "Pay oranı %11,1015'e ulaştı → Ana ortağın ortaklık yapısındaki ağırlığı ve desteği teyit edildi"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "f308adcac26fd9e0",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "GÜRİŞ İnşaat ve Mühendislik A.Ş., Mogan Enerji Yatırım Holding A.Ş. payları ile ilgili olarak 25.12.2026 tarihinde 7,02 TL ortalama fiyattan 142.512 TL nominal tutarlı pay alımı gerçekleştirmiştir. Bu işlem sonucunda GÜRİŞ İnşaat ve Mühendislik A.Ş.'nin Mogan Enerji sermayesindeki payı %11,1015'e ulaşmıştır.",
+      "ts": "2026-12-25T17:00:58.031871+03:00"
     }
   },
-  "updated_at": "2026-12-25T16:01:02.409714+03:00",
+  "updated_at": "2026-12-25T17:00:58.031871+03:00",
   "version": 1
 }
