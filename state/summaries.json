@@ -1,18 +1,5 @@
 {
   "items": {
-    "1710605": {
-      "analysis_points": [
-        "Sözleşme tutarı 736.300 USD ve ödeme peşin → Döviz cinsi kısa vadeli likiditeye anında nakit girişi sağlar"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "d1bc53b5da4bddc1",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "DCT Trading Dış Ticaret A.Ş., bir yurt içi alıcı ile 736.300 USD tutarında Kazak menşeli pamuk satış sözleşmesi imzalamıştır. Sözleşme kapsamında ürünler hemen teslim edilecek ve ödemesi peşinen tahsil edilecektir. Bu işlem şirketin kısa vadeli nakit akışına döviz bazlı doğrudan katkı sağlayacaktır.",
-      "ts": "2026-12-11T18:00:59.407226+03:00"
-    },
     "1710647": {
       "analysis_points": [
         "Tasfiye süreci kesinleşti → İştirakin varlıklarının nakde dönüşümü ve ana ortaklık bilançosuna etkisi izlenmeli",
@@ -6925,8 +6912,203 @@
       "red_flags": [],
       "summary": "Mia Teknoloji'nin 'MİA Kampüs360' Ar-Ge ve yazılım projesi 25.12.2026 tarihinde Gazi Üniversitesi Teknopark Yönetimi tarafından onaylanmıştır. Projenin 3 ay içinde tamamlanması ve uluslararası pazarlarda ticarileştirilmesi hedeflenmektedir. Bu gelişme şirketin ürün portföyünü genişletme ve teknolojik altyapısını güçlendirme stratejisinin bir parçasıdır.",
       "ts": "2026-12-25T18:00:58.565057+03:00"
+    },
+    "1717426": {
+      "analysis_points": [
+        "Nakit çıkış tutarı 8.825.000 TL → İş Yatırım'ın kısa vadeli likiditesinden düşülür",
+        "İştirak sermayesi 64.350.000 TL'ye çıkıyor → İş Yatırım'ın finansal duran varlıklar kalemi güncellenir"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "3b1797eca4028b04",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İş Yatırım Menkul Değerler A.Ş., %41,14 oranında paya sahip olduğu ElüsMarket Ürün Piyasası Aracı Kurumu A.Ş.'nin 42.900.000 TL olan ödenmiş sermayesinin nakden 64.350.000 TL'ye çıkarılması kapsamında rüçhan hakkını kullanarak 8.825.000 TL nakdi iştirakte bulunma kararı almıştır. Bu işlem iştirakin sermaye yapısını güçlendirmeyi hedefler.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717433": {
+      "analysis_points": [
+        "Nakdi taahhüt tutarı 793.775,43 TL → ana ortaklığın nakit pozisyonuna etkisi sınırlıdır",
+        "İç kaynaklardan karşılanan 55.206.224,57 TL → bağlı ortaklık özkaynak yapısını güçlendirir ancak konsolide bilanço üzerinde nakit yaratmaz"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "9ea1259d3c9628e6",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kardemir Çelik Sanayi A.Ş., bağlı ortaklığı Kardemir Dış Ticaret A.Ş.'nin 5.000.000,00 TL olan ödenmiş sermayesini toplam 56.000.000,00 TL artırarak 61.000.000,00 TL'ye çıkarma kararı almıştır. Bu artışın 793.775,43 TL'lik kısmı nakden, 55.206.224,57 TL'lik kısmı ise iç kaynaklardan karşılanacaktır. Ana ortaklık %100 pay sahipliği oranını koruyacak olup, nakdi taahhüt tescil öncesi ödenecektir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717434": {
+      "analysis_points": [
+        "4054 sayılı Kanun'un 4'üncü maddesi ihlal iddiası → Soruşturma sonucunda olası idari para cezası riski bulunmaktadır",
+        "Soruşturma henüz başlangıç aşamasında → Şirketin yasal süreç boyunca maruz kalabileceği operasyonel ve hukuki riskler izlenmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "c5035be530d0c968",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Rekabet Kurulu soruşturması açılması",
+        "Sektör genelinde 27 şirketi kapsayan inceleme"
+      ],
+      "summary": "Baydöner Restoranları A.Ş.'nin de dahil olduğu gıda ve içecek sektöründeki franchising sistemine sahip 27 zincir şirket hakkında Rekabet Kurulu tarafından 4054 sayılı Kanun'un 4'üncü maddesinin ihlal edilip edilmediğinin tespitine yönelik soruşturma açılmıştır. Soruşturma süreci şirket faaliyetleri açısından yasal risk barındırmaktadır.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717437": {
+      "analysis_points": [
+        "Yıllık 30.000 ton ANFO üretim ve 1.230 ton depolama kapasitesi onaylandı → Şirketin üretim kapasitesinde ve ölçeğinde artış sağlayacaktır",
+        "Yatırımın toplam maliyeti ve finansman kaynağı belgede yer almadı → Yatırım harcamalarının (capex) nakit akışına etkisi takip edilmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "4b2b21376d4d6321",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Kapeks Kimya Sanayi A.Ş., Manisa Köprübaşı'ndaki ANFO Üretim ve Patlayıcı Madde Depolama Tesisi Projesi kapsamında yıllık 30.000 ton üretim ve 1.230 ton depolama kapasitesi için Manisa Valiliği'nden ÇED Olumlu kararı almıştır. Projenin hayata geçmesi için yasal izin süreçleri devam etmektedir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717441": {
+      "analysis_points": [
+        "Merkez adres değişikliği yapıldı → operasyonel maliyetlere etkisi açıklanmadı, finansal tablolar izlenmeli"
+      ],
+      "category": "Diğer",
+      "has_document": false,
+      "hash": "ab38999874295e0b",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Bayrak Ebt Taban Sanayi ve Ticaret A.Ş. merkez adres değişikliği ve taşınma işlemlerine ilişkin bilgilendirme yapmıştır. İdari nitelikteki bu işlem, şirketin varlık yapısını, borçluluğunu veya kârlılığını doğrudan etkilememektedir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717443": {
+      "analysis_points": [
+        "Belge metni yok, tutar ve detay açıklanmadı → etki hesaplanamıyor, KAP ekine bakılmalı"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": false,
+      "hash": "240c8698665bc160",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ford Otomotiv Sanayi A.Ş. tarafından üst düzey yönetici değişikliğine ilişkin özel durum açıklaması yapılmış olup, belgede metin bulunmamaktadır. Bilgi eksikliği nedeniyle finansal etki hesaplanamamaktadır.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717448": {
+      "analysis_points": [
+        "Ayrılış kendi isteğiyle gerçekleşti → yönetim istikrarsızlığı veya kriz sinyali barındırmıyor"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "286c506e3f76dfe4",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Aygaz A.Ş.'de Genel Müdür Yardımcısı (Teknik ve Yatırımlar) Ayşe Abamor Bilgin 31 Aralık 2026 itibarıyla kendi isteğiyle ayrılacak olup, yerine 1 Ocak 2027 itibarıyla Gökhan Burak Gürbüz (Teknik, Üretim ve Yatırımlar) ve Elifcan Yazgan (Pazarlama, İş Geliştirme ve Yapay Zeka) atanmıştır. Rutin üst düzey yönetici ataması olup şirketin borç yapısı veya nakit akışını doğrudan etkilememektedir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717452": {
+      "analysis_points": [
+        "Cey Savunma'nın tasfiyesi → SDT Uzay'ın konsolide finansalları üzerindeki payı ve olası iştirak zararları incelenmelidir",
+        "Tasfiye sürecine ilişkin finansal etki tutarı belgede belirtilmedi → KAP ekindeki tasfiye bilançosu kontrol edilmelidir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "51701c2f65cb5aeb",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "SDT Uzay ve Savunma Teknolojileri A.Ş., Cey Savunma ve Simülasyon Sistemleri Sanayi ve Ticaret Anonim Şirketi'nin tasfiyesine ilişkin bildirimde bulunmuştur. Belge metninde güncelleme veya düzeltme yapılmadığı belirtilmiştir. Şirketin ana faaliyetleri ve finansal yapısı üzerindeki olası etkiler tasfiye sürecine bağlıdır.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717460": {
+      "analysis_points": [
+        "Satın alma için ön görüşmeler ve due diligence başlatıldı → İşlem bedeli ve finansman yöntemi henüz açıklanmadı, borçlanma ihtiyacı yaratabilir",
+        "Hedef şirketin pazar payı yüksek → Satın almanın Efor Yatırım'ın ciro ve kârlılık yapısına olası katkısı due diligence sonrasında netleşecektir"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "cdecfe7c66325dc8",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Efor Yatırım Sanayi Ticaret A.Ş., Türkiye içecek pazarında lider konumda bulunan uluslararası bir gruba ait markanın satın alınması için ön görüşmelere başlamış, gizlilik sözleşmesi imzalamış ve due diligence sürecini başlatmıştır. İşlem, şirketin portföyünü büyütebilecek büyük ölçekli bir stratejik hamle niteliğindedir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717462": {
+      "analysis_points": [
+        "Atama grup şirketi içinde gerçekleşti → ana şirketin operasyonel maliyetlerinde veya stratejisinde doğrudan nakdi bir değişiklik yaratmaz"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "ff3205a53b3c8c03",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Telekomünikasyon A.Ş.'de Pazarlama ve Müşteri Deneyimi Genel Müdür Yardımcısı Zeynep Özden, grup şirketi Türk Telekom International Genel Müdürü olarak atanmıştır. Bu organizasyonel atama, şirketin ana operasyonel finansal yapısını ve kredi profilini doğrudan etkileyecek nitelikte değildir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717471": {
+      "analysis_points": [
+        "Ödemesi yapılamayan finansman bonosunun tutarı belgede belirtilmedi → Şirketin kısa vadeli borç servisi kapasitesi ve nakit pozisyonu acilen incelenmelidir",
+        "Bononun ödenememesi → Diğer borç verenler nezdinde çapraz temerrüt (cross-default) riskini tetikleyebilir"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "e3fcc273592530cb",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Finansman bonosu ödemesinin gerçekleştirilememesi",
+        "Likidite sıkıntısı ve temerrüt riski"
+      ],
+      "summary": "Bulls Girişim Sermayesi Yatırım Ortaklığı A.Ş., portföyünde bulunan finansman bonosunun ödemesinin gerçekleştirilemediğini açıklamıştır. Bu durum şirket için likidite sıkışıklığına ve temerrüt riskine işaret etmektedir. Kredi profilini doğrudan olumsuz etkileyen kritik bir gelişmedir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717472": {
+      "analysis_points": [
+        "Yönetim kurulu başkanlığına Ahmet Kerem EREN seçilmiştir → imza sirküleri yenilenecektir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "232e88f4ea6828b1",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Z Gayrimenkul Yatırım Ortaklığı A.Ş., 24.12.2026 tarihli genel kurul sonrasında yönetim kurulu görev dağılımını yapmış ve Ahmet Kerem EREN Yönetim Kurulu Başkanlığı'na, Merve EREN ise Başkan Vekilliği'ne seçilmiştir. Şirketin temsil ve ilzam yetkileri tescil ettirilecektir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717475": {
+      "analysis_points": [
+        "Teminat tutarı 16.000.000 ABD Doları → grup şirketlerinin özkaynak büyüklüğüne kıyasla yasal sınırları sağlamaktadır"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "bef82e96c802ac63",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Türk Altın İşletmeleri A.Ş., grup şirketlerini kapsayan Yönetici Sorumluluk Sigortası poliçesini 2026-2027 dönemi için toplam 16.000.000 ABD Doları teminat tutarıyla yenilemiştir. Teminat tutarı halka açık şirketlerin sermayesinin %25'ini aşmaktadır. İşlem standart operasyonel yenilemedir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
+    },
+    "1717476": {
+      "analysis_points": [
+        "Bağımsız üyeler komite başkanlıklarında görev almaktadır → SPK Kurumsal Yönetim ilkelerine uyum sağlanmaktadır"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "d8db371c7395310a",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Z Gayrimenkul Yatırım Ortaklığı A.Ş., 25.12.2026 tarihli kararı ile Denetim, Kurumsal Yönetim ve Riskin Erken Saptanması komitelerinde görev alacak üyeleri belirlemiştir. Komite başkanlıklarına bağımsız yönetim kurulu üyeleri getirilmiştir. İşlem rutin kurumsal yönetim tebliği uyum faaliyetidir.",
+      "ts": "2026-12-25T19:00:59.618751+03:00"
     }
   },
-  "updated_at": "2026-12-25T18:00:58.565057+03:00",
+  "updated_at": "2026-12-25T19:00:59.618751+03:00",
   "version": 1
 }
