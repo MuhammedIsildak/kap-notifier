@@ -1,21 +1,5 @@
 {
   "items": {
-    "1710360": {
-      "analysis_points": [
-        "Tutar ve vade bilgisi verilmedi → etki hesaplanamıyor, KAP ekine veya SPK onaylı ihraç belgesine bakılmalı",
-        "Borçlanma maliyeti ve vadesi belirtilmedi → şirketin mevcut borç vadesiyle uyumu ve refinansman riski net değil"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "822aa7de469c6a42",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İhraç tavanı veya işlem tutarı açıklanmadı"
-      ],
-      "summary": "İŞ FİNANSAL KİRALAMA A.Ş., 11.12.2026 tarihli bildirim ile borçlanma aracı ihracı için Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını duyurdu. Gerçekleştirilecek bu ihraç başvurusu şirketin fonlama yapısını ve borç vadesini doğrudan etkileyecektir. Belge metninde ihraç tutarı, vadesi veya faiz oranına ilişkin herhangi bir detay paylaşılmamıştır.",
-      "ts": "2026-12-11T14:01:00.515702+03:00"
-    },
     "1710369": {
       "analysis_points": [
         "Belgede ihraç limiti veya tutarı yer almıyor → İhracın net fonlama boyutu için KAP'taki başvuru belgeleri incelenmeli",
@@ -6949,8 +6933,82 @@
       "red_flags": [],
       "summary": "Büyük Şefler Gıda Turizm Tekstil Danışmanlık Organizasyon Eğitim Sanayi ve Ticaret A.Ş., 25.12.2026 tarihli yönetim kurulu kararıyla Yatırımcı İlişkileri Bölüm Yöneticisi ataması gerçekleştirmiştir. Güzin Taşkın'ın yerine lisanslı Güleser Aktaş atanmış olup, ilgili atama kurumsal yönetim tebliğleri kapsamında rutin bir idari değişiklik niteliğindedir. Şirketin operasyonel veya finansal yapısı üzerinde doğrudan bir etkisi bulunmamaktadır.",
       "ts": "2026-12-25T14:00:54.664616+03:00"
+    },
+    "1717191": {
+      "analysis_points": [
+        "Dört ayrı depo tek merkezde birleştirildi → kira ve operasyonel giderlerde konsolidasyon sağlanarak operasyonel kârlılığa (FAVÖK) olumlu yansımalı",
+        "Yatırım maliyeti ve kira/mülkiyet durumu belgede yok → nakit akışına ve sabit kıymet artışına etkisi finansal rapora yansıdığında görülmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "c6f6cdf118f753bf",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "HOROZ LOJİSTİK KARGO HİZMETLERİ VE TİCARET A.Ş., Gaziantep bölgesinde dört ayrı depoda yürütülen operasyonlarını Gaziantep 5. Organize Sanayi Bölgesi'ndeki yeni lojistik merkezinde birleştirerek 25.12.2026 tarihi itibarıyla faaliyete geçirmiştir. Bu adım operasyonel verimliliğin artırılması ve kaynakların etkin kullanımı amacıyla gerçekleştirilmiştir. Belgede yatırımın finansal büyüklüğüne yer verilmemiştir.",
+      "ts": "2026-12-25T15:00:55.574409+03:00"
+    },
+    "1717199": {
+      "analysis_points": [
+        "Tutar ve pay adedi belgede geçmiyor → etki hesaplanamıyor, KAP ekindeki ihraç belgesi incelenmeli",
+        "Tahsisli sermaye artırımı → mevcut pay sahiplerinin mülkiyet oranında seyrekleşme (dilution) yaratıp yaratmadığı kontrol edilmeli"
+      ],
+      "category": "Sermaye artırımı",
+      "has_document": true,
+      "hash": "908e8905f48eec76",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Belgede sermaye artırım tutarı belirtilmemiş"
+      ],
+      "summary": "OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş. tarafından yapılan tahsisli sermaye artırımı ihraç belgesi 4.12.2026 tarihinde onaylanmıştır. Belge metninde sermaye artırım tutarı veya pay adedi açıkça belirtilmemiştir. Bu durum şirketin özkaynak yapısını etkileyecek olup detayların KAP ekinden incelenmesi gerekmektedir.",
+      "ts": "2026-12-25T15:00:55.574409+03:00"
+    },
+    "1717235": {
+      "analysis_points": [
+        "İhraç tavanı 8.000.000.000 TL/Döviz → bankanın bilanço büyüklüğü ve dış borç çevirme oranına göre fonlama maliyeti izlenmeli",
+        "Yurtdışı borçlanma aracı ihracı → vade yapısı ve döviz cinsi maliyetler net faiz marjını etkiler"
+      ],
+      "category": "Finansman",
+      "has_document": true,
+      "hash": "03c8cbc7c0272197",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "TÜRKİYE İHRACAT KREDİ BANKASI A.Ş. yurtdışı borçlanma aracı ihracı için SPK onayına ilişkin bildirimde bulunmuştur. Belgede geçen 8.000.000.000 tutarındaki borçlanma tavanı kapsamında yurtdışında borçlanma aracı ihraç edilecektir. Bu işlem bankanın dış kaynak temin kapasitesini ve likidite yönetimini doğrudan etkilemektedir.",
+      "ts": "2026-12-25T15:00:55.574409+03:00"
+    },
+    "1717250": {
+      "analysis_points": [
+        "Ruhsat devir bedeli ve ödeme koşulları belgede yok → yatırımın nakit çıkışı ve geri dönüş süresi hesaplanamıyor",
+        "S.59987 sicil numaralı ruhsat devri → rezerv ve üretim kapasitesine katkısı MAPEG onayından sonra netleşecek"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "0ee29a7ff5fdf226",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Ruhsat devir bedeli açıklanmadı"
+      ],
+      "summary": "TUREKS TURUNÇ MADENCİLİK İÇ VE DIŞ TİCARET A.Ş. yönetim kurulu 25.12.2026 tarihinde, Niğde İli Bor İlçesi dahilindeki S.59987 sicil numaralı mermer maden ocağı ruhsatının devralınmasına karar vermiştir. Maden ve Petrol İşleri Genel Müdürlüğü'ne başvuru yapılmış olup devir bedeli belgede açıklanmamıştır. Bu operasyon şirketin hammadde kaynaklarını ve rezerv portföyünü genişletecektir.",
+      "ts": "2026-12-25T15:00:55.574409+03:00"
+    },
+    "1717255": {
+      "analysis_points": [
+        "Teşvik belgesi kapama başvurusu yapıldı → yatırım dönemi kapandığı için amortisman ve kapasite kullanım oranları üretime yansır",
+        "Yatırım tutarı belgede belirtilmemiş → vergi indirimleri ve hibe/desteklerin bilançoya etkisi KAP ekindeki resmi kapanış yazısından teyit edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "fed6bb82d0f8442f",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş., Solar Camları Fabrikası için alınan Stratejik Yatırım teşvik belgesinin kapama başvurusunu Sanayi ve Teknoloji Bakanlığına yapmıştır. Yatırım sürecinin tamamlanması ve teşvik kapatılması, şirketin vergi avantajları ve yatırım teşvik unsurlarından yararlanma durumunu netleştirecektir. Belgede teşvik tutarı yer almamaktadır.",
+      "ts": "2026-12-25T15:00:55.574409+03:00"
     }
   },
-  "updated_at": "2026-12-25T14:00:54.664616+03:00",
+  "updated_at": "2026-12-25T15:00:55.574409+03:00",
   "version": 1
 }
