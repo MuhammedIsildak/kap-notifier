@@ -6856,8 +6856,77 @@
       "red_flags": [],
       "summary": "GÜRİŞ İnşaat ve Mühendislik A.Ş., Mogan Enerji Yatırım Holding A.Ş. payları ile ilgili olarak 25.12.2026 tarihinde 7,02 TL ortalama fiyattan 142.512 TL nominal tutarlı pay alımı gerçekleştirmiştir. Bu işlem sonucunda GÜRİŞ İnşaat ve Mühendislik A.Ş.'nin Mogan Enerji sermayesindeki payı %11,1015'e ulaşmıştır.",
       "ts": "2026-12-25T17:00:58.031871+03:00"
+    },
+    "1717377": {
+      "analysis_points": [
+        "Net dönem kârı üzerinden dağıtım yapılmadı → Şirket bünyesinde likidite tutma stratejisi izlendiği görülmektedir",
+        "Yönetim kurulu huzur hakkı aylık net 150.000 TL ve 75.000 TL olarak belirlendi → Şirketin sabit idari giderlerinde artış yaratır",
+        "Yönetim kurulu üyelerinin 3 yıl süreyle seçilmesi → Şirket yönetiminde orta vadeli istikrarın hedeflendiğini gösterir"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "552f9fc68156d6d7",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Yasal kayıtlarda kâr olmasına rağmen sermaye korunması amacıyla kâr dağıtılmaması"
+      ],
+      "summary": "Avrupa Yatırım Holding'in 25.12.2026 tarihinde gerçekleştirilen 2025 yılı Olağan Genel Kurul toplantısında yönetim kurulu üyeliklerine yeni atamalar yapılmış ve 2025 yılı finansal tabloları görüşülmüştür. Yasal kayıtlarda 35.504.610,24 TL net dönem kârı bulunmasına rağmen, sermayenin korunması amacıyla kâr dağıtımı yapılmaması oy birliğiyle kabul edilmiştir. Ayrıca yönetim kurulu başkanına aylık net 150.000 TL, diğer üyelerine aylık net 75.000 TL huzur hakkı ödenmesi kararlaştırılmıştır.",
+      "ts": "2026-12-25T18:00:58.565057+03:00"
+    },
+    "1717385": {
+      "analysis_points": [
+        "TRFKYTRA2633 kodlu tahvilin itfası ödenemedi → Yatırımcılarca temerrüt süreci ve yasal yollar işletilecektir",
+        "Geçici mühlet süresi içinde borçların ödenememesi → Şirketin finansal yeniden yapılandırma veya konkordato kalıcılık riskini artırır",
+        "Komiser heyeti denetimi → Şirketin ticari faaliyetlerinin nakit yaratma kapasitesi daralabilir"
+      ],
+      "category": "Temerrüt",
+      "has_document": true,
+      "hash": "96a3b41286b79ca7",
+      "materiality": "critical",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Borçlanma aracına ait itfa ve kupon ödemesinin yapılamaması (Temerrüt)",
+        "Şirket hakkında üç aylık geçici mühlet verilmiş olması",
+        "Faaliyetlerin komiser heyeti nezaretinde yürütülmesi"
+      ],
+      "summary": "Kayatur Filo Kiralama'nın 25.12.2026 vade tarihli TRFKYTRA2633 ISIN kodlu borçlanma aracına ilişkin itfa ve kupon ödemesi gerçekleştirilememiştir. Şirket hakkında Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2026/1015 E. sayılı kararıyla 10.11.2026 tarihinden itibaren üç aylık geçici mühlet verilmiş ve komiser heyeti görevlendirilmiştir. Bu durum şirketin borç servis kapasitesinin kalıcı olarak bozulduğunu ve konkordato sürecinin başladığını göstermektedir.",
+      "ts": "2026-12-25T18:00:58.565057+03:00"
+    },
+    "1717404": {
+      "analysis_points": [
+        "İstinaf aşamasındaki 4 dava dosyası → Mahkeme kararlarının bozulmaması durumunda olası nakit çıkışı veya varlık tasarrufu riski doğurabilir",
+        "Dava riskleri ve potansiyel maliyetler → Bilançoda karşılık ayrılıp ayrılmadığı finansal raporlar üzerinden kontrol edilmelidir",
+        "Hukuki süreçlerin tamamlanma takvimi belirsiz → Şirketin nakit akışı planlamasında ihtiyatlı olunmalıdır"
+      ],
+      "category": "Dava",
+      "has_document": true,
+      "hash": "afc08fbfd47ecde3",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Aleyhe mahkeme kararlarına karşı istinaf sürecine başvurulmuş olması",
+        "Dava tutarlarının ve olası mali etkilerinin belgede belirtilmemiş olması"
+      ],
+      "summary": "Akmerkez GYO, İstanbul 6. İdare Mahkemesi'nde görülen dört ayrı dava dosyasının aleyhe olan kısımları için yasal süresi içinde istinaf kanun yoluna başvurmuştur. Söz konusu hukuki süreçlerin sonuçları şirketin operasyonel ve finansal yapısını etkileyebileceği için izlenmektedir. Belgede finansal etki veya dava tutarına ilişkin detay yer almamaktadır.",
+      "ts": "2026-12-25T18:00:58.565057+03:00"
+    },
+    "1717415": {
+      "analysis_points": [
+        "Proje tamamlama süresi 3 ay (25.03.2027'ye kadar) → Belirtilen sürede ticarileşme adımları takip edilmelidir",
+        "Proje bütçesi ve Ar-Ge harcama tutarı belgede açıklanmadı → Finansal tablolardaki Ar-Ge giderlerine etkisi izlenmelidir",
+        "Balkan ülkeleri ve uluslararası pazar hedefi → Şirketin ihracat gelirlerine orta vadeli katkısı gözlenmelidir"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9ea728d518c2ebea",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Mia Teknoloji'nin 'MİA Kampüs360' Ar-Ge ve yazılım projesi 25.12.2026 tarihinde Gazi Üniversitesi Teknopark Yönetimi tarafından onaylanmıştır. Projenin 3 ay içinde tamamlanması ve uluslararası pazarlarda ticarileştirilmesi hedeflenmektedir. Bu gelişme şirketin ürün portföyünü genişletme ve teknolojik altyapısını güçlendirme stratejisinin bir parçasıdır.",
+      "ts": "2026-12-25T18:00:58.565057+03:00"
     }
   },
-  "updated_at": "2026-12-25T17:00:58.031871+03:00",
+  "updated_at": "2026-12-25T18:00:58.565057+03:00",
   "version": 1
 }
