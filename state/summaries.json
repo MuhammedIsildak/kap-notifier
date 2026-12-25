@@ -6853,8 +6853,21 @@
       "red_flags": [],
       "summary": "ICU Girişim Sermayesi Yatırım Ortaklığı A.Ş., sermaye tavanının tescil ve ilanına ilişkin genel kurul işlemlerini duyurmuştur. Bildirim rutin idari tescil sürecini içermekte olup şirketin operasyonel veya finansal yapısında doğrudan ani bir değişiklik yaratmamaktadır.",
       "ts": "2026-12-25T12:00:59.407054+03:00"
+    },
+    "1717091": {
+      "analysis_points": [
+        "Hizmet sözleşmesi 31.12.2027 tarihine uzatıldı → Operasyonel süreklilik devam eder, finansal tabloya ek bir maliyet etkisi belirtilmedi"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "a00b91743e6ecde5",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "İş Yatırım Ortaklığı A.Ş. ile İş Yatırım Menkul Değerler A.Ş. arasındaki Risk Yönetimi Sistemleri Hizmet Alım Sözleşmesi, 25.12.2026 tarihli ek protokol ile 31.12.2027 tarihine kadar uzatılmıştır. Bu bildirim rutin bir idari sözleşme yenilemesi niteliğinde olup şirketin finansal yapısını veya nakit akışını doğrudan etkileyen kritik bir unsur içermemektedir.",
+      "ts": "2026-12-25T13:00:58.502812+03:00"
     }
   },
-  "updated_at": "2026-12-25T12:00:59.407054+03:00",
+  "updated_at": "2026-12-25T13:00:58.502812+03:00",
   "version": 1
 }
