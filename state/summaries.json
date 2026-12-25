@@ -1,52 +1,5 @@
 {
   "items": {
-    "1710193": {
-      "analysis_points": [
-        "İşlem esas sözleşme değişikliklerinin tescilidir → Doğrudan finansal veya operasyonel bir etki yaratmaz"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "a20875d1a0f75617",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Hektaş Ticaret T.A.Ş.'nin %100 bağlı ortaklığı Ferbis Tarım Ticaret ve Sanayi A.Ş.'nin esas sözleşme değişiklikleri Sermaye Piyasası Kurulu ve Ticaret Bakanlığı onaylarının ardından tescil edilmiştir. Bu işlem idari ve rutin bir kurumsal güncelleme niteliğindedir. Şirketin finansal yapısı veya nakit akışı üzerinde doğrudan bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-10T22:01:03.363701+03:00"
-    },
-    "1710196": {
-      "analysis_points": [
-        "Tahsisli sermaye artırımı tutarı 4.500.000.000 TL ve fonun %100'ü finansal borç ödemelerine gidecek → Net borç pozisyonunda ve faiz giderlerinde doğrudan azalış sağlar",
-        "Hacı Ömer Sabancı Holding A.Ş. tarafından 27.11.2026 tarihli karar çerçevesinde 4.500.000.000 TL nakdi sermaye avansı ödenmiştir → Likidite girişi fiilen gerçekleşmiştir",
-        "Fonlar borç ödeme tarihine kadar kısa vadeli yatırım araçlarında veya vadeli mevduatta nemalandırılacaktır → Finansal gelir yaratarak net finansman giderini kısa vadede olumlu etkiler"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "fbe428f7a971c830",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Mevcut pay sahiplerinin yeni pay alma haklarının tamamen kısıtlanması",
-        "Yüksek finansal borç yükü"
-      ],
-      "summary": "Teknosa İç ve Dış Ticaret A.Ş., özkaynak yapısının güçlendirilmesi amacıyla mevcut pay sahiplerinin yeni pay alma haklarını kısıtlayarak 4.500.000.000 TL fon sağlanacak şekilde tahsisli sermaye artırımına gitmiş ve Hacı Ömer Sabancı Holding A.Ş. tarafından bu tutarda nakdi sermaye avansı ödenmiştir. Elde edilen fonun tamamı özel sektör borçlanma araçları dâhil olmak üzere finansal borçların anapara ve faiz ödemelerinde kullanılacaktır. Bu işlem şirketin finansal kaldıraç oranını düşürerek borç servis yükünü hafifletecektir.",
-      "ts": "2026-12-10T22:01:03.363701+03:00"
-    },
-    "1710200": {
-      "analysis_points": [
-        "Hasar tutarı ve reasürans koruması açıklanmadı → bilançoya ve özkaynaklara net etkisi hesaplanamıyor, mali tablolardaki tazminat kalemleri izlenmeli",
-        "Süreç devam ediyor → sonraki finansal raporlarda teknik karşılıklar ve net hasar prim oranındaki değişimler takip edilmeli"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "4db4142560ee3352",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Hasar ihbarlarının toplam finansal etkisinin ve tazminat yükünün tutarı açıklanmadı"
-      ],
-      "summary": "Aksigorta A.Ş., 23 Ekim 2026 tarihinde duyurulan İstanbul'daki sel olayı sonrasında şirkete ulaşan hasar ihbarlarına ilişkin inceleme, tespit ve değerlendirme süreçlerinin devam ettiğini güncellemiştir. Bildirimde herhangi bir hasar tutarı veya mali etki belirtilmemiştir. Bu durum, olayın bilançoya ve net hasar/prim oranına yansımasının henüz netleşmediğini göstermektedir.",
-      "ts": "2026-12-11T08:00:56.502103+03:00"
-    },
     "1710214": {
       "analysis_points": [
         "Kolaylaştırılmış usulde birleşme → Azınlık payı etkisi yok, konsolidasyonda net değişim yaratmaz",
@@ -6837,8 +6790,26 @@
       ],
       "summary": "Halk Varlık Kiralama A.Ş. tarafından kira sertifikası ihracına ilişkin yönetim kurulu kararı alınmıştır. Bildirimde ihraç tutarı veya vadelerine ilişkin detay verilmemiştir. Bu durum, şirketin borçlanma tavanı ve finansman operasyonlarının rutin bir adımıdır.",
       "ts": "2026-12-24T22:00:57.348813+03:00"
+    },
+    "1716938": {
+      "analysis_points": [
+        "Dörtel Fren'in sermayesi 1.000.000 TL'den 20.000.000 TL'ye çıktı, Balatacılar 5.000.000 TL sermaye taahhüdünü yerine getirdi → şirketin likidite ve nakit çıkışı kalemi etkilendi",
+        "Şirket, TFRS 10 kapsamında kontrol durumunu değerlendirecek → konsolide finansal tablolarda tam konsolidasyon veya özkaynak yöntemi değişimi tetiklenebilir",
+        "Toplam %45 ortakla 3 yıl süreli iş birliği ve yönetim kurulu kontrolü sağlandı → stratejik ve finansal kararlarda ortak kontrol riski takip edilmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "8e47dca336ffa1dd",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirket sermaye artırımında 5.000.000 TL nakit çıkışı gerçekleştirmiş olup, bu tutarın şirketin mevcut likidite pozisyonuna ve kısa vadeli nakit akışına etkisi izlenmelidir",
+        "TFRS 10 kapsamında yapılacak kontrol değerlendirmesi sonucunda konsolidasyon kapsamına alınma durumu bilançodaki borç ve varlık yapılarını değiştirecektir"
+      ],
+      "summary": "Balatacılar Balatacılık Sanayi ve Ticaret A.Ş., %25 pay sahibi olduğu Dörtel Fren Sistemleri Sanayi ve Ticaret A.Ş.'nin 24.12.2026 tarihli Olağanüstü Genel Kurulunda şirket sermayesinin 1.000.000 TL'den 20.000.000 TL'ye çıkarılmasına katılarak 5.000.000 TL nominal değer ile %25 payını korumuştur. Toplam %45 paya sahip diğer ortaklarla 3 yıl süreli Pay Sahipleri ve İş Birliği Sözleşmesi imzalanmış ve şirket yönetiminde çoğunluk temsil hakkı ile yönetim kurulu başkanlığı elde edilmiştir. Bu gelişmeler finansal tablolarda TFRS 10 kapsamında kontrol durumunun değerlendirilmesini ve konsolidasyon süreçlerini doğrudan etkileyecektir.",
+      "ts": "2026-12-25T08:00:58.161369+03:00"
     }
   },
-  "updated_at": "2026-12-24T22:00:57.348813+03:00",
+  "updated_at": "2026-12-25T08:00:58.161369+03:00",
   "version": 1
 }
