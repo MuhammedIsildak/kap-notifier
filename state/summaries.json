@@ -1,284 +1,5 @@
 {
   "items": {
-    "1710369": {
-      "analysis_points": [
-        "Belgede ihraç limiti veya tutarı yer almıyor → İhracın net fonlama boyutu için KAP'taki başvuru belgeleri incelenmeli",
-        "Teminatlı menkul kıymet düzenlemeleri → Teminatsız borçlanma araçları ile teminatlı araç sahiplerinin hakları ayrıştırılmıştır"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "08d8ccb036b0ecda",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Fasdat Gıda Dağıtım Sanayi ve Ticaret A.Ş.'nin borçlanma aracı ihracına ilişkin ihraç belgesi ve SPK onayına dair bilgiler yayımlanmıştır. Belgede Tertip BASK ve teminatlı menkul kıymetlere ilişkin düzenlemelere yer verilmiştir.",
-      "ts": "2026-12-11T15:01:01.149284+03:00"
-    },
-    "1710372": {
-      "analysis_points": [
-        "Sözleşme bedeli veya finansal büyüklüğü belgede açıklanmamıştır → Şirket cirosuna ve FAVÖK'üne katkısı henüz hesaplanamıyor",
-        "Türkiye'deki tek yetkinin Tripy'ye verilmesi → 2027 ve sonrasında otonom lojistik araç satışlarından elde edilecek gelir potansiyeli takip edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "306c8b952dcbbbd2",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "MİA Teknoloji A.Ş.'nin bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., Singapur merkezli Zelostech ile Seviye 4 tam otonom sürüş teknolojileri ve lojistik araçlarını kapsayan münhasır iş birliği anlaşması imzalamıştır. Anlaşma ile Türkiye'deki tek satış, bakım ve AR-GE yetkisi Tripy'ye verilmiş olup şirketin uluslararası büyüme ve teknoloji çeşitlendirme stratejisini desteklemektedir.",
-      "ts": "2026-12-11T15:01:01.149284+03:00"
-    },
-    "1710381": {
-      "analysis_points": [
-        "Kupon ödemesinin gerçekleştirilememesi → Borçlu temerrüde düşmüştür, diğer finansal borçlarda çapraz temerrüt (cross-default) riskleri incelenmelidir",
-        "Ödemenin yapılamadığı tutar belgede belirtilmemiş → Toplam borç servis kapasitesi ve nakit pozisyonu acilen denetlenmeli"
-      ],
-      "category": "Temerrüt",
-      "has_document": true,
-      "hash": "6e877c6d1d69d356",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Borçlanma aracına ilişkin kupon ödemesinin vade tarihinde yapılamaması",
-        "Şirketin kısa vadeli likidite sıkıntısı ve nakit akışı stresi"
-      ],
-      "summary": "KontrmatİK Teknoloji Enerji ve Mühendislik A.Ş., TRSKNTR32719 ISIN kodlu ve 04.12.2026 vadeli özel sektör borçlanma aracına ait kupon ödemesi yükümlülüğünü vade tarihinde yerine getirememiştir. Bu durum şirket için doğrudan temerrüt ve likidite sıkıntısına işaret etmekte olup kredi profilini kritik düzeyde olumsuz etkilemektedir.",
-      "ts": "2026-12-11T15:01:01.149284+03:00"
-    },
-    "1710384": {
-      "analysis_points": [
-        "İhraç tavanı tutarı belgede belirtilmemiş → SPK onay süreci ve onaylanan limit takip edilmeli",
-        "Mevcut borç vadesi ve faiz maliyetleri → İhracın maliyet etkisi finansal giderler üzerinden izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "9919b7aa40b24237",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Garanti Finansal Kiralama A.Ş., borçlanma aracı ihracı için ihraç tavanı başvurusunda bulunmuştur. İşlem şirketin fonlama çeşitliliğini artırmaya yönelik rutin dışı finansman adımlarından biridir.",
-      "ts": "2026-12-11T15:01:01.149284+03:00"
-    },
-    "1710390": {
-      "analysis_points": [
-        "Yatırımcı ilişkileri yöneticisinin ayrılması → Yeni atama yapılana kadar kamuyu aydınlatma süreçlerinde aksama olup olmadığı takip edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "602be19f024be856",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş. Yatırımcı İlişkileri Yöneticisi Berati Usta'nın görevinden ayrıldığı duyurulmuştur. Bu bildirim rutin bir idari personel değişimi niteliğinde olup şirketin finansal yapısını veya operasyonel performansını etkilememektedir.",
-      "ts": "2026-12-11T15:01:01.149284+03:00"
-    },
-    "1710440": {
-      "analysis_points": [
-        "Olağanüstü genel kurul tamamlandı → ana faaliyetlerde veya bilançoda ani bir değişiklik yaratmıyor"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "cd33dbf5f155eeb7",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş., olağanüstü genel kurul toplantı sonucunu açıkladı. Açıklama kurumsal yönetim ve genel kurul süreçlerinin tamamlanmasına yöneliktir. Şirketin sermaye veya borç yapısında doğrudan bir değişiklik yaratmamaktadır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710448": {
-      "analysis_points": [
-        "Planlanan sermaye artışı 791.000.000 TL, net net gelir 787.850.000 TL → 621.145.989 TL borç kapatılacak, aylık ~17 milyon TL anapara ve faiz yükü ortadan kalkacak",
-        "Net fonun 114.464.729 TL'si vadesi geçen ticari borçlara, 52.239.282 TL'si işletme sermayesine ayrılacak → 28.02.2027'deki 59,53 TL/EUR öngörüsü tutmazsa fon açığı oluşabilir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "b65e6f1b7a6ee939",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Şirket son dönemde zarar etmeye başlamıştır ve yüksek finansman maliyetleri baskı yaratmaktadır",
-        "Borç kapamalarında 28.02.2027 tarihi için 1 Euro = 59,53 TL kuru öngörülmüştür, kur riski mevcuttur"
-      ],
-      "summary": "Çemaş Döküm, sektördeki daralmalar ve yüksek finansman maliyetleri nedeniyle yaşanan zarar sürecini tersine çevirmek amacıyla 791.000.000 TL tutarında bedelli sermaye artırımı kararı aldı. Halka arz/sermaye artırımından elde edilecek net 787.850.000 TL fonun 621.145.989 TL'lik kısmı leasing ve kredi borçlarının kapatılmasında, kalanı ise ticari borçlar ve işletme sermayesinde kullanılacak.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710452": {
-      "analysis_points": [
-        "Rutin genel kurul süreci → finansal tablolara veya borç yapısına doğrudan etkisi bulunmuyor"
-      ],
-      "category": "Diğer",
-      "has_document": false,
-      "hash": "cef72bf73f5999a2",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Merko Gıda Sanayi ve Ticaret A.Ş., genel kurul toplantı sonucu hakkında bildirim yaptı. Bu bildirim, şirketin olağan genel kurul sürecine ilişkin idari aşamaları kapsamaktadır. Şirketin operasyonel veya finansal yapısına doğrudan ani bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710463": {
-      "analysis_points": [
-        "İhracın zamanlaması ve tutarı belirtilmedi → bankanın yakın vadeli likidite ihtiyacı KAP ekindeki tavan tutarından kontrol edilmeli",
-        "Mevcut borçlanma maliyetleri → piyasa faiz oranlarına göre ihraçların net faiz marjına etkisi hesaplanmalı"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "e7ac11f0bd66d191",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türkiye Vakıflar Bankası T.A.O. genel borçlanma aracı ihracat tavanı için yönetim kurulu kararı aldı. Bu karar, bankanın piyasa koşullarına göre tahvil veya bono ihraç edebilmesi için gerekli yasal altyapıyı güncel tutmasını sağlar. Tek başına bir borçlanma işlemi veya likidite girişi niteliği taşımamaktadır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710465": {
-      "analysis_points": [
-        "İhraç limiti ve vadesi açıklanmadı → fonlama maliyeti ve piyasa talebi henüz öngörülemiyor",
-        "Yeşil/Sürdürülebilir tema → uluslararası yatırımcılardan temin edilecek fonların maliyet avantajı izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "9c4756ae479d067c",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Türkiye Vakıflar Bankası T.A.O. yeşil ve sürdürülebilir borçlanma aracı ihracına ilişkin limit tespiti için yönetim kurulu kararı aldı. Alınan bu karar, bankanın alternatif fonlama kaynaklarını çeşitlendirme ve ESG temalı borçlanma enstrümanlarını kullanma stratejisinin rutin bir adımıdır. Doğrudan bir ihraç tutarı veya maliyet içermediğinden bilanço üzerinde anlık bir etkisi bulunmamaktadır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710471": {
-      "analysis_points": [
-        "3 yıllık toplam gelir potansiyeli 153.059.934 TL → yıllık ortalama ~51 milyon TL ek ciro yaratır, ancak kesinleşmesi için sözleşme beklenmeli",
-        "Ek tesis yatırımı öngörülmüyor → mevcut altyapı kullanıldığı için FAVÖK marjına pozitif katkı sağlama potansiyeli var",
-        "Gerçekleşme koşulları teknik entegrasyon ve kullanıcı izinlerine bağlı → 2027 ilk çeyrek finansallarında fiili uygulama sayısı takip edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "57e699947eaeea7c",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Henüz bağlayıcı sözleşme imzalanmadı, açıklanan rakamlar taahhüt niteliğinde değil",
-        "Gelir potansiyeli hesaplamaları %50 gerçekleşme varsayımına dayanıyor"
-      ],
-      "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş., ByteDance/TikTok platformu ile performans bazlı gelir modeli oluşturulması için görüşmelere başladığını açıkladı. Şirket, mevcut 2,5 milyon cihazlık altyapısı üzerinden 3 yıllık ön fizibiliteye göre toplam 153.059.934 TL gelir potansiyeli öngörmektedir. Henüz bağlayıcı bir sözleşme imzalanmamış olup, rakamlar taahhüt niteliği taşımamaktadır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710473": {
-      "analysis_points": [
-        "Belgede ihraç limit tutarı açıkça yer almamaktadır → SPK onaylı tavan tutarı dokümandan kontrol edilmelidir",
-        "1 yıllık yetki süresi içinde yapılacak tahvil/bono ihracının kupon oranları şirketin ortalama fonlama maliyetini belirleyecektir"
-      ],
-      "category": "Finansman",
-      "has_document": true,
-      "hash": "3a21484ea2bb5ba4",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Garanti Finansal Kiralama, borçlanma aracı ihracı için SPK onay bilgisini paylaştı. Bir yıllık geçerliliği bulunan bu ihraç tavanı, şirketin borçlanma yetkisini yenilemesine ve piyasa koşullarına göre fon temin etmesine imkan tanır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710476": {
-      "analysis_points": [
-        "Atanan kişinin Sermaye Piyasası Faaliyetleri Düzey 3 ve Kurumsal Yönetim Derecelendirme Lisansı var → Tebrik veya ek risk unsuru bulunmuyor, rutin atama"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "fd5caa056dadaac7",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Mopaş Marketçilik'in 11.12.2026 tarihli yönetim kurulu kararı ile, 12.11.2026'da boşalan Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komitesi Üyeliği görevlerine Derya Nuray Şahin atandı. Bu atama rutin bir kurumsal yönetim prosedürü olup şirketin finansal yapısı veya operasyonları üzerinde doğrudan bir etki yaratmamaktadır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710477": {
-      "analysis_points": [
-        "Toplantı nisabı sağlanamadı → kararlar 08.01.2027 tarihli ikinci toplantıya ertelendi"
-      ],
-      "category": "Diğer",
-      "has_document": true,
-      "hash": "6f89781f650f8548",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "İlk toplantıda asgari nisabın sağlanamaması hissedar katılımının düşük olduğunu gösteriyor"
-      ],
-      "summary": "Merko Gıda Sanayi ve Ticaret A.Ş.'nin 11.12.2026 tarihinde yapılan 01.07.2025-30.06.2026 özel hesap dönemi olağan genel kurul toplantısında asgari toplantı nisabı sağlanamadı. Şirketin 850.000.000,000 TL sermayesine karşılık yalnızca 1.567.452,79 adet pay temsil edildiğinden toplantı açılamadı. İkinci toplantı asgari nisap aranmaksızın 08.01.2027 tarihinde gerçekleştirilecek.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710479": {
-      "analysis_points": [
-        "Sözleşme bedeli KDV hariç ~53,48 mn USD (~2,7 milyar TL) → Şirketin mevcut özkaynak ve nakit pozisyonuna etkisi finansal raporlarda izlenmeli",
-        "İnşaat ve montaj işlerinin takvimi açıklanmadı → Tesisin devreye alma tarihi ve nakit çıkış projeksiyonları takip edilmeli"
-      ],
-      "category": "Sözleşme",
-      "has_document": true,
-      "hash": "74de70c40e8cb7f6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Yüksek döviz cinsinden capex taahhüdü nakit akışı üzerinde baskı yaratabilir"
-      ],
-      "summary": "CVK Maden İşletmeleri'nin bağlı ortaklığı Aldridge Mineral Madencilik A.Ş., Yozgat Boğazlıyan'daki Yenipazar Polimetalik Maden İşletmesi Projesi kapsamında Cevher Hazırlama ve Zenginleştirme Tesisi'nin inşaat ve montaj işleri için KDV hariç yaklaşık 53,48 milyon ABD Doları (yaklaşık 2,7 milyar Türk Lirası) tutarında sözleşme imzaladı. Bu büyüklükteki yatırım harcaması (capex), şirketin gelecek döneme ilişkin üretim kapasitesi ve operasyonel büyüme stratejisi açısından kritik önem taşıyor.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710484": {
-      "analysis_points": [
-        "İhraç tavanı tutarı açıklanmadı → onaylanacak limit ve maliyetler bilinmiyor, SPK bülteni izlenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "6aa3931e41d85bc6",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Kalkınma Yatırım Varlık Kiralama A.Ş., kira sertifikası ihracı kapsamında ihraç tavanı için SPK'ya başvurduğunu bildirdi. Bu işlem, şirketin borçlanma araçları yoluyla likidite temin etme operasyonlarının bir parçasını oluşturmaktadır. İhraç limitinin onaylanması durumunda şirketin borçlanma yapısı ve vade kompozisyonu etkilenecektir.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710490": {
-      "analysis_points": [
-        "İhraç tavanı tutarı KAP özetinde belirtilmedi → SPK onaylı ihraç belgesi ve limit tutarı takip edilmeli",
-        "Onay sonrası piyasa koşullarına göre ihraç maliyeti (faiz oranları) şirketin finansman giderlerini doğrudan etkileyecektir"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "c867bc755bf1121e",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Halk Faktoring, borçlanma aracı ihracı gerçekleştirmek amacıyla Sermaye Piyasası Kurulu'na (SPK) ihraç tavanı başvurusunda bulundu. Bu başvuru finansman çeşitliliği ve likidite yönetimi açısından olağan bir borçlanma hazırlığıdır.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710493": {
-      "analysis_points": [
-        "Organizasyonel sadeleştirme → operasyonel verimlilik ve maliyet tasarrufu sağlayıp sağlamadığı izlenmeli",
-        "Üst düzey atama → stratejik yönetim süreçlerinde ani bir kayıp yaratmadığı rapor dönemlerinde teyit edilmeli"
-      ],
-      "category": "Yönetim değişikliği",
-      "has_document": true,
-      "hash": "6dd3baec7b4c2f46",
-      "materiality": "low",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Lila Kağıt Sanayi ve Ticaret A.Ş. üst düzey yönetim organizasyonunda değişikliğe giderek iki pozisyonu tek çat altında birleştirdi. Pazarlama Grup Müdürü ve Hızlı Tüketim Kategori Planlama ve Operasyon Grup Müdürü pozisyonları kaldırılarak Hızlı Tüketim Kategori Grup Müdürü pozisyonu ihdas edildi. Bu göreve Çetin Karaca getirildi.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
-    "1710495": {
-      "analysis_points": [
-        "1.983.231.658 TL net zarar → şirketin özkaynak yapısını ve borç ödeme kapasitesini zayıflatmaktadır, sermaye artırımı gereksinimi izlenmeli",
-        "Dağıtılacak kâr payı yok → yatırımcılar için temettü akışı kesintiye uğramıştır",
-        "Geçmiş yıl zararları kalemi büyüyor → bilanço sağlığı ve finansal borç/özkaynak dengesi takip edilmeli"
-      ],
-      "category": "Finansal rapor",
-      "has_document": true,
-      "hash": "33e804175e76aa23",
-      "materiality": "critical",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "SPK mevzuatına göre 1.983.231.658 TL net dönem zararı oluştu",
-        "Yasal kayıtlara göre 1.445.406.018,18 TL zarar kaydedildi",
-        "Zarar sebebiyle kâr payı dağıtımı yapılmadı"
-      ],
-      "summary": "Trabzonspor Sportif Yatırım ve Futbol İşletmeciliği Ticaret A.Ş.'nin 01.06.2025-31.05.2026 hesap dönemi Olağan Genel Kurul toplantısı gerçekleştirilmiştir. Şirket, SPK mevzuatına göre 1.983.231.658 TL, yasal kayıtlara göre ise 1.445.406.018,18 TL zarar bildirdi. Oluşan yüksek zarar nedeniyle geçmiş yıl zararlarında takip edilmesine ve kâr payı dağıtılmamasına oybirliğiyle karar verildi.",
-      "ts": "2026-12-11T16:00:59.996194+03:00"
-    },
     "1710518": {
       "analysis_points": [
         "İkinci toplantı tarihi 08.01.2027 → Finansal tabloların onayı ve kâr dağıtım kararları bu tarihe ertelendi"
@@ -7007,8 +6728,84 @@
       "red_flags": [],
       "summary": "EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş., Solar Camları Fabrikası için alınan Stratejik Yatırım teşvik belgesinin kapama başvurusunu Sanayi ve Teknoloji Bakanlığına yapmıştır. Yatırım sürecinin tamamlanması ve teşvik kapatılması, şirketin vergi avantajları ve yatırım teşvik unsurlarından yararlanma durumunu netleştirecektir. Belgede teşvik tutarı yer almamaktadır.",
       "ts": "2026-12-25T15:00:55.574409+03:00"
+    },
+    "1717270": {
+      "analysis_points": [
+        "Kredi notu görünümü Negatif olarak teyit edildi → Likidite ve nakit akışındaki zayıflama sürerse not indirimi gündeme gelebilir",
+        "Negatif serbest nakit akışı ve yüksek capex devam ediyor → Borçlanma ihtiyacının ve finansman maliyetlerinin artması izlenmeli"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "2f43b577c9d726f1",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Analiz edilen dönemlerde negatif serbest nakit akışı oluşmasına yol açan nispeten yüksek yatırım harcamaları seviyesi",
+        "Sinpaş Kızılbük Termal Wellness Resort Projesi’ne ilişkin halen devam eden bazı hukuki süreçlerin olması"
+      ],
+      "summary": "JCR Avrasya, Kızılbük Gayrimenkul Yatırım Ortaklığı A.Ş.'nin ulusal uzun vadeli kredi notunu A- (tr) olarak teyit ederken görünümü Negatif olarak belirledi. Yüksek yatırım harcamaları nedeniyle negatif serbest nakit akışı oluşması ve devam eden hukuki süreçler risk unsuru olarak vurgulandı.",
+      "ts": "2026-12-25T16:01:02.409714+03:00"
+    },
+    "1717272": {
+      "analysis_points": [
+        "Uzun vadeli ulusal not A+ (tr)'den AA- (tr)'ye yükseldi → Şirketin borçlanma maliyetlerinde olumlu etki yaratması beklenir",
+        "Görünüm Stabil olarak belirlendi → Kısa vadede not artış veya azalış baskısı öngörülmüyor"
+      ],
+      "category": "Kredi notu",
+      "has_document": false,
+      "hash": "e219b48119efc58c",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "2025 yılında madencilik segmentinin öncülüğünde yeterli nakit akışı göstergeleri ve buna paralel olarak uygun nakit döngüsü"
+      ],
+      "summary": "JCR Avrasya, Gübre Fabrikaları Türk Anonim Şirketi'nin ulusal uzun vadeli kredi notunu A+ (tr)'den AA- (tr)'ye yükselterek görünümü Stabil olarak teyit etti. Not artırımı şirketin finansal profilinde iyileşmeye işaret eder.",
+      "ts": "2026-12-25T16:01:02.409714+03:00"
+    },
+    "1717291": {
+      "analysis_points": [
+        "VUK tablolarında 67.956.877,55 TL geçmiş yıl zararı var → Yasal kayıtlardaki kâr geçmiş yıl zararlarını kapattığı için nakit temettü potansiyeli kısa vadede kısıtlı",
+        "UFRS net kârı 325.636.452 TL, yasal kâr 35.504.610,24 TL → Mevzuat farkları nedeniyle dağıtılabilir yasal kaynak sınırlı kaldı"
+      ],
+      "category": "Finansal rapor",
+      "has_document": true,
+      "hash": "0c32fae16f524826",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "VUK tablolarında 67.956.877,55 TL geçmiş yıllar zararı bulunması",
+        "UFRS net kârı ile yasal kayıtlardaki net kâr arasında belirgin fark olması"
+      ],
+      "summary": "Avrupa Yatırım Holding A.Ş.'nin 25.12.2026 tarihli 2025 yılı Olağan Genel Kurul toplantısında UFRS esaslı konsolide tablolarda 325.636.452 TL net dönem kârı, yasal kayıtlarda ise 35.504.610,24 TL net dönem kârı açıklandı. VUK tablolarında 67.956.877,55 TL geçmiş yıllar zararı bulunması ve sermaye düzeltmesi olumlu farklarının dağıtılmaması nedeniyle kâr dağıtımı yapılmadı.",
+      "ts": "2026-12-25T16:01:02.409714+03:00"
+    },
+    "1717305": {
+      "analysis_points": [
+        "Bağımsız üyeler Yusuf Azizoğlu ve Konoz Can Orhan komite üyeliklerine getirildi → Kurumsal yönetim komiteleri yasal mevzuata uygun olarak oluşturuldu"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "2c72a3c254246e4f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Avrupa Yatırım Holding A.Ş., 25.12.2026 tarihli Olağan Genel Kurul sonrasında yönetim kurulu ve komite görev dağılımlarını belirledi. Yönetim Kurulu Başkanlığına Ramazan Burak Telli seçilirken, bağımsız üyeler ve komite başkanlıkları yeniden yapılandırıldı. Bu atamalar rutin kurumsal yönetim gereklilikleri kapsamındadır.",
+      "ts": "2026-12-25T16:01:02.409714+03:00"
+    },
+    "1717312": {
+      "analysis_points": [
+        "25.000.000 adet pay satışı iptal edildi → Ortaklık yapısında fiili bir pay devri gerçekleşmedi, mevcut kontrol yapısı korundu"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "7b324ba07685827f",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Yusuf Uçurum, Bossa Ticaret ve Sanayi İşletmeleri T.A.Ş.'ye ait 25.000.000 adet payın Oğuz Tekstil Sanayi ve Ticaret A.Ş.'ye borsa dışı virmanla satışı için 11.08.2026 tarihinde Sermaye Piyasası Kurulu'na yaptığı başvuru geri çekti ve başvuru işlemden kaldırıldı. Bu durum pay devir sürecinin iptal edildiğini gösterir ve şirketin ortaklık yapısında kısa vadeli bir değişiklik yaratmaz.",
+      "ts": "2026-12-25T16:01:02.409714+03:00"
     }
   },
-  "updated_at": "2026-12-25T15:00:55.574409+03:00",
+  "updated_at": "2026-12-25T16:01:02.409714+03:00",
   "version": 1
 }

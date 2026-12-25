@@ -822,8 +822,57 @@
         "source": "MNG Faktoring A.Ş. Basın Özeti_Nihai_24.12.2026.pdf"
       },
       "ts": "2026-12-24T21:01:00.396773+03:00"
+    },
+    "1717270": {
+      "hash": "2f43b577c9d726f1",
+      "info": {
+        "action": "Teyit",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2acc39e3042bb",
+          "4028328ca29006ab01a2acc39e3742bc"
+        ],
+        "current": "A- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J2 (tr) / (Durağan)"
+        ],
+        "entity": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ",
+        "outlook": "Negatif",
+        "previous": "",
+        "red_flags": [
+          "Analiz edilen dönemlerde negatif serbest nakit akışı oluşmasına yol açan nispeten yüksek yatırım harcamaları seviyesi.",
+          "Çeyreğindeki hafif bozulmaya rağmen, sektöre özgü bir kaldıraç ölçütü olarak değerlendirilen kredi-değer (LTV) oranının makul seviyede olması.",
+          "Sonuçlanan neredeyse tüm davalar Kızılbük GYO lehine olsa da Sinpaş Kızılbük Termal Wellness Resort Projesi’ne ilişkin halen devam eden bazı hukuki süreçlerin olması."
+        ],
+        "source": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-25T16:01:02.409714+03:00"
+    },
+    "1717272": {
+      "hash": "e219b48119efc58c",
+      "info": {
+        "action": "Not artırımı",
+        "agency": "JCR Avrasya",
+        "attachments": [
+          "4028328ca29006ab01a2acb985c23c91"
+        ],
+        "current": "AA- (tr)",
+        "details": [
+          "Uzun vadeli uluslararası: BB / (Durağan)",
+          "Kısa vadeli ulusal: J1+ (tr) / (Durağan)"
+        ],
+        "entity": "GÜBRE FABRİKALARI TÜRK ANONİM ŞİRKETİ",
+        "outlook": "Stabil",
+        "previous": "A+ (tr)",
+        "red_flags": [
+          "2025 yılında madencilik segmentinin öncülüğünde yeterli nakit akışı göstergeleri ve buna paralel olarak uygun nakit döngüsü."
+        ],
+        "source": "GÜBRE FABRİKALARI TÜRK ANONİM ŞİRKETİ.pdf"
+      },
+      "ts": "2026-12-25T16:01:02.409714+03:00"
     }
   },
-  "updated_at": "2026-12-25T15:00:55.574409+03:00",
+  "updated_at": "2026-12-25T16:01:02.409714+03:00",
   "version": 1
 }
