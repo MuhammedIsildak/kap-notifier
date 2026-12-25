@@ -1,36 +1,5 @@
 {
   "items": {
-    "1710717": {
-      "analysis_points": [
-        "İhraç tavanı ve faiz oranı belgede belirtilmemiş → SPK onaylı nihai ihraç belgesi beklenmeli",
-        "Borçlanma aracı ihraç başvurusu yapıldı → Şirketin yakın vadeli borçlanma ve refinansman ihtiyacı finansal tablolardan incelenmeli"
-      ],
-      "category": "Finansman",
-      "has_document": false,
-      "hash": "08e7bb49cb54ab7e",
-      "materiality": "normal",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [
-        "Belgede ihraç tutarı ve koşulları belirtilmemiş"
-      ],
-      "summary": "Metgün Enerji Yatırımları A.Ş., borçlanma aracı ihracına ilişkin Sermaye Piyasası Kurulu'na (SPK) başvuru yapıldığını bildirdi. Bildirimde ihraç tavanı ve tutarına ilişkin detaylı bilgi metinde yer almamaktadır. Şirketin borçlanma tavanı yenilemesi veya yeni borçlanma aracı ihraç süreci başlatması finansman stratejisi açısından izlenmektedir.",
-      "ts": "2026-12-11T21:00:58.328859+03:00"
-    },
-    "1710719": {
-      "analysis_points": [
-        "Yeni tesis yatırımlarına 513.258.665,00 TL harcandı (%47,79) → 2027 ve sonrasında kapasite artışı ve üretim hacmine yansıması beklenir",
-        "Finansal borç ödemeleri için 53.697.551,73 TL (%5,00) kullanıldı → Şirketin kısa vadeli finansal borç yükünde bu tutar kadar azalma izlenmelidir",
-        "İşletme sermayesine 222.683.232,45 TL (%20,74) aktarıldı → Uzun vadeli ürün ve hizmet harcamalarının finansman kalitesine etkisi finansal tablolardan takip edilmelidir"
-      ],
-      "category": "Sermaye artırımı",
-      "has_document": true,
-      "hash": "2464587a7567c832",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Altınay Savunma Teknolojileri A.Ş., halka arzdan elde ettiği 1.073.951.034,54 TL tutarındaki net fonun tamamının 4 Aralık 2026 itibarıyla izahnamede belirtilen amaçlar doğrultusunda %100 oranında kullanıldığını açıkladı. Fonun en büyük kısmı 513.258.665,00 TL (%47,79) ile yeni tesis ve üretim teknolojileri yatırımlarına ayrıldı. Bu rapor, halka arz gelirlerinin taahhüt edilen alanlara uygun şekilde harcandığını ve yatırım harcamalarının tamamlandığını göstermesi açısından önem taşımaktadır.",
-      "ts": "2026-12-11T21:00:58.328859+03:00"
-    },
     "1710727": {
       "analysis_points": [
         "11.12.2026 tarihli Olağanüstü Genel Kurul'da Yönetim Kurulu 5 üye olarak seçildi → Şirketin operasyonel karar alma mekanizmasında stratejik bir değişiklik raporlanmadı",
@@ -7013,8 +6982,72 @@
       "red_flags": [],
       "summary": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.'nin 24 Aralık 2026 tarihli Olağan Genel Kurul toplantısında seçilen Yönetim Kurulu üyeleri kendi aralarında görev dağılımı yapmıştır. Bu bildirim rutin bir idari süreç olup şirketin finansal yapısına veya kredi profiline doğrudan bir etkisi bulunmamaktadır.",
       "ts": "2026-12-25T20:01:00.843590+03:00"
+    },
+    "1717502": {
+      "analysis_points": [
+        "Yönetim kurulu üyelerinden Letven Capital'in temsilcisinin istifa etmesi ortaklık yapısındaki güç dengelerini değiştirebilir → yeni yönetim dinamikleri izlenmeli",
+        "Yeni yönetim kurulu üyesi Sadettin Emecan'a ödenecek net 250.000 TL aylık ücretin yıllık toplam maliyeti genel idari giderler içinde değerlendirilmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "bd1c1cc2566f60e4",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Kurucu ortaklar veya portföy yönetiminin yönetimden ayrılması stratejik yönelim riskleri barındırabilir"
+      ],
+      "summary": "HST Tarım A.Ş.'nin 25.12.2026 tarihli olağanüstü genel kurulunda Hakan Ek, Letven Capital Girişim Sermayesi Portföy Yönetimi A.Ş. ve Mehmet Emre Çamlıbel yönetim kurulu üyeliğinden istifa etmiştir. Boşalan üyeliğe Sadettin Emecan 3 yıl süreyle aylık net 250.000 TL ücretle seçilmiştir. Bu değişiklik şirketin yönetim yapısında ve ortaklık temsilinde kayda değer bir dönüşüm yaratmaktadır.",
+      "ts": "2026-12-25T21:01:16.066373+03:00"
+    },
+    "1717504": {
+      "analysis_points": [
+        "6.000 m² kapalı alan yatırımının toplam maliyeti ve finansman modeli belgede belirtilmedi → şirketin kısa vadeli borç yüküne ve özkaynak oranına etkisi KAP finansal raporlarından izlenmeli",
+        "GES yatırımının 2027 yılında devreye alınmasıyla birlikte enerji maliyetlerinde öngörülen tasarruf oransal olarak takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "d943a06dd9f67813",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Büyük ölçekli yatırımların kısa vadeli nakit çıkışı yaratması likiditeyi baskılayabilir"
+      ],
+      "summary": "Beyaz Mobilite A.Ş. iştiraki Edremit Mobilite bünyesinde Peugeot, Opel ve Citroen markaları için 6.000 m² kapalı alanda kurulan Edremit Yeni Plaza Binası tamamlanarak faaliyete başlamıştır. Tesis, bölgede satış, servis ve Tesla Hasar Merkezi olarak hizmet verecek olup GES yatırımının 2027'de devreye alınması planlanmaktadır. Bu yatırım şirketin satış hacmine ve operasyonel büyüme hedeflerine katkı sağlayacaktır.",
+      "ts": "2026-12-25T21:01:16.066373+03:00"
+    },
+    "1717506": {
+      "analysis_points": [
+        "Genel Müdürlük pozisyonuna yapılacak yeni atama ve atamanın zamanlaması takip edilmeli",
+        "Ayrılış gerekçesi ve şirketin operasyonel stratejilerinde olası bir değişiklik olup olmadığı incelenmeli"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "9915e405a6fc5f8e",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Üst düzey yönetimde ani boşluk oluşması stratejik yönetimde aksamalara yol açabilir"
+      ],
+      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş.'de Genel Müdür olarak görev yapan Ali Cem Cansu 25.12.2026 tarihi itibarıyla görevinden ayrılmıştır. Şirketin üst yönetiminde gerçekleşen bu ayrılma rutin dışı bir yönetsel değişimdir. Operasyonel süreklilik ve stratejik planların uygulanması açısından izlenmesi gereken bir gelişmedir.",
+      "ts": "2026-12-25T21:01:16.066373+03:00"
+    },
+    "1717509": {
+      "analysis_points": [
+        "Pay alım satım sözleşmesinin finansal şartları ve devir bedeli açıklanmadı → değerleme ve hisse başına etki hesaplanamıyor, KAP ekindeki detaylar incelenmeli",
+        "Çoğunluk paylarının devri tamamlandığında pay alım teklifi zorunluluğu doğup doğmayacağı takip edilmeli"
+      ],
+      "category": "M&A",
+      "has_document": true,
+      "hash": "6bf47754b5999691",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "Şirket kontrolünün el değiştirmesi operasyonel belirsizlik yaratabilir"
+      ],
+      "summary": "Kartonsan Karton Sanayi ve Ticaret A.Ş. tarafından çoğunluk paylarının satışı hakkında pay alım satım sözleşmesi imzalandığı bildirilmiştir. 07.07.2026 tarihli açıklamanın güncellemesi niteliğindeki bu bildirim, şirket kontrol yapısını doğrudan değiştirebilecek niteliktedir. Ortaklık yapısındaki bu değişim şirketin finansal ve stratejik yönelimini etkileyebilir.",
+      "ts": "2026-12-25T21:01:16.066373+03:00"
     }
   },
-  "updated_at": "2026-12-25T20:01:00.843590+03:00",
+  "updated_at": "2026-12-25T21:01:16.066373+03:00",
   "version": 1
 }
