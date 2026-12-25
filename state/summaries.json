@@ -1,19 +1,5 @@
 {
   "items": {
-    "1710214": {
-      "analysis_points": [
-        "Kolaylaştırılmış usulde birleşme → Azınlık payı etkisi yok, konsolidasyonda net değişim yaratmaz",
-        "Zorlu Yenilenebilir A.Ş. %100 bağlı ortaklık → Grup içi varlık transferi operasyonel maliyetleri düşürür"
-      ],
-      "category": "M&A",
-      "has_document": false,
-      "hash": "f910f772130597a4",
-      "materiality": "high",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "red_flags": [],
-      "summary": "Zorlu Enerji Elektrik Üretim A.Ş., %100 oranında payına sahip olduğu Zorlu Yenilenebilir A.Ş. ile kolaylaştırılmış usulde birleşme kararı almıştır. Bu işlem grup içi yeniden yapılandırma niteliğinde olup, konsolide finansallarda doğrudan bir etki yaratmasa da yasal yapı ve operasyonel odaklanmayı sadeleştirecektir. Kolaylaştırılmış usulün seçilmesi sürecin daha hızlı ve düşük maliyetle tamamlanmasını sağlayacaktır.",
-      "ts": "2026-12-11T09:00:58.408002+03:00"
-    },
     "1710228": {
       "analysis_points": [
         "Yönetici Sorumluluk Sigortası ödenmiş sermayenin %25'ini aşan yıllık limitle 1 yıl süreyle yenilendi → Operasyonel veya finansal yapıda doğrudan bir değişiklik yaratmaz, rutin uyum işlemidir"
@@ -6808,8 +6794,65 @@
       ],
       "summary": "Balatacılar Balatacılık Sanayi ve Ticaret A.Ş., %25 pay sahibi olduğu Dörtel Fren Sistemleri Sanayi ve Ticaret A.Ş.'nin 24.12.2026 tarihli Olağanüstü Genel Kurulunda şirket sermayesinin 1.000.000 TL'den 20.000.000 TL'ye çıkarılmasına katılarak 5.000.000 TL nominal değer ile %25 payını korumuştur. Toplam %45 paya sahip diğer ortaklarla 3 yıl süreli Pay Sahipleri ve İş Birliği Sözleşmesi imzalanmış ve şirket yönetiminde çoğunluk temsil hakkı ile yönetim kurulu başkanlığı elde edilmiştir. Bu gelişmeler finansal tablolarda TFRS 10 kapsamında kontrol durumunun değerlendirilmesini ve konsolidasyon süreçlerini doğrudan etkileyecektir.",
       "ts": "2026-12-25T08:00:58.161369+03:00"
+    },
+    "1716945": {
+      "analysis_points": [
+        "Kurulu kapasite 800 MW'tan 2.200 MW'a yükseldi (%175 artış) → Yeni hatların 2027 yılındaki satış hacmine ve ihracat gelirlerine katkısı izlenmeli",
+        "İzmir Aliağa tesisi iki farklı teknolojiyi tek çatı altında topluyor → Üretim maliyetleri ve birim başına marjlar takip edilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "83c8e2a34f6fc906",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Smart Güneş Enerjisi Teknolojileri, İzmir Aliağa'daki tesisinde yıllık 1.400 MW kapasiteli yeni nesil güneş hücresi üretim hattı yatırımını tamamlamıştır. Bu yatırım ile şirketin yıllık güneş hücresi kurulu üretim kapasitesi 800 MW'tan 2.200 MW'a yükselmiş olup kapasitede %175 oranında artış sağlanmıştır. Dikey entegrasyonu güçlendiren bu kapasite artışı, şirketin gelecek dönem satış hacmini ve uluslararası pazarlardaki rekabet gücünü doğrudan etkileyecektir.",
+      "ts": "2026-12-25T10:00:57.029626+03:00"
+    },
+    "1716958": {
+      "analysis_points": [
+        "Somut ihraç veya satış sözleşme tutarı açıklanmadı → Kısa vadede finansal tablolara yansıyan net bir gelir etkisi hesaplanamıyor",
+        "Geçmişte 20 ülkeye ihracat yapıldı → Yeni olası siparişlerin ciro içindeki payı ancak resmi sipariş açıklamalarıyla takip edilebilir"
+      ],
+      "category": "Diğer",
+      "has_document": true,
+      "hash": "256ac60f1cd4a327",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Oncosem Onkolojik Sistemler, küresel COVID-19 vakalarındaki artış ve salgın riskleri kapsamında geçmişte Almanya dahil 20 ülkeye ihraç ettiği COVID-19 antijen test kitleri ve benzer tanı teknolojileri için yeni iş fırsatlarını değerlendirdiğini açıklamıştır. Bildirimde herhangi bir yeni sözleşme veya kesinleşmiş sipariş tutarı yer almamakta olup, şirket mevcut Ar-Ge ve üretim altyapısıyla sektörel gelişmeleri takip etmektedir.",
+      "ts": "2026-12-25T10:00:57.029626+03:00"
+    },
+    "1716960": {
+      "analysis_points": [
+        "Sermaye artırım tutarı 30.000 Amerikan Doları → Şirketin ana finansalları üzerinde ihmal edilebilir düzeyde etki yaratır"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "4d4d5e3237183a5a",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Ege Endüstri ve Ticaret A.Ş. bağlı ortaklığı Ege Tech Ltd aracılığıyla Autotech Fund II LP'nin 30.000 Amerikan Doları tutarındaki sermaye artırımına iştirak etme kararı almıştır. Bu tutar şirket ölçeğinde finansal olarak son derece düşüktür ve ana faaliyet kârlılığı ya da nakit akışı üzerinde belirgin bir etki yaratmaz.",
+      "ts": "2026-12-25T10:00:57.029626+03:00"
+    },
+    "1716966": {
+      "analysis_points": [
+        "Tahsis süresi donduruldu → İstinaf süreci sonuçlanana kadar projede fiili yatırım harcaması (capex) yapılmayacağı ve nakit çıkışının ertelendiği anlaşılır",
+        "Proje kapasitesi 700 yatak → İstinaf sürecinin olumsuz sonuçlanması durumunda yatırımın iptal veya yer değiştirme riskleri değerlendirilmeli"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "b52e2d7f8b349f7a",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [
+        "ÇED Gerekli Değildir raporuna ilişkin iptal kararı ve devam eden istinaf süreci proje takviminde belirsizlik yaratmaktadır"
+      ],
+      "summary": "Ahes Gayrimenkul Yatırım Ortaklığı'nın iştiraki SOUR Turizm A.Ş.'nin Antalya Gazipaşa'daki 700 yataklı turizm tesis projesinde ÇED gerekli değildir iptal kararına karşı istinaf süreci sürerken, süre kaybetmemek adına Kültür ve Turizm Bakanlığı'na yapılan tahsis süresinin dondurulması başvurusu onaylanmıştır. Projenin hukuki süreci devam etmekte olup tahsis süresinin dondurulması olası hak kayıplarını geçici olarak engellemektedir.",
+      "ts": "2026-12-25T10:00:57.029626+03:00"
     }
   },
-  "updated_at": "2026-12-25T08:00:58.161369+03:00",
+  "updated_at": "2026-12-25T10:00:57.029626+03:00",
   "version": 1
 }
