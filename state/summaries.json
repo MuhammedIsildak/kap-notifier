@@ -6866,8 +6866,91 @@
       "red_flags": [],
       "summary": "İş Yatırım Ortaklığı A.Ş. ile İş Yatırım Menkul Değerler A.Ş. arasındaki Risk Yönetimi Sistemleri Hizmet Alım Sözleşmesi, 25.12.2026 tarihli ek protokol ile 31.12.2027 tarihine kadar uzatılmıştır. Bu bildirim rutin bir idari sözleşme yenilemesi niteliğinde olup şirketin finansal yapısını veya nakit akışını doğrudan etkileyen kritik bir unsur içermemektedir.",
       "ts": "2026-12-25T13:00:58.502812+03:00"
+    },
+    "1717131": {
+      "analysis_points": [
+        "Kısmi geçici kabul tutarı belgede belirtilmemiş → hasılat paylaşımı ve şirket gelir yansıması belirsiz, KAP ekindeki detaylar incelenmeli",
+        "24.12.2026 tarihinde tutanak onaylandı → ilgili bağımsız bölümlerin devir ve satış süreçlerinin takvimi hızlanır"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9600070dccfc180c",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş., İstanbul Kartal Esentepe 1. Etap Arsa Satışı Karşılığı Gelir Paylaşım İşi (Batıyakası) projesindeki A ve B Blok ile altyapı ve çevre düzenlemesine ilişkin kısmi geçici kabul tutanağının 24.12.2026 tarihinde onaylandığını bildirdi. Belgede geçici kabul tutarının toplam tutarı belirtilmemiş olup, bu durum projenin finansal kapanış etkisinin net olarak hesaplanmasını engellemektedir. Projenin bu kısmının tamamlanması operasyonel ilerleme açısından izlenmektedir.",
+      "ts": "2026-12-25T14:00:54.664616+03:00"
+    },
+    "1717132": {
+      "analysis_points": [
+        "Kesin kabul tutanağı 24.12.2026 tarihinde onaylandı → Projede garanti ve iade süreçlerinin sonuna yaklaşılıyor, teminat mektuplarının iadesi ve mali kapanış yapılır",
+        "İnşaat süreci tamamlandı → Şirket envanterindeki ilgili varlıkların satış ve tapu devir işlemleri hızlanır"
+      ],
+      "category": "Yatırım",
+      "has_document": true,
+      "hash": "9a139ffb8bec72f2",
+      "materiality": "normal",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut Gayrimenkul Yatırım Ortaklığı A.Ş., İstanbul Çekmeköy 2. Etap Konut İnşaatları ile altyapı ve çevre düzenleme işinin kesin kabulünün yapıldığını ve Kesin Kabul Tutanağı'nın 24.12.2026 tarihinde onaylandığını bildirmiştir. Bu gelişme, projenin inşaat aşamasının tamamlanarak teslim ve tasfiye süreçlerine geçildiğini göstermektedir.",
+      "ts": "2026-12-25T14:00:54.664616+03:00"
+    },
+    "1717135": {
+      "analysis_points": [
+        "Asgari şirket payı toplam geliri 894.600.000,00 TL'den 1.161.035.156,67 TL'ye yükseldi → Şirket payında 266.435.156,67 TL artış kaydedildi",
+        "Proje gelir artışı → Şirketin dönemsel hasılat ve kârlılık rakamlarına olumlu katkı sağlar"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "5d2b5c60142b7bc6",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut Gayrimenkul Yatırım Ortaklığı A.Ş., İstanbul Ataşehir Doğu Bölgesi 3. Etap projesinde yüklenici ile ek protokol imzalamıştır. İlgili protokol ile 894.600.000,00 TL olan asgari şirket payı toplam geliri 1.161.035.156,67 TL'ye yükselmiştir. Artış, şirketin projeden elde edeceği garanti gelir tabanını yukarı taşımaktadır.",
+      "ts": "2026-12-25T14:00:54.664616+03:00"
+    },
+    "1717136": {
+      "analysis_points": [
+        "Asgari şirket payı toplam geliri 2.821.000.000,00 TL'den 5.754.121.431,91 TL'ye çıktı → Şirket payında 2.933.121.431,91 TL artış sağlandı",
+        "Proje gelirlerindeki bu ölçekte artış → Şirketin net aktif değerine (NAD) ve uzun vadeli hasılat tahminlerine doğrudan olumlu yansır"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "e073f5b198ce4688",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Emlak Konut Gayrimenkul Yatırım Ortaklığı A.Ş., İstanbul Beşiktaş Akat arsa satışı karşılığı gelir paylaşımı işi olan Senfoni Etiler projesinde ek protokol imzalamıştır. Bu protokol ile 2.821.000.000,00 TL olan asgari şirket payı toplam geliri 5.754.121.431,91 TL'ye yükselmiştir. Bu gelişme, şirketin portföy gelirlerinde ve gelecekteki nakit akış projeksiyonlarında önemli bir artış yaratmaktadır.",
+      "ts": "2026-12-25T14:00:54.664616+03:00"
+    },
+    "1717137": {
+      "analysis_points": [
+        "Yüklenici payı toplam geliri 1.341.900.000,00 TL'den 1.741.552.735,00 TL'ye yükseldi → Şirket payında 399.652.735,00 TL artış sağlandı",
+        "Satış toplam geliri 2.902.587.891,67 TL oldu → Projenin kalan etaplarındaki nakit girişi ve ciro beklentileri yukarı revize edilmeli"
+      ],
+      "category": "Sözleşme",
+      "has_document": true,
+      "hash": "980ed8bfef8310fc",
+      "materiality": "high",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Dap Gayrimenkul Geliştirme A.Ş., Emlak Konut GYO ile imzalanan Ataşehir 173 projesine ait 6 nolu protokol ile arsa satışı karşılığı satış toplam gelirini 2.236.500.000,00 TL'den 2.902.587.891,67 TL'ye yükseltmiştir. Bu artış sonucunda şirketin yüklenici payı toplam geliri 1.341.900.000,00 TL'den 1.741.552.735,00 TL'ye çıkmıştır. Söz konusu gelir artışı, projenin gelecek dönem nakit akışını ve hasılat paylaşımı beklentilerini doğrudan yukarı yönlü desteklemektedir.",
+      "ts": "2026-12-25T14:00:54.664616+03:00"
+    },
+    "1717153": {
+      "analysis_points": [
+        "Atama rutin idari işlem niteliğinde → Şirketin finansal yapısına veya borç servisine etkisi yok"
+      ],
+      "category": "Yönetim değişikliği",
+      "has_document": true,
+      "hash": "604108bc39e64103",
+      "materiality": "low",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "red_flags": [],
+      "summary": "Büyük Şefler Gıda Turizm Tekstil Danışmanlık Organizasyon Eğitim Sanayi ve Ticaret A.Ş., 25.12.2026 tarihli yönetim kurulu kararıyla Yatırımcı İlişkileri Bölüm Yöneticisi ataması gerçekleştirmiştir. Güzin Taşkın'ın yerine lisanslı Güleser Aktaş atanmış olup, ilgili atama kurumsal yönetim tebliğleri kapsamında rutin bir idari değişiklik niteliğindedir. Şirketin operasyonel veya finansal yapısı üzerinde doğrudan bir etkisi bulunmamaktadır.",
+      "ts": "2026-12-25T14:00:54.664616+03:00"
     }
   },
-  "updated_at": "2026-12-25T13:00:58.502812+03:00",
+  "updated_at": "2026-12-25T14:00:54.664616+03:00",
   "version": 1
 }
